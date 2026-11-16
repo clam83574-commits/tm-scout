@@ -1,35 +1,35 @@
-📊 <b>База обновлена</b> — 9 ноября
+📊 <b>База обновлена</b> — 16 ноября
 
-🔥 <b>Пропал агент</b> — 73 игрока дороже 200 тыс. €
+🔥 <b>Пропал агент</b> — 79 игроков дороже 200 тыс. €
 <i>агент у них был, теперь нет: контракт с агентством закончился, человек в поиске</i>
 
-⚪ <a href="https://www.transfermarkt.com/guela-doue/profil/spieler/711980"><b>Guéla Doué</b></a> · поле пустое
-    <i>Bayer 04 Leverkusen</i> · 30 млн € · контракт до 30/06/2031
-    🇩🇪 Германия · Бундеслига
-
-⚪ <a href="https://www.transfermarkt.com/ladislav-krejci/profil/spieler/345911"><b>Ladislav Krejci</b></a> · поле пустое
-    <i>Wolverhampton Wanderers</i> · 22 млн € · контракт до 30/06/2030
-    🏴󠁧󠁢󠁥󠁮󠁧󠁿 Англия · Championship
+⚪ <a href="https://www.transfermarkt.com/gianluca-prestianni/profil/spieler/1000674"><b>Gianluca Prestianni</b></a> · поле пустое
+    <i>SL Benfica</i> · 40 млн € · контракт до 30/06/2029
+    🇵🇹 Португалия · Liga Portugal
 
 ⚪ <a href="https://www.transfermarkt.com/mamadou-coulibaly/profil/spieler/745173"><b>Mamadou Coulibaly</b></a> · поле пустое
     <i>AS Monaco</i> · 20 млн € · контракт до 30/06/2028
     🇫🇷 Франция · Ligue 1
 
+⚪ <a href="https://www.transfermarkt.com/youri-baas/profil/spieler/559327"><b>Youri Baas</b></a> · поле пустое
+    <i>Ajax Amsterdam</i> · 16 млн € · контракт до 30/06/2028
+    🇳🇱 Нидерланды · Eredivisie
+
+🟡 <a href="https://www.transfermarkt.com/kevin-denkey/profil/spieler/482072"><b>Kévin Denkey</b></a> · семья
+    <i>FC Cincinnati</i> · 15 млн € · контракт до 31/12/2028
+    🇺🇸 США · MLS
+
 ⚪ <a href="https://www.transfermarkt.com/berke-ozer/profil/spieler/361256"><b>Berke Özer</b></a> · поле пустое
     <i>LOSC Lille</i> · 12 млн € · контракт до 30/06/2029
     🇫🇷 Франция · Ligue 1
 
-⚪ <a href="https://www.transfermarkt.com/alonzo-engwanda/profil/spieler/565436"><b>Alonzo Engwanda</b></a> · поле пустое
-    <i>FC Utrecht</i> · 8 млн € · контракт до 30/06/2028
-    🇳🇱 Нидерланды · Eredivisie
+⚪ <a href="https://www.transfermarkt.com/zeki-amdouni/profil/spieler/548729"><b>Zeki Amdouni</b></a> · поле пустое
+    <i>Burnley FC</i> · 7 млн € · контракт до 30/06/2028
+    🏴󠁧󠁢󠁥󠁮󠁧󠁿 Англия · Championship
 
-⚪ <a href="https://www.transfermarkt.com/luca-lipani/profil/spieler/724106"><b>Luca Lipani</b></a> · поле пустое
-    <i>US Sassuolo</i> · 7,5 млн € · контракт до 30/06/2031
-    🇮🇹 Италия · Serie A
-
-🟢 <a href="https://www.transfermarkt.com/panagiotis-retsos/profil/spieler/324351"><b>Panagiotis Retsos</b></a> · агента нет
-    <i>Olympiacos Piraeus</i> · 7 млн € · контракт до 30/06/2028
-    🇬🇷 Греция · Super League 1
+⚪ <a href="https://www.transfermarkt.com/predrag-rajkovic/profil/spieler/190263"><b>Predrag Rajković</b></a> · поле пустое
+    <i>Al-Ittihad Club</i> · 7 млн € · контракт до 30/06/2028
+    🇸🇦 Саудовская Аравия · Saudi Pro League
 
 🟢 <a href="https://www.transfermarkt.com/francisco-alvarez/profil/spieler/565766"><b>Francisco Álvarez</b></a> · агента нет
     <i>AA Argentinos Juniors</i> · 5,5 млн € · контракт до 31/12/2029
@@ -39,57 +39,65 @@
     <i>Deportivo Alavés</i> · 5 млн € · контракт до 30/06/2029
     🇪🇸 Испания · LaLiga
 
+🟡 <a href="https://www.transfermarkt.com/yannick-carrasco/profil/spieler/140776"><b>Yannick Carrasco</b></a> · семья
+    <i>Al-Shabab FC</i> · 5 млн € · контракт до 30/06/2027
+    🇸🇦 Саудовская Аравия · Saudi Pro League
+
+⚪ <a href="https://www.transfermarkt.com/noah-edjouma/profil/spieler/1078326"><b>Noah Edjouma</b></a> · поле пустое
+    <i>Stade Brestois 29</i> · 5 млн € · контракт до 30/06/2027
+    🇫🇷 Франция · Ligue 1
+
 🟡 <a href="https://www.transfermarkt.com/adam-sevinsky/profil/spieler/929887"><b>Adam Sevinsky</b></a> · семья
     <i>AC Sparta Praha</i> · 4,5 млн € · контракт до -
     🇨🇿 Чехия · Chance Liga
 
-⚪ <a href="https://www.transfermarkt.com/benjamin-bouchouari/profil/spieler/783094"><b>Benjamin Bouchouari</b></a> · поле пустое
-    <i>Trabzonspor</i> · 3,5 млн € · контракт до 30/06/2028
-    🇹🇷 Турция · Süper Lig
+⚪ <a href="https://www.transfermarkt.com/lilian-raolisoa/profil/spieler/829874"><b>Lilian Raolisoa</b></a> · поле пустое
+    <i>Angers SCO</i> · 4 млн € · контракт до 30/06/2028
+    🇫🇷 Франция · Ligue 1
 
-🟡 <a href="https://www.transfermarkt.com/franco-tongya/profil/spieler/530851"><b>Franco Tongya</b></a> · семья
-    <i>Genclerbirligi Ankara</i> · 3 млн € · контракт до 30/06/2027
-    🇹🇷 Турция · Süper Lig
+⚪ <a href="https://www.transfermarkt.com/todd-cantwell/profil/spieler/332341"><b>Todd Cantwell</b></a> · поле пустое
+    <i>Blackburn Rovers</i> · 2,5 млн € · контракт до 30/06/2027
+    🏴󠁧󠁢󠁥󠁮󠁧󠁿 Англия · Championship
 
 🟢 <a href="https://www.transfermarkt.com/maksim-borisko/profil/spieler/526448"><b>Maksim Borisko</b></a> · агента нет
     <i>CSKA Moscow</i> · 2 млн € · контракт до 30/06/2029
     🇷🇺 Россия · Premier Liga
 
-⚪ <a href="https://www.transfermarkt.com/sofiane-boufal/profil/spieler/232271"><b>Sofiane Boufal</b></a> · поле пустое
-    <i>Al-Ittihad SC</i> · 1,8 млн € · контракт до 30/06/2028
-    🇱🇾 Ливия · Libyan Premier League
-
-⚪ <a href="https://www.transfermarkt.com/marcelo-morales/profil/spieler/841340"><b>Marcelo Morales</b></a> · поле пустое
-    <i>Club Universidad de Chile</i> · 1,5 млн € · контракт до 31/12/2026
-    🇨🇱 Чили · Liga Primera
-
-🟢 <a href="https://www.transfermarkt.com/abdoullah-ba/profil/spieler/654412"><b>Abdoullah Ba</b></a> · агента нет
-    <i>Sunderland AFC</i> · 1,5 млн € · контракт до 30/06/2027
-    🏴󠁧󠁢󠁥󠁮󠁧󠁿 Англия · Premier League
-
 🟢 <a href="https://www.transfermarkt.com/lynnt-audoor/profil/spieler/623095"><b>Lynnt Audoor</b></a> · агента нет
     <i>Club Brugge KV</i> · 1,5 млн € · контракт до 30/06/2029
     🇧🇪 Бельгия · Жюпилер Про Лига
+
+⚪ <a href="https://www.transfermarkt.com/mamadou-diallo/profil/spieler/441220"><b>Mamadou Diallo</b></a> · поле пустое
+    <i>CSKA 1948</i> · 1,5 млн € · контракт до 30/06/2028
+    🇧🇬 Болгария · efbet Liga
 
 🟡 <a href="https://www.transfermarkt.com/ignacio-de-arruabarrena/profil/spieler/367651"><b>Ignacio de Arruabarrena</b></a> · семья
     <i>FC Arouca</i> · 1,5 млн € · контракт до 30/06/2028
     🇵🇹 Португалия · Liga Portugal
 
-⚪ <a href="https://www.transfermarkt.com/estalin-segura/profil/spieler/690837"><b>Estalin Segura</b></a> · поле пустое
-    <i>CS Emelec</i> · 1,2 млн € · контракт до 31/12/2029
-    🇪🇨 Эквадор · LigaPro Serie A
+⚪ <a href="https://www.transfermarkt.com/dusan-tadic/profil/spieler/36139"><b>Dusan Tadic</b></a> · поле пустое
+    <i>NEC Nijmegen</i> · 1,5 млн € · контракт до 30/06/2028
+    🇳🇱 Нидерланды · Eredivisie
+
+⚪ <a href="https://www.transfermarkt.com/mijat-gacinovic/profil/spieler/215864"><b>Mijat Gacinovic</b></a> · поле пустое
+    <i>AEK Athens</i> · 1,5 млн € · контракт до 30/06/2028
+    🇬🇷 Греция · Super League 1
+
+⚪ <a href="https://www.transfermarkt.com/pau-sans/profil/spieler/1061123"><b>Pau Sans</b></a> · поле пустое
+    <i>Real Zaragoza</i> · 1,5 млн € · контракт до 30/06/2029
+    🇪🇸 Испания · Primera Federación - Gr. II
+
+⚪ <a href="https://www.transfermarkt.com/oliver-kamdem/profil/spieler/969154"><b>Oliver Kamdem</b></a> · поле пустое
+    <i>Levski Sofia</i> · 1,3 млн € · контракт до 30/06/2027
+    🇧🇬 Болгария · efbet Liga
 
 ⚪ <a href="https://www.transfermarkt.com/jhon-cordoba/profil/spieler/628879"><b>Jhon Córdoba</b></a> · поле пустое
     <i>Instituto ACC</i> · 1,2 млн € · контракт до 30/06/2029
     🇦🇷 Аргентина · Torneo Apertura
 
-⚪ <a href="https://www.transfermarkt.com/pedro-pereira/profil/spieler/314965"><b>Pedro Pereira</b></a> · поле пустое
-    <i>Genclerbirligi Ankara</i> · 1,2 млн € · контракт до 30/06/2027
-    🇹🇷 Турция · Süper Lig
-
-⚪ <a href="https://www.transfermarkt.com/wendell/profil/spieler/228433"><b>Wendell</b></a> · поле пустое
-    <i>São Paulo Futebol Clube</i> · 1,2 млн € · контракт до 31/12/2027
-    🇧🇷 Бразилия · Série A
+⚪ <a href="https://www.transfermarkt.com/lucas-cunha/profil/spieler/355496"><b>Lucas Cunha</b></a> · поле пустое
+    <i>Associação Atlética Ponte Preta</i> · 1,2 млн € · контракт до 31/12/2026
+    🇧🇷 Бразилия · Série B
 
 ⚪ <a href="https://www.transfermarkt.com/ilyes-housni/profil/spieler/825437"><b>Ilyes Housni</b></a> · поле пустое
     <i>AS Nancy-Lorraine</i> · 1 млн € · контракт до 30/06/2029
@@ -99,79 +107,71 @@
     <i>Houston Dynamo FC</i> · 1 млн € · контракт до 31/12/2026
     🇺🇸 США · MLS
 
-🟢 <a href="https://www.transfermarkt.com/dimitrios-limnios/profil/spieler/324344"><b>Dimitrios Limnios</b></a> · агента нет
-    <i>APOEL Nicosia</i> · 1 млн € · контракт до 31/05/2027
-    🇨🇾 Кипр · Cyprus League
+⚪ <a href="https://www.transfermarkt.com/manuel-insaurralde/profil/spieler/627237"><b>Manuel Insaurralde</b></a> · поле пустое
+    <i>CA San Lorenzo de Almagro</i> · 1 млн € · контракт до 31/12/2026
+    🇦🇷 Аргентина · Torneo Apertura
 
 ⚪ <a href="https://www.transfermarkt.com/zymer-bytyqi/profil/spieler/213555"><b>Zymer Bytyqi</b></a> · поле пустое
     <i>Kristiansund BK</i> · 1 млн € · контракт до 31/12/2027
     🇳🇴 Норвегия · Eliteserien
 
-🟢 <a href="https://www.transfermarkt.com/dostonbek-khamdamov/profil/spieler/294502"><b>Dostonbek Khamdamov</b></a> · агента нет
-    <i>Pakhtakor Tashkent</i> · 900 тыс. € · контракт до 31/12/2026
-    🇺🇿 Узбекистан · Superliga
+⚪ <a href="https://www.transfermarkt.com/umar-abubakar/profil/spieler/1133954"><b>Umar Abubakar</b></a> · поле пустое
+    <i>FC Famalicão</i> · 1 млн € · контракт до 30/06/2030
+    🇵🇹 Португалия · Liga Portugal
 
-🟡 <a href="https://www.transfermarkt.com/nicky-beloko/profil/spieler/382774"><b>Nicky Beloko</b></a> · семья
-    <i>FC Lausanne-Sport</i> · 800 тыс. € · контракт до 30/06/2028
-    🇨🇭 Швейцария · Super League
+⚪ <a href="https://www.transfermarkt.com/bas-van-den-eynden/profil/spieler/621195"><b>Bas Van den Eynden</b></a> · поле пустое
+    <i>Beerschot VA</i> · 800 тыс. € · контракт до 30/06/2028
+    🇧🇪 Бельгия · Челленджер Про Лига
 
-⚪ <a href="https://www.transfermarkt.com/leonardo-benedetti/profil/spieler/423615"><b>Leonardo Benedetti</b></a> · поле пустое
-    <i>Virtus Entella</i> · 700 тыс. € · контракт до 30/06/2028
-    🇮🇹 Италия · Serie B
+⚪ <a href="https://www.transfermarkt.com/leo-bonatini/profil/spieler/181781"><b>Léo Bonatini</b></a> · поле пустое
+    <i>Без клуба</i> · 800 тыс. € · контракт до 01/07/2025
+    🆓 Без клуба · Без клуба
 
-🟡 <a href="https://www.transfermarkt.com/brandon-bokangu/profil/spieler/864769"><b>Brandon Bokangu</b></a> · семья
-    <i>EA Guingamp</i> · 600 тыс. € · контракт до 30/06/2028
+⚪ <a href="https://www.transfermarkt.com/yannis-nahounou/profil/spieler/904707"><b>Yannis Nahounou</b></a> · поле пустое
+    <i>AS Nancy-Lorraine</i> · 700 тыс. € · контракт до 30/06/2028
     🇫🇷 Франция · Ligue 2
+
+🟢 <a href="https://www.transfermarkt.com/robert-mejia/profil/spieler/572818"><b>Robert Mejía</b></a> · агента нет
+    <i>FC Orenburg</i> · 700 тыс. € · контракт до 30/06/2030
+    🇷🇺 Россия · Premier Liga
+
+⚪ <a href="https://www.transfermarkt.com/thyago-ayala/profil/spieler/1157864"><b>Thyago Ayala</b></a> · поле пустое
+    <i>CA Sarmiento (Junin)</i> · 700 тыс. € · контракт до 31/12/2026
+    🇦🇷 Аргентина · Torneo Apertura
 
 ⚪ <a href="https://www.transfermarkt.com/breno-almeida/profil/spieler/862925"><b>Breno Almeida</b></a> · поле пустое
     <i>Neftchi PFK</i> · 600 тыс. € · контракт до 30/06/2028
     🇦🇿 Азербайджан · Premyer Liqa
 
-🟡 <a href="https://www.transfermarkt.com/javi-villar/profil/spieler/689639"><b>Javi Villar</b></a> · семья
-    <i>Albacete Balompié</i> · 600 тыс. € · контракт до 30/06/2027
-    🇪🇸 Испания · LaLiga2
+⚪ <a href="https://www.transfermarkt.com/fabricio-daniel/profil/spieler/787269"><b>Fabrício Daniel</b></a> · поле пустое
+    <i>São Bernardo FC</i> · 600 тыс. € · контракт до 30/11/2026
+    🇧🇷 Бразилия · Série B
 
 ⚪ <a href="https://www.transfermarkt.com/javi-serrano/profil/spieler/668177"><b>Javi Serrano</b></a> · поле пустое
     <i>Без клуба</i> · 600 тыс. € · контракт до 01/07/2026
     🆓 Без клуба · Без клуба
 
-⚪ <a href="https://www.transfermarkt.com/john-pulskamp/profil/spieler/577858"><b>John Pulskamp</b></a> · поле пустое
-    <i>Sporting Kansas City</i> · 600 тыс. € · контракт до 31/12/2026
-    🇺🇸 США · MLS
-
 ⚪ <a href="https://www.transfermarkt.com/goodman-mosele/profil/spieler/531279"><b>Goodman Mosele</b></a> · поле пустое
     <i>Chippa United</i> · 600 тыс. € · контракт до -
     🇿🇦 ЮАР · Betway Premiership
+
+⚪ <a href="https://www.transfermarkt.com/munas-dabbur/profil/spieler/145866"><b>Munas Dabbur</b></a> · поле пустое
+    <i>Без клуба</i> · 600 тыс. € · контракт до 01/07/2026
+    🆓 Без клуба · Без клуба
 
 🟢 <a href="https://www.transfermarkt.com/allan-ackra/profil/spieler/978027"><b>Allan Ackra</b></a> · агента нет
     <i>Clermont Foot 63</i> · 500 тыс. € · контракт до 30/06/2027
     🇫🇷 Франция · Ligue 2
 
-⚪ <a href="https://www.transfermarkt.com/jasurbek-jaloliddinov/profil/spieler/603416"><b>Jasurbek Jaloliddinov</b></a> · поле пустое
-    <i>Navbahor Namangan</i> · 500 тыс. € · контракт до 31/12/2027
-    🇺🇿 Узбекистан · Superliga
+<i>…и ещё 39 — кнопка «Весь список» под сводкой</i>
 
-⚪ <a href="https://www.transfermarkt.com/assane-diousse/profil/spieler/287635"><b>Assane Dioussé</b></a> · поле пустое
-    <i>AJ Auxerre</i> · 500 тыс. € · контракт до 30/06/2027
-    🇫🇷 Франция · Ligue 1
-
-⚪ <a href="https://www.transfermarkt.com/kenan-piric/profil/spieler/231712"><b>Kenan Piric</b></a> · поле пустое
-    <i>Riga FC</i> · 500 тыс. € · контракт до 30/06/2028
-    🇱🇻 Латвия · Virsliga
-
-⚪ <a href="https://www.transfermarkt.com/giovanni-zaro/profil/spieler/199583"><b>Giovanni Zaro</b></a> · поле пустое
-    <i>Ravenna FC</i> · 500 тыс. € · контракт до 30/06/2028
-    🇮🇹 Италия · Serie C - B
-
-<i>…и ещё 33 — кнопка «Весь список» под сводкой</i>
-
-<i>ещё у 274 дешевле порога тоже пропал агент — кнопка «Дешевле порога» под сводкой</i>
+<i>ещё у 320 дешевле порога тоже пропал агент — кнопка «Дешевле порога» под сводкой</i>
 
 
-✅ <b>Появился агент</b> — 708, убрать из работы: Nicolas Raskin, Jefferson Savarino, Gabriele Calvani, Simone Lontani, Hannes Wolf, Myron van Brederode, Ahmed Hadzimujovic, Enea Mihaj, Joaquín Tobio Burgos, Kelechi Iheanacho и ещё 698
-🔄 Сменили клуб — 6 370
-📅 Изменился контракт — 914
+✅ <b>Появился агент</b> — 691, убрать из работы: Ryan Flamingo, Jefferson Savarino, Gabriele Calvani, Simone Lontani, Myron van Brederode, Marc Santos, Enea Mihaj, Alexandru Dobre, Rob Holding, Kelechi Iheanacho и ещё 681
+🔄 Сменили клуб — 6 391
+📅 Изменился контракт — 1 492
 
-<b>Сейчас в базе:</b> 139 210 кандидатов
-🟢 нет агента 2 447 · 🟡 семья 2 500 · ⚪ пробел 134 263
-126 стран · 509 лиг
+<b>Сейчас в базе:</b> 139 801 кандидат
+🟢 нет агента 2 461 · 🟡 семья 2 501 · ⚪ пробел 134 839
+126 стран · 512 лиг
