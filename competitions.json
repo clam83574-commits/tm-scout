@@ -1,11 +1,11 @@
 [
  {
-  "code": "SSC",
-  "name": "Challenge Cup",
-  "country": "Scotland",
-  "clubs": 50,
-  "players": 991,
-  "continent": "europa",
+  "code": "USLC",
+  "name": "USL Cup",
+  "country": "United States",
+  "clubs": 42,
+  "players": 997,
+  "continent": "amerika",
   "level": "",
   "tier": 0,
   "is_league": false
@@ -15,8 +15,30 @@
   "name": "Copa S. Bolívar - Fase Nacional",
   "country": "Bolivia",
   "clubs": 24,
-  "players": 990,
+  "players": 991,
   "continent": "amerika",
+  "level": "",
+  "tier": 0,
+  "is_league": false
+ },
+ {
+  "code": "SSC",
+  "name": "Challenge Cup",
+  "country": "Scotland",
+  "clubs": 50,
+  "players": 990,
+  "continent": "europa",
+  "level": "",
+  "tier": 0,
+  "is_league": false
+ },
+ {
+  "code": "EGYP",
+  "name": "Egypt Cup",
+  "country": "Egypt",
+  "clubs": 32,
+  "players": 952,
+  "continent": "afrika",
   "level": "",
   "tier": 0,
   "is_league": false
@@ -26,7 +48,7 @@
   "name": "Shakaijin Cup",
   "country": "Japan",
   "clubs": 32,
-  "players": 954,
+  "players": 951,
   "continent": "asien",
   "level": "",
   "tier": 0,
@@ -37,7 +59,7 @@
   "name": "K3·K4 Championship",
   "country": "Korea, South",
   "clubs": 27,
-  "players": 943,
+  "players": 941,
   "continent": "asien",
   "level": "",
   "tier": 0,
@@ -48,10 +70,21 @@
   "name": "Liga 3",
   "country": "Peru",
   "clubs": 37,
-  "players": 939,
+  "players": 929,
   "continent": "amerika",
   "level": "Third Tier",
   "tier": 3,
+  "is_league": true
+ },
+ {
+  "code": "MLS1",
+  "name": "MLS",
+  "country": "United States",
+  "clubs": 30,
+  "players": 918,
+  "continent": "amerika",
+  "level": "First Tier",
+  "tier": 1,
   "is_league": true
  },
  {
@@ -66,26 +99,26 @@
   "is_league": false
  },
  {
-  "code": "KOBU",
-  "name": "Uzbekistan Cup",
-  "country": "Uzbekistan",
-  "clubs": 32,
-  "players": 902,
-  "continent": "asien",
-  "level": "",
-  "tier": 0,
-  "is_league": false
- },
- {
-  "code": "NPFL",
-  "name": "NPFL",
-  "country": "Nigeria",
-  "clubs": 20,
-  "players": 899,
+  "code": "LPL",
+  "name": "Libyan Premier League",
+  "country": "Libya",
+  "clubs": 28,
+  "players": 912,
   "continent": "afrika",
   "level": "First Tier",
   "tier": 1,
   "is_league": true
+ },
+ {
+  "code": "KOBU",
+  "name": "Uzbekistan Cup",
+  "country": "Uzbekistan",
+  "clubs": 32,
+  "players": 904,
+  "continent": "asien",
+  "level": "",
+  "tier": 0,
+  "is_league": false
  },
  {
   "code": "ARG1",
@@ -110,22 +143,22 @@
   "is_league": true
  },
  {
-  "code": "MLS1",
-  "name": "MLS",
-  "country": "United States",
-  "clubs": 30,
-  "players": 884,
-  "continent": "amerika",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
+  "code": "NLBP",
+  "name": "U21 Cup Netherlands",
+  "country": "Netherlands",
+  "clubs": 40,
+  "players": 883,
+  "continent": "europa",
+  "level": "",
+  "tier": 0,
+  "is_league": false
  },
  {
   "code": "A3RP",
   "name": "Federal A - Reválida Playoff",
   "country": "Argentina",
   "clubs": 30,
-  "players": 879,
+  "players": 878,
   "continent": "amerika",
   "level": "Play-Offs",
   "tier": 0,
@@ -136,7 +169,7 @@
   "name": "Kypello Elladas",
   "country": "Greece",
   "clubs": 28,
-  "players": 878,
+  "players": 877,
   "continent": "europa",
   "level": "",
   "tier": 0,
@@ -147,18 +180,7 @@
   "name": "Copa Chile",
   "country": "Chile",
   "clubs": 32,
-  "players": 873,
-  "continent": "amerika",
-  "level": "",
-  "tier": 0,
-  "is_league": false
- },
- {
-  "code": "PYC1",
-  "name": "Copa Paraguay",
-  "country": "Paraguay",
-  "clubs": 32,
-  "players": 870,
+  "players": 875,
   "continent": "amerika",
   "level": "",
   "tier": 0,
@@ -176,11 +198,33 @@
   "is_league": true
  },
  {
+  "code": "PYC1",
+  "name": "Copa Paraguay",
+  "country": "Paraguay",
+  "clubs": 32,
+  "players": 866,
+  "continent": "amerika",
+  "level": "",
+  "tier": 0,
+  "is_league": false
+ },
+ {
+  "code": "NCD1",
+  "name": "NCAA D1 College Cup",
+  "country": "United States",
+  "clubs": 48,
+  "players": 863,
+  "continent": "amerika",
+  "level": "",
+  "tier": 0,
+  "is_league": false
+ },
+ {
   "code": "SAKC",
   "name": "King's Cup",
   "country": "Saudi Arabia",
   "clubs": 32,
-  "players": 861,
+  "players": 862,
   "continent": "asien",
   "level": "",
   "tier": 0,
@@ -191,30 +235,8 @@
   "name": "Kypello Kyprou",
   "country": "Cyprus",
   "clubs": 30,
-  "players": 856,
+  "players": 855,
   "continent": "europa",
-  "level": "",
-  "tier": 0,
-  "is_league": false
- },
- {
-  "code": "NCD1",
-  "name": "NCAA D1 College Cup",
-  "country": "United States",
-  "clubs": 48,
-  "players": 856,
-  "continent": "amerika",
-  "level": "",
-  "tier": 0,
-  "is_league": false
- },
- {
-  "code": "CB20",
-  "name": "CBF Brasileiro U20",
-  "country": "Brazil",
-  "clubs": 20,
-  "players": 846,
-  "continent": "amerika",
   "level": "",
   "tier": 0,
   "is_league": false
@@ -224,7 +246,7 @@
   "name": "Moldovan Cup",
   "country": "Moldova",
   "clubs": 32,
-  "players": 846,
+  "players": 845,
   "continent": "europa",
   "level": "",
   "tier": 0,
@@ -242,22 +264,22 @@
   "is_league": false
  },
  {
-  "code": "LPL",
-  "name": "Libyan Premier League",
-  "country": "Libya",
-  "clubs": 28,
-  "players": 826,
-  "continent": "afrika",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
+  "code": "CB20",
+  "name": "CBF Brasileiro U20",
+  "country": "Brazil",
+  "clubs": 20,
+  "players": 844,
+  "continent": "amerika",
+  "level": "",
+  "tier": 0,
+  "is_league": false
  },
  {
   "code": "BIHP",
   "name": "Kup BiH",
   "country": "Bosnia-Herzegovina",
   "clubs": 32,
-  "players": 824,
+  "players": 823,
   "continent": "europa",
   "level": "",
   "tier": 0,
@@ -279,7 +301,7 @@
   "name": "League 2",
   "country": "Iran",
   "clubs": 28,
-  "players": 817,
+  "players": 818,
   "continent": "asien",
   "level": "Third Tier",
   "tier": 3,
@@ -290,22 +312,11 @@
   "name": "Lowland League",
   "country": "Scotland",
   "clubs": 33,
-  "players": 817,
+  "players": 814,
   "continent": "europa",
   "level": "Fifth Tier",
   "tier": 5,
   "is_league": true
- },
- {
-  "code": "NLBP",
-  "name": "U21 Cup Netherlands",
-  "country": "Netherlands",
-  "clubs": 37,
-  "players": 809,
-  "continent": "europa",
-  "level": "",
-  "tier": 0,
-  "is_league": false
  },
  {
   "code": "BULP",
@@ -313,6 +324,28 @@
   "country": "Bulgaria",
   "clubs": 32,
   "players": 800,
+  "continent": "europa",
+  "level": "",
+  "tier": 0,
+  "is_league": false
+ },
+ {
+  "code": "NLJB",
+  "name": "U19 Cup Netherlands",
+  "country": "Netherlands",
+  "clubs": 40,
+  "players": 789,
+  "continent": "europa",
+  "level": "",
+  "tier": 0,
+  "is_league": false
+ },
+ {
+  "code": "KOP1",
+  "name": "Kupa e Kosovës",
+  "country": "Kosovo",
+  "clubs": 32,
+  "players": 785,
   "continent": "europa",
   "level": "",
   "tier": 0,
@@ -334,7 +367,7 @@
   "name": "Copa Primera",
   "country": "Nicaragua",
   "clubs": 34,
-  "players": 764,
+  "players": 774,
   "continent": "amerika",
   "level": "",
   "tier": 0,
@@ -345,10 +378,21 @@
   "name": "U18 Premier League",
   "country": "England",
   "clubs": 31,
-  "players": 761,
+  "players": 769,
   "continent": "europa",
   "level": "Youth league",
   "tier": 90,
+  "is_league": true
+ },
+ {
+  "code": "NPFL",
+  "name": "NPFL",
+  "country": "Nigeria",
+  "clubs": 20,
+  "players": 763,
+  "continent": "afrika",
+  "level": "First Tier",
+  "tier": 1,
   "is_league": true
  },
  {
@@ -356,29 +400,7 @@
   "name": "Premier League Int. Cup U21",
   "country": "England",
   "clubs": 33,
-  "players": 760,
-  "continent": "europa",
-  "level": "",
-  "tier": 0,
-  "is_league": false
- },
- {
-  "code": "NLJB",
-  "name": "U19 Cup Netherlands",
-  "country": "Netherlands",
-  "clubs": 40,
-  "players": 755,
-  "continent": "europa",
-  "level": "",
-  "tier": 0,
-  "is_league": false
- },
- {
-  "code": "SLP",
-  "name": "Pokal Slovenije",
-  "country": "Slovenia",
-  "clubs": 32,
-  "players": 740,
+  "players": 757,
   "continent": "europa",
   "level": "",
   "tier": 0,
@@ -389,8 +411,19 @@
   "name": "Durand Cup",
   "country": "India",
   "clubs": 24,
-  "players": 739,
+  "players": 740,
   "continent": "asien",
+  "level": "",
+  "tier": 0,
+  "is_league": false
+ },
+ {
+  "code": "SLP",
+  "name": "Pokal Slovenije",
+  "country": "Slovenia",
+  "clubs": 32,
+  "players": 729,
+  "continent": "europa",
   "level": "",
   "tier": 0,
   "is_league": false
@@ -400,7 +433,7 @@
   "name": "National League Cup",
   "country": "England",
   "clubs": 32,
-  "players": 732,
+  "players": 728,
   "continent": "europa",
   "level": "",
   "tier": 0,
@@ -411,7 +444,7 @@
   "name": "Saarlandpokal",
   "country": "Germany",
   "clubs": 32,
-  "players": 720,
+  "players": 726,
   "continent": "europa",
   "level": "",
   "tier": 0,
@@ -422,7 +455,7 @@
   "name": "Leinster Senior Cup",
   "country": "Ireland",
   "clubs": 28,
-  "players": 717,
+  "players": 718,
   "continent": "europa",
   "level": "",
   "tier": 0,
@@ -433,7 +466,7 @@
   "name": "J1 Special Season",
   "country": "Japan",
   "clubs": 20,
-  "players": 716,
+  "players": 717,
   "continent": "asien",
   "level": "",
   "tier": 0,
@@ -444,7 +477,7 @@
   "name": "J1 League",
   "country": "Japan",
   "clubs": 20,
-  "players": 716,
+  "players": 717,
   "continent": "asien",
   "level": "First Tier",
   "tier": 1,
@@ -466,7 +499,7 @@
   "name": "Copa Federation",
   "country": "Spain",
   "clubs": 32,
-  "players": 712,
+  "players": 713,
   "continent": "europa",
   "level": "",
   "tier": 0,
@@ -477,7 +510,7 @@
   "name": "Liga 2",
   "country": "Romania",
   "clubs": 23,
-  "players": 698,
+  "players": 696,
   "continent": "europa",
   "level": "Second Tier",
   "tier": 2,
@@ -506,37 +539,37 @@
   "is_league": true
  },
  {
-  "code": "21PL",
-  "name": "Premier League Cup",
-  "country": "England",
-  "clubs": 40,
-  "players": 690,
-  "continent": "europa",
-  "level": "",
-  "tier": 0,
-  "is_league": false
+  "code": "BRA1",
+  "name": "Série A",
+  "country": "Brazil",
+  "clubs": 20,
+  "players": 688,
+  "continent": "amerika",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
  },
  {
   "code": "NILC",
   "name": "Irish League Cup",
   "country": "Northern Ireland",
   "clubs": 28,
-  "players": 689,
+  "players": 688,
   "continent": "europa",
   "level": "",
   "tier": 0,
   "is_league": false
  },
  {
-  "code": "COM1",
-  "name": "D1 Comores",
-  "country": "Comoros",
-  "clubs": 30,
+  "code": "21PL",
+  "name": "Premier League Cup",
+  "country": "England",
+  "clubs": 40,
   "players": 686,
-  "continent": "afrika",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
+  "continent": "europa",
+  "level": "",
+  "tier": 0,
+  "is_league": false
  },
  {
   "code": "EGLC",
@@ -572,6 +605,28 @@
   "is_league": true
  },
  {
+  "code": "COM1",
+  "name": "D1 Comores",
+  "country": "Comoros",
+  "clubs": 30,
+  "players": 680,
+  "continent": "afrika",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
+  "code": "GB2",
+  "name": "Championship",
+  "country": "England",
+  "clubs": 24,
+  "players": 680,
+  "continent": "europa",
+  "level": "Second Tier",
+  "tier": 2,
+  "is_league": true
+ },
+ {
   "code": "PT23",
   "name": "Liga Next Gen",
   "country": "Portugal",
@@ -583,47 +638,25 @@
   "is_league": true
  },
  {
-  "code": "IN3L",
-  "name": "Liga Nusantara",
-  "country": "Indonesia",
-  "clubs": 23,
-  "players": 675,
-  "continent": "asien",
-  "level": "Third Tier",
-  "tier": 3,
-  "is_league": true
- },
- {
-  "code": "BRA1",
-  "name": "Série A",
-  "country": "Brazil",
-  "clubs": 20,
-  "players": 672,
-  "continent": "amerika",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
- },
- {
-  "code": "USL",
-  "name": "USLC",
-  "country": "United States",
-  "clubs": 25,
-  "players": 672,
-  "continent": "amerika",
-  "level": "Second Tier",
-  "tier": 2,
-  "is_league": true
- },
- {
   "code": "ETP1",
   "name": "Premier League",
   "country": "Ethiopia",
   "clubs": 18,
-  "players": 669,
+  "players": 678,
   "continent": "afrika",
   "level": "First Tier",
   "tier": 1,
+  "is_league": true
+ },
+ {
+  "code": "IN3L",
+  "name": "Liga Nusantara",
+  "country": "Indonesia",
+  "clubs": 23,
+  "players": 672,
+  "continent": "asien",
+  "level": "Third Tier",
+  "tier": 3,
   "is_league": true
  },
  {
@@ -631,21 +664,10 @@
   "name": "J3 League",
   "country": "Japan",
   "clubs": 20,
-  "players": 668,
+  "players": 669,
   "continent": "asien",
   "level": "Third Tier",
   "tier": 3,
-  "is_league": true
- },
- {
-  "code": "GB2",
-  "name": "Championship",
-  "country": "England",
-  "clubs": 24,
-  "players": 667,
-  "continent": "europa",
-  "level": "Second Tier",
-  "tier": 2,
   "is_league": true
  },
  {
@@ -653,54 +675,10 @@
   "name": "J2 League",
   "country": "Japan",
   "clubs": 20,
-  "players": 667,
+  "players": 668,
   "continent": "asien",
   "level": "Second Tier",
   "tier": 2,
-  "is_league": true
- },
- {
-  "code": "BRA2",
-  "name": "Série B",
-  "country": "Brazil",
-  "clubs": 20,
-  "players": 662,
-  "continent": "amerika",
-  "level": "Second Tier",
-  "tier": 2,
-  "is_league": true
- },
- {
-  "code": "GB4",
-  "name": "League Two",
-  "country": "England",
-  "clubs": 24,
-  "players": 650,
-  "continent": "europa",
-  "level": "Fourth Tier",
-  "tier": 4,
-  "is_league": true
- },
- {
-  "code": "IJ1",
-  "name": "Primavera 1",
-  "country": "Italy",
-  "clubs": 20,
-  "players": 650,
-  "continent": "europa",
-  "level": "Youth league",
-  "tier": 90,
-  "is_league": true
- },
- {
-  "code": "GB21",
-  "name": "Premier League 2",
-  "country": "England",
-  "clubs": 31,
-  "players": 648,
-  "continent": "europa",
-  "level": "Reserve league",
-  "tier": 0,
   "is_league": true
  },
  {
@@ -708,32 +686,43 @@
   "name": "EPA ONE U20",
   "country": "Indonesia",
   "clubs": 21,
-  "players": 648,
+  "players": 653,
   "continent": "asien",
   "level": "Youth league",
   "tier": 90,
   "is_league": true
  },
  {
-  "code": "CNAT",
-  "name": "National League",
-  "country": "England",
-  "clubs": 24,
-  "players": 643,
+  "code": "IJ1",
+  "name": "Primavera 1",
+  "country": "Italy",
+  "clubs": 20,
+  "players": 652,
   "continent": "europa",
-  "level": "Fifth Tier",
-  "tier": 5,
+  "level": "Youth league",
+  "tier": 90,
   "is_league": true
  },
  {
-  "code": "UGL1",
-  "name": "Uganda Premier League",
-  "country": "Uganda",
-  "clubs": 18,
-  "players": 643,
-  "continent": "afrika",
-  "level": "First Tier",
-  "tier": 1,
+  "code": "GB4",
+  "name": "League Two",
+  "country": "England",
+  "clubs": 24,
+  "players": 648,
+  "continent": "europa",
+  "level": "Fourth Tier",
+  "tier": 4,
+  "is_league": true
+ },
+ {
+  "code": "GB21",
+  "name": "Premier League 2",
+  "country": "England",
+  "clubs": 31,
+  "players": 644,
+  "continent": "europa",
+  "level": "Reserve league",
+  "tier": 0,
   "is_league": true
  },
  {
@@ -741,21 +730,21 @@
   "name": "League One",
   "country": "England",
   "clubs": 24,
-  "players": 642,
+  "players": 644,
   "continent": "europa",
   "level": "Third Tier",
   "tier": 3,
   "is_league": true
  },
  {
-  "code": "MNP3",
-  "name": "MLS Next Pro",
-  "country": "United States",
-  "clubs": 30,
-  "players": 642,
-  "continent": "amerika",
-  "level": "Third Tier",
-  "tier": 3,
+  "code": "UGL1",
+  "name": "Uganda Premier League",
+  "country": "Uganda",
+  "clubs": 18,
+  "players": 639,
+  "continent": "afrika",
+  "level": "First Tier",
+  "tier": 1,
   "is_league": true
  },
  {
@@ -770,11 +759,22 @@
   "is_league": true
  },
  {
+  "code": "CNAT",
+  "name": "National League",
+  "country": "England",
+  "clubs": 24,
+  "players": 635,
+  "continent": "europa",
+  "level": "Fifth Tier",
+  "tier": 5,
+  "is_league": true
+ },
+ {
   "code": "GHPL",
   "name": "Premier League",
   "country": "Ghana",
   "clubs": 18,
-  "players": 634,
+  "players": 632,
   "continent": "afrika",
   "level": "First Tier",
   "tier": 1,
@@ -785,8 +785,19 @@
   "name": "Championship",
   "country": "Indonesia",
   "clubs": 20,
-  "players": 633,
+  "players": 627,
   "continent": "asien",
+  "level": "Second Tier",
+  "tier": 2,
+  "is_league": true
+ },
+ {
+  "code": "BRA2",
+  "name": "Série B",
+  "country": "Brazil",
+  "clubs": 20,
+  "players": 618,
+  "continent": "amerika",
   "level": "Second Tier",
   "tier": 2,
   "is_league": true
@@ -796,7 +807,7 @@
   "name": "Armenian Independence Cup",
   "country": "Armenia",
   "clubs": 21,
-  "players": 617,
+  "players": 616,
   "continent": "europa",
   "level": "",
   "tier": 0,
@@ -807,7 +818,7 @@
   "name": "1.Lig",
   "country": "Türkiye",
   "clubs": 20,
-  "players": 612,
+  "players": 608,
   "continent": "europa",
   "level": "Second Tier",
   "tier": 2,
@@ -818,8 +829,30 @@
   "name": "Australian Championship",
   "country": "Australia",
   "clubs": 16,
-  "players": 609,
+  "players": 607,
   "continent": "asien",
+  "level": "",
+  "tier": 0,
+  "is_league": false
+ },
+ {
+  "code": "NLN6",
+  "name": "National League North",
+  "country": "England",
+  "clubs": 24,
+  "players": 607,
+  "continent": "europa",
+  "level": "Sixth Tier",
+  "tier": 6,
+  "is_league": true
+ },
+ {
+  "code": "BRA3",
+  "name": "Série C",
+  "country": "Brazil",
+  "clubs": 20,
+  "players": 604,
+  "continent": "amerika",
   "level": "",
   "tier": 0,
   "is_league": false
@@ -829,7 +862,7 @@
   "name": "Betway Premiership",
   "country": "South Africa",
   "clubs": 16,
-  "players": 605,
+  "players": 604,
   "continent": "afrika",
   "level": "First Tier",
   "tier": 1,
@@ -840,19 +873,8 @@
   "name": "Carling Knockout Cup",
   "country": "South Africa",
   "clubs": 16,
-  "players": 605,
+  "players": 604,
   "continent": "afrika",
-  "level": "",
-  "tier": 0,
-  "is_league": false
- },
- {
-  "code": "BRA3",
-  "name": "Série C",
-  "country": "Brazil",
-  "clubs": 20,
-  "players": 603,
-  "continent": "amerika",
   "level": "",
   "tier": 0,
   "is_league": false
@@ -862,29 +884,18 @@
   "name": "Copa Verde",
   "country": "Brazil",
   "clubs": 24,
-  "players": 603,
+  "players": 601,
   "continent": "amerika",
   "level": "",
   "tier": 0,
   "is_league": false
  },
  {
-  "code": "NLN6",
-  "name": "National League North",
-  "country": "England",
-  "clubs": 24,
-  "players": 599,
-  "continent": "europa",
-  "level": "Sixth Tier",
-  "tier": 6,
-  "is_league": true
- },
- {
   "code": "RSK2",
   "name": "K League 2",
   "country": "Korea, South",
   "clubs": 17,
-  "players": 590,
+  "players": 592,
   "continent": "asien",
   "level": "Second Tier",
   "tier": 2,
@@ -895,30 +906,19 @@
   "name": "NPL New South Wales",
   "country": "Australia",
   "clubs": 16,
-  "players": 589,
+  "players": 585,
   "continent": "asien",
   "level": "Second Tier",
   "tier": 2,
   "is_league": true
  },
  {
-  "code": "IT3B",
-  "name": "Serie C - B",
-  "country": "Italy",
-  "clubs": 20,
-  "players": 586,
-  "continent": "europa",
-  "level": "Third Tier",
-  "tier": 3,
-  "is_league": true
- },
- {
-  "code": "TUN1",
-  "name": "Ligue 1",
-  "country": "Tunisia",
-  "clubs": 16,
-  "players": 586,
-  "continent": "afrika",
+  "code": "IRN1",
+  "name": "Persian Gulf League",
+  "country": "Iran",
+  "clubs": 18,
+  "players": 584,
+  "continent": "asien",
   "level": "First Tier",
   "tier": 1,
   "is_league": true
@@ -928,8 +928,30 @@
   "name": "Serie B",
   "country": "Italy",
   "clubs": 20,
-  "players": 583,
+  "players": 584,
   "continent": "europa",
+  "level": "Second Tier",
+  "tier": 2,
+  "is_league": true
+ },
+ {
+  "code": "TUN1",
+  "name": "Ligue 1",
+  "country": "Tunisia",
+  "clubs": 16,
+  "players": 583,
+  "continent": "afrika",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
+  "code": "USL",
+  "name": "USLC",
+  "country": "United States",
+  "clubs": 25,
+  "players": 583,
+  "continent": "amerika",
   "level": "Second Tier",
   "tier": 2,
   "is_league": true
@@ -946,17 +968,6 @@
   "is_league": true
  },
  {
-  "code": "IRN1",
-  "name": "Persian Gulf League",
-  "country": "Iran",
-  "clubs": 18,
-  "players": 582,
-  "continent": "asien",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
- },
- {
   "code": "IT1",
   "name": "Serie A",
   "country": "Italy",
@@ -968,11 +979,33 @@
   "is_league": true
  },
  {
+  "code": "IT3B",
+  "name": "Serie C - B",
+  "country": "Italy",
+  "clubs": 20,
+  "players": 578,
+  "continent": "europa",
+  "level": "Third Tier",
+  "tier": 3,
+  "is_league": true
+ },
+ {
   "code": "NLS6",
   "name": "National League South",
   "country": "England",
   "clubs": 24,
-  "players": 578,
+  "players": 577,
+  "continent": "europa",
+  "level": "Sixth Tier",
+  "tier": 6,
+  "is_league": true
+ },
+ {
+  "code": "VLBE",
+  "name": "Berlin-Liga",
+  "country": "Germany",
+  "clubs": 19,
+  "players": 577,
   "continent": "europa",
   "level": "Sixth Tier",
   "tier": 6,
@@ -983,21 +1016,10 @@
   "name": "3. Liga",
   "country": "Germany",
   "clubs": 20,
-  "players": 575,
+  "players": 576,
   "continent": "europa",
   "level": "Third Tier",
   "tier": 3,
-  "is_league": true
- },
- {
-  "code": "VLBE",
-  "name": "Berlin-Liga",
-  "country": "Germany",
-  "clubs": 19,
-  "players": 573,
-  "continent": "europa",
-  "level": "Sixth Tier",
-  "tier": 6,
   "is_league": true
  },
  {
@@ -1038,7 +1060,7 @@
   "name": "Federal A - Fase Reválida",
   "country": "Argentina",
   "clubs": 19,
-  "players": 567,
+  "players": 566,
   "continent": "amerika",
   "level": "Third Tier",
   "tier": 3,
@@ -1049,7 +1071,7 @@
   "name": "Torneo DIMAYOR II",
   "country": "Colombia",
   "clubs": 16,
-  "players": 565,
+  "players": 566,
   "continent": "amerika",
   "level": "Second Tier",
   "tier": 2,
@@ -1060,10 +1082,21 @@
   "name": "Torneo DIMAYOR I",
   "country": "Colombia",
   "clubs": 16,
-  "players": 565,
+  "players": 566,
   "continent": "amerika",
   "level": "Second Tier",
   "tier": 2,
+  "is_league": true
+ },
+ {
+  "code": "SEN1",
+  "name": "Ligue 1",
+  "country": "Senegal",
+  "clubs": 16,
+  "players": 564,
+  "continent": "afrika",
+  "level": "First Tier",
+  "tier": 1,
   "is_league": true
  },
  {
@@ -1078,22 +1111,22 @@
   "is_league": true
  },
  {
-  "code": "SEN1",
-  "name": "Ligue 1",
-  "country": "Senegal",
-  "clubs": 16,
-  "players": 563,
-  "continent": "afrika",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
+  "code": "POUS",
+  "name": "MLS Cup Playoffs",
+  "country": "United States",
+  "clubs": 18,
+  "players": 562,
+  "continent": "amerika",
+  "level": "",
+  "tier": 0,
+  "is_league": false
  },
  {
   "code": "ELC1",
   "name": "Copa El Salvador",
   "country": "El Salvador",
   "clubs": 24,
-  "players": 560,
+  "players": 561,
   "continent": "amerika",
   "level": "",
   "tier": 0,
@@ -1104,7 +1137,7 @@
   "name": "Lengjubikarinn",
   "country": "Iceland",
   "clubs": 24,
-  "players": 559,
+  "players": 558,
   "continent": "europa",
   "level": "",
   "tier": 0,
@@ -1122,15 +1155,15 @@
   "is_league": false
  },
  {
-  "code": "UAE2",
-  "name": "First Division League",
-  "country": "United Arab Emirates",
-  "clubs": 15,
-  "players": 555,
+  "code": "CN42",
+  "name": "Champions League (Final)",
+  "country": "China",
+  "clubs": 17,
+  "players": 556,
   "continent": "asien",
-  "level": "Second Tier",
-  "tier": 2,
-  "is_league": true
+  "level": "",
+  "tier": 0,
+  "is_league": false
  },
  {
   "code": "IRQ1",
@@ -1144,11 +1177,22 @@
   "is_league": true
  },
  {
+  "code": "UAE2",
+  "name": "First Division League",
+  "country": "United Arab Emirates",
+  "clubs": 15,
+  "players": 551,
+  "continent": "asien",
+  "level": "Second Tier",
+  "tier": 2,
+  "is_league": true
+ },
+ {
   "code": "GB1",
   "name": "Premier League",
   "country": "England",
   "clubs": 20,
-  "players": 548,
+  "players": 549,
   "continent": "europa",
   "level": "First Tier",
   "tier": 1,
@@ -1166,15 +1210,37 @@
   "is_league": true
  },
  {
-  "code": "POUS",
-  "name": "MLS Cup Playoffs",
-  "country": "United States",
+  "code": "PL1",
+  "name": "Ekstraklasa",
+  "country": "Poland",
   "clubs": 18,
-  "players": 542,
+  "players": 543,
+  "continent": "europa",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
+  "code": "IT4A",
+  "name": "Serie D - A",
+  "country": "Italy",
+  "clubs": 18,
+  "players": 540,
+  "continent": "europa",
+  "level": "Fourth Tier",
+  "tier": 4,
+  "is_league": true
+ },
+ {
+  "code": "MNP3",
+  "name": "MLS Next Pro",
+  "country": "United States",
+  "clubs": 30,
+  "players": 540,
   "continent": "amerika",
-  "level": "",
-  "tier": 0,
-  "is_league": false
+  "level": "Third Tier",
+  "tier": 3,
+  "is_league": true
  },
  {
   "code": "PT3A",
@@ -1199,45 +1265,23 @@
   "is_league": true
  },
  {
-  "code": "IT3A",
-  "name": "Serie C - A",
-  "country": "Italy",
-  "clubs": 20,
-  "players": 539,
-  "continent": "europa",
-  "level": "Third Tier",
-  "tier": 3,
-  "is_league": true
- },
- {
-  "code": "IT4A",
-  "name": "Serie D - A",
-  "country": "Italy",
-  "clubs": 18,
-  "players": 539,
-  "continent": "europa",
-  "level": "Fourth Tier",
-  "tier": 4,
-  "is_league": true
- },
- {
-  "code": "CN42",
-  "name": "Champions League (Final)",
-  "country": "China",
-  "clubs": 16,
-  "players": 538,
-  "continent": "asien",
-  "level": "",
-  "tier": 0,
-  "is_league": false
- },
- {
-  "code": "PL1",
-  "name": "Ekstraklasa",
+  "code": "PL2",
+  "name": "Betclic 1 Liga",
   "country": "Poland",
   "clubs": 18,
   "players": 538,
   "continent": "europa",
+  "level": "Second Tier",
+  "tier": 2,
+  "is_league": true
+ },
+ {
+  "code": "RWA1",
+  "name": "Rwanda BK Pro League",
+  "country": "Rwanda",
+  "clubs": 18,
+  "players": 538,
+  "continent": "afrika",
   "level": "First Tier",
   "tier": 1,
   "is_league": true
@@ -1249,6 +1293,17 @@
   "clubs": 16,
   "players": 537,
   "continent": "asien",
+  "level": "Third Tier",
+  "tier": 3,
+  "is_league": true
+ },
+ {
+  "code": "IT3A",
+  "name": "Serie C - A",
+  "country": "Italy",
+  "clubs": 20,
+  "players": 537,
+  "continent": "europa",
   "level": "Third Tier",
   "tier": 3,
   "is_league": true
@@ -1276,17 +1331,6 @@
   "is_league": true
  },
  {
-  "code": "RWA1",
-  "name": "Rwanda BK Pro League",
-  "country": "Rwanda",
-  "clubs": 18,
-  "players": 536,
-  "continent": "afrika",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
- },
- {
   "code": "LNR1",
   "name": "LL Niederrhein-Gr. 1",
   "country": "Germany",
@@ -1306,39 +1350,6 @@
   "continent": "europa",
   "level": "Fourth Tier",
   "tier": 4,
-  "is_league": true
- },
- {
-  "code": "VN2A",
-  "name": "Liga FUTVE 2",
-  "country": "Venezuela",
-  "clubs": 17,
-  "players": 535,
-  "continent": "amerika",
-  "level": "Second Tier",
-  "tier": 2,
-  "is_league": true
- },
- {
-  "code": "ITJ7",
-  "name": "Under 18",
-  "country": "Italy",
-  "clubs": 20,
-  "players": 534,
-  "continent": "europa",
-  "level": "Youth league",
-  "tier": 90,
-  "is_league": true
- },
- {
-  "code": "PL2",
-  "name": "Betclic 1 Liga",
-  "country": "Poland",
-  "clubs": 18,
-  "players": 534,
-  "continent": "europa",
-  "level": "Second Tier",
-  "tier": 2,
   "is_league": true
  },
  {
@@ -1386,11 +1397,33 @@
   "is_league": true
  },
  {
+  "code": "ITJ7",
+  "name": "Under 18",
+  "country": "Italy",
+  "clubs": 20,
+  "players": 533,
+  "continent": "europa",
+  "level": "Youth league",
+  "tier": 90,
+  "is_league": true
+ },
+ {
+  "code": "VN2A",
+  "name": "Liga FUTVE 2",
+  "country": "Venezuela",
+  "clubs": 17,
+  "players": 532,
+  "continent": "amerika",
+  "level": "Second Tier",
+  "tier": 2,
+  "is_league": true
+ },
+ {
   "code": "LLHM",
   "name": "Landesliga Hammonia",
   "country": "Germany",
   "clubs": 16,
-  "players": 527,
+  "players": 525,
   "continent": "europa",
   "level": "Sixth Tier",
   "tier": 6,
@@ -1423,10 +1456,21 @@
   "name": "Landesliga Hansa",
   "country": "Germany",
   "clubs": 16,
-  "players": 522,
+  "players": 523,
   "continent": "europa",
   "level": "Sixth Tier",
   "tier": 6,
+  "is_league": true
+ },
+ {
+  "code": "PL2L",
+  "name": "Betclic 2 Liga",
+  "country": "Poland",
+  "clubs": 18,
+  "players": 523,
+  "continent": "europa",
+  "level": "Third Tier",
+  "tier": 3,
   "is_league": true
  },
  {
@@ -1441,28 +1485,6 @@
   "is_league": true
  },
  {
-  "code": "PL2L",
-  "name": "Betclic 2 Liga",
-  "country": "Poland",
-  "clubs": 18,
-  "players": 521,
-  "continent": "europa",
-  "level": "Third Tier",
-  "tier": 3,
-  "is_league": true
- },
- {
-  "code": "LBSO",
-  "name": "LL Bayern-S/O",
-  "country": "Germany",
-  "clubs": 18,
-  "players": 520,
-  "continent": "europa",
-  "level": "Sixth Tier",
-  "tier": 6,
-  "is_league": true
- },
- {
   "code": "PO1",
   "name": "Liga Portugal",
   "country": "Portugal",
@@ -1474,14 +1496,14 @@
   "is_league": true
  },
  {
-  "code": "ES1",
-  "name": "LaLiga",
-  "country": "Spain",
-  "clubs": 20,
+  "code": "LBSO",
+  "name": "LL Bayern-S/O",
+  "country": "Germany",
+  "clubs": 18,
   "players": 519,
   "continent": "europa",
-  "level": "First Tier",
-  "tier": 1,
+  "level": "Sixth Tier",
+  "tier": 6,
   "is_league": true
  },
  {
@@ -1496,6 +1518,17 @@
   "is_league": true
  },
  {
+  "code": "ES1",
+  "name": "LaLiga",
+  "country": "Spain",
+  "clubs": 20,
+  "players": 518,
+  "continent": "europa",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
   "code": "LLHB",
   "name": "Landesliga Bremen",
   "country": "Germany",
@@ -1507,15 +1540,15 @@
   "is_league": true
  },
  {
-  "code": "FAPO",
-  "name": "Løgmanssteypið",
-  "country": "Faroe Islands",
-  "clubs": 16,
+  "code": "OBLJ",
+  "name": "Oberliga Hamburg",
+  "country": "Germany",
+  "clubs": 18,
   "players": 513,
   "continent": "europa",
-  "level": "",
-  "tier": 0,
-  "is_league": false
+  "level": "Fifth Tier",
+  "tier": 5,
+  "is_league": true
  },
  {
   "code": "RLB3",
@@ -1529,20 +1562,20 @@
   "is_league": true
  },
  {
-  "code": "T191",
-  "name": "U19 Süper Lig",
-  "country": "Türkiye",
-  "clubs": 18,
-  "players": 513,
+  "code": "FAPO",
+  "name": "Løgmanssteypið",
+  "country": "Faroe Islands",
+  "clubs": 16,
+  "players": 512,
   "continent": "europa",
-  "level": "Youth league",
-  "tier": 90,
-  "is_league": true
+  "level": "",
+  "tier": 0,
+  "is_league": false
  },
  {
-  "code": "NL1",
-  "name": "Eredivisie",
-  "country": "Netherlands",
+  "code": "L1",
+  "name": "Bundesliga",
+  "country": "Germany",
   "clubs": 18,
   "players": 512,
   "continent": "europa",
@@ -1559,6 +1592,17 @@
   "continent": "europa",
   "level": "Fourth Tier",
   "tier": 4,
+  "is_league": true
+ },
+ {
+  "code": "T191",
+  "name": "U19 Süper Lig",
+  "country": "Türkiye",
+  "clubs": 18,
+  "players": 512,
+  "continent": "europa",
+  "level": "Youth league",
+  "tier": 90,
   "is_league": true
  },
  {
@@ -1584,25 +1628,25 @@
   "is_league": false
  },
  {
-  "code": "L1",
-  "name": "Bundesliga",
-  "country": "Germany",
+  "code": "IRN2",
+  "name": "Azadegan League",
+  "country": "Iran",
+  "clubs": 16,
+  "players": 511,
+  "continent": "asien",
+  "level": "Second Tier",
+  "tier": 2,
+  "is_league": true
+ },
+ {
+  "code": "NL1",
+  "name": "Eredivisie",
+  "country": "Netherlands",
   "clubs": 18,
   "players": 511,
   "continent": "europa",
   "level": "First Tier",
   "tier": 1,
-  "is_league": true
- },
- {
-  "code": "OBLJ",
-  "name": "Oberliga Hamburg",
-  "country": "Germany",
-  "clubs": 18,
-  "players": 511,
-  "continent": "europa",
-  "level": "Fifth Tier",
-  "tier": 5,
   "is_league": true
  },
  {
@@ -1617,14 +1661,25 @@
   "is_league": true
  },
  {
-  "code": "IRN2",
-  "name": "Azadegan League",
-  "country": "Iran",
-  "clubs": 16,
+  "code": "IT4I",
+  "name": "Serie D - I",
+  "country": "Italy",
+  "clubs": 18,
   "players": 508,
-  "continent": "asien",
-  "level": "Second Tier",
-  "tier": 2,
+  "continent": "europa",
+  "level": "Fourth Tier",
+  "tier": 4,
+  "is_league": true
+ },
+ {
+  "code": "PL31",
+  "name": "Betclic 3 Liga - Group I",
+  "country": "Poland",
+  "clubs": 18,
+  "players": 508,
+  "continent": "europa",
+  "level": "Fourth Tier",
+  "tier": 4,
   "is_league": true
  },
  {
@@ -1639,36 +1694,25 @@
   "is_league": true
  },
  {
-  "code": "BRNE",
-  "name": "Copa do Nordeste",
-  "country": "Brazil",
-  "clubs": 20,
-  "players": 507,
-  "continent": "amerika",
-  "level": "",
-  "tier": 0,
-  "is_league": false
+  "code": "THA1",
+  "name": "Thai League",
+  "country": "Thailand",
+  "clubs": 16,
+  "players": 508,
+  "continent": "asien",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
  },
  {
   "code": "GRS2",
   "name": "Super League 2",
   "country": "Greece",
   "clubs": 16,
-  "players": 507,
+  "players": 506,
   "continent": "europa",
   "level": "Second Tier",
   "tier": 2,
-  "is_league": true
- },
- {
-  "code": "OM1L",
-  "name": "Jindal League",
-  "country": "Oman",
-  "clubs": 14,
-  "players": 507,
-  "continent": "asien",
-  "level": "First Tier",
-  "tier": 1,
   "is_league": true
  },
  {
@@ -1683,17 +1727,6 @@
   "is_league": true
  },
  {
-  "code": "THA1",
-  "name": "Thai League",
-  "country": "Thailand",
-  "clubs": 16,
-  "players": 506,
-  "continent": "asien",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
- },
- {
   "code": "LNR2",
   "name": "LL Niederrhein-Gr. 2",
   "country": "Germany",
@@ -1705,44 +1738,55 @@
   "is_league": true
  },
  {
-  "code": "PL31",
-  "name": "Betclic 3 Liga - Group I",
-  "country": "Poland",
-  "clubs": 18,
+  "code": "OM1L",
+  "name": "Jindal League",
+  "country": "Oman",
+  "clubs": 14,
   "players": 505,
-  "continent": "europa",
-  "level": "Fourth Tier",
-  "tier": 4,
+  "continent": "asien",
+  "level": "First Tier",
+  "tier": 1,
   "is_league": true
- },
- {
-  "code": "IRMC",
-  "name": "Munster Senior Cup",
-  "country": "Ireland",
-  "clubs": 16,
-  "players": 503,
-  "continent": "europa",
-  "level": "",
-  "tier": 0,
-  "is_league": false
  },
  {
   "code": "TD",
   "name": "Liga 1 Apertura",
   "country": "Peru",
   "clubs": 18,
-  "players": 502,
+  "players": 503,
   "continent": "amerika",
   "level": "",
   "tier": 0,
   "is_league": false
  },
  {
+  "code": "TR3A",
+  "name": "2.Lig Beyaz",
+  "country": "Türkiye",
+  "clubs": 18,
+  "players": 503,
+  "continent": "europa",
+  "level": "Third Tier",
+  "tier": 3,
+  "is_league": true
+ },
+ {
+  "code": "IJ2B",
+  "name": "Primavera 2 - B",
+  "country": "Italy",
+  "clubs": 16,
+  "players": 502,
+  "continent": "europa",
+  "level": "Youth league",
+  "tier": 90,
+  "is_league": true
+ },
+ {
   "code": "PAR2",
   "name": "División Intermedia",
   "country": "Paraguay",
   "clubs": 16,
-  "players": 501,
+  "players": 502,
   "continent": "amerika",
   "level": "Second Tier",
   "tier": 2,
@@ -1760,22 +1804,33 @@
   "is_league": true
  },
  {
-  "code": "IJ2B",
-  "name": "Primavera 2 - B",
-  "country": "Italy",
+  "code": "BRNE",
+  "name": "Copa do Nordeste",
+  "country": "Brazil",
+  "clubs": 20,
+  "players": 497,
+  "continent": "amerika",
+  "level": "",
+  "tier": 0,
+  "is_league": false
+ },
+ {
+  "code": "IRMC",
+  "name": "Munster Senior Cup",
+  "country": "Ireland",
   "clubs": 16,
-  "players": 499,
+  "players": 497,
   "continent": "europa",
-  "level": "Youth league",
-  "tier": 90,
-  "is_league": true
+  "level": "",
+  "tier": 0,
+  "is_league": false
  },
  {
   "code": "LBNO",
   "name": "LL Bayern-N/O",
   "country": "Germany",
   "clubs": 18,
-  "players": 496,
+  "players": 497,
   "continent": "europa",
   "level": "Sixth Tier",
   "tier": 6,
@@ -1793,44 +1848,11 @@
   "is_league": true
  },
  {
-  "code": "IT4H",
-  "name": "Serie D - H",
-  "country": "Italy",
-  "clubs": 18,
-  "players": 495,
-  "continent": "europa",
-  "level": "Fourth Tier",
-  "tier": 4,
-  "is_league": true
- },
- {
-  "code": "IT4I",
-  "name": "Serie D - I",
-  "country": "Italy",
-  "clubs": 18,
-  "players": 495,
-  "continent": "europa",
-  "level": "Fourth Tier",
-  "tier": 4,
-  "is_league": true
- },
- {
-  "code": "TR3A",
-  "name": "2.Lig Beyaz",
-  "country": "Türkiye",
-  "clubs": 18,
-  "players": 495,
-  "continent": "europa",
-  "level": "Third Tier",
-  "tier": 3,
-  "is_league": true
- },
- {
   "code": "MAR1",
   "name": "Botola Pro Inwi",
   "country": "Morocco",
   "clubs": 16,
-  "players": 494,
+  "players": 495,
   "continent": "afrika",
   "level": "First Tier",
   "tier": 1,
@@ -1841,29 +1863,7 @@
   "name": "Betclic 3 Liga - Group IV",
   "country": "Poland",
   "clubs": 18,
-  "players": 493,
-  "continent": "europa",
-  "level": "Fourth Tier",
-  "tier": 4,
-  "is_league": true
- },
- {
-  "code": "VLMV",
-  "name": "VL Meckl.-Vorpommern",
-  "country": "Germany",
-  "clubs": 16,
-  "players": 493,
-  "continent": "europa",
-  "level": "Sixth Tier",
-  "tier": 6,
-  "is_league": true
- },
- {
-  "code": "IT4G",
-  "name": "Serie D - G",
-  "country": "Italy",
-  "clubs": 18,
-  "players": 491,
+  "players": 495,
   "continent": "europa",
   "level": "Fourth Tier",
   "tier": 4,
@@ -1874,7 +1874,18 @@
   "name": "Serie D - E",
   "country": "Italy",
   "clubs": 18,
-  "players": 489,
+  "players": 491,
+  "continent": "europa",
+  "level": "Fourth Tier",
+  "tier": 4,
+  "is_league": true
+ },
+ {
+  "code": "IT4G",
+  "name": "Serie D - G",
+  "country": "Italy",
+  "clubs": 18,
+  "players": 490,
   "continent": "europa",
   "level": "Fourth Tier",
   "tier": 4,
@@ -1885,32 +1896,43 @@
   "name": "Betclic 3 Liga - Group III",
   "country": "Poland",
   "clubs": 18,
-  "players": 489,
+  "players": 490,
   "continent": "europa",
   "level": "Fourth Tier",
   "tier": 4,
   "is_league": true
  },
  {
-  "code": "WER2",
-  "name": "Pershaya Liga",
-  "country": "Belarus",
+  "code": "RLW3",
+  "name": "Regionalliga West",
+  "country": "Germany",
   "clubs": 18,
-  "players": 488,
+  "players": 490,
   "continent": "europa",
-  "level": "Second Tier",
-  "tier": 2,
+  "level": "Fourth Tier",
+  "tier": 4,
   "is_league": true
  },
  {
-  "code": "FR1",
-  "name": "Ligue 1",
-  "country": "France",
+  "code": "IT4D",
+  "name": "Serie D - D",
+  "country": "Italy",
   "clubs": 18,
-  "players": 487,
+  "players": 488,
   "continent": "europa",
-  "level": "First Tier",
-  "tier": 1,
+  "level": "Fourth Tier",
+  "tier": 4,
+  "is_league": true
+ },
+ {
+  "code": "IT4H",
+  "name": "Serie D - H",
+  "country": "Italy",
+  "clubs": 18,
+  "players": 488,
+  "continent": "europa",
+  "level": "Fourth Tier",
+  "tier": 4,
   "is_league": true
  },
  {
@@ -1925,36 +1947,58 @@
   "is_league": true
  },
  {
+  "code": "FR1",
+  "name": "Ligue 1",
+  "country": "France",
+  "clubs": 18,
+  "players": 486,
+  "continent": "europa",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
+  "code": "MEX1",
+  "name": "Liga MX Clausura",
+  "country": "Mexico",
+  "clubs": 18,
+  "players": 486,
+  "continent": "amerika",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
+  "code": "MEXA",
+  "name": "Liga MX Apertura",
+  "country": "Mexico",
+  "clubs": 18,
+  "players": 486,
+  "continent": "amerika",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
+  "code": "TR4C",
+  "name": "3.Lig Grup 3",
+  "country": "Türkiye",
+  "clubs": 18,
+  "players": 486,
+  "continent": "europa",
+  "level": "Fourth Tier",
+  "tier": 4,
+  "is_league": true
+ },
+ {
   "code": "VLHS",
   "name": "VL Hessen-Süd",
   "country": "Germany",
   "clubs": 17,
-  "players": 487,
+  "players": 486,
   "continent": "europa",
   "level": "Sixth Tier",
   "tier": 6,
-  "is_league": true
- },
- {
-  "code": "PER2",
-  "name": "Liga 2",
-  "country": "Peru",
-  "clubs": 18,
-  "players": 486,
-  "continent": "amerika",
-  "level": "Second Tier",
-  "tier": 2,
-  "is_league": true
- },
- {
-  "code": "FR2",
-  "name": "Ligue 2",
-  "country": "France",
-  "clubs": 18,
-  "players": 485,
-  "continent": "europa",
-  "level": "Second Tier",
-  "tier": 2,
   "is_league": true
  },
  {
@@ -1969,53 +2013,9 @@
   "is_league": true
  },
  {
-  "code": "MEX1",
-  "name": "Liga MX Clausura",
-  "country": "Mexico",
-  "clubs": 18,
-  "players": 485,
-  "continent": "amerika",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
- },
- {
-  "code": "MEXA",
-  "name": "Liga MX Apertura",
-  "country": "Mexico",
-  "clubs": 18,
-  "players": 485,
-  "continent": "amerika",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
- },
- {
   "code": "RLN3",
   "name": "Regionalliga Nord",
   "country": "Germany",
-  "clubs": 18,
-  "players": 485,
-  "continent": "europa",
-  "level": "Fourth Tier",
-  "tier": 4,
-  "is_league": true
- },
- {
-  "code": "RLW3",
-  "name": "Regionalliga West",
-  "country": "Germany",
-  "clubs": 18,
-  "players": 485,
-  "continent": "europa",
-  "level": "Fourth Tier",
-  "tier": 4,
-  "is_league": true
- },
- {
-  "code": "TR4C",
-  "name": "3.Lig Grup 3",
-  "country": "Türkiye",
   "clubs": 18,
   "players": 485,
   "continent": "europa",
@@ -2035,25 +2035,25 @@
   "is_league": true
  },
  {
-  "code": "IT4D",
-  "name": "Serie D - D",
-  "country": "Italy",
-  "clubs": 18,
+  "code": "E3G2",
+  "name": "Primera Federación - Gr. II",
+  "country": "Spain",
+  "clubs": 20,
   "players": 484,
-  "continent": "europa",
-  "level": "Fourth Tier",
-  "tier": 4,
-  "is_league": true
- },
- {
-  "code": "CHPR",
-  "name": "Promotion League",
-  "country": "Switzerland",
-  "clubs": 18,
-  "players": 483,
   "continent": "europa",
   "level": "Third Tier",
   "tier": 3,
+  "is_league": true
+ },
+ {
+  "code": "FR2",
+  "name": "Ligue 2",
+  "country": "France",
+  "clubs": 18,
+  "players": 483,
+  "continent": "europa",
+  "level": "Second Tier",
+  "tier": 2,
   "is_league": true
  },
  {
@@ -2079,14 +2079,25 @@
   "is_league": true
  },
  {
-  "code": "E3G2",
-  "name": "Primera Federación - Gr. II",
-  "country": "Spain",
-  "clubs": 20,
+  "code": "CHPR",
+  "name": "Promotion League",
+  "country": "Switzerland",
+  "clubs": 18,
   "players": 482,
   "continent": "europa",
   "level": "Third Tier",
   "tier": 3,
+  "is_league": true
+ },
+ {
+  "code": "PER2",
+  "name": "Liga 2",
+  "country": "Peru",
+  "clubs": 18,
+  "players": 482,
+  "continent": "amerika",
+  "level": "Second Tier",
+  "tier": 2,
   "is_league": true
  },
  {
@@ -2104,6 +2115,50 @@
   "code": "RLN4",
   "name": "Regionalliga Northeast",
   "country": "Germany",
+  "clubs": 18,
+  "players": 481,
+  "continent": "europa",
+  "level": "Fourth Tier",
+  "tier": 4,
+  "is_league": true
+ },
+ {
+  "code": "JFL",
+  "name": "Japan Football League",
+  "country": "Japan",
+  "clubs": 16,
+  "players": 480,
+  "continent": "asien",
+  "level": "Fourth Tier",
+  "tier": 4,
+  "is_league": true
+ },
+ {
+  "code": "JJFL",
+  "name": "JFL Cup",
+  "country": "Japan",
+  "clubs": 16,
+  "players": 480,
+  "continent": "asien",
+  "level": "",
+  "tier": 0,
+  "is_league": false
+ },
+ {
+  "code": "SE1",
+  "name": "Allsvenskan",
+  "country": "Sweden",
+  "clubs": 16,
+  "players": 480,
+  "continent": "europa",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
+  "code": "IT4F",
+  "name": "Serie D - F",
+  "country": "Italy",
   "clubs": 18,
   "players": 479,
   "continent": "europa",
@@ -2138,76 +2193,43 @@
   "name": "Campeonato Paulista",
   "country": "Brazil",
   "clubs": 16,
-  "players": 476,
+  "players": 478,
   "continent": "amerika",
   "level": "Regional Championship",
   "tier": 0,
   "is_league": true
  },
  {
-  "code": "JFL",
-  "name": "Japan Football League",
-  "country": "Japan",
-  "clubs": 16,
-  "players": 476,
-  "continent": "asien",
-  "level": "Fourth Tier",
-  "tier": 4,
-  "is_league": true
- },
- {
-  "code": "JJFL",
-  "name": "JFL Cup",
-  "country": "Japan",
-  "clubs": 16,
-  "players": 476,
-  "continent": "asien",
-  "level": "",
-  "tier": 0,
-  "is_league": false
- },
- {
   "code": "LLM1",
   "name": "LL Mittelrhein 1",
   "country": "Germany",
   "clubs": 16,
-  "players": 476,
+  "players": 478,
   "continent": "europa",
   "level": "Sixth Tier",
   "tier": 6,
   "is_league": true
  },
  {
-  "code": "IT4F",
-  "name": "Serie D - F",
-  "country": "Italy",
+  "code": "WER2",
+  "name": "Pershaya Liga",
+  "country": "Belarus",
   "clubs": 18,
-  "players": 475,
+  "players": 477,
   "continent": "europa",
-  "level": "Fourth Tier",
-  "tier": 4,
+  "level": "Second Tier",
+  "tier": 2,
   "is_league": true
  },
  {
-  "code": "K4L",
-  "name": "K4 League",
-  "country": "Korea, South",
-  "clubs": 13,
-  "players": 475,
-  "continent": "asien",
-  "level": "Fourth Tier",
-  "tier": 4,
-  "is_league": true
- },
- {
-  "code": "OLNI",
-  "name": "Oberliga Niederrhein",
-  "country": "Germany",
-  "clubs": 18,
+  "code": "E3G1",
+  "name": "Primera Federación - Gr. I",
+  "country": "Spain",
+  "clubs": 20,
   "players": 475,
   "continent": "europa",
-  "level": "Fifth Tier",
-  "tier": 5,
+  "level": "Third Tier",
+  "tier": 3,
   "is_league": true
  },
  {
@@ -2222,14 +2244,36 @@
   "is_league": true
  },
  {
-  "code": "E3G1",
-  "name": "Primera Federación - Gr. I",
-  "country": "Spain",
-  "clubs": 20,
+  "code": "OLNI",
+  "name": "Oberliga Niederrhein",
+  "country": "Germany",
+  "clubs": 18,
   "players": 474,
   "continent": "europa",
-  "level": "Third Tier",
-  "tier": 3,
+  "level": "Fifth Tier",
+  "tier": 5,
+  "is_league": true
+ },
+ {
+  "code": "K4L",
+  "name": "K4 League",
+  "country": "Korea, South",
+  "clubs": 13,
+  "players": 473,
+  "continent": "asien",
+  "level": "Fourth Tier",
+  "tier": 4,
+  "is_league": true
+ },
+ {
+  "code": "OBLC",
+  "name": "Hessenliga",
+  "country": "Germany",
+  "clubs": 18,
+  "players": 473,
+  "continent": "europa",
+  "level": "Fifth Tier",
+  "tier": 5,
   "is_league": true
  },
  {
@@ -2244,8 +2288,8 @@
   "is_league": true
  },
  {
-  "code": "OBLC",
-  "name": "Hessenliga",
+  "code": "OLB2",
+  "name": "Bayernliga Süd",
   "country": "Germany",
   "clubs": 18,
   "players": 472,
@@ -2255,14 +2299,14 @@
   "is_league": true
  },
  {
-  "code": "IJ2A",
-  "name": "Primavera 2 - A",
-  "country": "Italy",
+  "code": "VLMV",
+  "name": "VL Meckl.-Vorpommern",
+  "country": "Germany",
   "clubs": 16,
-  "players": 471,
+  "players": 472,
   "continent": "europa",
-  "level": "Youth league",
-  "tier": 90,
+  "level": "Sixth Tier",
+  "tier": 6,
   "is_league": true
  },
  {
@@ -2270,21 +2314,54 @@
   "name": "League One",
   "country": "China",
   "clubs": 16,
-  "players": 470,
+  "players": 471,
   "continent": "asien",
   "level": "Second Tier",
   "tier": 2,
   "is_league": true
  },
  {
-  "code": "OLB2",
-  "name": "Bayernliga Süd",
+  "code": "LBSW",
+  "name": "LL Bayern-S/W",
   "country": "Germany",
   "clubs": 18,
   "players": 470,
   "continent": "europa",
+  "level": "Sixth Tier",
+  "tier": 6,
+  "is_league": true
+ },
+ {
+  "code": "IJ2A",
+  "name": "Primavera 2 - A",
+  "country": "Italy",
+  "clubs": 16,
+  "players": 469,
+  "continent": "europa",
+  "level": "Youth league",
+  "tier": 90,
+  "is_league": true
+ },
+ {
+  "code": "OLRP",
+  "name": "OL RP/Saar",
+  "country": "Germany",
+  "clubs": 18,
+  "players": 469,
+  "continent": "europa",
   "level": "Fifth Tier",
   "tier": 5,
+  "is_league": true
+ },
+ {
+  "code": "RO1",
+  "name": "SuperLiga",
+  "country": "Romania",
+  "clubs": 16,
+  "players": 469,
+  "continent": "europa",
+  "level": "First Tier",
+  "tier": 1,
   "is_league": true
  },
  {
@@ -2310,47 +2387,14 @@
   "is_league": true
  },
  {
-  "code": "LBSW",
-  "name": "LL Bayern-S/W",
-  "country": "Germany",
+  "code": "RU2",
+  "name": "1.Division",
+  "country": "Russia",
   "clubs": 18,
   "players": 468,
   "continent": "europa",
-  "level": "Sixth Tier",
-  "tier": 6,
-  "is_league": true
- },
- {
-  "code": "OLRP",
-  "name": "OL RP/Saar",
-  "country": "Germany",
-  "clubs": 18,
-  "players": 468,
-  "continent": "europa",
-  "level": "Fifth Tier",
-  "tier": 5,
-  "is_league": true
- },
- {
-  "code": "RO1",
-  "name": "SuperLiga",
-  "country": "Romania",
-  "clubs": 16,
-  "players": 468,
-  "continent": "europa",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
- },
- {
-  "code": "USC3",
-  "name": "USL1",
-  "country": "United States",
-  "clubs": 17,
-  "players": 468,
-  "continent": "amerika",
-  "level": "Third Tier",
-  "tier": 3,
+  "level": "Second Tier",
+  "tier": 2,
   "is_league": true
  },
  {
@@ -2365,25 +2409,14 @@
   "is_league": true
  },
  {
-  "code": "RJL2",
-  "name": "U19 M-Liga",
-  "country": "Russia",
-  "clubs": 16,
-  "players": 467,
-  "continent": "europa",
-  "level": "Youth league",
-  "tier": 90,
-  "is_league": true
- },
- {
-  "code": "RU2",
-  "name": "1.Division",
-  "country": "Russia",
+  "code": "IT4B",
+  "name": "Serie D - B",
+  "country": "Italy",
   "clubs": 18,
   "players": 467,
   "continent": "europa",
-  "level": "Second Tier",
-  "tier": 2,
+  "level": "Fourth Tier",
+  "tier": 4,
   "is_league": true
  },
  {
@@ -2409,17 +2442,6 @@
   "is_league": true
  },
  {
-  "code": "IT4B",
-  "name": "Serie D - B",
-  "country": "Italy",
-  "clubs": 18,
-  "players": 465,
-  "continent": "europa",
-  "level": "Fourth Tier",
-  "tier": 4,
-  "is_league": true
- },
- {
   "code": "OBLB",
   "name": "Oberliga Baden-Württemberg",
   "country": "Germany",
@@ -2442,6 +2464,17 @@
   "is_league": true
  },
  {
+  "code": "RJL2",
+  "name": "U19 M-Liga",
+  "country": "Russia",
+  "clubs": 16,
+  "players": 465,
+  "continent": "europa",
+  "level": "Youth league",
+  "tier": 90,
+  "is_league": true
+ },
+ {
   "code": "EC1N",
   "name": "LigaPro Serie A",
   "country": "Ecuador",
@@ -2457,7 +2490,7 @@
   "name": "Betclic 3 Liga - Group II",
   "country": "Poland",
   "clubs": 18,
-  "players": 460,
+  "players": 461,
   "continent": "europa",
   "level": "Fourth Tier",
   "tier": 4,
@@ -2468,10 +2501,54 @@
   "name": "Playoff Torneo Apertura",
   "country": "Argentina",
   "clubs": 16,
-  "players": 459,
+  "players": 460,
   "continent": "amerika",
   "level": "Play-Offs",
   "tier": 0,
+  "is_league": true
+ },
+ {
+  "code": "URU1",
+  "name": "Liga AUF Apertura",
+  "country": "Uruguay",
+  "clubs": 16,
+  "players": 459,
+  "continent": "amerika",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
+  "code": "URUC",
+  "name": "Liga AUF Clausura",
+  "country": "Uruguay",
+  "clubs": 16,
+  "players": 459,
+  "continent": "amerika",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
+  "code": "URUI",
+  "name": "Liga AUF Intermedio",
+  "country": "Uruguay",
+  "clubs": 16,
+  "players": 459,
+  "continent": "amerika",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
+  "code": "OBLK",
+  "name": "Bremenliga",
+  "country": "Germany",
+  "clubs": 16,
+  "players": 458,
+  "continent": "europa",
+  "level": "Fifth Tier",
+  "tier": 5,
   "is_league": true
  },
  {
@@ -2486,47 +2563,25 @@
   "is_league": true
  },
  {
-  "code": "URU1",
-  "name": "Liga AUF Apertura",
-  "country": "Uruguay",
-  "clubs": 16,
-  "players": 458,
-  "continent": "amerika",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
- },
- {
-  "code": "URUC",
-  "name": "Liga AUF Clausura",
-  "country": "Uruguay",
-  "clubs": 16,
-  "players": 458,
-  "continent": "amerika",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
- },
- {
-  "code": "URUI",
-  "name": "Liga AUF Intermedio",
-  "country": "Uruguay",
-  "clubs": 16,
-  "players": 458,
-  "continent": "amerika",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
- },
- {
   "code": "FR3",
   "name": "Ligue 3",
   "country": "France",
   "clubs": 18,
-  "players": 456,
+  "players": 457,
   "continent": "europa",
   "level": "Third Tier",
   "tier": 3,
+  "is_league": true
+ },
+ {
+  "code": "A2",
+  "name": "2. Liga",
+  "country": "Austria",
+  "clubs": 16,
+  "players": 456,
+  "continent": "europa",
+  "level": "Second Tier",
+  "tier": 2,
   "is_league": true
  },
  {
@@ -2552,47 +2607,25 @@
   "is_league": true
  },
  {
-  "code": "OBLK",
-  "name": "Bremenliga",
-  "country": "Germany",
-  "clubs": 16,
+  "code": "SA2L",
+  "name": "Saudi First Division League",
+  "country": "Saudi Arabia",
+  "clubs": 18,
   "players": 456,
-  "continent": "europa",
-  "level": "Fifth Tier",
-  "tier": 5,
-  "is_league": true
- },
- {
-  "code": "PL3F",
-  "name": "Liga 3 - Fase final",
-  "country": "Peru",
-  "clubs": 16,
-  "players": 456,
-  "continent": "amerika",
-  "level": "Play-Offs",
-  "tier": 0,
-  "is_league": true
- },
- {
-  "code": "A2",
-  "name": "2. Liga",
-  "country": "Austria",
-  "clubs": 16,
-  "players": 455,
-  "continent": "europa",
+  "continent": "asien",
   "level": "Second Tier",
   "tier": 2,
   "is_league": true
  },
  {
-  "code": "LLHO",
-  "name": "Landesliga Holstein",
-  "country": "Germany",
+  "code": "A2TP",
+  "name": "Prim. Nacional - Reducido",
+  "country": "Argentina",
   "clubs": 16,
   "players": 455,
-  "continent": "europa",
-  "level": "Sixth Tier",
-  "tier": 6,
+  "continent": "amerika",
+  "level": "Play-Offs",
+  "tier": 0,
   "is_league": true
  },
  {
@@ -2607,25 +2640,14 @@
   "is_league": true
  },
  {
-  "code": "SA2L",
-  "name": "Saudi First Division League",
-  "country": "Saudi Arabia",
-  "clubs": 18,
+  "code": "UAE1",
+  "name": "UAE Pro League",
+  "country": "United Arab Emirates",
+  "clubs": 14,
   "players": 455,
   "continent": "asien",
-  "level": "Second Tier",
-  "tier": 2,
-  "is_league": true
- },
- {
-  "code": "A2TP",
-  "name": "Prim. Nacional - Reducido",
-  "country": "Argentina",
-  "clubs": 16,
-  "players": 454,
-  "continent": "amerika",
-  "level": "Play-Offs",
-  "tier": 0,
+  "level": "First Tier",
+  "tier": 1,
   "is_league": true
  },
  {
@@ -2651,28 +2673,6 @@
   "is_league": false
  },
  {
-  "code": "OLB1",
-  "name": "Bayernliga Nord",
-  "country": "Germany",
-  "clubs": 18,
-  "players": 454,
-  "continent": "europa",
-  "level": "Fifth Tier",
-  "tier": 5,
-  "is_league": true
- },
- {
-  "code": "UAE1",
-  "name": "UAE Pro League",
-  "country": "United Arab Emirates",
-  "clubs": 14,
-  "players": 454,
-  "continent": "asien",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
- },
- {
   "code": "VLSW",
   "name": "VL Südwest",
   "country": "Germany",
@@ -2684,11 +2684,22 @@
   "is_league": true
  },
  {
+  "code": "OLB1",
+  "name": "Bayernliga Nord",
+  "country": "Germany",
+  "clubs": 18,
+  "players": 453,
+  "continent": "europa",
+  "level": "Fifth Tier",
+  "tier": 5,
+  "is_league": true
+ },
+ {
   "code": "IT4C",
   "name": "Serie D - C",
   "country": "Italy",
   "clubs": 18,
-  "players": 451,
+  "players": 452,
   "continent": "europa",
   "level": "Fourth Tier",
   "tier": 4,
@@ -2699,7 +2710,7 @@
   "name": "Liga Expansión MX Cl.",
   "country": "Mexico",
   "clubs": 16,
-  "players": 451,
+  "players": 452,
   "continent": "amerika",
   "level": "Second Tier",
   "tier": 2,
@@ -2710,10 +2721,32 @@
   "name": "Liga Expansión MX Ap.",
   "country": "Mexico",
   "clubs": 16,
-  "players": 451,
+  "players": 452,
   "continent": "amerika",
   "level": "Second Tier",
   "tier": 2,
+  "is_league": true
+ },
+ {
+  "code": "SEN2",
+  "name": "Ligue 2",
+  "country": "Senegal",
+  "clubs": 16,
+  "players": 452,
+  "continent": "afrika",
+  "level": "Second Tier",
+  "tier": 2,
+  "is_league": true
+ },
+ {
+  "code": "DKDD",
+  "name": "U19 Boys Division",
+  "country": "Denmark",
+  "clubs": 16,
+  "players": 451,
+  "continent": "europa",
+  "level": "Youth league",
+  "tier": 90,
   "is_league": true
  },
  {
@@ -2728,17 +2761,6 @@
   "is_league": true
  },
  {
-  "code": "NO43",
-  "name": "Norsk Tipping-Ligaen avd. 3",
-  "country": "Norway",
-  "clubs": 14,
-  "players": 450,
-  "continent": "europa",
-  "level": "Fourth Tier",
-  "tier": 4,
-  "is_league": true
- },
- {
   "code": "LUX2",
   "name": "Ehrenpromotion",
   "country": "Luxembourg",
@@ -2750,12 +2772,45 @@
   "is_league": true
  },
  {
-  "code": "DKDD",
-  "name": "U19 Boys Division",
-  "country": "Denmark",
+  "code": "NO43",
+  "name": "Norsk Tipping-Ligaen avd. 3",
+  "country": "Norway",
+  "clubs": 14,
+  "players": 449,
+  "continent": "europa",
+  "level": "Fourth Tier",
+  "tier": 4,
+  "is_league": true
+ },
+ {
+  "code": "LLHO",
+  "name": "Landesliga Holstein",
+  "country": "Germany",
   "clubs": 16,
   "players": 448,
   "continent": "europa",
+  "level": "Sixth Tier",
+  "tier": 6,
+  "is_league": true
+ },
+ {
+  "code": "PL3F",
+  "name": "Liga 3 - Fase final",
+  "country": "Peru",
+  "clubs": 16,
+  "players": 448,
+  "continent": "amerika",
+  "level": "Play-Offs",
+  "tier": 0,
+  "is_league": true
+ },
+ {
+  "code": "J18W",
+  "name": "Takamado U18 PL West",
+  "country": "Japan",
+  "clubs": 12,
+  "players": 447,
+  "continent": "asien",
   "level": "Youth league",
   "tier": 90,
   "is_league": true
@@ -2765,7 +2820,7 @@
   "name": "Prva NL",
   "country": "Croatia",
   "clubs": 16,
-  "players": 448,
+  "players": 447,
   "continent": "europa",
   "level": "Second Tier",
   "tier": 2,
@@ -2783,17 +2838,6 @@
   "is_league": true
  },
  {
-  "code": "C19C",
-  "name": "Schweizer Cup U19",
-  "country": "Switzerland",
-  "clubs": 16,
-  "players": 446,
-  "continent": "europa",
-  "level": "",
-  "tier": 0,
-  "is_league": false
- },
- {
   "code": "UKR1",
   "name": "Premier Liga",
   "country": "Ukraine",
@@ -2803,6 +2847,17 @@
   "level": "First Tier",
   "tier": 1,
   "is_league": true
+ },
+ {
+  "code": "C19C",
+  "name": "Schweizer Cup U19",
+  "country": "Switzerland",
+  "clubs": 16,
+  "players": 444,
+  "continent": "europa",
+  "level": "",
+  "tier": 0,
+  "is_league": false
  },
  {
   "code": "CL2B",
@@ -2816,11 +2871,22 @@
   "is_league": true
  },
  {
+  "code": "VLW1",
+  "name": "Westfalenliga 1",
+  "country": "Germany",
+  "clubs": 16,
+  "players": 444,
+  "continent": "europa",
+  "level": "Sixth Tier",
+  "tier": 6,
+  "is_league": true
+ },
+ {
   "code": "BGD1",
   "name": "BFL",
   "country": "Bangladesh",
   "clubs": 13,
-  "players": 443,
+  "players": 442,
   "continent": "asien",
   "level": "First Tier",
   "tier": 1,
@@ -2831,22 +2897,11 @@
   "name": "Federation Cup",
   "country": "Bangladesh",
   "clubs": 13,
-  "players": 443,
+  "players": 442,
   "continent": "asien",
   "level": "",
   "tier": 0,
   "is_league": false
- },
- {
-  "code": "VLW1",
-  "name": "Westfalenliga 1",
-  "country": "Germany",
-  "clubs": 16,
-  "players": 443,
-  "continent": "europa",
-  "level": "Sixth Tier",
-  "tier": 6,
-  "is_league": true
  },
  {
   "code": "CZ19",
@@ -2860,11 +2915,22 @@
   "is_league": true
  },
  {
+  "code": "E4G5",
+  "name": "Segunda Federación - Gr. V",
+  "country": "Spain",
+  "clubs": 18,
+  "players": 441,
+  "continent": "europa",
+  "level": "Fourth Tier",
+  "tier": 4,
+  "is_league": true
+ },
+ {
   "code": "LETP",
   "name": "Latvian Cup",
   "country": "Latvia",
   "clubs": 16,
-  "players": 442,
+  "players": 441,
   "continent": "europa",
   "level": "",
   "tier": 0,
@@ -2875,43 +2941,10 @@
   "name": "LL Braunschweig",
   "country": "Germany",
   "clubs": 16,
-  "players": 442,
+  "players": 441,
   "continent": "europa",
   "level": "Sixth Tier",
   "tier": 6,
-  "is_league": true
- },
- {
-  "code": "E4G5",
-  "name": "Segunda Federación - Gr. V",
-  "country": "Spain",
-  "clubs": 18,
-  "players": 440,
-  "continent": "europa",
-  "level": "Fourth Tier",
-  "tier": 4,
-  "is_league": true
- },
- {
-  "code": "UR2T",
-  "name": "Torneo Competencia",
-  "country": "Uruguay",
-  "clubs": 14,
-  "players": 440,
-  "continent": "amerika",
-  "level": "Second Tier",
-  "tier": 2,
-  "is_league": true
- },
- {
-  "code": "URU2",
-  "name": "Segunda División",
-  "country": "Uruguay",
-  "clubs": 14,
-  "players": 440,
-  "continent": "amerika",
-  "level": "Second Tier",
-  "tier": 2,
   "is_league": true
  },
  {
@@ -2926,14 +2959,14 @@
   "is_league": true
  },
  {
-  "code": "CYP2",
-  "name": "2. Division",
-  "country": "Cyprus",
-  "clubs": 16,
+  "code": "E4G4",
+  "name": "Segunda Federación - Gr. IV",
+  "country": "Spain",
+  "clubs": 18,
   "players": 439,
   "continent": "europa",
-  "level": "Second Tier",
-  "tier": 2,
+  "level": "Fourth Tier",
+  "tier": 4,
   "is_league": true
  },
  {
@@ -2945,17 +2978,6 @@
   "continent": "europa",
   "level": "First Tier",
   "tier": 1,
-  "is_league": true
- },
- {
-  "code": "J18W",
-  "name": "Takamado U18 PL West",
-  "country": "Japan",
-  "clubs": 12,
-  "players": 439,
-  "continent": "asien",
-  "level": "Youth league",
-  "tier": 90,
   "is_league": true
  },
  {
@@ -2981,14 +3003,47 @@
   "is_league": false
  },
  {
-  "code": "E4G4",
-  "name": "Segunda Federación - Gr. IV",
-  "country": "Spain",
-  "clubs": 18,
+  "code": "RU1",
+  "name": "Premier Liga",
+  "country": "Russia",
+  "clubs": 16,
+  "players": 439,
+  "continent": "europa",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
+  "code": "UR2T",
+  "name": "Torneo Competencia",
+  "country": "Uruguay",
+  "clubs": 14,
+  "players": 439,
+  "continent": "amerika",
+  "level": "Second Tier",
+  "tier": 2,
+  "is_league": true
+ },
+ {
+  "code": "URU2",
+  "name": "Segunda División",
+  "country": "Uruguay",
+  "clubs": 14,
+  "players": 439,
+  "continent": "amerika",
+  "level": "Second Tier",
+  "tier": 2,
+  "is_league": true
+ },
+ {
+  "code": "CYP2",
+  "name": "2. Division",
+  "country": "Cyprus",
+  "clubs": 16,
   "players": 438,
   "continent": "europa",
-  "level": "Fourth Tier",
-  "tier": 4,
+  "level": "Second Tier",
+  "tier": 2,
   "is_league": true
  },
  {
@@ -3000,17 +3055,6 @@
   "continent": "europa",
   "level": "Fourth Tier",
   "tier": 4,
-  "is_league": true
- },
- {
-  "code": "RU1",
-  "name": "Premier Liga",
-  "country": "Russia",
-  "clubs": 16,
-  "players": 438,
-  "continent": "europa",
-  "level": "First Tier",
-  "tier": 1,
   "is_league": true
  },
  {
@@ -3036,6 +3080,28 @@
   "is_league": true
  },
  {
+  "code": "GFAC",
+  "name": "GFA Cup",
+  "country": "Malta",
+  "clubs": 12,
+  "players": 437,
+  "continent": "europa",
+  "level": "",
+  "tier": 0,
+  "is_league": false
+ },
+ {
+  "code": "INIL",
+  "name": "Indian Football League",
+  "country": "India",
+  "clubs": 11,
+  "players": 437,
+  "continent": "asien",
+  "level": "Second Tier",
+  "tier": 2,
+  "is_league": true
+ },
+ {
   "code": "SER1",
   "name": "Super liga Srbije",
   "country": "Serbia",
@@ -3051,19 +3117,30 @@
   "name": "ChNL",
   "country": "Czech Republic",
   "clubs": 16,
-  "players": 436,
+  "players": 437,
   "continent": "europa",
   "level": "Second Tier",
   "tier": 2,
   "is_league": true
  },
  {
-  "code": "INIL",
-  "name": "Indian Football League",
-  "country": "India",
-  "clubs": 11,
+  "code": "NO1",
+  "name": "Eliteserien",
+  "country": "Norway",
+  "clubs": 16,
   "players": 435,
-  "continent": "asien",
+  "continent": "europa",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
+  "code": "UN2",
+  "name": "NB II.",
+  "country": "Hungary",
+  "clubs": 16,
+  "players": 435,
+  "continent": "europa",
   "level": "Second Tier",
   "tier": 2,
   "is_league": true
@@ -3080,37 +3157,59 @@
   "is_league": true
  },
  {
-  "code": "UN2",
-  "name": "NB II.",
-  "country": "Hungary",
-  "clubs": 16,
-  "players": 433,
-  "continent": "europa",
-  "level": "Second Tier",
-  "tier": 2,
-  "is_league": true
- },
- {
   "code": "ACFF",
   "name": "2de Nationale FFA",
   "country": "Belgium",
   "clubs": 18,
-  "players": 432,
+  "players": 433,
   "continent": "europa",
   "level": "Fourth Tier",
   "tier": 4,
   "is_league": true
  },
  {
-  "code": "USLP",
-  "name": "USLC Playoffs",
-  "country": "United States",
-  "clubs": 16,
-  "players": 432,
-  "continent": "amerika",
+  "code": "G19C",
+  "name": "Kypello U19",
+  "country": "Greece",
+  "clubs": 14,
+  "players": 433,
+  "continent": "europa",
   "level": "",
   "tier": 0,
   "is_league": false
+ },
+ {
+  "code": "GR20",
+  "name": "Super League U19",
+  "country": "Greece",
+  "clubs": 14,
+  "players": 433,
+  "continent": "europa",
+  "level": "Youth league",
+  "tier": 90,
+  "is_league": true
+ },
+ {
+  "code": "LUX1",
+  "name": "BGL Ligue",
+  "country": "Luxembourg",
+  "clubs": 16,
+  "players": 433,
+  "continent": "europa",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
+  "code": "UA2P",
+  "name": "U21 Premier Liga",
+  "country": "Ukraine",
+  "clubs": 16,
+  "players": 432,
+  "continent": "europa",
+  "level": "Youth league",
+  "tier": 90,
+  "is_league": true
  },
  {
   "code": "BU2",
@@ -3124,12 +3223,23 @@
   "is_league": true
  },
  {
-  "code": "LUX1",
-  "name": "BGL Ligue",
-  "country": "Luxembourg",
+  "code": "CLLC",
+  "name": "Copa de la Liga",
+  "country": "Chile",
   "clubs": 16,
   "players": 431,
-  "continent": "europa",
+  "continent": "amerika",
+  "level": "",
+  "tier": 0,
+  "is_league": false
+ },
+ {
+  "code": "CLPD",
+  "name": "Liga Primera",
+  "country": "Chile",
+  "clubs": 16,
+  "players": 431,
+  "continent": "amerika",
   "level": "First Tier",
   "tier": 1,
   "is_league": true
@@ -3146,25 +3256,14 @@
   "is_league": true
  },
  {
-  "code": "G19C",
-  "name": "Kypello U19",
-  "country": "Greece",
-  "clubs": 14,
-  "players": 430,
-  "continent": "europa",
-  "level": "",
-  "tier": 0,
-  "is_league": false
- },
- {
-  "code": "GR20",
-  "name": "Super League U19",
-  "country": "Greece",
-  "clubs": 14,
-  "players": 430,
-  "continent": "europa",
-  "level": "Youth league",
-  "tier": 90,
+  "code": "UZ1",
+  "name": "Superliga",
+  "country": "Uzbekistan",
+  "clubs": 16,
+  "players": 431,
+  "continent": "asien",
+  "level": "First Tier",
+  "tier": 1,
   "is_league": true
  },
  {
@@ -3179,58 +3278,14 @@
   "is_league": true
  },
  {
-  "code": "SE3N",
-  "name": "Ettan Norra",
-  "country": "Sweden",
-  "clubs": 16,
-  "players": 430,
-  "continent": "europa",
-  "level": "Third Tier",
-  "tier": 3,
-  "is_league": true
- },
- {
-  "code": "CLLC",
-  "name": "Copa de la Liga",
-  "country": "Chile",
-  "clubs": 16,
-  "players": 429,
-  "continent": "amerika",
-  "level": "",
-  "tier": 0,
-  "is_league": false
- },
- {
-  "code": "CLPD",
-  "name": "Liga Primera",
-  "country": "Chile",
-  "clubs": 16,
-  "players": 429,
-  "continent": "amerika",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
- },
- {
-  "code": "UA2P",
-  "name": "U21 Premier Liga",
-  "country": "Ukraine",
+  "code": "BRBL",
+  "name": "Brandenburgliga",
+  "country": "Germany",
   "clubs": 16,
   "players": 429,
   "continent": "europa",
-  "level": "Youth league",
-  "tier": 90,
-  "is_league": true
- },
- {
-  "code": "UZ1",
-  "name": "Superliga",
-  "country": "Uzbekistan",
-  "clubs": 16,
-  "players": 429,
-  "continent": "asien",
-  "level": "First Tier",
-  "tier": 1,
+  "level": "Sixth Tier",
+  "tier": 6,
   "is_league": true
  },
  {
@@ -3245,25 +3300,25 @@
   "is_league": true
  },
  {
+  "code": "LLL",
+  "name": "LL Lüneburg",
+  "country": "Germany",
+  "clubs": 16,
+  "players": 428,
+  "continent": "europa",
+  "level": "Sixth Tier",
+  "tier": 6,
+  "is_league": true
+ },
+ {
   "code": "510",
   "name": "Derde Divisie A",
   "country": "Netherlands",
   "clubs": 18,
-  "players": 428,
+  "players": 427,
   "continent": "europa",
   "level": "Fourth Tier",
   "tier": 4,
-  "is_league": true
- },
- {
-  "code": "BRBL",
-  "name": "Brandenburgliga",
-  "country": "Germany",
-  "clubs": 16,
-  "players": 427,
-  "continent": "europa",
-  "level": "Sixth Tier",
-  "tier": 6,
   "is_league": true
  },
  {
@@ -3278,17 +3333,6 @@
   "is_league": true
  },
  {
-  "code": "NO1",
-  "name": "Eliteserien",
-  "country": "Norway",
-  "clubs": 16,
-  "players": 427,
-  "continent": "europa",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
- },
- {
   "code": "NO44",
   "name": "Norsk Tipping-Ligaen avd. 4",
   "country": "Norway",
@@ -3300,47 +3344,36 @@
   "is_league": true
  },
  {
-  "code": "LLL",
-  "name": "LL Lüneburg",
-  "country": "Germany",
-  "clubs": 16,
-  "players": 426,
-  "continent": "europa",
-  "level": "Sixth Tier",
-  "tier": 6,
-  "is_league": true
- },
- {
-  "code": "LLSL",
-  "name": "Landesliga Schleswig",
-  "country": "Germany",
-  "clubs": 16,
-  "players": 426,
-  "continent": "europa",
-  "level": "Sixth Tier",
-  "tier": 6,
-  "is_league": true
- },
- {
-  "code": "511",
-  "name": "Derde Divisie B",
-  "country": "Netherlands",
-  "clubs": 18,
-  "players": 425,
-  "continent": "europa",
-  "level": "Fourth Tier",
-  "tier": 4,
-  "is_league": true
- },
- {
   "code": "E4G2",
   "name": "Segunda Federación - Gr. II",
   "country": "Spain",
   "clubs": 18,
-  "players": 425,
+  "players": 426,
   "continent": "europa",
   "level": "Fourth Tier",
   "tier": 4,
+  "is_league": true
+ },
+ {
+  "code": "E4G3",
+  "name": "Segunda Federación - Gr. III",
+  "country": "Spain",
+  "clubs": 18,
+  "players": 426,
+  "continent": "europa",
+  "level": "Fourth Tier",
+  "tier": 4,
+  "is_league": true
+ },
+ {
+  "code": "MYA1",
+  "name": "M League",
+  "country": "Myanmar",
+  "clubs": 12,
+  "players": 426,
+  "continent": "asien",
+  "level": "First Tier",
+  "tier": 1,
   "is_league": true
  },
  {
@@ -3352,17 +3385,6 @@
   "continent": "europa",
   "level": "Fifth Tier",
   "tier": 5,
-  "is_league": true
- },
- {
-  "code": "SE1",
-  "name": "Allsvenskan",
-  "country": "Sweden",
-  "clubs": 16,
-  "players": 425,
-  "continent": "europa",
-  "level": "First Tier",
-  "tier": 1,
   "is_league": true
  },
  {
@@ -3388,6 +3410,17 @@
   "is_league": true
  },
  {
+  "code": "511",
+  "name": "Derde Divisie B",
+  "country": "Netherlands",
+  "clubs": 18,
+  "players": 424,
+  "continent": "europa",
+  "level": "Fourth Tier",
+  "tier": 4,
+  "is_league": true
+ },
+ {
   "code": "NO45",
   "name": "Norsk Tipping-Ligaen avd. 5",
   "country": "Norway",
@@ -3399,22 +3432,11 @@
   "is_league": true
  },
  {
-  "code": "OLMR",
-  "name": "Mittelrheinliga",
-  "country": "Germany",
-  "clubs": 16,
-  "players": 423,
-  "continent": "europa",
-  "level": "Fifth Tier",
-  "tier": 5,
-  "is_league": true
- },
- {
   "code": "BE2",
   "name": "Challenger Pro League",
   "country": "Belgium",
   "clubs": 15,
-  "players": 422,
+  "players": 423,
   "continent": "europa",
   "level": "Second Tier",
   "tier": 2,
@@ -3432,14 +3454,25 @@
   "is_league": true
  },
  {
-  "code": "E4G3",
-  "name": "Segunda Federación - Gr. III",
-  "country": "Spain",
-  "clubs": 18,
+  "code": "LLSL",
+  "name": "Landesliga Schleswig",
+  "country": "Germany",
+  "clubs": 16,
   "players": 422,
   "continent": "europa",
-  "level": "Fourth Tier",
-  "tier": 4,
+  "level": "Sixth Tier",
+  "tier": 6,
+  "is_league": true
+ },
+ {
+  "code": "OLMR",
+  "name": "Mittelrheinliga",
+  "country": "Germany",
+  "clubs": 16,
+  "players": 422,
+  "continent": "europa",
+  "level": "Fifth Tier",
+  "tier": 5,
   "is_league": true
  },
  {
@@ -3465,6 +3498,17 @@
   "is_league": true
  },
  {
+  "code": "ARM2",
+  "name": "First League",
+  "country": "Armenia",
+  "clubs": 15,
+  "players": 420,
+  "continent": "europa",
+  "level": "Second Tier",
+  "tier": 2,
+  "is_league": true
+ },
+ {
   "code": "E4G1",
   "name": "Segunda Federación - Gr. I",
   "country": "Spain",
@@ -3473,17 +3517,6 @@
   "continent": "europa",
   "level": "Fourth Tier",
   "tier": 4,
-  "is_league": true
- },
- {
-  "code": "ARM2",
-  "name": "First League",
-  "country": "Armenia",
-  "clubs": 15,
-  "players": 419,
-  "continent": "europa",
-  "level": "Second Tier",
-  "tier": 2,
   "is_league": true
  },
  {
@@ -3498,58 +3531,14 @@
   "is_league": true
  },
  {
-  "code": "MYA1",
-  "name": "M League",
-  "country": "Myanmar",
-  "clubs": 12,
-  "players": 419,
-  "continent": "asien",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
- },
- {
   "code": "MAY2",
   "name": "A1 Semi-Pro League",
   "country": "Malaysia",
   "clubs": 14,
-  "players": 418,
+  "players": 419,
   "continent": "asien",
   "level": "Second Tier",
   "tier": 2,
-  "is_league": true
- },
- {
-  "code": "VZ1A",
-  "name": "Liga FUTVE Apertura",
-  "country": "Venezuela",
-  "clubs": 14,
-  "players": 418,
-  "continent": "amerika",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
- },
- {
-  "code": "VZ1C",
-  "name": "Liga FUTVE Clausura",
-  "country": "Venezuela",
-  "clubs": 14,
-  "players": 418,
-  "continent": "amerika",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
- },
- {
-  "code": "WER1",
-  "name": "Vysheyshaya Liga",
-  "country": "Belarus",
-  "clubs": 16,
-  "players": 417,
-  "continent": "europa",
-  "level": "First Tier",
-  "tier": 1,
   "is_league": true
  },
  {
@@ -3564,12 +3553,56 @@
   "is_league": true
  },
  {
-  "code": "BI19",
-  "name": "Premijer Liga BiH U19",
-  "country": "Bosnia-Herzegovina",
+  "code": "ANDP",
+  "name": "Copa Constitució",
+  "country": "Andorra",
   "clubs": 16,
-  "players": 415,
+  "players": 416,
   "continent": "europa",
+  "level": "",
+  "tier": 0,
+  "is_league": false
+ },
+ {
+  "code": "F17A",
+  "name": "National U17 - Grp. A",
+  "country": "France",
+  "clubs": 14,
+  "players": 416,
+  "continent": "europa",
+  "level": "Youth league",
+  "tier": 90,
+  "is_league": true
+ },
+ {
+  "code": "VZ1A",
+  "name": "Liga FUTVE Apertura",
+  "country": "Venezuela",
+  "clubs": 14,
+  "players": 416,
+  "continent": "amerika",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
+  "code": "VZ1C",
+  "name": "Liga FUTVE Clausura",
+  "country": "Venezuela",
+  "clubs": 14,
+  "players": 416,
+  "continent": "amerika",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
+  "code": "J18E",
+  "name": "Takamado U18 PL East",
+  "country": "Japan",
+  "clubs": 12,
+  "players": 415,
+  "continent": "asien",
   "level": "Youth league",
   "tier": 90,
   "is_league": true
@@ -3586,36 +3619,58 @@
   "is_league": true
  },
  {
+  "code": "IRL3",
+  "name": "National League",
+  "country": "Ireland",
+  "clubs": 15,
+  "players": 414,
+  "continent": "europa",
+  "level": "Third Tier",
+  "tier": 3,
+  "is_league": true
+ },
+ {
   "code": "LNHA",
   "name": "LL Hannover",
   "country": "Germany",
   "clubs": 15,
-  "players": 415,
+  "players": 414,
   "continent": "europa",
   "level": "Sixth Tier",
   "tier": 6,
   "is_league": true
  },
  {
-  "code": "SEN2",
-  "name": "Ligue 2",
-  "country": "Senegal",
-  "clubs": 16,
-  "players": 415,
-  "continent": "afrika",
-  "level": "Second Tier",
-  "tier": 2,
+  "code": "USC3",
+  "name": "USL1",
+  "country": "United States",
+  "clubs": 17,
+  "players": 414,
+  "continent": "amerika",
+  "level": "Third Tier",
+  "tier": 3,
   "is_league": true
  },
  {
-  "code": "IRL3",
-  "name": "National League",
-  "country": "Ireland",
-  "clubs": 15,
+  "code": "BI19",
+  "name": "Premijer Liga BiH U19",
+  "country": "Bosnia-Herzegovina",
+  "clubs": 16,
   "players": 413,
   "continent": "europa",
-  "level": "Third Tier",
-  "tier": 3,
+  "level": "Youth league",
+  "tier": 90,
+  "is_league": true
+ },
+ {
+  "code": "HO1A",
+  "name": "Liga Nacional Apertura",
+  "country": "Honduras",
+  "clubs": 12,
+  "players": 413,
+  "continent": "amerika",
+  "level": "First Tier",
+  "tier": 1,
   "is_league": true
  },
  {
@@ -3630,28 +3685,6 @@
   "is_league": true
  },
  {
-  "code": "F17A",
-  "name": "National U17 - Grp. A",
-  "country": "France",
-  "clubs": 14,
-  "players": 411,
-  "continent": "europa",
-  "level": "Youth league",
-  "tier": 90,
-  "is_league": true
- },
- {
-  "code": "LTU2",
-  "name": "I Lyga",
-  "country": "Lithuania",
-  "clubs": 16,
-  "players": 411,
-  "continent": "europa",
-  "level": "Second Tier",
-  "tier": 2,
-  "is_league": true
- },
- {
   "code": "CHC2",
   "name": "1. Liga gr. 2",
   "country": "Switzerland",
@@ -3660,17 +3693,6 @@
   "continent": "europa",
   "level": "Fourth Tier",
   "tier": 4,
-  "is_league": true
- },
- {
-  "code": "HO1A",
-  "name": "Liga Nacional Apertura",
-  "country": "Honduras",
-  "clubs": 12,
-  "players": 410,
-  "continent": "amerika",
-  "level": "First Tier",
-  "tier": 1,
   "is_league": true
  },
  {
@@ -3696,6 +3718,17 @@
   "is_league": true
  },
  {
+  "code": "LTU2",
+  "name": "I Lyga",
+  "country": "Lithuania",
+  "clubs": 16,
+  "players": 408,
+  "continent": "europa",
+  "level": "Second Tier",
+  "tier": 2,
+  "is_league": true
+ },
+ {
   "code": "VLSA",
   "name": "VL Sachsen-Anhalt",
   "country": "Germany",
@@ -3711,7 +3744,7 @@
   "name": "NOFV-Oberliga Nord",
   "country": "Germany",
   "clubs": 16,
-  "players": 407,
+  "players": 406,
   "continent": "europa",
   "level": "Fifth Tier",
   "tier": 5,
@@ -3726,6 +3759,17 @@
   "continent": "europa",
   "level": "Fifth Tier",
   "tier": 5,
+  "is_league": true
+ },
+ {
+  "code": "CHC1",
+  "name": "1. Liga gr. 1",
+  "country": "Switzerland",
+  "clubs": 16,
+  "players": 405,
+  "continent": "europa",
+  "level": "Fourth Tier",
+  "tier": 4,
   "is_league": true
  },
  {
@@ -3762,14 +3806,25 @@
   "is_league": true
  },
  {
-  "code": "CHC1",
-  "name": "1. Liga gr. 1",
-  "country": "Switzerland",
+  "code": "SE2",
+  "name": "Superettan",
+  "country": "Sweden",
   "clubs": 16,
   "players": 403,
   "continent": "europa",
-  "level": "Fourth Tier",
-  "tier": 4,
+  "level": "Second Tier",
+  "tier": 2,
+  "is_league": true
+ },
+ {
+  "code": "SE3N",
+  "name": "Ettan Norra",
+  "country": "Sweden",
+  "clubs": 16,
+  "players": 403,
+  "continent": "europa",
+  "level": "Third Tier",
+  "tier": 3,
   "is_league": true
  },
  {
@@ -3795,36 +3850,25 @@
   "is_league": true
  },
  {
+  "code": "WER1",
+  "name": "Vysheyshaya Liga",
+  "country": "Belarus",
+  "clubs": 16,
+  "players": 402,
+  "continent": "europa",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
   "code": "LNWE",
   "name": "LL Weser-Ems",
   "country": "Germany",
   "clubs": 16,
-  "players": 402,
+  "players": 401,
   "continent": "europa",
   "level": "Sixth Tier",
   "tier": 6,
-  "is_league": true
- },
- {
-  "code": "SE2",
-  "name": "Superettan",
-  "country": "Sweden",
-  "clubs": 16,
-  "players": 400,
-  "continent": "europa",
-  "level": "Second Tier",
-  "tier": 2,
-  "is_league": true
- },
- {
-  "code": "SK2",
-  "name": "MONACObet Liga",
-  "country": "Slovakia",
-  "clubs": 16,
-  "players": 400,
-  "continent": "europa",
-  "level": "Second Tier",
-  "tier": 2,
   "is_league": true
  },
  {
@@ -3861,14 +3905,14 @@
   "is_league": true
  },
  {
-  "code": "FR4C",
-  "name": "National 1 - Grp. C",
-  "country": "France",
-  "clubs": 17,
+  "code": "SK2",
+  "name": "MONACObet Liga",
+  "country": "Slovakia",
+  "clubs": 16,
   "players": 398,
   "continent": "europa",
-  "level": "Fourth Tier",
-  "tier": 4,
+  "level": "Second Tier",
+  "tier": 2,
   "is_league": true
  },
  {
@@ -3883,31 +3927,20 @@
   "is_league": true
  },
  {
-  "code": "SE3S",
-  "name": "Ettan Södra",
-  "country": "Sweden",
-  "clubs": 16,
-  "players": 397,
-  "continent": "europa",
-  "level": "Third Tier",
-  "tier": 3,
-  "is_league": true
- },
- {
   "code": "BE5B",
   "name": "3de Nationale VV B",
   "country": "Belgium",
   "clubs": 17,
-  "players": 396,
+  "players": 397,
   "continent": "europa",
   "level": "Fifth Tier",
   "tier": 5,
   "is_league": true
  },
  {
-  "code": "C191",
-  "name": "U19 Elite League",
-  "country": "Switzerland",
+  "code": "F19A",
+  "name": "National U19 - Grp. A",
+  "country": "France",
   "clubs": 14,
   "players": 396,
   "continent": "europa",
@@ -3916,11 +3949,22 @@
   "is_league": true
  },
  {
-  "code": "VFVA",
-  "name": "2de Nationale VV A",
-  "country": "Belgium",
-  "clubs": 16,
+  "code": "FR4C",
+  "name": "National 1 - Grp. C",
+  "country": "France",
+  "clubs": 17,
   "players": 396,
+  "continent": "europa",
+  "level": "Fourth Tier",
+  "tier": 4,
+  "is_league": true
+ },
+ {
+  "code": "FR4A",
+  "name": "National 1 - Grp. A",
+  "country": "France",
+  "clubs": 16,
+  "players": 395,
   "continent": "europa",
   "level": "Fourth Tier",
   "tier": 4,
@@ -3938,37 +3982,26 @@
   "is_league": true
  },
  {
-  "code": "J18E",
-  "name": "Takamado U18 PL East",
-  "country": "Japan",
-  "clubs": 12,
+  "code": "C191",
+  "name": "U19 Elite League",
+  "country": "Switzerland",
+  "clubs": 14,
   "players": 394,
-  "continent": "asien",
+  "continent": "europa",
   "level": "Youth league",
   "tier": 90,
   "is_league": true
  },
  {
-  "code": "FR4A",
-  "name": "National 1 - Grp. A",
-  "country": "France",
+  "code": "VFVA",
+  "name": "2de Nationale VV A",
+  "country": "Belgium",
   "clubs": 16,
-  "players": 392,
+  "players": 394,
   "continent": "europa",
   "level": "Fourth Tier",
   "tier": 4,
   "is_league": true
- },
- {
-  "code": "MNEC",
-  "name": "Montenegro Cup",
-  "country": "Montenegro",
-  "clubs": 16,
-  "players": 392,
-  "continent": "europa",
-  "level": "",
-  "tier": 0,
-  "is_league": false
  },
  {
   "code": "RLNA",
@@ -3982,11 +4015,33 @@
   "is_league": true
  },
  {
-  "code": "F19A",
-  "name": "National U19 - Grp. A",
+  "code": "F17D",
+  "name": "National U17 - Grp. D",
   "country": "France",
   "clubs": 14,
-  "players": 390,
+  "players": 389,
+  "continent": "europa",
+  "level": "Youth league",
+  "tier": 90,
+  "is_league": true
+ },
+ {
+  "code": "MNEC",
+  "name": "Montenegro Cup",
+  "country": "Montenegro",
+  "clubs": 16,
+  "players": 389,
+  "continent": "europa",
+  "level": "",
+  "tier": 0,
+  "is_league": false
+ },
+ {
+  "code": "17LA",
+  "name": "U17 Nachwuchsliga - Liga A",
+  "country": "Germany",
+  "clubs": 16,
+  "players": 388,
   "continent": "europa",
   "level": "Youth league",
   "tier": 90,
@@ -3997,7 +4052,7 @@
   "name": "YFL U17",
   "country": "Russia",
   "clubs": 16,
-  "players": 390,
+  "players": 388,
   "continent": "europa",
   "level": "Youth league",
   "tier": 90,
@@ -4048,25 +4103,25 @@
   "is_league": true
  },
  {
-  "code": "F17D",
-  "name": "National U17 - Grp. D",
-  "country": "France",
-  "clubs": 14,
+  "code": "PR1A",
+  "name": "Primera División Apertura",
+  "country": "Paraguay",
+  "clubs": 12,
   "players": 385,
-  "continent": "europa",
-  "level": "Youth league",
-  "tier": 90,
+  "continent": "amerika",
+  "level": "First Tier",
+  "tier": 1,
   "is_league": true
  },
  {
-  "code": "BOS2",
-  "name": "Prva liga FBIH",
-  "country": "Bosnia-Herzegovina",
-  "clubs": 16,
-  "players": 384,
-  "continent": "europa",
-  "level": "Second Tier",
-  "tier": 2,
+  "code": "PR1C",
+  "name": "Primera División Clausura",
+  "country": "Paraguay",
+  "clubs": 12,
+  "players": 385,
+  "continent": "amerika",
+  "level": "First Tier",
+  "tier": 1,
   "is_league": true
  },
  {
@@ -4081,36 +4136,36 @@
   "is_league": true
  },
  {
-  "code": "PR1A",
-  "name": "Primera División Apertura",
-  "country": "Paraguay",
-  "clubs": 12,
-  "players": 384,
-  "continent": "amerika",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
- },
- {
-  "code": "PR1C",
-  "name": "Primera División Clausura",
-  "country": "Paraguay",
-  "clubs": 12,
-  "players": 384,
-  "continent": "amerika",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
- },
- {
   "code": "ISR1",
   "name": "Ligat ha'Al",
   "country": "Israel",
   "clubs": 14,
-  "players": 383,
+  "players": 384,
   "continent": "europa",
   "level": "First Tier",
   "tier": 1,
+  "is_league": true
+ },
+ {
+  "code": "SLI",
+  "name": "Sachsenliga",
+  "country": "Germany",
+  "clubs": 16,
+  "players": 384,
+  "continent": "europa",
+  "level": "Sixth Tier",
+  "tier": 6,
+  "is_league": true
+ },
+ {
+  "code": "19LA",
+  "name": "U19 Nachwuchsliga - Liga A",
+  "country": "Germany",
+  "clubs": 14,
+  "players": 383,
+  "continent": "europa",
+  "level": "Youth league",
+  "tier": 90,
   "is_league": true
  },
  {
@@ -4125,6 +4180,17 @@
   "is_league": true
  },
  {
+  "code": "SL19",
+  "name": "NextGen Liga",
+  "country": "Slovenia",
+  "clubs": 16,
+  "players": 383,
+  "continent": "europa",
+  "level": "Youth league",
+  "tier": 90,
+  "is_league": true
+ },
+ {
   "code": "ARLS",
   "name": "RL Süd",
   "country": "Austria",
@@ -4136,58 +4202,36 @@
   "is_league": true
  },
  {
-  "code": "CAN",
-  "name": "Canadian Championship",
-  "country": "Canada",
-  "clubs": 15,
+  "code": "BOS2",
+  "name": "Prva liga FBIH",
+  "country": "Bosnia-Herzegovina",
+  "clubs": 16,
   "players": 382,
-  "continent": "amerika",
-  "level": "",
-  "tier": 0,
-  "is_league": false
- },
- {
-  "code": "HK2L",
-  "name": "Hong Kong First Division",
-  "country": "Hongkong",
-  "clubs": 14,
-  "players": 382,
-  "continent": "asien",
+  "continent": "europa",
   "level": "Second Tier",
   "tier": 2,
   "is_league": true
  },
  {
-  "code": "SL19",
-  "name": "NextGen Liga",
-  "country": "Slovenia",
-  "clubs": 16,
+  "code": "IND1",
+  "name": "Indian Super League",
+  "country": "India",
+  "clubs": 13,
   "players": 382,
-  "continent": "europa",
-  "level": "Youth league",
-  "tier": 90,
+  "continent": "asien",
+  "level": "First Tier",
+  "tier": 1,
   "is_league": true
  },
  {
-  "code": "SLI",
-  "name": "Sachsenliga",
-  "country": "Germany",
-  "clubs": 16,
-  "players": 382,
-  "continent": "europa",
-  "level": "Sixth Tier",
-  "tier": 6,
-  "is_league": true
- },
- {
-  "code": "NIR2",
-  "name": "Championship",
-  "country": "Northern Ireland",
+  "code": "SE3S",
+  "name": "Ettan Södra",
+  "country": "Sweden",
   "clubs": 16,
   "players": 381,
   "continent": "europa",
-  "level": "Second Tier",
-  "tier": 2,
+  "level": "Third Tier",
+  "tier": 3,
   "is_league": true
  },
  {
@@ -4202,15 +4246,37 @@
   "is_league": true
  },
  {
-  "code": "IND1",
-  "name": "Indian Super League",
-  "country": "India",
-  "clubs": 13,
+  "code": "CPSD",
+  "name": "CP - Série D",
+  "country": "Portugal",
+  "clubs": 14,
   "players": 380,
-  "continent": "asien",
-  "level": "First Tier",
-  "tier": 1,
+  "continent": "europa",
+  "level": "Fourth Tier",
+  "tier": 4,
   "is_league": true
+ },
+ {
+  "code": "NIR2",
+  "name": "Championship",
+  "country": "Northern Ireland",
+  "clubs": 16,
+  "players": 380,
+  "continent": "europa",
+  "level": "Second Tier",
+  "tier": 2,
+  "is_league": true
+ },
+ {
+  "code": "USLP",
+  "name": "USLC Playoffs",
+  "country": "United States",
+  "clubs": 16,
+  "players": 380,
+  "continent": "amerika",
+  "level": "",
+  "tier": 0,
+  "is_league": false
  },
  {
   "code": "BE3V",
@@ -4224,15 +4290,26 @@
   "is_league": true
  },
  {
-  "code": "GFAC",
-  "name": "GFA Cup",
-  "country": "Malta",
-  "clubs": 10,
+  "code": "CAN",
+  "name": "Canadian Championship",
+  "country": "Canada",
+  "clubs": 15,
   "players": 379,
-  "continent": "europa",
+  "continent": "amerika",
   "level": "",
   "tier": 0,
   "is_league": false
+ },
+ {
+  "code": "F19D",
+  "name": "National U19 - Grp. D",
+  "country": "France",
+  "clubs": 14,
+  "players": 379,
+  "continent": "europa",
+  "level": "Youth league",
+  "tier": 90,
+  "is_league": true
  },
  {
   "code": "OBLG",
@@ -4257,36 +4334,25 @@
   "is_league": true
  },
  {
-  "code": "CPSD",
-  "name": "CP - Série D",
-  "country": "Portugal",
+  "code": "HK2L",
+  "name": "Hong Kong First Division",
+  "country": "Hongkong",
   "clubs": 14,
   "players": 378,
-  "continent": "europa",
-  "level": "Fourth Tier",
-  "tier": 4,
+  "continent": "asien",
+  "level": "Second Tier",
+  "tier": 2,
   "is_league": true
  },
  {
-  "code": "F19D",
-  "name": "National U19 - Grp. D",
-  "country": "France",
-  "clubs": 14,
+  "code": "VLBA",
+  "name": "VL Baden",
+  "country": "Germany",
+  "clubs": 15,
   "players": 378,
   "continent": "europa",
-  "level": "Youth league",
-  "tier": 90,
-  "is_league": true
- },
- {
-  "code": "FR4B",
-  "name": "National 1 - Grp. B",
-  "country": "France",
-  "clubs": 16,
-  "players": 377,
-  "continent": "europa",
-  "level": "Fourth Tier",
-  "tier": 4,
+  "level": "Sixth Tier",
+  "tier": 6,
   "is_league": true
  },
  {
@@ -4301,25 +4367,36 @@
   "is_league": true
  },
  {
-  "code": "VLBA",
-  "name": "VL Baden",
-  "country": "Germany",
-  "clubs": 15,
-  "players": 377,
-  "continent": "europa",
-  "level": "Sixth Tier",
-  "tier": 6,
-  "is_league": true
- },
- {
   "code": "NO31",
   "name": "PostNord-ligaen Avd. 1",
   "country": "Norway",
   "clubs": 14,
-  "players": 376,
+  "players": 377,
   "continent": "europa",
   "level": "Third Tier",
   "tier": 3,
+  "is_league": true
+ },
+ {
+  "code": "FR4B",
+  "name": "National 1 - Grp. B",
+  "country": "France",
+  "clubs": 16,
+  "players": 376,
+  "continent": "europa",
+  "level": "Fourth Tier",
+  "tier": 4,
+  "is_league": true
+ },
+ {
+  "code": "BRCG",
+  "name": "Campeonato Carioca",
+  "country": "Brazil",
+  "clubs": 12,
+  "players": 375,
+  "continent": "amerika",
+  "level": "Regional Championship",
+  "tier": 0,
   "is_league": true
  },
  {
@@ -4345,6 +4422,17 @@
   "is_league": true
  },
  {
+  "code": "HK22",
+  "name": "HKPL U22 League",
+  "country": "Hongkong",
+  "clubs": 11,
+  "players": 374,
+  "continent": "asien",
+  "level": "Reserve league",
+  "tier": 0,
+  "is_league": true
+ },
+ {
   "code": "ITJ6",
   "name": "Under 17 - C",
   "country": "Italy",
@@ -4356,15 +4444,15 @@
   "is_league": true
  },
  {
-  "code": "MNPP",
-  "name": "MLS Next Pro Playoffs",
-  "country": "United States",
-  "clubs": 18,
-  "players": 374,
-  "continent": "amerika",
-  "level": "",
-  "tier": 0,
-  "is_league": false
+  "code": "MAL3",
+  "name": "National Amateur League I",
+  "country": "Malta",
+  "clubs": 12,
+  "players": 373,
+  "continent": "europa",
+  "level": "Third Tier",
+  "tier": 3,
+  "is_league": true
  },
  {
   "code": "SMP1",
@@ -4389,17 +4477,6 @@
   "is_league": true
  },
  {
-  "code": "HK22",
-  "name": "HKPL U22 League",
-  "country": "Hongkong",
-  "clubs": 11,
-  "players": 372,
-  "continent": "asien",
-  "level": "Reserve league",
-  "tier": 0,
-  "is_league": true
- },
- {
   "code": "JPL1",
   "name": "Jamaica Premier League",
   "country": "Jamaica",
@@ -4411,36 +4488,14 @@
   "is_league": true
  },
  {
-  "code": "MAL3",
-  "name": "National Amateur League I",
-  "country": "Malta",
-  "clubs": 12,
-  "players": 372,
-  "continent": "europa",
-  "level": "Third Tier",
-  "tier": 3,
-  "is_league": true
- },
- {
   "code": "WAL2",
   "name": "Cymru North",
   "country": "Wales",
   "clubs": 16,
-  "players": 372,
+  "players": 370,
   "continent": "europa",
   "level": "Second Tier",
   "tier": 2,
-  "is_league": true
- },
- {
-  "code": "NO32",
-  "name": "PostNord-ligaen Avd. 2",
-  "country": "Norway",
-  "clubs": 14,
-  "players": 370,
-  "continent": "europa",
-  "level": "Third Tier",
-  "tier": 3,
   "is_league": true
  },
  {
@@ -4452,6 +4507,17 @@
   "continent": "asien",
   "level": "First Tier",
   "tier": 1,
+  "is_league": true
+ },
+ {
+  "code": "NO32",
+  "name": "PostNord-ligaen Avd. 2",
+  "country": "Norway",
+  "clubs": 14,
+  "players": 369,
+  "continent": "europa",
+  "level": "Third Tier",
+  "tier": 3,
   "is_league": true
  },
  {
@@ -4470,21 +4536,10 @@
   "name": "I. Liga SD",
   "country": "Slovakia",
   "clubs": 14,
-  "players": 368,
+  "players": 369,
   "continent": "europa",
   "level": "Youth league",
   "tier": 90,
-  "is_league": true
- },
- {
-  "code": "WA2S",
-  "name": "Cymru South",
-  "country": "Wales",
-  "clubs": 16,
-  "players": 367,
-  "continent": "europa",
-  "level": "Second Tier",
-  "tier": 2,
   "is_league": true
  },
  {
@@ -4492,7 +4547,7 @@
   "name": "Under 17 - B",
   "country": "Italy",
   "clubs": 13,
-  "players": 366,
+  "players": 367,
   "continent": "europa",
   "level": "Youth league",
   "tier": 90,
@@ -4510,6 +4565,17 @@
   "is_league": true
  },
  {
+  "code": "WA2S",
+  "name": "Cymru South",
+  "country": "Wales",
+  "clubs": 16,
+  "players": 366,
+  "continent": "europa",
+  "level": "Second Tier",
+  "tier": 2,
+  "is_league": true
+ },
+ {
   "code": "BU1",
   "name": "efbet Liga",
   "country": "Bulgaria",
@@ -4519,17 +4585,6 @@
   "level": "First Tier",
   "tier": 1,
   "is_league": true
- },
- {
-  "code": "BRCG",
-  "name": "Campeonato Carioca",
-  "country": "Brazil",
-  "clubs": 12,
-  "players": 364,
-  "continent": "amerika",
-  "level": "",
-  "tier": 0,
-  "is_league": false
  },
  {
   "code": "DKDL",
@@ -4565,39 +4620,6 @@
   "is_league": true
  },
  {
-  "code": "CSUS",
-  "name": "Copa Sul-Sudeste",
-  "country": "Brazil",
-  "clubs": 12,
-  "players": 361,
-  "continent": "amerika",
-  "level": "",
-  "tier": 0,
-  "is_league": false
- },
- {
-  "code": "BRSC",
-  "name": "Campeonato Catarinense",
-  "country": "Brazil",
-  "clubs": 12,
-  "players": 360,
-  "continent": "amerika",
-  "level": "",
-  "tier": 0,
-  "is_league": false
- },
- {
-  "code": "JGD2",
-  "name": "ÖFB Jugendliga U18",
-  "country": "Austria",
-  "clubs": 12,
-  "players": 359,
-  "continent": "europa",
-  "level": "Youth league",
-  "tier": 90,
-  "is_league": true
- },
- {
   "code": "MYC1",
   "name": "Piala Malaysia",
   "country": "Malaysia",
@@ -4620,6 +4642,17 @@
   "is_league": true
  },
  {
+  "code": "JGD2",
+  "name": "ÖFB Jugendliga U18",
+  "country": "Austria",
+  "clubs": 12,
+  "players": 358,
+  "continent": "europa",
+  "level": "Youth league",
+  "tier": 90,
+  "is_league": true
+ },
+ {
   "code": "A4B",
   "name": "Burgenlandliga",
   "country": "Austria",
@@ -4631,23 +4664,34 @@
   "is_league": true
  },
  {
-  "code": "SR1L",
-  "name": "Sri Lanka Super League",
-  "country": "Sri Lanka",
-  "clubs": 10,
-  "players": 356,
-  "continent": "asien",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
+  "code": "CSUS",
+  "name": "Copa Sul-Sudeste",
+  "country": "Brazil",
+  "clubs": 12,
+  "players": 357,
+  "continent": "amerika",
+  "level": "",
+  "tier": 0,
+  "is_league": false
  },
  {
   "code": "UNG1",
   "name": "NB I.",
   "country": "Hungary",
   "clubs": 12,
-  "players": 356,
+  "players": 357,
   "continent": "europa",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
+  "code": "SR1L",
+  "name": "Sri Lanka Super League",
+  "country": "Sri Lanka",
+  "clubs": 10,
+  "players": 356,
+  "continent": "asien",
   "level": "First Tier",
   "tier": 1,
   "is_league": true
@@ -4664,15 +4708,37 @@
   "is_league": true
  },
  {
-  "code": "FR5G",
-  "name": "National 2 - Grp. G",
-  "country": "France",
-  "clubs": 14,
+  "code": "SL1A",
+  "name": "Primera División Apertura",
+  "country": "El Salvador",
+  "clubs": 12,
   "players": 355,
-  "continent": "europa",
-  "level": "Fifth Tier",
-  "tier": 5,
+  "continent": "amerika",
+  "level": "First Tier",
+  "tier": 1,
   "is_league": true
+ },
+ {
+  "code": "SL1C",
+  "name": "Primera División Clausura",
+  "country": "El Salvador",
+  "clubs": 12,
+  "players": 355,
+  "continent": "amerika",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
+  "code": "CN43",
+  "name": "U20 League (Placement Stage)",
+  "country": "China",
+  "clubs": 28,
+  "players": 354,
+  "continent": "asien",
+  "level": "",
+  "tier": 0,
+  "is_league": false
  },
  {
   "code": "CPSA",
@@ -4697,58 +4763,25 @@
   "is_league": true
  },
  {
-  "code": "SL1A",
-  "name": "Primera División Apertura",
-  "country": "El Salvador",
-  "clubs": 12,
-  "players": 354,
-  "continent": "amerika",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
- },
- {
-  "code": "SL1C",
-  "name": "Primera División Clausura",
-  "country": "El Salvador",
-  "clubs": 12,
-  "players": 354,
-  "continent": "amerika",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
- },
- {
-  "code": "CN43",
-  "name": "U20 League (Placement Stage)",
-  "country": "China",
-  "clubs": 28,
-  "players": 353,
-  "continent": "asien",
-  "level": "",
-  "tier": 0,
-  "is_league": false
- },
- {
   "code": "F17B",
   "name": "National U17 - Grp. B",
   "country": "France",
   "clubs": 14,
-  "players": 353,
+  "players": 352,
   "continent": "europa",
   "level": "Youth league",
   "tier": 90,
   "is_league": true
  },
  {
-  "code": "CPSC",
-  "name": "CP - Série C",
-  "country": "Portugal",
-  "clubs": 14,
-  "players": 352,
-  "continent": "europa",
-  "level": "Fourth Tier",
-  "tier": 4,
+  "code": "BRSC",
+  "name": "Campeonato Catarinense",
+  "country": "Brazil",
+  "clubs": 12,
+  "players": 351,
+  "continent": "amerika",
+  "level": "Regional Championship",
+  "tier": 0,
   "is_league": true
  },
  {
@@ -4774,6 +4807,39 @@
   "is_league": true
  },
  {
+  "code": "CPSC",
+  "name": "CP - Série C",
+  "country": "Portugal",
+  "clubs": 14,
+  "players": 351,
+  "continent": "europa",
+  "level": "Fourth Tier",
+  "tier": 4,
+  "is_league": true
+ },
+ {
+  "code": "F19B",
+  "name": "National U19 - Grp. B",
+  "country": "France",
+  "clubs": 14,
+  "players": 350,
+  "continent": "europa",
+  "level": "Youth league",
+  "tier": 90,
+  "is_league": true
+ },
+ {
+  "code": "FR5G",
+  "name": "National 2 - Grp. G",
+  "country": "France",
+  "clubs": 14,
+  "players": 350,
+  "continent": "europa",
+  "level": "Fifth Tier",
+  "tier": 5,
+  "is_league": true
+ },
+ {
   "code": "LIB1",
   "name": "Lebanese Premier League",
   "country": "Lebanon",
@@ -4789,21 +4855,10 @@
   "name": "CP - Série B",
   "country": "Portugal",
   "clubs": 14,
-  "players": 348,
+  "players": 349,
   "continent": "europa",
   "level": "Fourth Tier",
   "tier": 4,
-  "is_league": true
- },
- {
-  "code": "F19B",
-  "name": "National U19 - Grp. B",
-  "country": "France",
-  "clubs": 14,
-  "players": 348,
-  "continent": "europa",
-  "level": "Youth league",
-  "tier": 90,
   "is_league": true
  },
  {
@@ -4813,28 +4868,6 @@
   "clubs": 12,
   "players": 348,
   "continent": "asien",
-  "level": "",
-  "tier": 0,
-  "is_league": false
- },
- {
-  "code": "IN4L",
-  "name": "I-League 3",
-  "country": "India",
-  "clubs": 15,
-  "players": 347,
-  "continent": "asien",
-  "level": "Fourth Tier",
-  "tier": 4,
-  "is_league": true
- },
- {
-  "code": "MUCU",
-  "name": "Mid Ulster Cup",
-  "country": "Northern Ireland",
-  "clubs": 16,
-  "players": 347,
-  "continent": "europa",
   "level": "",
   "tier": 0,
   "is_league": false
@@ -4851,6 +4884,17 @@
   "is_league": true
  },
  {
+  "code": "IN4L",
+  "name": "I-League 3",
+  "country": "India",
+  "clubs": 19,
+  "players": 346,
+  "continent": "asien",
+  "level": "Fourth Tier",
+  "tier": 4,
+  "is_league": true
+ },
+ {
   "code": "CIR2",
   "name": "2. Liga Inter - Gr. 2",
   "country": "Switzerland",
@@ -4862,25 +4906,36 @@
   "is_league": true
  },
  {
-  "code": "BH2S",
-  "name": "Prva Liga RS",
-  "country": "Bosnia-Herzegovina",
-  "clubs": 14,
-  "players": 343,
-  "continent": "europa",
-  "level": "Second Tier",
-  "tier": 2,
-  "is_league": true
- },
- {
   "code": "JGD3",
   "name": "ÖFB Jugendliga U16",
   "country": "Austria",
   "clubs": 12,
-  "players": 343,
+  "players": 344,
   "continent": "europa",
   "level": "Youth league",
   "tier": 90,
+  "is_league": true
+ },
+ {
+  "code": "MUCU",
+  "name": "Mid Ulster Cup",
+  "country": "Northern Ireland",
+  "clubs": 16,
+  "players": 344,
+  "continent": "europa",
+  "level": "",
+  "tier": 0,
+  "is_league": false
+ },
+ {
+  "code": "BH2S",
+  "name": "Prva Liga RS",
+  "country": "Bosnia-Herzegovina",
+  "clubs": 14,
+  "players": 342,
+  "continent": "europa",
+  "level": "Second Tier",
+  "tier": 2,
   "is_league": true
  },
  {
@@ -4888,7 +4943,7 @@
   "name": "Under 17 - A",
   "country": "Italy",
   "clubs": 13,
-  "players": 341,
+  "players": 342,
   "continent": "europa",
   "level": "Youth league",
   "tier": 90,
@@ -4961,14 +5016,14 @@
   "is_league": true
  },
  {
-  "code": "PEP4",
-  "name": "Liga 2 - Gr. campeonato",
-  "country": "Peru",
+  "code": "A1",
+  "name": "Bundesliga",
+  "country": "Austria",
   "clubs": 12,
-  "players": 338,
-  "continent": "amerika",
-  "level": "Play-Offs",
-  "tier": 0,
+  "players": 337,
+  "continent": "europa",
+  "level": "First Tier",
+  "tier": 1,
   "is_league": true
  },
  {
@@ -4994,6 +5049,17 @@
   "is_league": true
  },
  {
+  "code": "FR5E",
+  "name": "National 2 - Grp. E",
+  "country": "France",
+  "clubs": 14,
+  "players": 337,
+  "continent": "europa",
+  "level": "Fifth Tier",
+  "tier": 5,
+  "is_league": true
+ },
+ {
   "code": "KTOS",
   "name": "Kanto Soccer League (Div.1)",
   "country": "Japan",
@@ -5002,17 +5068,6 @@
   "continent": "asien",
   "level": "Fifth Tier",
   "tier": 5,
-  "is_league": true
- },
- {
-  "code": "A1",
-  "name": "Bundesliga",
-  "country": "Austria",
-  "clubs": 12,
-  "players": 336,
-  "continent": "europa",
-  "level": "First Tier",
-  "tier": 1,
   "is_league": true
  },
  {
@@ -5027,25 +5082,25 @@
   "is_league": true
  },
  {
-  "code": "FR5E",
-  "name": "National 2 - Grp. E",
-  "country": "France",
-  "clubs": 14,
-  "players": 335,
-  "continent": "europa",
-  "level": "Fifth Tier",
-  "tier": 5,
-  "is_league": true
- },
- {
   "code": "AUS1",
   "name": "A-League Men",
   "country": "Australia",
   "clubs": 12,
-  "players": 334,
+  "players": 335,
   "continent": "asien",
   "level": "First Tier",
   "tier": 1,
+  "is_league": true
+ },
+ {
+  "code": "PEP4",
+  "name": "Liga 2 - Gr. campeonato",
+  "country": "Peru",
+  "clubs": 12,
+  "players": 334,
+  "continent": "amerika",
+  "level": "Play-Offs",
+  "tier": 0,
   "is_league": true
  },
  {
@@ -5077,19 +5132,8 @@
   "clubs": 12,
   "players": 333,
   "continent": "amerika",
-  "level": "",
+  "level": "Regional Championship",
   "tier": 0,
-  "is_league": false
- },
- {
-  "code": "J6K2",
-  "name": "Kanto Soccer League (Div.2)",
-  "country": "Japan",
-  "clubs": 10,
-  "players": 333,
-  "continent": "asien",
-  "level": "Sixth Tier",
-  "tier": 6,
   "is_league": true
  },
  {
@@ -5119,21 +5163,21 @@
   "name": "2. deild",
   "country": "Iceland",
   "clubs": 12,
-  "players": 330,
+  "players": 331,
   "continent": "europa",
   "level": "Third Tier",
   "tier": 3,
   "is_league": true
  },
  {
-  "code": "KR1",
-  "name": "SuperSport HNL",
-  "country": "Croatia",
+  "code": "J6K2",
+  "name": "Kanto Soccer League (Div.2)",
+  "country": "Japan",
   "clubs": 10,
   "players": 330,
-  "continent": "europa",
-  "level": "First Tier",
-  "tier": 1,
+  "continent": "asien",
+  "level": "Sixth Tier",
+  "tier": 6,
   "is_league": true
  },
  {
@@ -5141,7 +5185,7 @@
   "name": "Superliga",
   "country": "Denmark",
   "clubs": 12,
-  "players": 328,
+  "players": 329,
   "continent": "europa",
   "level": "First Tier",
   "tier": 1,
@@ -5159,12 +5203,12 @@
   "is_league": true
  },
  {
-  "code": "MLD1",
-  "name": "D. Premier League",
-  "country": "Maldives",
+  "code": "KR1",
+  "name": "SuperSport HNL",
+  "country": "Croatia",
   "clubs": 10,
   "players": 328,
-  "continent": "asien",
+  "continent": "europa",
   "level": "First Tier",
   "tier": 1,
   "is_league": true
@@ -5203,6 +5247,17 @@
   "is_league": true
  },
  {
+  "code": "SC1",
+  "name": "Premiership",
+  "country": "Scotland",
+  "clubs": 12,
+  "players": 326,
+  "continent": "europa",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
   "code": "FI1",
   "name": "Veikkausliiga",
   "country": "Finland",
@@ -5225,48 +5280,81 @@
   "is_league": false
  },
  {
-  "code": "SC1",
-  "name": "Premiership",
-  "country": "Scotland",
-  "clubs": 12,
-  "players": 325,
-  "continent": "europa",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
- },
- {
   "code": "A4V",
   "name": "Eliteliga Vorarlberg",
   "country": "Austria",
   "clubs": 14,
-  "players": 323,
+  "players": 324,
   "continent": "europa",
   "level": "Fourth Tier",
   "tier": 4,
   "is_league": true
  },
  {
-  "code": "ARM1",
-  "name": "Premier League",
-  "country": "Armenia",
-  "clubs": 12,
-  "players": 322,
-  "continent": "europa",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
+  "code": "MNPP",
+  "name": "MLS Next Pro Playoffs",
+  "country": "United States",
+  "clubs": 18,
+  "players": 324,
+  "continent": "amerika",
+  "level": "",
+  "tier": 0,
+  "is_league": false
  },
  {
   "code": "BRC3",
   "name": "Copa Norte",
   "country": "Brazil",
   "clubs": 12,
-  "players": 320,
+  "players": 322,
   "continent": "amerika",
   "level": "",
   "tier": 0,
   "is_league": false
+ },
+ {
+  "code": "ARM1",
+  "name": "Premier League",
+  "country": "Armenia",
+  "clubs": 12,
+  "players": 320,
+  "continent": "europa",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
+  "code": "FR5F",
+  "name": "National 2 - Grp. F",
+  "country": "France",
+  "clubs": 14,
+  "players": 319,
+  "continent": "europa",
+  "level": "Fifth Tier",
+  "tier": 5,
+  "is_league": true
+ },
+ {
+  "code": "FR5H",
+  "name": "National 2 - Grp. H",
+  "country": "France",
+  "clubs": 13,
+  "players": 319,
+  "continent": "europa",
+  "level": "Fifth Tier",
+  "tier": 5,
+  "is_league": true
+ },
+ {
+  "code": "IR1",
+  "name": "Premier Division",
+  "country": "Ireland",
+  "clubs": 10,
+  "players": 319,
+  "continent": "europa",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
  },
  {
   "code": "F19C",
@@ -5277,28 +5365,6 @@
   "continent": "europa",
   "level": "Youth league",
   "tier": 90,
-  "is_league": true
- },
- {
-  "code": "FR5F",
-  "name": "National 2 - Grp. F",
-  "country": "France",
-  "clubs": 14,
-  "players": 318,
-  "continent": "europa",
-  "level": "Fifth Tier",
-  "tier": 5,
-  "is_league": true
- },
- {
-  "code": "IR2",
-  "name": "First Division",
-  "country": "Ireland",
-  "clubs": 10,
-  "players": 317,
-  "continent": "europa",
-  "level": "Second Tier",
-  "tier": 2,
   "is_league": true
  },
  {
@@ -5313,17 +5379,6 @@
   "is_league": true
  },
  {
-  "code": "FR5H",
-  "name": "National 2 - Grp. H",
-  "country": "France",
-  "clubs": 13,
-  "players": 316,
-  "continent": "europa",
-  "level": "Fifth Tier",
-  "tier": 5,
-  "is_league": true
- },
- {
   "code": "FIYK",
   "name": "Ykkönen",
   "country": "Finland",
@@ -5332,17 +5387,6 @@
   "continent": "europa",
   "level": "Third Tier",
   "tier": 3,
-  "is_league": true
- },
- {
-  "code": "NNL1",
-  "name": "Northern League",
-  "country": "New Zealand",
-  "clubs": 12,
-  "players": 315,
-  "continent": "asien",
-  "level": "Second Tier",
-  "tier": 2,
   "is_league": true
  },
  {
@@ -5368,6 +5412,17 @@
   "is_league": true
  },
  {
+  "code": "NNL1",
+  "name": "Northern League",
+  "country": "New Zealand",
+  "clubs": 12,
+  "players": 314,
+  "continent": "asien",
+  "level": "Second Tier",
+  "tier": 2,
+  "is_league": true
+ },
+ {
   "code": "FR5C",
   "name": "National 2 - Grp. C",
   "country": "France",
@@ -5379,11 +5434,33 @@
   "is_league": true
  },
  {
+  "code": "MLD1",
+  "name": "D. Premier League",
+  "country": "Maldives",
+  "clubs": 10,
+  "players": 312,
+  "continent": "asien",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
+  "code": "UL2P",
+  "name": "USL2 Playoffs",
+  "country": "United States",
+  "clubs": 35,
+  "players": 310,
+  "continent": "amerika",
+  "level": "",
+  "tier": 0,
+  "is_league": false
+ },
+ {
   "code": "BE3A",
   "name": "1ste Nationale FFA",
   "country": "Belgium",
   "clubs": 12,
-  "players": 311,
+  "players": 309,
   "continent": "europa",
   "level": "Third Tier",
   "tier": 3,
@@ -5394,21 +5471,10 @@
   "name": "I-League 2",
   "country": "India",
   "clubs": 8,
-  "players": 311,
+  "players": 309,
   "continent": "asien",
   "level": "Third Tier",
   "tier": 3,
-  "is_league": true
- },
- {
-  "code": "IR1",
-  "name": "Premier Division",
-  "country": "Ireland",
-  "clubs": 10,
-  "players": 309,
-  "continent": "europa",
-  "level": "First Tier",
-  "tier": 1,
   "is_league": true
  },
  {
@@ -5423,6 +5489,17 @@
   "is_league": true
  },
  {
+  "code": "FR5B",
+  "name": "National 2 - Grp. B",
+  "country": "France",
+  "clubs": 14,
+  "players": 308,
+  "continent": "europa",
+  "level": "Fifth Tier",
+  "tier": 5,
+  "is_league": true
+ },
+ {
   "code": "NIR1",
   "name": "Premiership",
   "country": "Northern Ireland",
@@ -5431,39 +5508,6 @@
   "continent": "europa",
   "level": "First Tier",
   "tier": 1,
-  "is_league": true
- },
- {
-  "code": "FR5B",
-  "name": "National 2 - Grp. B",
-  "country": "France",
-  "clubs": 14,
-  "players": 306,
-  "continent": "europa",
-  "level": "Fifth Tier",
-  "tier": 5,
-  "is_league": true
- },
- {
-  "code": "FR5D",
-  "name": "National 2 - Grp. D",
-  "country": "France",
-  "clubs": 14,
-  "players": 306,
-  "continent": "europa",
-  "level": "Fifth Tier",
-  "tier": 5,
-  "is_league": true
- },
- {
-  "code": "VZP3",
-  "name": "Liga FUTVE 2 - Fase Final",
-  "country": "Venezuela",
-  "clubs": 9,
-  "players": 306,
-  "continent": "amerika",
-  "level": "Play-Offs",
-  "tier": 0,
   "is_league": true
  },
  {
@@ -5500,17 +5544,6 @@
   "is_league": false
  },
  {
-  "code": "BRPB",
-  "name": "Campeonato Paraibano",
-  "country": "Brazil",
-  "clubs": 10,
-  "players": 304,
-  "continent": "amerika",
-  "level": "",
-  "tier": 0,
-  "is_league": false
- },
- {
   "code": "DK3O",
   "name": "2.Division",
   "country": "Denmark",
@@ -5519,6 +5552,28 @@
   "continent": "europa",
   "level": "Third Tier",
   "tier": 3,
+  "is_league": true
+ },
+ {
+  "code": "FR5D",
+  "name": "National 2 - Grp. D",
+  "country": "France",
+  "clubs": 14,
+  "players": 304,
+  "continent": "europa",
+  "level": "Fifth Tier",
+  "tier": 5,
+  "is_league": true
+ },
+ {
+  "code": "BRPB",
+  "name": "Campeonato Paraibano",
+  "country": "Brazil",
+  "clubs": 10,
+  "players": 303,
+  "continent": "amerika",
+  "level": "Regional Championship",
+  "tier": 0,
   "is_league": true
  },
  {
@@ -5533,26 +5588,15 @@
   "is_league": true
  },
  {
-  "code": "GI1",
-  "name": "Gibraltar Football League",
-  "country": "Gibraltar",
-  "clubs": 11,
-  "players": 301,
-  "continent": "europa",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
- },
- {
-  "code": "GIRC",
-  "name": "Rock Cup",
-  "country": "Gibraltar",
-  "clubs": 11,
-  "players": 301,
-  "continent": "europa",
-  "level": "",
+  "code": "VZP3",
+  "name": "Liga FUTVE 2 - Fase Final",
+  "country": "Venezuela",
+  "clubs": 9,
+  "players": 302,
+  "continent": "amerika",
+  "level": "Play-Offs",
   "tier": 0,
-  "is_league": false
+  "is_league": true
  },
  {
   "code": "BEY1",
@@ -5575,6 +5619,39 @@
   "level": "First Tier",
   "tier": 1,
   "is_league": true
+ },
+ {
+  "code": "IR2",
+  "name": "First Division",
+  "country": "Ireland",
+  "clubs": 10,
+  "players": 299,
+  "continent": "europa",
+  "level": "Second Tier",
+  "tier": 2,
+  "is_league": true
+ },
+ {
+  "code": "GI1",
+  "name": "Gibraltar Football League",
+  "country": "Gibraltar",
+  "clubs": 11,
+  "players": 298,
+  "continent": "europa",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
+  "code": "GIRC",
+  "name": "Rock Cup",
+  "country": "Gibraltar",
+  "clubs": 11,
+  "players": 298,
+  "continent": "europa",
+  "level": "",
+  "tier": 0,
+  "is_league": false
  },
  {
   "code": "JPKS",
@@ -5621,17 +5698,6 @@
   "is_league": true
  },
  {
-  "code": "MT1N",
-  "name": "Premier League Opening Round",
-  "country": "Malta",
-  "clubs": 12,
-  "players": 296,
-  "continent": "europa",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
- },
- {
   "code": "KOG3",
   "name": "Kolmonen Etelä C",
   "country": "Finland",
@@ -5643,25 +5709,14 @@
   "is_league": true
  },
  {
-  "code": "NIR3",
-  "name": "Conference",
-  "country": "Northern Ireland",
+  "code": "MT1N",
+  "name": "Premier League Opening Round",
+  "country": "Malta",
   "clubs": 12,
   "players": 295,
   "continent": "europa",
-  "level": "Third Tier",
-  "tier": 3,
-  "is_league": true
- },
- {
-  "code": "BRSE",
-  "name": "Campeonato Sergipano",
-  "country": "Brazil",
-  "clubs": 10,
-  "players": 293,
-  "continent": "amerika",
-  "level": "Regional Championship",
-  "tier": 0,
+  "level": "First Tier",
+  "tier": 1,
   "is_league": true
  },
  {
@@ -5669,6 +5724,17 @@
   "name": "Campeonato Mineiro",
   "country": "Brazil",
   "clubs": 12,
+  "players": 292,
+  "continent": "amerika",
+  "level": "Regional Championship",
+  "tier": 0,
+  "is_league": true
+ },
+ {
+  "code": "BRSE",
+  "name": "Campeonato Sergipano",
+  "country": "Brazil",
+  "clubs": 10,
   "players": 292,
   "continent": "amerika",
   "level": "Regional Championship",
@@ -5687,12 +5753,12 @@
   "is_league": true
  },
  {
-  "code": "NZNL",
-  "name": "National League Championship",
-  "country": "New Zealand",
-  "clubs": 11,
+  "code": "PN1A",
+  "name": "Liga Panameña Apertura",
+  "country": "Panama",
+  "clubs": 12,
   "players": 292,
-  "continent": "asien",
+  "continent": "amerika",
   "level": "First Tier",
   "tier": 1,
   "is_league": true
@@ -5709,12 +5775,23 @@
   "is_league": true
  },
  {
-  "code": "PN1A",
-  "name": "Liga Panameña Apertura",
-  "country": "Panama",
+  "code": "NIR3",
+  "name": "Conference",
+  "country": "Northern Ireland",
   "clubs": 12,
-  "players": 291,
-  "continent": "amerika",
+  "players": 290,
+  "continent": "europa",
+  "level": "Third Tier",
+  "tier": 3,
+  "is_league": true
+ },
+ {
+  "code": "NZNL",
+  "name": "National League Championship",
+  "country": "New Zealand",
+  "clubs": 11,
+  "players": 290,
+  "continent": "asien",
   "level": "First Tier",
   "tier": 1,
   "is_league": true
@@ -5729,17 +5806,6 @@
   "level": "First Tier",
   "tier": 1,
   "is_league": true
- },
- {
-  "code": "UL2P",
-  "name": "USL2 Playoffs",
-  "country": "United States",
-  "clubs": 35,
-  "players": 288,
-  "continent": "amerika",
-  "level": "",
-  "tier": 0,
-  "is_league": false
  },
  {
   "code": "C2P2",
@@ -5762,17 +5828,6 @@
   "level": "Second Tier",
   "tier": 2,
   "is_league": true
- },
- {
-  "code": "BRC4",
-  "name": "Copa Centro-Oeste",
-  "country": "Brazil",
-  "clubs": 12,
-  "players": 283,
-  "continent": "amerika",
-  "level": "",
-  "tier": 0,
-  "is_league": false
  },
  {
   "code": "IS2",
@@ -5819,6 +5874,28 @@
   "is_league": true
  },
  {
+  "code": "JO1L",
+  "name": "Jordanian Pro League",
+  "country": "Jordan",
+  "clubs": 10,
+  "players": 280,
+  "continent": "asien",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
+  "code": "BRC4",
+  "name": "Copa Centro-Oeste",
+  "country": "Brazil",
+  "clubs": 12,
+  "players": 279,
+  "continent": "amerika",
+  "level": "",
+  "tier": 0,
+  "is_league": false
+ },
+ {
   "code": "JCSL",
   "name": "Chugoku Soccer League",
   "country": "Japan",
@@ -5830,25 +5907,25 @@
   "is_league": true
  },
  {
-  "code": "JO1L",
-  "name": "Jordanian Pro League",
-  "country": "Jordan",
+  "code": "LET1",
+  "name": "Virsliga",
+  "country": "Latvia",
   "clubs": 10,
-  "players": 279,
-  "continent": "asien",
+  "players": 278,
+  "continent": "europa",
   "level": "First Tier",
   "tier": 1,
   "is_league": true
  },
  {
-  "code": "LET1",
-  "name": "Virsliga",
-  "country": "Latvia",
+  "code": "BI17",
+  "name": "Premijer Liga BiH U17",
+  "country": "Bosnia-Herzegovina",
   "clubs": 10,
-  "players": 279,
+  "players": 277,
   "continent": "europa",
-  "level": "First Tier",
-  "tier": 1,
+  "level": "Youth league",
+  "tier": 90,
   "is_league": true
  },
  {
@@ -5856,22 +5933,11 @@
   "name": "Regions Cup",
   "country": "Finland",
   "clubs": 8,
-  "players": 278,
+  "players": 277,
   "continent": "europa",
   "level": "",
   "tier": 0,
   "is_league": false
- },
- {
-  "code": "BI17",
-  "name": "Premijer Liga BiH U17",
-  "country": "Bosnia-Herzegovina",
-  "clubs": 10,
-  "players": 276,
-  "continent": "europa",
-  "level": "Youth league",
-  "tier": 90,
-  "is_league": true
  },
  {
   "code": "F17C",
@@ -5882,28 +5948,6 @@
   "continent": "europa",
   "level": "Youth league",
   "tier": 90,
-  "is_league": true
- },
- {
-  "code": "IS1",
-  "name": "Besta deild",
-  "country": "Iceland",
-  "clubs": 12,
-  "players": 276,
-  "continent": "europa",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
- },
- {
-  "code": "IS1P",
-  "name": "Besta Deild - Finals",
-  "country": "Iceland",
-  "clubs": 12,
-  "players": 276,
-  "continent": "europa",
-  "level": "Play-Offs",
-  "tier": 0,
   "is_league": true
  },
  {
@@ -5929,6 +5973,39 @@
   "is_league": true
  },
  {
+  "code": "IS1",
+  "name": "Besta deild",
+  "country": "Iceland",
+  "clubs": 12,
+  "players": 275,
+  "continent": "europa",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
+  "code": "IS1P",
+  "name": "Besta Deild - Finals",
+  "country": "Iceland",
+  "clubs": 12,
+  "players": 275,
+  "continent": "europa",
+  "level": "Play-Offs",
+  "tier": 0,
+  "is_league": true
+ },
+ {
+  "code": "TAD1",
+  "name": "Vysshaya Liga",
+  "country": "Tajikistan",
+  "clubs": 12,
+  "players": 274,
+  "continent": "asien",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
   "code": "HKSE",
   "name": "Hokushin'etsu Football League (Div.1)",
   "country": "Japan",
@@ -5940,14 +6017,14 @@
   "is_league": true
  },
  {
-  "code": "TAD1",
-  "name": "Vysshaya Liga",
-  "country": "Tajikistan",
-  "clubs": 12,
-  "players": 273,
-  "continent": "asien",
-  "level": "First Tier",
-  "tier": 1,
+  "code": "CO2P",
+  "name": "Fase Final TBD I",
+  "country": "Colombia",
+  "clubs": 8,
+  "players": 271,
+  "continent": "amerika",
+  "level": "Play-Offs",
+  "tier": 0,
   "is_league": true
  },
  {
@@ -5962,44 +6039,22 @@
   "is_league": true
  },
  {
-  "code": "CO2P",
-  "name": "Fase Final TBD I",
-  "country": "Colombia",
-  "clubs": 8,
-  "players": 269,
-  "continent": "amerika",
-  "level": "Play-Offs",
-  "tier": 0,
-  "is_league": true
- },
- {
-  "code": "17LA",
-  "name": "U17 Nachwuchsliga - Liga A",
-  "country": "Germany",
-  "clubs": 11,
-  "players": 268,
-  "continent": "europa",
-  "level": "Youth league",
-  "tier": 90,
-  "is_league": true
- },
- {
-  "code": "NCL1",
-  "name": "Central League",
-  "country": "New Zealand",
-  "clubs": 10,
-  "players": 264,
-  "continent": "asien",
-  "level": "Second Tier",
-  "tier": 2,
-  "is_league": true
- },
- {
   "code": "EST1",
   "name": "Premium Liiga",
   "country": "Estonia",
   "clubs": 10,
-  "players": 262,
+  "players": 263,
+  "continent": "europa",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
+  "code": "GE1N",
+  "name": "Erovnuli Liga",
+  "country": "Georgia",
+  "clubs": 10,
+  "players": 263,
   "continent": "europa",
   "level": "First Tier",
   "tier": 1,
@@ -6017,14 +6072,25 @@
   "is_league": true
  },
  {
-  "code": "GE1N",
-  "name": "Erovnuli Liga",
-  "country": "Georgia",
+  "code": "NCL1",
+  "name": "Central League",
+  "country": "New Zealand",
   "clubs": 10,
   "players": 262,
-  "continent": "europa",
-  "level": "First Tier",
-  "tier": 1,
+  "continent": "asien",
+  "level": "Second Tier",
+  "tier": 2,
+  "is_league": true
+ },
+ {
+  "code": "INR1",
+  "name": "Super League Kerala",
+  "country": "India",
+  "clubs": 6,
+  "players": 260,
+  "continent": "asien",
+  "level": "Regional Championship",
+  "tier": 0,
   "is_league": true
  },
  {
@@ -6045,19 +6111,8 @@
   "clubs": 8,
   "players": 256,
   "continent": "amerika",
-  "level": "",
+  "level": "Regional Championship",
   "tier": 0,
-  "is_league": false
- },
- {
-  "code": "MNE1",
-  "name": "Meridianbet 1. CFL",
-  "country": "Montenegro",
-  "clubs": 10,
-  "players": 256,
-  "continent": "europa",
-  "level": "First Tier",
-  "tier": 1,
   "is_league": true
  },
  {
@@ -6094,6 +6149,17 @@
   "is_league": true
  },
  {
+  "code": "MNE1",
+  "name": "Meridianbet 1. CFL",
+  "country": "Montenegro",
+  "clubs": 10,
+  "players": 253,
+  "continent": "europa",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
   "code": "YKCP",
   "name": "Ykkösliigacup",
   "country": "Finland",
@@ -6103,28 +6169,6 @@
   "level": "",
   "tier": 0,
   "is_league": false
- },
- {
-  "code": "INR1",
-  "name": "Super League Kerala",
-  "country": "India",
-  "clubs": 6,
-  "players": 252,
-  "continent": "asien",
-  "level": "Regional Championship",
-  "tier": 0,
-  "is_league": true
- },
- {
-  "code": "NSL1",
-  "name": "Southern League",
-  "country": "New Zealand",
-  "clubs": 10,
-  "players": 252,
-  "continent": "asien",
-  "level": "Second Tier",
-  "tier": 2,
-  "is_league": true
  },
  {
   "code": "TOSL",
@@ -6149,11 +6193,33 @@
   "is_league": true
  },
  {
+  "code": "NC1A",
+  "name": "Liga Primera Apertura",
+  "country": "Nicaragua",
+  "clubs": 10,
+  "players": 250,
+  "continent": "amerika",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
+  "code": "NSL1",
+  "name": "Southern League",
+  "country": "New Zealand",
+  "clubs": 10,
+  "players": 250,
+  "continent": "asien",
+  "level": "Second Tier",
+  "tier": 2,
+  "is_league": true
+ },
+ {
   "code": "AND1",
   "name": "Primera Divisió",
   "country": "Andorra",
   "clubs": 10,
-  "players": 248,
+  "players": 249,
   "continent": "europa",
   "level": "First Tier",
   "tier": 1,
@@ -6164,7 +6230,7 @@
   "name": "Copa Proyección Apertura Playoff",
   "country": "Argentina",
   "clubs": 8,
-  "players": 247,
+  "players": 245,
   "continent": "amerika",
   "level": "Play-Offs",
   "tier": 0,
@@ -6204,17 +6270,6 @@
   "is_league": true
  },
  {
-  "code": "19LA",
-  "name": "U19 Nachwuchsliga - Liga A",
-  "country": "Germany",
-  "clubs": 9,
-  "players": 242,
-  "continent": "europa",
-  "level": "Youth league",
-  "tier": 90,
-  "is_league": true
- },
- {
   "code": "EST3",
   "name": "Esiliiga B",
   "country": "Estonia",
@@ -6237,33 +6292,11 @@
   "is_league": true
  },
  {
-  "code": "NC1A",
-  "name": "Liga Primera Apertura",
-  "country": "Nicaragua",
-  "clubs": 10,
-  "players": 240,
-  "continent": "amerika",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
- },
- {
-  "code": "LI1",
-  "name": "Toplyga",
-  "country": "Lithuania",
-  "clubs": 10,
-  "players": 237,
-  "continent": "europa",
-  "level": "First Tier",
-  "tier": 1,
-  "is_league": true
- },
- {
   "code": "SC4",
   "name": "League Two",
   "country": "Scotland",
   "clubs": 10,
-  "players": 237,
+  "players": 238,
   "continent": "europa",
   "level": "Fourth Tier",
   "tier": 4,
@@ -6281,6 +6314,17 @@
   "is_league": true
  },
  {
+  "code": "LI1",
+  "name": "Toplyga",
+  "country": "Lithuania",
+  "clubs": 10,
+  "players": 236,
+  "continent": "europa",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
   "code": "HOSL",
   "name": "Hokkaido Soccer League",
   "country": "Japan",
@@ -6292,15 +6336,15 @@
   "is_league": true
  },
  {
-  "code": "P3PL",
-  "name": "Liga 3 Playoffs",
-  "country": "Peru",
+  "code": "VZOC",
+  "name": "Clausura. Fase Final",
+  "country": "Venezuela",
   "clubs": 8,
   "players": 235,
   "continent": "amerika",
-  "level": "Play-Offs",
+  "level": "",
   "tier": 0,
-  "is_league": true
+  "is_league": false
  },
  {
   "code": "AR3P",
@@ -6325,14 +6369,14 @@
   "is_league": true
  },
  {
-  "code": "J6T2",
-  "name": "Tokai Soccer League (Div.2)",
-  "country": "Japan",
+  "code": "P3PL",
+  "name": "Liga 3 Playoffs",
+  "country": "Peru",
   "clubs": 8,
   "players": 234,
-  "continent": "asien",
-  "level": "Sixth Tier",
-  "tier": 6,
+  "continent": "amerika",
+  "level": "Play-Offs",
+  "tier": 0,
   "is_league": true
  },
  {
@@ -6347,15 +6391,15 @@
   "is_league": true
  },
  {
-  "code": "VZOC",
-  "name": "Clausura. Fase Final",
-  "country": "Venezuela",
+  "code": "J6T2",
+  "name": "Tokai Soccer League (Div.2)",
+  "country": "Japan",
   "clubs": 8,
   "players": 233,
-  "continent": "amerika",
-  "level": "",
-  "tier": 0,
-  "is_league": false
+  "continent": "asien",
+  "level": "Sixth Tier",
+  "tier": 6,
+  "is_league": true
  },
  {
   "code": "FI3C",
@@ -6391,17 +6435,6 @@
   "is_league": false
  },
  {
-  "code": "CPP2",
-  "name": "Copa Proyección Clau. Playoff",
-  "country": "Argentina",
-  "clubs": 8,
-  "players": 231,
-  "continent": "amerika",
-  "level": "Play-Offs",
-  "tier": 0,
-  "is_league": true
- },
- {
   "code": "PRA1",
   "name": "Liga Puerto Rico Apertura",
   "country": "Puerto Rico",
@@ -6413,14 +6446,25 @@
   "is_league": true
  },
  {
-  "code": "TFPL",
-  "name": "Football Premier League",
-  "country": "Chinese Taipei",
+  "code": "VZOA",
+  "name": "Apertura. Fase Final",
+  "country": "Venezuela",
+  "clubs": 8,
+  "players": 231,
+  "continent": "amerika",
+  "level": "Play-Offs",
+  "tier": 0,
+  "is_league": true
+ },
+ {
+  "code": "CPP2",
+  "name": "Copa Proyección Clau. Playoff",
+  "country": "Argentina",
   "clubs": 8,
   "players": 230,
-  "continent": "asien",
-  "level": "First Tier",
-  "tier": 1,
+  "continent": "amerika",
+  "level": "Play-Offs",
+  "tier": 0,
   "is_league": true
  },
  {
@@ -6428,21 +6472,21 @@
   "name": "Campeonato Gaúcho",
   "country": "Brazil",
   "clubs": 12,
-  "players": 229,
+  "players": 228,
   "continent": "amerika",
-  "level": "",
+  "level": "Regional Championship",
   "tier": 0,
-  "is_league": false
+  "is_league": true
  },
  {
-  "code": "VZOA",
-  "name": "Apertura. Fase Final",
-  "country": "Venezuela",
+  "code": "TFPL",
+  "name": "Football Premier League",
+  "country": "Chinese Taipei",
   "clubs": 8,
-  "players": 229,
-  "continent": "amerika",
-  "level": "Play-Offs",
-  "tier": 0,
+  "players": 228,
+  "continent": "asien",
+  "level": "First Tier",
+  "tier": 1,
   "is_league": true
  },
  {
@@ -6483,7 +6527,7 @@
   "name": "Kansai Soccer League (Div.1)",
   "country": "Japan",
   "clubs": 8,
-  "players": 227,
+  "players": 226,
   "continent": "asien",
   "level": "Fifth Tier",
   "tier": 5,
@@ -6501,6 +6545,17 @@
   "is_league": false
  },
  {
+  "code": "BRDF",
+  "name": "Campeonato Brasiliense",
+  "country": "Brazil",
+  "clubs": 10,
+  "players": 223,
+  "continent": "amerika",
+  "level": "Regional Championship",
+  "tier": 0,
+  "is_league": true
+ },
+ {
   "code": "J6TN",
   "name": "Tohoku Soccer League (Div.2 North)",
   "country": "Japan",
@@ -6510,28 +6565,6 @@
   "level": "Sixth Tier",
   "tier": 6,
   "is_league": true
- },
- {
-  "code": "BRDF",
-  "name": "Campeonato Brasiliense",
-  "country": "Brazil",
-  "clubs": 10,
-  "players": 221,
-  "continent": "amerika",
-  "level": "",
-  "tier": 0,
-  "is_league": false
- },
- {
-  "code": "BRRN",
-  "name": "Campeonato Potiguar",
-  "country": "Brazil",
-  "clubs": 8,
-  "players": 219,
-  "continent": "amerika",
-  "level": "",
-  "tier": 0,
-  "is_league": false
  },
  {
   "code": "CL2P",
@@ -6549,10 +6582,21 @@
   "name": "U21 Div. 2 Fall",
   "country": "Netherlands",
   "clubs": 8,
-  "players": 218,
+  "players": 217,
   "continent": "europa",
   "level": "Youth league",
   "tier": 90,
+  "is_league": true
+ },
+ {
+  "code": "BRRN",
+  "name": "Campeonato Potiguar",
+  "country": "Brazil",
+  "clubs": 8,
+  "players": 217,
+  "continent": "amerika",
+  "level": "Regional Championship",
+  "tier": 0,
   "is_league": true
  },
  {
@@ -6560,10 +6604,21 @@
   "name": "U19 Nachwuchsliga - Gr. D",
   "country": "Germany",
   "clubs": 7,
-  "players": 215,
+  "players": 216,
   "continent": "europa",
   "level": "Youth league",
   "tier": 90,
+  "is_league": true
+ },
+ {
+  "code": "POMX",
+  "name": "Liguilla Apertura",
+  "country": "Mexico",
+  "clubs": 8,
+  "players": 216,
+  "continent": "amerika",
+  "level": "First Tier",
+  "tier": 1,
   "is_league": true
  },
  {
@@ -6611,17 +6666,6 @@
   "is_league": true
  },
  {
-  "code": "BRMS",
-  "name": "Campeonato Mato-Grossense",
-  "country": "Brazil",
-  "clubs": 10,
-  "players": 214,
-  "continent": "amerika",
-  "level": "",
-  "tier": 0,
-  "is_league": false
- },
- {
   "code": "GUPA",
   "name": "National League Apertura Play-Off",
   "country": "Guatemala",
@@ -6644,25 +6688,25 @@
   "is_league": true
  },
  {
+  "code": "BRMS",
+  "name": "Campeonato Mato-Grossense",
+  "country": "Brazil",
+  "clubs": 10,
+  "players": 212,
+  "continent": "amerika",
+  "level": "Regional Championship",
+  "tier": 0,
+  "is_league": true
+ },
+ {
   "code": "BRTO",
   "name": "Campeonato Tocantinense",
   "country": "Brazil",
   "clubs": 8,
   "players": 212,
   "continent": "amerika",
-  "level": "",
+  "level": "Regional Championship",
   "tier": 0,
-  "is_league": false
- },
- {
-  "code": "CDN1",
-  "name": "CanPL",
-  "country": "Canada",
-  "clubs": 8,
-  "players": 212,
-  "continent": "amerika",
-  "level": "First Tier",
-  "tier": 1,
   "is_league": true
  },
  {
@@ -6677,26 +6721,37 @@
   "is_league": true
  },
  {
+  "code": "TLE1",
+  "name": "Liga Timorense",
+  "country": "Timor-Leste",
+  "clubs": 10,
+  "players": 211,
+  "continent": "asien",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
   "code": "BRMT",
   "name": "Campeonato Sul-Mato-Grossense",
   "country": "Brazil",
   "clubs": 10,
   "players": 210,
   "continent": "amerika",
-  "level": "",
+  "level": "Regional Championship",
   "tier": 0,
-  "is_league": false
+  "is_league": true
  },
  {
-  "code": "US3P",
-  "name": "USL1 Playoffs",
-  "country": "United States",
+  "code": "CDN1",
+  "name": "CanPL",
+  "country": "Canada",
   "clubs": 8,
   "players": 210,
   "continent": "amerika",
-  "level": "",
-  "tier": 0,
-  "is_league": false
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
  },
  {
   "code": "FIKP",
@@ -6710,14 +6765,14 @@
   "is_league": true
  },
  {
-  "code": "TLE1",
-  "name": "Liga Timorense",
-  "country": "Timor-Leste",
-  "clubs": 10,
+  "code": "UA19",
+  "name": "U19 Premier Liga",
+  "country": "Ukraine",
+  "clubs": 14,
   "players": 209,
-  "continent": "asien",
-  "level": "First Tier",
-  "tier": 1,
+  "continent": "europa",
+  "level": "Youth league",
+  "tier": 90,
   "is_league": true
  },
  {
@@ -6727,20 +6782,9 @@
   "clubs": 8,
   "players": 208,
   "continent": "amerika",
-  "level": "Second Tier",
-  "tier": 2,
-  "is_league": true
- },
- {
-  "code": "BRCE",
-  "name": "Campeonato Cearense",
-  "country": "Brazil",
-  "clubs": 10,
-  "players": 207,
-  "continent": "amerika",
-  "level": "",
+  "level": "Play-Offs",
   "tier": 0,
-  "is_league": false
+  "is_league": true
  },
  {
   "code": "CASH",
@@ -6758,7 +6802,7 @@
   "name": "Super Liga",
   "country": "Moldova",
   "clubs": 8,
-  "players": 207,
+  "players": 206,
   "continent": "europa",
   "level": "First Tier",
   "tier": 1,
@@ -6769,7 +6813,7 @@
   "name": "Segona Divisió",
   "country": "Andorra",
   "clubs": 7,
-  "players": 204,
+  "players": 205,
   "continent": "europa",
   "level": "Second Tier",
   "tier": 2,
@@ -6780,41 +6824,41 @@
   "name": "Campeonato Baiano",
   "country": "Brazil",
   "clubs": 10,
-  "players": 204,
+  "players": 205,
   "continent": "amerika",
-  "level": "",
+  "level": "Regional Championship",
   "tier": 0,
-  "is_league": false
- },
- {
-  "code": "NWSC",
-  "name": "North West Cup",
-  "country": "Northern Ireland",
-  "clubs": 8,
-  "players": 203,
-  "continent": "europa",
-  "level": "",
-  "tier": 0,
-  "is_league": false
+  "is_league": true
  },
  {
   "code": "SIN1",
   "name": "Premier League",
   "country": "Singapore",
   "clubs": 8,
-  "players": 202,
+  "players": 203,
   "continent": "asien",
   "level": "First Tier",
   "tier": 1,
   "is_league": true
  },
  {
-  "code": "BRAL",
-  "name": "Campeonato Alagoano",
+  "code": "BRCE",
+  "name": "Campeonato Cearense",
   "country": "Brazil",
-  "clubs": 9,
-  "players": 201,
+  "clubs": 10,
+  "players": 202,
   "continent": "amerika",
+  "level": "Regional Championship",
+  "tier": 0,
+  "is_league": true
+ },
+ {
+  "code": "NWSC",
+  "name": "North West Cup",
+  "country": "Northern Ireland",
+  "clubs": 8,
+  "players": 202,
+  "continent": "europa",
   "level": "",
   "tier": 0,
   "is_league": false
@@ -6831,22 +6875,22 @@
   "is_league": true
  },
  {
-  "code": "BRPE",
-  "name": "Campeonato Pernambucano",
+  "code": "BRAL",
+  "name": "Campeonato Alagoano",
   "country": "Brazil",
-  "clubs": 8,
-  "players": 199,
+  "clubs": 9,
+  "players": 198,
   "continent": "amerika",
-  "level": "",
+  "level": "Regional Championship",
   "tier": 0,
-  "is_league": false
+  "is_league": true
  },
  {
-  "code": "211F",
-  "name": "U21 Div. 1 Fall",
-  "country": "Netherlands",
+  "code": "17DD",
+  "name": "U17 Nachwuchsliga - Gr. D",
+  "country": "Germany",
   "clubs": 8,
-  "players": 198,
+  "players": 197,
   "continent": "europa",
   "level": "Youth league",
   "tier": 90,
@@ -6875,30 +6919,19 @@
   "is_league": true
  },
  {
-  "code": "BRES",
-  "name": "Campeonato Capixaba",
+  "code": "BRPE",
+  "name": "Campeonato Pernambucano",
   "country": "Brazil",
-  "clubs": 10,
+  "clubs": 8,
   "players": 197,
   "continent": "amerika",
-  "level": "",
+  "level": "Regional Championship",
   "tier": 0,
-  "is_league": false
+  "is_league": true
  },
  {
   "code": "17DA",
   "name": "U17 Nachwuchsliga - Gr. A",
-  "country": "Germany",
-  "clubs": 8,
-  "players": 196,
-  "continent": "europa",
-  "level": "Youth league",
-  "tier": 90,
-  "is_league": true
- },
- {
-  "code": "17DD",
-  "name": "U17 Nachwuchsliga - Gr. D",
   "country": "Germany",
   "clubs": 8,
   "players": 196,
@@ -6916,6 +6949,17 @@
   "continent": "europa",
   "level": "Youth league",
   "tier": 90,
+  "is_league": true
+ },
+ {
+  "code": "BRES",
+  "name": "Campeonato Capixaba",
+  "country": "Brazil",
+  "clubs": 10,
+  "players": 196,
+  "continent": "amerika",
+  "level": "Regional Championship",
+  "tier": 0,
   "is_league": true
  },
  {
@@ -6941,15 +6985,37 @@
   "is_league": true
  },
  {
+  "code": "211F",
+  "name": "U21 Div. 1 Fall",
+  "country": "Netherlands",
+  "clubs": 8,
+  "players": 195,
+  "continent": "europa",
+  "level": "Youth league",
+  "tier": 90,
+  "is_league": true
+ },
+ {
+  "code": "AR18",
+  "name": "U18 Patanekan Arajnutyun",
+  "country": "Armenia",
+  "clubs": 9,
+  "players": 195,
+  "continent": "europa",
+  "level": "Youth league",
+  "tier": 90,
+  "is_league": true
+ },
+ {
   "code": "BRPA",
   "name": "Campeonato Paraense",
   "country": "Brazil",
   "clubs": 12,
   "players": 195,
   "continent": "amerika",
-  "level": "",
+  "level": "Regional Championship",
   "tier": 0,
-  "is_league": false
+  "is_league": true
  },
  {
   "code": "NPVF",
@@ -6967,18 +7033,29 @@
   "name": "U19 Nachwuchsliga - Gr. A",
   "country": "Germany",
   "clubs": 7,
-  "players": 194,
+  "players": 193,
   "continent": "europa",
   "level": "Youth league",
   "tier": 90,
   "is_league": true
  },
  {
-  "code": "AR18",
-  "name": "U18 Patanekan Arajnutyun",
-  "country": "Armenia",
-  "clubs": 9,
-  "players": 193,
+  "code": "US3P",
+  "name": "USL1 Playoffs",
+  "country": "United States",
+  "clubs": 8,
+  "players": 192,
+  "continent": "amerika",
+  "level": "",
+  "tier": 0,
+  "is_league": false
+ },
+ {
+  "code": "17DG",
+  "name": "U17 Nachwuchsliga - Gr. G",
+  "country": "Germany",
+  "clubs": 8,
+  "players": 191,
   "continent": "europa",
   "level": "Youth league",
   "tier": 90,
@@ -6993,17 +7070,6 @@
   "continent": "europa",
   "level": "Play-Offs",
   "tier": 0,
-  "is_league": true
- },
- {
-  "code": "UA19",
-  "name": "U19 Premier Liga",
-  "country": "Ukraine",
-  "clubs": 14,
-  "players": 191,
-  "continent": "europa",
-  "level": "Youth league",
-  "tier": 90,
   "is_league": true
  },
  {
@@ -7029,22 +7095,22 @@
   "is_league": true
  },
  {
-  "code": "17DG",
-  "name": "U17 Nachwuchsliga - Gr. G",
+  "code": "19D3",
+  "name": "U19 Nachwuchsliga - Gr. C",
   "country": "Germany",
-  "clubs": 8,
-  "players": 189,
+  "clubs": 7,
+  "players": 187,
   "continent": "europa",
   "level": "Youth league",
   "tier": 90,
   "is_league": true
  },
  {
-  "code": "19D3",
-  "name": "U19 Nachwuchsliga - Gr. C",
+  "code": "19D7",
+  "name": "U19 Nachwuchsliga - Gr. G",
   "country": "Germany",
   "clubs": 7,
-  "players": 187,
+  "players": 186,
   "continent": "europa",
   "level": "Youth league",
   "tier": 90,
@@ -7062,11 +7128,11 @@
   "is_league": true
  },
  {
-  "code": "19D7",
-  "name": "U19 Nachwuchsliga - Gr. G",
+  "code": "17DB",
+  "name": "U17 Nachwuchsliga - Gr. B",
   "country": "Germany",
-  "clubs": 7,
-  "players": 185,
+  "clubs": 8,
+  "players": 183,
   "continent": "europa",
   "level": "Youth league",
   "tier": 90,
@@ -7078,17 +7144,6 @@
   "country": "Latvia",
   "clubs": 7,
   "players": 183,
-  "continent": "europa",
-  "level": "Youth league",
-  "tier": 90,
-  "is_league": true
- },
- {
-  "code": "17DB",
-  "name": "U17 Nachwuchsliga - Gr. B",
-  "country": "Germany",
-  "clubs": 8,
-  "players": 182,
   "continent": "europa",
   "level": "Youth league",
   "tier": 90,
@@ -7110,10 +7165,21 @@
   "name": "Gibraltar U18 League",
   "country": "Gibraltar",
   "clubs": 7,
-  "players": 180,
+  "players": 181,
   "continent": "europa",
   "level": "Youth league",
   "tier": 90,
+  "is_league": true
+ },
+ {
+  "code": "SLP1",
+  "name": "Apertura Final stages",
+  "country": "El Salvador",
+  "clubs": 6,
+  "players": 181,
+  "continent": "amerika",
+  "level": "Play-Offs",
+  "tier": 0,
   "is_league": true
  },
  {
@@ -7189,9 +7255,9 @@
   "clubs": 7,
   "players": 171,
   "continent": "amerika",
-  "level": "",
+  "level": "Regional Championship",
   "tier": 0,
-  "is_league": false
+  "is_league": true
  },
  {
   "code": "FP3A",
@@ -7205,17 +7271,6 @@
   "is_league": true
  },
  {
-  "code": "BRP6",
-  "name": "Taça Acesc 70 Anos",
-  "country": "Brazil",
-  "clubs": 6,
-  "players": 169,
-  "continent": "amerika",
-  "level": "",
-  "tier": 0,
-  "is_league": false
- },
- {
   "code": "BZ1A",
   "name": "Liga de Belice Apertura",
   "country": "Belize",
@@ -7227,11 +7282,22 @@
   "is_league": true
  },
  {
+  "code": "INKP",
+  "name": "Super L. Kerala Playoffs",
+  "country": "India",
+  "clubs": 4,
+  "players": 166,
+  "continent": "asien",
+  "level": "Play-Offs",
+  "tier": 0,
+  "is_league": true
+ },
+ {
   "code": "SIN2",
   "name": "Premier League 2",
   "country": "Singapore",
   "clubs": 8,
-  "players": 166,
+  "players": 165,
   "continent": "asien",
   "level": "Reserve league",
   "tier": 0,
@@ -7255,9 +7321,9 @@
   "clubs": 8,
   "players": 163,
   "continent": "amerika",
-  "level": "",
+  "level": "Regional Championship",
   "tier": 0,
-  "is_league": false
+  "is_league": true
  },
  {
   "code": "ECB3",
@@ -7269,6 +7335,17 @@
   "level": "Play-Offs",
   "tier": 0,
   "is_league": true
+ },
+ {
+  "code": "BRP6",
+  "name": "Taça Acesc 70 Anos",
+  "country": "Brazil",
+  "clubs": 6,
+  "players": 161,
+  "continent": "amerika",
+  "level": "",
+  "tier": 0,
+  "is_league": false
  },
  {
   "code": "KP3B",
@@ -7308,7 +7385,7 @@
   "name": "Relegation Estland",
   "country": "Estonia",
   "clubs": 6,
-  "players": 156,
+  "players": 157,
   "continent": "europa",
   "level": "Play-Offs",
   "tier": 0,
@@ -7326,11 +7403,11 @@
   "is_league": true
  },
  {
-  "code": "IR12",
-  "name": "Play-Offs",
-  "country": "Ireland",
-  "clubs": 5,
-  "players": 153,
+  "code": "F1CC",
+  "name": "Veikkausliiga Relegation Group",
+  "country": "Finland",
+  "clubs": 6,
+  "players": 151,
   "continent": "europa",
   "level": "Play-Offs",
   "tier": 0,
@@ -7341,18 +7418,29 @@
   "name": "Campeonato Maranhense",
   "country": "Brazil",
   "clubs": 8,
-  "players": 151,
+  "players": 150,
   "continent": "amerika",
   "level": "Regional Championship",
   "tier": 0,
   "is_league": true
  },
  {
-  "code": "F1CC",
-  "name": "Veikkausliiga Relegation Group",
-  "country": "Finland",
+  "code": "NCP1",
+  "name": "Prim. Apertura Playoff",
+  "country": "Nicaragua",
   "clubs": 6,
-  "players": 151,
+  "players": 150,
+  "continent": "amerika",
+  "level": "",
+  "tier": 0,
+  "is_league": false
+ },
+ {
+  "code": "IR12",
+  "name": "Play-Offs",
+  "country": "Ireland",
+  "clubs": 5,
+  "players": 148,
   "continent": "europa",
   "level": "Play-Offs",
   "tier": 0,
@@ -7398,17 +7486,6 @@
   "clubs": 8,
   "players": 138,
   "continent": "amerika",
-  "level": "Regional Championship",
-  "tier": 0,
-  "is_league": true
- },
- {
-  "code": "BR2P",
-  "name": "Série B Play-off",
-  "country": "Brazil",
-  "clubs": 4,
-  "players": 128,
-  "continent": "amerika",
   "level": "",
   "tier": 0,
   "is_league": false
@@ -7447,15 +7524,15 @@
   "is_league": true
  },
  {
-  "code": "7NP1",
-  "name": "O17 Divisie 1 Najaar Kamp.",
-  "country": "Netherlands",
-  "clubs": 5,
-  "players": 120,
-  "continent": "europa",
-  "level": "Play-Offs",
+  "code": "BR2P",
+  "name": "Série B Play-off",
+  "country": "Brazil",
+  "clubs": 4,
+  "players": 123,
+  "continent": "amerika",
+  "level": "",
   "tier": 0,
-  "is_league": true
+  "is_league": false
  },
  {
   "code": "TRS",
@@ -7469,13 +7546,13 @@
   "is_league": false
  },
  {
-  "code": "BRP3",
-  "name": "Camp. Catarinense Play-off",
-  "country": "Brazil",
-  "clubs": 4,
-  "players": 118,
-  "continent": "amerika",
-  "level": "Regional Championship",
+  "code": "7NP1",
+  "name": "O17 Divisie 1 Najaar Kamp.",
+  "country": "Netherlands",
+  "clubs": 5,
+  "players": 119,
+  "continent": "europa",
+  "level": "Play-Offs",
   "tier": 0,
   "is_league": true
  },
@@ -7484,11 +7561,44 @@
   "name": "Jordan Super Cup",
   "country": "Jordan",
   "clubs": 4,
-  "players": 117,
+  "players": 118,
   "continent": "asien",
   "level": "",
   "tier": 0,
   "is_league": false
+ },
+ {
+  "code": "BRCR",
+  "name": "Carioca - Taça Rio",
+  "country": "Brazil",
+  "clubs": 4,
+  "players": 117,
+  "continent": "amerika",
+  "level": "",
+  "tier": 0,
+  "is_league": false
+ },
+ {
+  "code": "CRPV",
+  "name": "Apertura Play-Off",
+  "country": "Costa Rica",
+  "clubs": 4,
+  "players": 117,
+  "continent": "amerika",
+  "level": "First Tier",
+  "tier": 1,
+  "is_league": true
+ },
+ {
+  "code": "BRP3",
+  "name": "Camp. Catarinense Play-off",
+  "country": "Brazil",
+  "clubs": 4,
+  "players": 116,
+  "continent": "amerika",
+  "level": "Regional Championship",
+  "tier": 0,
+  "is_league": true
  },
  {
   "code": "P2PL",
@@ -7517,18 +7627,29 @@
   "name": "CanPL Playoffs",
   "country": "Canada",
   "clubs": 4,
-  "players": 112,
+  "players": 111,
   "continent": "amerika",
   "level": "",
   "tier": 0,
   "is_league": false
  },
  {
-  "code": "BRCR",
-  "name": "Carioca - Taça Rio",
-  "country": "Brazil",
+  "code": "IN3P",
+  "name": "I-League 3 Playoff",
+  "country": "India",
+  "clubs": 6,
+  "players": 109,
+  "continent": "asien",
+  "level": "Play-Offs",
+  "tier": 0,
+  "is_league": true
+ },
+ {
+  "code": "CSUC",
+  "name": "Supercopa de Chile",
+  "country": "Chile",
   "clubs": 4,
-  "players": 110,
+  "players": 107,
   "continent": "amerika",
   "level": "",
   "tier": 0,
@@ -7546,15 +7667,15 @@
   "is_league": false
  },
  {
-  "code": "CSUC",
-  "name": "Supercopa de Chile",
-  "country": "Chile",
+  "code": "URUP",
+  "name": "Playoffs Liga AUF",
+  "country": "Uruguay",
   "clubs": 4,
   "players": 106,
   "continent": "amerika",
-  "level": "",
+  "level": "Play-Offs",
   "tier": 0,
-  "is_league": false
+  "is_league": true
  },
  {
   "code": "F3KA",
@@ -7568,22 +7689,11 @@
   "is_league": true
  },
  {
-  "code": "URUP",
-  "name": "Playoffs Liga AUF",
-  "country": "Uruguay",
-  "clubs": 4,
-  "players": 105,
-  "continent": "amerika",
-  "level": "Play-Offs",
-  "tier": 0,
-  "is_league": true
- },
- {
   "code": "GESC",
   "name": "Georgian Super Cup",
   "country": "Georgia",
   "clubs": 4,
-  "players": 104,
+  "players": 105,
   "continent": "europa",
   "level": "",
   "tier": 0,
@@ -7601,17 +7711,6 @@
   "is_league": false
  },
  {
-  "code": "RESU",
-  "name": "Relegation Superettan",
-  "country": "Sweden",
-  "clubs": 4,
-  "players": 103,
-  "continent": "europa",
-  "level": "Play-Offs",
-  "tier": 0,
-  "is_league": true
- },
- {
   "code": "RTIP",
   "name": "Relegation Eliteserien",
   "country": "Norway",
@@ -7623,13 +7722,13 @@
   "is_league": true
  },
  {
-  "code": "GIIL",
-  "name": "Reserve League",
-  "country": "Gibraltar",
-  "clubs": 9,
+  "code": "RESU",
+  "name": "Relegation Superettan",
+  "country": "Sweden",
+  "clubs": 4,
   "players": 102,
   "continent": "europa",
-  "level": "Reserve league",
+  "level": "Play-Offs",
   "tier": 0,
   "is_league": true
  },
@@ -7645,11 +7744,22 @@
   "is_league": true
  },
  {
+  "code": "GIIL",
+  "name": "Reserve League",
+  "country": "Gibraltar",
+  "clubs": 9,
+  "players": 101,
+  "continent": "europa",
+  "level": "Reserve league",
+  "tier": 0,
+  "is_league": true
+ },
+ {
   "code": "REET",
   "name": "Relegation Ettan",
   "country": "Sweden",
   "clubs": 4,
-  "players": 100,
+  "players": 99,
   "continent": "europa",
   "level": "Play-Offs",
   "tier": 0,
@@ -7671,7 +7781,7 @@
   "name": "Série D Play-off",
   "country": "Brazil",
   "clubs": 4,
-  "players": 96,
+  "players": 97,
   "continent": "amerika",
   "level": "",
   "tier": 0,
@@ -7705,6 +7815,17 @@
   "country": "Puerto Rico",
   "clubs": 4,
   "players": 93,
+  "continent": "amerika",
+  "level": "Play-Offs",
+  "tier": 0,
+  "is_league": true
+ },
+ {
+  "code": "BZP1",
+  "name": "Liga Belice Ap. Playoffs",
+  "country": "Belize",
+  "clubs": 4,
+  "players": 91,
   "continent": "amerika",
   "level": "Play-Offs",
   "tier": 0,
@@ -7792,7 +7913,7 @@
   "name": "National League play-offs",
   "country": "New Zealand",
   "clubs": 3,
-  "players": 79,
+  "players": 78,
   "continent": "asien",
   "level": "Play-Offs",
   "tier": 0,
@@ -7804,6 +7925,17 @@
   "country": "Italy",
   "clubs": 2,
   "players": 74,
+  "continent": "europa",
+  "level": "",
+  "tier": 0,
+  "is_league": false
+ },
+ {
+  "code": "IRPC",
+  "name": "President's Cup",
+  "country": "Ireland",
+  "clubs": 2,
+  "players": 70,
   "continent": "europa",
   "level": "",
   "tier": 0,
@@ -7832,22 +7964,22 @@
   "is_league": false
  },
  {
-  "code": "IRPC",
-  "name": "President's Cup",
-  "country": "Ireland",
-  "clubs": 2,
-  "players": 66,
-  "continent": "europa",
-  "level": "",
-  "tier": 0,
-  "is_league": false
- },
- {
   "code": "RCBR",
   "name": "Recopa Gaúcha",
   "country": "Brazil",
   "clubs": 2,
   "players": 65,
+  "continent": "amerika",
+  "level": "",
+  "tier": 0,
+  "is_league": false
+ },
+ {
+  "code": "SCBR",
+  "name": "Supercopa Rei",
+  "country": "Brazil",
+  "clubs": 2,
+  "players": 63,
   "continent": "amerika",
   "level": "",
   "tier": 0,
@@ -7882,17 +8014,6 @@
   "clubs": 2,
   "players": 62,
   "continent": "europa",
-  "level": "",
-  "tier": 0,
-  "is_league": false
- },
- {
-  "code": "SCBR",
-  "name": "Supercopa Rei",
-  "country": "Brazil",
-  "clubs": 2,
-  "players": 62,
-  "continent": "amerika",
   "level": "",
   "tier": 0,
   "is_league": false
@@ -7986,6 +8107,17 @@
   "is_league": false
  },
  {
+  "code": "PLSC",
+  "name": "Superpuchar",
+  "country": "Poland",
+  "clubs": 2,
+  "players": 59,
+  "continent": "europa",
+  "level": "",
+  "tier": 0,
+  "is_league": false
+ },
+ {
   "code": "ECSC",
   "name": "Supercopa Ecuador",
   "country": "Ecuador",
@@ -8030,9 +8162,9 @@
   "is_league": false
  },
  {
-  "code": "PLSC",
-  "name": "Superpuchar",
-  "country": "Poland",
+  "code": "ROMS",
+  "name": "Romanian Supercup",
+  "country": "Romania",
   "clubs": 2,
   "players": 57,
   "continent": "europa",
@@ -8063,23 +8195,23 @@
   "is_league": false
  },
  {
-  "code": "ROMS",
-  "name": "Romanian Supercup",
-  "country": "Romania",
-  "clubs": 2,
-  "players": 56,
-  "continent": "europa",
-  "level": "",
-  "tier": 0,
-  "is_league": false
- },
- {
   "code": "COSP",
   "name": "Superliga Águila de Campeones",
   "country": "Colombia",
   "clubs": 2,
   "players": 55,
   "continent": "amerika",
+  "level": "",
+  "tier": 0,
+  "is_league": false
+ },
+ {
+  "code": "DFL",
+  "name": "DFL-Supercup",
+  "country": "Germany",
+  "clubs": 2,
+  "players": 55,
+  "continent": "europa",
   "level": "",
   "tier": 0,
   "is_league": false
@@ -8096,20 +8228,31 @@
   "is_league": false
  },
  {
-  "code": "BESC",
-  "name": "Volkswagen Supercup",
-  "country": "Belgium",
+  "code": "LBSC",
+  "name": "Lebanese Super Cup",
+  "country": "Lebanon",
   "clubs": 2,
-  "players": 54,
+  "players": 55,
+  "continent": "asien",
+  "level": "",
+  "tier": 0,
+  "is_league": false
+ },
+ {
+  "code": "LTSC",
+  "name": "Lithuanian Supercup",
+  "country": "Lithuania",
+  "clubs": 2,
+  "players": 55,
   "continent": "europa",
   "level": "",
   "tier": 0,
   "is_league": false
  },
  {
-  "code": "DFL",
-  "name": "DFL-Supercup",
-  "country": "Germany",
+  "code": "BESC",
+  "name": "Volkswagen Supercup",
+  "country": "Belgium",
   "clubs": 2,
   "players": 54,
   "continent": "europa",
@@ -8132,17 +8275,6 @@
   "code": "FRCH",
   "name": "Trophée des Champions",
   "country": "France",
-  "clubs": 2,
-  "players": 54,
-  "continent": "europa",
-  "level": "",
-  "tier": 0,
-  "is_league": false
- },
- {
-  "code": "LTSC",
-  "name": "Lithuanian Supercup",
-  "country": "Lithuania",
   "clubs": 2,
   "players": 54,
   "continent": "europa",
@@ -8195,6 +8327,17 @@
   "is_league": true
  },
  {
+  "code": "L1RL",
+  "name": "Toplyga Playoffs",
+  "country": "Lithuania",
+  "clubs": 2,
+  "players": 53,
+  "continent": "europa",
+  "level": "Play-Offs",
+  "tier": 0,
+  "is_league": true
+ },
+ {
   "code": "LUCL",
   "name": "Coupe de la Ligue",
   "country": "Luxembourg",
@@ -8204,6 +8347,17 @@
   "level": "",
   "tier": 0,
   "is_league": false
+ },
+ {
+  "code": "RESE",
+  "name": "Relegation Allsvenskan",
+  "country": "Sweden",
+  "clubs": 2,
+  "players": 53,
+  "continent": "europa",
+  "level": "Play-Offs",
+  "tier": 0,
+  "is_league": true
  },
  {
   "code": "BRP4",
@@ -8226,17 +8380,6 @@
   "level": "",
   "tier": 0,
   "is_league": false
- },
- {
-  "code": "L1RL",
-  "name": "Toplyga Playoffs",
-  "country": "Lithuania",
-  "clubs": 2,
-  "players": 52,
-  "continent": "europa",
-  "level": "Play-Offs",
-  "tier": 0,
-  "is_league": true
  },
  {
   "code": "NSC",
@@ -8283,17 +8426,6 @@
   "is_league": false
  },
  {
-  "code": "ISLS",
-  "name": "Meistarakeppni",
-  "country": "Iceland",
-  "clubs": 2,
-  "players": 50,
-  "continent": "europa",
-  "level": "",
-  "tier": 0,
-  "is_league": false
- },
- {
   "code": "KASC",
   "name": "Kazakhstan Super Cup",
   "country": "Kazakhstan",
@@ -8316,6 +8448,17 @@
   "is_league": false
  },
  {
+  "code": "ISLS",
+  "name": "Meistarakeppni",
+  "country": "Iceland",
+  "clubs": 2,
+  "players": 49,
+  "continent": "europa",
+  "level": "",
+  "tier": 0,
+  "is_league": false
+ },
+ {
   "code": "QELM",
   "name": "U19 Eliitliiga Qualification",
   "country": "Estonia",
@@ -8325,6 +8468,17 @@
   "level": "Play-Offs",
   "tier": 0,
   "is_league": true
+ },
+ {
+  "code": "ANSC",
+  "name": "Andorran Supercup",
+  "country": "Andorra",
+  "clubs": 2,
+  "players": 48,
+  "continent": "europa",
+  "level": "",
+  "tier": 0,
+  "is_league": false
  },
  {
   "code": "GBCS",
@@ -8338,31 +8492,31 @@
   "is_league": false
  },
  {
-  "code": "LETA",
-  "name": "Relegation Virsliga",
-  "country": "Latvia",
+  "code": "BELR",
+  "name": "Relegation Belarus",
+  "country": "Belarus",
   "clubs": 2,
-  "players": 48,
+  "players": 47,
   "continent": "europa",
   "level": "Play-Offs",
   "tier": 0,
   "is_league": true
  },
  {
-  "code": "ANSC",
-  "name": "Andorran Supercup",
-  "country": "Andorra",
-  "clubs": 2,
+  "code": "IRNP",
+  "name": "Hazfi Cup",
+  "country": "Iran",
+  "clubs": 20,
   "players": 47,
-  "continent": "europa",
+  "continent": "asien",
   "level": "",
   "tier": 0,
   "is_league": false
  },
  {
-  "code": "RESE",
-  "name": "Relegation Allsvenskan",
-  "country": "Sweden",
+  "code": "LETA",
+  "name": "Relegation Virsliga",
+  "country": "Latvia",
   "clubs": 2,
   "players": 47,
   "continent": "europa",
@@ -8437,15 +8591,15 @@
   "is_league": true
  },
  {
-  "code": "IRNP",
-  "name": "Hazfi Cup",
-  "country": "Iran",
-  "clubs": 5,
-  "players": 29,
-  "continent": "asien",
-  "level": "",
+  "code": "CHDE",
+  "name": "Copa Sudamericana playoff",
+  "country": "Chile",
+  "clubs": 1,
+  "players": 28,
+  "continent": "amerika",
+  "level": "Play-Offs",
   "tier": 0,
-  "is_league": false
+  "is_league": true
  },
  {
   "code": "BRP2",
@@ -8457,17 +8611,6 @@
   "level": "",
   "tier": 0,
   "is_league": false
- },
- {
-  "code": "BELR",
-  "name": "Relegation Belarus",
-  "country": "Belarus",
-  "clubs": 1,
-  "players": 25,
-  "continent": "europa",
-  "level": "Play-Offs",
-  "tier": 0,
-  "is_league": true
  },
  {
   "code": "TDCS",
@@ -8825,7 +8968,7 @@
   "code": "FAYC",
   "name": "FA Youth Cup",
   "country": "England",
-  "clubs": 58,
+  "clubs": 63,
   "players": 0,
   "continent": "europa",
   "level": "",
@@ -8905,6 +9048,17 @@
   "clubs": 40,
   "players": 0,
   "continent": "europa",
+  "level": "",
+  "tier": 0,
+  "is_league": false
+ },
+ {
+  "code": "HFA4",
+  "name": "Hong Kong FA Cup Jun.",
+  "country": "Hongkong",
+  "clubs": 46,
+  "players": 0,
+  "continent": "asien",
   "level": "",
   "tier": 0,
   "is_league": false
@@ -9262,6 +9416,17 @@
   "is_league": false
  },
  {
+  "code": "SELC",
+  "name": "Coupe de la Ligue",
+  "country": "Senegal",
+  "clubs": 32,
+  "players": 0,
+  "continent": "afrika",
+  "level": "",
+  "tier": 0,
+  "is_league": false
+ },
+ {
   "code": "SERP",
   "name": "Kup Srbije",
   "country": "Serbia",
@@ -9420,17 +9585,6 @@
   "name": "Copa AUF Uruguay",
   "country": "Uruguay",
   "clubs": 44,
-  "players": 0,
-  "continent": "amerika",
-  "level": "",
-  "tier": 0,
-  "is_league": false
- },
- {
-  "code": "USLC",
-  "name": "USL Cup",
-  "country": "United States",
-  "clubs": 42,
   "players": 0,
   "continent": "amerika",
   "level": "",
