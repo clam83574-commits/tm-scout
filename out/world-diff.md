@@ -1,189 +1,9 @@
 # Изменения за 8 дней
 
-_собрано 2026-11-30 03:30 UTC_
+_собрано 2026-12-07 03:34 UTC_
 
-## 🔥 Агент пропал — 321
+## 🔥 Агент пропал — 337
 
-- **Nicksoen Gomis** — Toronto FC (MLS1) · было «агент записан», стало «пробел»
-- **Charlie Purdy** — Arsenal FC U18 (GB18) · было «агент записан», стало «нет агента»
-- **Nazariy Gavrylyuk** — FK Varnsdorf (CZ3C) · было «агент записан», стало «нет агента»
-- **Mathéo Chaigne** — Rio Ave FC U23 (PT23) · было «агент записан», стало «пробел»
-- **Kwabena Boateng** — Bahirdar Ketema SC (ETP1) · было «агент записан», стало «нет агента»
-- **Abdoulaye Cissoko** — FC Tulsa (USL) · было «агент записан», стало «пробел»
-- **Léo Campos** — Clube de Regatas Brasil (AL) (BRA2) · было «агент записан», стало «нет агента»
-- **Ibrahim Kasinde** — Sports Club Villa Jogoo (UGL1) · было «агент записан», стало «пробел»
-- **Agustín Velasco** — CS Deportivo Merlo (URL3) · было «агент записан», стало «пробел»
-- **Valentín Chocobar** — Club Deportivo Armenio (URL3) · было «агент записан», стало «пробел»
-- **Abdul Aziz** — Hearts of Oak (GHPL) · было «агент записан», стало «пробел»
-- **Koussay Smiri** — Esperance Tunis (TUN1) · было «агент записан», стало «пробел»
-- **Raed Gazzeh** — Etoile Sportive du Sahel (TUN1) · было «агент записан», стало «пробел»
-- **Bilel Mejri** — Club Athlétique Bizertin (TUN1) · было «агент записан», стало «пробел»
-- **Mathis Lachuer** — Real Valladolid CF (ES2) · было «агент записан», стало «пробел»
-- **Lucas Quilen** — Club Sol de Mayo (AR3R) · было «агент записан», стало «пробел»
-- **Santiago Jara** — Club Sol de Mayo (AR3R) · было «агент записан», стало «пробел»
-- **Juan Camilo Moreno** — Bogotá FC (CO22) · было «агент записан», стало «пробел»
-- **Alessandro Bolzan** — Sorrento 1945 (IT3C) · было «агент записан», стало «пробел»
-- **Cheick Timite** — Al-Arabi SCC (UAE2) · было «агент записан», стало «пробел»
-- **Ibrahima Dione** — ASC HLM Dakar (SEN1) · было «агент записан», стало «пробел»
-- **Miguel Costa** — Caldas SC (PT3A) · было «агент записан», стало «пробел»
-- **Juan Camilo Moreno** — Bogotá FC (CO2T) · было «агент записан», стало «пробел»
-- **Martin Sourzac** — SSD Imperia 1923 (IT4A) · было «агент записан», стало «пробел»
-- **Çınar Temir** — Kepez Spor Futbol (TR4B) · было «агент записан», стало «пробел»
-- **Joao Abonia** — Cúcuta Deportivo (COLP) · было «агент записан», стало «пробел»
-- **Matías Pisano** — Asociación Deportivo Pasto (COLP) · было «агент записан», стало «нет агента»
-- **Ismaël Diallo** — FC Vizela (PO2) · было «агент записан», стало «пробел»
-- **Leonardo Oliveira** — SC Farense (PO2) · было «агент записан», стало «семья»
-- **Joao Abonia** — Cúcuta Deportivo (COL1) · было «агент записан», стало «пробел»
-- **Matías Pisano** — Asociación Deportivo Pasto (COL1) · было «агент записан», стало «нет агента»
-- **Sebastian Albarracín** — Club Sol de América (Formosa) (AR3F) · было «агент записан», стало «пробел»
-- **Kacper Rogoz** — Lechia Gdansk (PL2) · было «агент записан», стало «пробел»
-- **Dylan Harwin** — Polonia Bytom (PL2) · было «агент записан», стало «пробел»
-- **Emil Ziobroń** — Stal Mielec (PL2) · было «агент записан», стало «пробел»
-- **Paweł Kwiatkowski** — Warta Poznan (PL2) · было «агент записан», стало «пробел»
-- **Aleksander Wyganowski** — Legia Warsaw II (PL2L) · было «агент записан», стало «пробел»
-- **Frenkie de Jong** — FC Barcelona (ES1) · было «агент записан», стало «пробел»
-- **Çınar Neşe** — Corum FK U19 (T191) · было «агент записан», стало «пробел»
-- **Brynjólfur Willumsson** — FC Groningen (NL1) · было «агент записан», стало «пробел»
-- **Nicolas Binder** — SC Cambuur Leeuwarden (NL1) · было «агент записан», стало «семья»
-- **Angelo Stiller** — VfB Stuttgart (L1) · было «агент записан», стало «семья»
-- **Georgios Manousakis** — Anagennisi Karditsa (GRS2) · было «агент записан», стало «нет агента»
-- **Wiktor Balcer** — Wisla Cracow U19 (PLZJ) · было «агент записан», стало «пробел»
-- **Mateusz Wojciechowski** — Arka Gdynia U19 (PLZJ) · было «агент записан», стало «пробел»
-- **Dawid Kasperczyk** — Rakow Czestochowa U19 (PLZJ) · было «агент записан», стало «пробел»
-- **Eryk Figurski** — Rakow Czestochowa U19 (PLZJ) · было «агент записан», стало «пробел»
-- **Christopher Ibayi** — MAS Fès (MAR1) · было «агент записан», стало «пробел»
-- **Abdeslam Achhab** — FUS Rabat (MAR1) · было «агент записан», стало «пробел»
-- **Mirco Musumeci** — ASD Digiesse PraiaTortora (IT4I) · было «агент записан», стало «пробел»
-- **Igor Augustyniak** — LKS Lodz II (PL31) · было «агент записан», стало «пробел»
-- **Antonio Vaccà** — Trastevere Calcio (IT4G) · было «агент записан», стало «пробел»
-- **Pedro Lopes** — Sassari Latte Dolce (IT4G) · было «агент записан», стало «семья»
-- **Momar Thiam** — Anzio Calcio 1924 (IT4G) · было «агент записан», стало «пробел»
-- **Dominik Czeremski** — Stal Brzeg (PL33) · было «агент записан», стало «пробел»
-- **Dalangunypole Gomis** — FC Sochaux-Montbéliard (FR2) · было «агент записан», стало «пробел»
-- **Ozan Resuloğlu** — Diyarbekir Spor (TR4C) · было «агент записан», стало «пробел»
-- **Teddy Boulhendi** — OGC Nice (FR1) · было «агент записан», стало «пробел»
-- **Burak Taşdemir** — Mazidagi Fosfat Spor (TR4C) · было «агент записан», стало «пробел»
-- **Nathaniel Adjei** — FC Lorient (FR1) · было «агент записан», стало «пробел»
-- **Bandiougou Fadiga** — FC Lorient (FR1) · было «агент записан», стало «пробел»
-- **Fabio Scarsella** — ASD K-Sport Montecchio (IT4F) · было «агент записан», стало «пробел»
-- **Alexander Höck** — SV Rödinghausen (RLW3) · было «агент записан», стало «пробел»
-- **Pablo Pérez** — CD Mirandés (E3G1) · было «агент записан», стало «пробел»
-- **Elohim Kamoko** — FC Zürich U21 (CHPR) · было «агент записан», стало «семья»
-- **Gian Carlo Mendoza Coballes** — TuS Hornau (VLHM) · было «агент записан», стало «пробел»
-- **Ilay Trost** — Bnei Yehuda Tel Aviv (ISR2) · было «агент записан», стало «нет агента»
-- **Facundo Batista** — CA Peñarol (URUI) · было «агент записан», стало «пробел»
-- **Michele Garnero** — Virtusvecomp Verona (IT4B) · было «агент записан», стало «пробел»
-- **Facundo Batista** — CA Peñarol (URUC) · было «агент записан», стало «пробел»
-- **Facundo Batista** — CA Peñarol (URU1) · было «агент записан», стало «пробел»
-- **Lukas Hamann** — KVV Quick Boys Katwijk (NTD) · было «агент записан», стало «пробел»
-- **Felix Zambrano** — Manta FC (EC1N) · было «агент записан», стало «пробел»
-- **Wálter Chávez** — Manta FC (EC1N) · было «агент записан», стало «пробел»
-- **Ivan Bjelivuk** — HNK Segesta Sisak (KR2) · было «агент записан», стало «пробел»
-- **David Djédjé** — SC Bastia (FR3) · было «агент записан», стало «пробел»
-- **Quentin Lacour** — Football Bourg-en-Bresse Péronnas 01 (FR3) · было «агент записан», стало «пробел»
-- **Jesús Pino** — CD Puerto Montt (CL2B) · было «агент записан», стало «пробел»
-- **Jordy Steins** — SV Kapfenberg (A2) · было «агент записан», стало «пробел»
-- **Guido Segalerba** — CA Fénix (UR2T) · было «агент записан», стало «пробел»
-- **Zoubir Motrani** — ASO Chlef (ALG1) · было «агент записан», стало «пробел»
-- **Guido Segalerba** — CA Fénix (URU2) · было «агент записан», стало «пробел»
-- **Luca Minozzi** — AC Campodarsego (IT4C) · было «агент записан», стало «пробел»
-- **Borislav Marinov** — Sportist Svoge (BU2) · было «агент записан», стало «пробел»
-- **Magnus Tande Flood** — Odds BK II (NO44) · было «агент записан», стало «пробел»
-- **Sergio Núñez** — Huachipato FC (CLPD) · было «агент записан», стало «пробел»
-- **Nils Heinrici Gustafsson** — FBK Karlstad (SE3N) · было «агент записан», стало «пробел»
-- **Erman Hrastovina** — Umeå FC (SE3N) · было «агент записан», стало «пробел»
-- **Mico Schmidt** — SV Ramlingen-Ehlershausen (LNHA) · было «агент записан», стало «пробел»
-- **William Osnes-Ringen** — Hamarkameratene (NO1) · было «агент записан», стало «нет агента»
-- **Joel Miranda** — Zug 94 (CHC2) · было «агент записан», стало «пробел»
-- **Dustin Arnold** — SV Blau-Weiß Bad Frankenhausen (THLI) · было «агент записан», стало «пробел»
-- **David Herrera** — Club Atlético Independiente (HO1A) · было «агент записан», стало «пробел»
-- **Luca Daginnus** — SV Drochtersen/Assel II (OBLN) · было «агент записан», стало «пробел»
-- **Malte Wengerowski** — Blau-Weiß Lohne (OBLN) · было «агент записан», стало «пробел»
-- **Nilavan Prabakaran** — VfV Borussia 06 Hildesheim (OBLN) · было «агент записан», стало «пробел»
-- **Jonathan Alukwu** — NK Vrhnika (SL2) · было «агент записан», стало «пробел»
-- **Kylian Pfitzner** — SSV Vorsfelde (OBLN) · было «агент записан», стало «пробел»
-- **Emil Rohd** — FK Haugesund (NO2) · было «агент записан», стало «пробел»
-- **Jordan Mella** — Trasandino de Los Andes (CL2F) · было «агент записан», стало «пробел»
-- **Tristan Grippon** — LB Châteauroux (FR4C) · было «агент записан», стало «пробел»
-- **Baptiste Ferrand** — ÉFC Fréjus Saint-Raphaël (FR4C) · было «агент записан», стало «пробел»
-- **Yassine Kich** — ÉFC Fréjus Saint-Raphaël (FR4C) · было «агент записан», стало «пробел»
-- **Henrik Norrby** — Eskilsminne IF (SE3S) · было «агент записан», стало «пробел»
-- **Eren Alievski** — AFC Malmö (SE3S) · было «агент записан», стало «пробел»
-- **Ahmed Awad** — AFC Malmö (SE3S) · было «агент записан», стало «пробел»
-- **Ismail Mediouna** — Lyon - La Duchère (FR4C) · было «агент записан», стало «нет агента»
-- **Elliot Löfberg** — Trelleborgs FF (SE3S) · было «агент записан», стало «пробел»
-- **Tyler Sernling** — FC Trollhättan (SE3S) · было «агент записан», стало «пробел»
-- **Emil Skillermo** — Skövde AIK (SE3S) · было «агент записан», стало «пробел»
-- **Liam Samuelsson** — Skövde AIK (SE3S) · было «агент записан», стало «пробел»
-- **Toktar Zhangylyshbay** — Okzhetpes Kokshetau (KAS1) · было «агент записан», стало «пробел»
-- **Jacob Svensson** — Ängelholms FF (SE3S) · было «агент записан», стало «пробел»
-- **Nicolas Eberle** — FC Gossau (CHC3) · было «агент записан», стало «пробел»
-- **Obedia Gyimah** — FK Ekranas Panevezys (2020) (LTU2) · было «агент записан», стало «пробел»
-- **Tiziano Badalassi** — OGC Nice U17 (F17D) · было «агент записан», стало «пробел»
-- **Evan Madelaine** — OGC Nice U17 (F17D) · было «агент записан», стало «пробел»
-- **Matthijs Boonen** — KRC Mechelen (VFVB) · было «агент записан», стало «пробел»
-- **Oliver Brynéus** — Varbergs BoIS (SE2) · было «агент записан», стало «пробел»
-- **Godwin Aguda** — Falkenbergs FF (SE2) · было «агент записан», стало «пробел»
-- **Ilias Sangare** — Sandvikens IF (SE2) · было «агент записан», стало «семья»
-- **Johan Brådenmark** — Norrby IF (SE2) · было «агент записан», стало «пробел»
-- **Jordan Mella** — Trasandino de Los Andes (CHI3) · было «агент записан», стало «пробел»
-- **Sohaib Belarbi** — FC Lorient B (FR4B) · было «агент записан», стало «пробел»
-- **Franck L'Hostis** — Stade Briochin (FR4B) · было «агент записан», стало «пробел»
-- **Loucas Guyot** — OGC Nizza U19 (F19D) · было «агент записан», стало «пробел»
-- **William Betehe** — OGC Nizza U19 (F19D) · было «агент записан», стало «пробел»
-- **Mathis Jehanno** — Cavigal Nice Football U19 (F19D) · было «агент записан», стало «пробел»
-- **Tomas Meira Rolo** — AS Monaco U19 (F19D) · было «агент записан», стало «пробел»
-- **Usuman Kebbeh** — AS Monaco U19 (F19D) · было «агент записан», стало «пробел»
-- **David Oltean** — Montpellier HSC U19 (F19D) · было «агент записан», стало «пробел»
-- **Junior Nahayo** — Jong Essevee (VFVA) · было «агент записан», стало «пробел»
-- **Vyacheslav Velev** — Arda Kardzhali (BU1) · было «агент записан», стало «пробел»
-- **Lind Hajdari** — SV Gloggnitz (ATRO) · было «агент записан», стало «пробел»
-- **Benjamin Stelman** — Vejle Boldklub U19 (DKDL) · было «агент записан», стало «пробел»
-- **Téo Bregieiro** — GD Nazarenos (CPSC) · было «агент записан», стало «пробел»
-- **Aimar Balic** — FK Famos Istočna Ilidža (BH2S) · было «агент записан», стало «пробел»
-- **Aymerick Berger** — FC Metz U17 (F17B) · было «агент записан», стало «пробел»
-- **Salvador Antunes** — SU 1º Dezembro (CPSD) · было «агент записан», стало «пробел»
-- **Zakari El Khalfioui** — Toulouse FC B (FR5A) · было «агент записан», стало «пробел»
-- **Léo Frechingues** — Toulouse FC B (FR5A) · было «агент записан», стало «пробел»
-- **Abdoulaye Bakayoko** — Al-Waab SC (QU2L) · было «агент записан», стало «пробел»
-- **Atte Sihvonen** — Turun Palloseura (FI1) · было «агент записан», стало «пробел»
-- **Leo Andersson** — IFK Mariehamn (FI1) · было «агент записан», стало «пробел»
-- **Antéo Benedetto** — Montpellier HSC B (FR5G) · было «агент записан», стало «пробел»
-- **Drissa Traoré** — Salon Palloilijat (FIYK) · было «агент записан», стало «пробел»
-- **Gideon Tetteh** — Wexford FC (IR2) · было «агент записан», стало «нет агента»
-- **Sadat Seidu** — Salon Palloilijat (FIYK) · было «агент записан», стало «пробел»
-- **David Djédjé** — SC Bastia B (FR5D) · было «агент записан», стало «пробел»
-- **Aurélien Tertereau** — C'Chartres Football (FR5D) · было «агент записан», стало «пробел»
-- **N'Famara Diaby** — FC Challans (FR5B) · было «агент записан», стало «пробел»
-- **Lynden Edhart** — FC Dila Gori (GE1N) · было «агент записан», стало «пробел»
-- **Martin Gambos** — FC Rustavi (GE1N) · было «агент записан», стало «пробел»
-- **Lucas Degeye** — Zébra Élites (BE3A) · было «агент записан», стало «пробел»
-- **Dimitar Danev** — Vardar Skopje (MAZ1) · было «агент записан», стало «пробел»
-- **Kristian Pedersen** — Boldklubben af 1893 (DK3O) · было «агент записан», стало «пробел»
-- **Jonatan Rindom** — Hellerup IK (DK3O) · было «агент записан», стало «пробел»
-- **Ilias Belkacem** — K Lierse SK U21 (BE21) · было «агент записан», стало «пробел»
-- **Hugo Lacroix** — De Graafschap Doetinchem U21 (211F) · было «агент записан», стало «пробел»
-- **Hamza Ohran** — 1.FC Kaiserslautern U19 (19D6) · было «агент записан», стало «пробел»
-- **Sergiy Lebedev** — Odishi 1919 (GEO2) · было «агент записан», стало «пробел»
-- **Zayd El Hammari Bouasriya** — Rot-Weiss Essen U17 (17DG) · было «агент записан», стало «семья»
-- **Andrija Kecojevic** — FK Sutjeska Niksic (MNE1) · было «агент записан», стало «пробел»
-- **Lazar Popović** — Buducnost Podgorica (MNE1) · было «агент записан», стало «пробел»
-- **Petar Vujovic** — Buducnost Podgorica (MNE1) · было «агент записан», стало «пробел»
-- **Jagos Roganović** — FK Mladost Donja Gorica (MNE1) · было «агент записан», стало «пробел»
-- **Oliver Whyte** — FC Haka (FI2) · было «агент записан», стало «пробел»
-- **Torfiq Ali-Abubakar** — FC Haka (FI2) · было «агент записан», стало «пробел»
-- **Alexander Forsström** — Pallokerho-35 (FI2) · было «агент записан», стало «пробел»
-- **Richard Vodo** — Vitesse Arnhem U21 (212F) · было «агент записан», стало «пробел»
-- **Soehail Hamdani** — NAC Breda U21 (212F) · было «агент записан», стало «пробел»
-- **Danilo van Roekel** — Excelsior Rotterdam U21 (212F) · было «агент записан», стало «пробел»
-- **Tygo Sommer** — ADO Den Haag U19 (NLEV) · было «агент записан», стало «пробел»
-- **Yannick van Dijk** — Go Ahead Eagles Deventer U19 (NLEV) · было «агент записан», стало «пробел»
-- **Pedro Sanz** — CA Central Norte (ARG2) · было «агент записан», стало «пробел»
-- **Sebastian Albarracín** — Club Sol de América (Formosa) (ARG3) · было «агент записан», стало «пробел»
-- **Lucas Quilen** — Club Sol de Mayo (ARG3) · было «агент записан», стало «пробел»
-- **Santiago Jara** — Club Sol de Mayo (ARG3) · было «агент записан», стало «пробел»
-- **Kévin N'Doram** — Без клуба (FREE) · было «агент записан», стало «пробел»
-- **Roger Aholou** — Без клуба (FREE) · было «агент записан», стало «пробел»
 - **Luis Fabiano** — Juventus Huamachuco (PLI3) · было «агент записан», стало «пробел»
 - **Nicolás Capraro** — CA Barracas Central (ARG1) · было «агент записан», стало «пробел»
 - **Rodrigo Insúa** — CA Barracas Central (ARG1) · было «агент записан», стало «пробел»
@@ -325,342 +145,205 @@ _собрано 2026-11-30 03:30 UTC_
 - **Idrissa Doumbia** — Без клуба (FREE) · было «агент записан», стало «пробел»
 - **Jeison Lucumí** — Без клуба (FREE) · было «агент записан», стало «пробел»
 - **Josip Pejić** — Без клуба (FREE) · было «агент записан», стало «пробел»
+- **Jon Bell** — Austin FC (MLS1) · было «агент записан», стало «пробел»
+- **Jean Vital Ourega** — Al-Khums SC (LPL) · было «агент записан», стало «семья»
+- **Sam Adekugbe** — Vancouver Whitecaps FC (MLS1) · было «агент записан», стало «пробел»
+- **Daniel Monday** — Rangers International FC (NPFL) · было «агент записан», стало «пробел»
+- **Carlos Pinta** — LDU Quito U19 (ECY1) · было «агент записан», стало «пробел»
+- **Heiky Sarzosa** — Cumbayá FC U19 (ECY1) · было «агент записан», стало «пробел»
+- **Omar Abdelaziz** — Zamalek SC (EGY1) · было «агент записан», стало «пробел»
+- **Nuno Semedo** — SCU Torreense Sub-23 (PT23) · было «агент записан», стало «пробел»
+- **Tomé Almeida** — Rio Ave FC U23 (PT23) · было «агент записан», стало «пробел»
+- **Diego David** — CF Estrela Amadora U23 (PT23) · было «агент записан», стало «пробел»
+- **Daniel Kyerewaa** — Reading FC (GB3) · было «агент записан», стало «семья»
+- **Antonio Romano** — Cagliari Primavera (IJ1) · было «агент записан», стало «пробел»
+- **Ben Grist** — Boston United (CNAT) · было «агент записан», стало «пробел»
+- **Tom Conlon** — Tranmere Rovers (GB4) · было «агент записан», стало «пробел»
+- **Vladimir Paternoster** — Bedford Town (NLN6) · было «агент записан», стало «пробел»
+- **Ju-hwan Seo** — Chungnam Asan (RSK2) · было «агент записан», стало «пробел»
+- **Ekin Celebi** — Rot-Weiss Essen (L3) · было «агент записан», стало «семья»
+- **Andreas Voglsammer** — FC Hansa Rostock (L3) · было «агент записан», стало «пробел»
+- **Juan Hurtado** — Boyacá Patriotas FC (CO22) · было «агент записан», стало «пробел»
+- **Vinicius** — Ravenna FC (IT3B) · было «агент записан», стало «пробел»
+- **Edmilson Dove** — Newroz SC (IRQ1) · было «агент записан», стало «пробел»
+- **Santiago Tamayo** — Forte Virtus (UAE2) · было «агент записан», стало «пробел»
+- **Gregory** — Al-Dhaid SC (UAE2) · было «агент записан», стало «нет агента»
+- **Mohamed Cisset** — Atlanta United 2 (MNP3) · было «агент записан», стало «пробел»
+- **Todsapol Lated** — Chiangmai United (THA2) · было «агент записан», стало «пробел»
+- **Gabriel Arnold** — Ventura County FC (MNP3) · было «агент записан», стало «пробел»
+- **Alioune Ka** — Huntsville City FC (MNP3) · было «агент записан», стало «пробел»
+- **Bryce Swinehart** — Carolina Core FC (MNP3) · было «агент записан», стало «пробел»
+- **Elie Tatu Iradukunda** — Rayon Sports FC (RWA1) · было «агент записан», стало «пробел»
+- **Fabrice Igiraneza** — Kigali FC (RWA1) · было «агент записан», стало «пробел»
+- **Mangubu Patrick Baombolia** — Kigali FC (RWA1) · было «агент записан», стало «пробел»
+- **Cyubahiro Fuadi** — Kigali FC (RWA1) · было «агент записан», стало «пробел»
+- **Fred Muhozi** — Police FC (RWA1) · было «агент записан», стало «пробел»
+- **Prince Rudasingwa** — Police FC (RWA1) · было «агент записан», стало «пробел»
+- **Daniel Quiñones** — Llaneros FC (COLP) · было «агент записан», стало «пробел»
+- **Cheveyo Tsawa** — Club Brugge KV (BE1) · было «агент записан», стало «семья»
+- **Daniel Quiñones** — Llaneros FC (COL1) · было «агент записан», стало «пробел»
+- **Sandro Trémoulet** — Karlsruher SC (L2) · было «агент записан», стало «пробел»
+- **Vladan Danilović** — CS Marítimo (PO1) · было «агент записан», стало «пробел»
+- **Darwin Soylu** — SV Werder Bremen (L1) · было «агент записан», стало «пробел»
+- **Luka Karadza** — SV Planegg-Krailling (LBSO) · было «агент записан», стало «пробел»
+- **Melvin Wiesnet** — 1.FC Kaiserslautern II (RLSW) · было «агент записан», стало «пробел»
+- **Leonardo Zikora** — VfR Mannheim (RLSW) · было «агент записан», стало «пробел»
+- **Konstantinos Tanoulis** — Olympiacos Piraeus B (GRS2) · было «агент записан», стало «пробел»
+- **Moussa Gbemou** — Fortuna Sittard (NL1) · было «агент записан», стало «пробел»
+- **Dylan Ruward** — PEC Zwolle (NL1) · было «агент записан», стало «пробел»
+- **Olivier Aertssen** — PEC Zwolle (NL1) · было «агент записан», стало «пробел»
+- **Aboubacar Bah** — Al-Hazem SC (SA1) · было «агент записан», стало «семья»
+- **Lorenzo Bonassi** — Pescara Primavera (IJ2B) · было «агент записан», стало «пробел»
+- **Aleksey Kuznetsov** — FC Leningradets (R3D2) · было «агент записан», стало «пробел»
+- **Ahmed Rhailouf** — Wydad Casablanca (MAR1) · было «агент записан», стало «пробел»
+- **Mohamed El Morabit** — Moghreb Atlético Tétouan (MAR1) · было «агент записан», стало «пробел»
+- **Filip Chadala** — Carina Gubin (PL33) · было «агент записан», стало «пробел»
+- **Eren Karaağaç** — Sebat SK (TR3A) · было «агент записан», стало «пробел»
+- **Andrea Battistello** — Lentigione Calcio (IT4D) · было «агент записан», стало «пробел»
+- **Bryan Brisku** — Tropical Coriano (IT4D) · было «агент записан», стало «пробел»
+- **Siaka Diallo Khallouki** — Oltrepò FBC (IT4D) · было «агент записан», стало «пробел»
+- **Tyrese Noubissie** — RC Strasbourg Alsace (FR1) · было «агент записан», стало «семья»
+- **Marcel Dobruk** — Podlasie Biala Podlaska (PL34) · было «агент записан», стало «семья»
+- **Darwin Soylu** — SV Werder Bremen II (RLN3) · было «агент записан», стало «пробел»
+- **Félix Banega** — Ayacucho FC (PER2) · было «агент записан», стало «пробел»
+- **Theo Behrmann** — SC Weiche Flensburg 08 (RLN3) · было «агент записан», стало «семья»
+- **Marcel Marquardt** — SV Atlas Delmenhorst (RLN3) · было «агент записан», стало «пробел»
+- **Jesaja Herrmann** — SV Babelsberg 03 (RLN4) · было «агент записан», стало «пробел»
+- **Sajawal Mahar** — FC Zürich U21 (CHPR) · было «агент записан», стало «семья»
+- **Jirlain Pouomo** — FC Luzern U21 (CHPR) · было «агент записан», стало «пробел»
+- **Rocco Ascone** — Halmstads BK (SE1) · было «агент записан», стало «пробел»
+- **Aritz Muguruza** — Barakaldo CF (E3G1) · было «агент записан», стало «пробел»
+- **Luca Barata** — Holzheimer SG (OLNI) · было «агент записан», стало «пробел»
+- **Batuhan Süer** — Ankara Demirspor (TR3B) · было «агент записан», стало «пробел»
+- **Aleksey Kuznetsov** — FC Leningradets (RU2) · было «агент записан», стало «пробел»
+- **Gianmarco Obetti** — Cittadella Primavera (IJ2A) · было «агент записан», стало «семья»
+- **Takumu Yamahara** — FC Rot-Weiss Koblenz (OLRP) · было «агент записан», стало «пробел»
+- **Yudong Zhang** — Shijiazhuang Gongfu (CLO) · было «агент записан», стало «пробел»
+- **Mordecai Zuhs** — FC Cosmos Koblenz (OLRP) · было «агент записан», стало «пробел»
+- **Xiaotian Shi** — Foshan Nanshi (CLO) · было «агент записан», стало «пробел»
+- **Simone Confalonieri** — Nibbiano & Valtidone (IT4B) · было «агент записан», стало «пробел»
+- **Axel Montaña** — Danubio FC (URUC) · было «агент записан», стало «пробел»
+- **Axel Montaña** — Danubio FC (URU1) · было «агент записан», стало «пробел»
+- **Jin-seong Park** — Daejeon Hana Citizen (RSK1) · было «агент записан», стало «пробел»
+- **Ju-yong Lee** — Incheon United (RSK1) · было «агент записан», стало «пробел»
+- **Mohamed Boumaaoui** — SC Bastia (FR3) · было «агент записан», стало «пробел»
+- **Leandro Morante** — AS Cannes (FR3) · было «агент записан», стало «пробел»
+- **Bruno Leonardo** — Hatta Club (UAE1) · было «агент записан», стало «пробел»
+- **Axel Montaña** — Danubio FC (URUI) · было «агент записан», стало «пробел»
+- **Linus Gamer** — Arminia Ludwigshafen (VLSW) · было «агент записан», стало «пробел»
+- **Moreno Gompel** — Sparta Rotterdam U21 (NTD) · было «агент записан», стало «пробел»
+- **Luuk Admiraal** — VV Kloetinge (NTD) · было «агент записан», стало «пробел»
+- **Agustín Mora** — Rangers de Talca (CL2B) · было «агент записан», стало «пробел»
+- **Lionel Amou** — CS Fola Esch (LUX2) · было «агент записан», стало «пробел»
+- **Stanislav Poroykov** — FC Orenburg (RU1) · было «агент записан», стало «пробел»
+- **Jersson González** — FC Orenburg (RU1) · было «агент записан», стало «пробел»
+- **Artur Avagimyan** — Chornomorets Odesa (UKR1) · было «агент записан», стало «пробел»
+- **Migouel Alfarela** — Aris Thessaloniki (GR1) · было «агент записан», стало «пробел»
+- **Ivan Avramov** — Lokomotiv Gorna Oryahovitsa (BU2) · было «агент записан», стало «пробел»
+- **Martin Dencker Opsahl** — SK Gjøvik-Lyn (NO46) · было «агент записан», стало «пробел»
+- **Tim Luca Zimpel** — TuS Erndtebrück (VLW2) · было «агент записан», стало «пробел»
+- **Dilshod Saitov** — Pakhtakor Tashkent (UZ1) · было «агент записан», стало «пробел»
+- **Richard Friday** — Surkhon Termiz (UZ1) · было «агент записан», стало «пробел»
+- **Alexander Warneryd** — Tromsø IL (NO1) · было «агент записан», стало «пробел»
+- **Júlíus Mar Júlíusson** — Kristiansund BK (NO1) · было «агент записан», стало «семья»
+- **Miguel Toledo** — CSD Colo-Colo (CLPD) · было «агент записан», стало «пробел»
+- **Matías Fernández** — CSD Colo-Colo (CLPD) · было «агент записан», стало «пробел»
+- **Tymen van Ramshorst** — Blauw Geel '38 Veghel (511) · было «агент записан», стало «нет агента»
+- **Ander Castillo** — Sestao River (E4G1) · было «агент записан», стало «пробел»
+- **Edwuin Pernía** — Academia Puerto Cabello (VZ1C) · было «агент записан», стало «пробел»
+- **Jhon Moreno** — Estudiantes de Mérida (VZ1C) · было «агент записан», стало «пробел»
+- **Komlan Akakpo** — FK Ekranas Panevezys (2020) (LTU2) · было «агент записан», стало «пробел»
+- **Nelson Mandela Mbouhom** — FC Mecklenburg Schwerin (OBLF) · было «агент записан», стало «семья»
+- **Edwuin Pernía** — Academia Puerto Cabello (VZ1A) · было «агент записан», стало «пробел»
+- **Jhon Moreno** — Estudiantes de Mérida (VZ1A) · было «агент записан», стало «пробел»
+- **Liam Mahachai Källman** — Vasalunds IF (SE3N) · было «агент записан», стало «пробел»
+- **David Tokpah** — FC Stockholm Internazionale (SE3N) · было «агент записан», стало «пробел»
+- **Isak Edman** — Gefle IF (SE3N) · было «агент записан», стало «пробел»
+- **Adam Johansson** — Hammarby TFF (SE3N) · было «агент записан», стало «пробел»
+- **Sebastian Lager** — IFK Stocksund (SE3N) · было «агент записан», стало «пробел»
+- **Argyrios Gkoulios** — Karlbergs BK (SE3N) · было «агент записан», стало «пробел»
+- **Wilgot Marshage** — Sollentuna FK (SE3N) · было «агент записан», стало «пробел»
+- **Noah Josefsberg** — Sollentuna FK (SE3N) · было «агент записан», стало «пробел»
+- **Antony Emere** — UCSA Tarasivka (UKR2) · было «агент записан», стало «пробел»
+- **Emir Derviskadic** — FK Haugesund (NO2) · было «агент записан», стало «семья»
+- **Samuel Subert** — FK Pohronie (SK2) · было «агент записан», стало «пробел»
+- **Daniel Kutik** — FC ViOn Zlate Moravce-Vrable (SK2) · было «агент записан», стало «пробел»
+- **Erik Ingebrethsen** — Strømsgodset IF (NO2) · было «агент записан», стало «пробел»
+- **Victor Fors** — Kongsvinger IL (NO2) · было «агент записан», стало «пробел»
+- **Altin Azemi** — Team BEJUNE U19 (C191) · было «агент записан», стало «пробел»
+- **Diego De Araújo** — FC Zürich U19 (C191) · было «агент записан», стало «пробел»
+- **Sigge Jansson** — IFK Värnamo (SE2) · было «агент записан», стало «пробел»
+- **Egor Kortsov** — Dynamo Brest (WER1) · было «агент записан», стало «пробел»
+- **Egor Bozhko** — Arsenal Dzerzhinsk (WER1) · было «агент записан», стало «пробел»
+- **Carlos Lobos** — Santiago City (CHI3) · было «агент записан», стало «пробел»
+- **Carlos Lobos** — Santiago City (CL2F) · было «агент записан», стало «пробел»
+- **Kléri Serber** — LB Châteauroux (FR4C) · было «агент записан», стало «пробел»
+- **Ajdin Beganovic** — FK Sloboda Tuzla (BOS2) · было «агент записан», стало «пробел»
+- **Grégory Michel** — KRC Gent (VFVA) · было «агент записан», стало «пробел»
+- **Stefan Umjenovic** — FC Wolfurt (RLWA) · было «агент записан», стало «пробел»
+- **Lazaros Tsioliaridis** — STVV Youth (VFVB) · было «агент записан», стало «пробел»
+- **Felix Obermaier** — SC Golling (A4S) · было «агент записан», стало «пробел»
+- **Sebastian Voglmaier** — SC Golling (A4S) · было «агент записан», стало «пробел»
+- **Djordje Panic** — ATSV Salzburg (A4S) · было «агент записан», стало «пробел»
+- **Aris Stogiannidis** — SR Donaufeld (ATRO) · было «агент записан», стало «пробел»
+- **Ali Gnameh** — Ihud Bnei Sakhnin (ISR1) · было «агент записан», стало «семья»
+- **Aviel Hentcho** — FC Bayern Munich U19 (19LA) · было «агент записан», стало «пробел»
+- **Aristide Hentcho** — FC Bayern Munich U19 (19LA) · было «агент записан», стало «пробел»
+- **Tyler Fey** — Arminia Bielefeld U19 (19LA) · было «агент записан», стало «семья»
+- **Briek Van Hoorick** — KFC Merelbeke (BE3V) · было «агент записан», стало «пробел»
+- **Danan Mohamed Camara** — SC Balma U19 (F19D) · было «агент записан», стало «пробел»
+- **Nicolai Biel** — Sönderjyske Fodbold U19 (DKDL) · было «агент записан», стало «пробел»
+- **Tom-Rune Sæle** — IL Sandviken (NO31) · было «агент записан», стало «пробел»
+- **OJ Porteria** — Penang FC (MYS1) · было «агент записан», стало «пробел»
+- **Hein Htet Aung** — Melaka FC (MYS1) · было «агент записан», стало «пробел»
+- **Filip Bucic** — FK Jedinstvo Ub U19 (SB19) · было «агент записан», стало «пробел»
+- **Dereck Moncada** — FC Lugano (C1) · было «агент записан», стало «семья»
+- **Cosimo Fiorini** — FC Zürich (C1) · было «агент записан», стало «пробел»
+- **Joey Tshitoku** — Spartak Varna (BU1) · было «агент записан», стало «пробел»
+- **Edin Øy** — Eidsvold Turn Fotball (NO32) · было «агент записан», стало «пробел»
+- **Tyrese Noubissie** — Racing Strasbourg B (FR5E) · было «агент записан», стало «семья»
+- **Bilal Mansouria** — FC Rousset SVO (FR5G) · было «агент записан», стало «пробел»
+- **Madior Tall** — Stade Beaucairois 30 (FR5G) · было «агент записан», стало «пробел»
+- **Colin Twumasi** — SC Austria Lustenau II (A4V) · было «агент записан», стало «пробел»
+- **William Twumasi** — SC Austria Lustenau II (A4V) · было «агент записан», стало «пробел»
+- **Naïm Laidouni** — Umm Salal SC (QU2L) · было «агент записан», стало «пробел»
+- **Claudy Mbuyi** — Rapid Vienna (A1) · было «агент записан», стало «пробел»
+- **Sergey Ignatkov** — FK Sarajevo (BOS1) · было «агент записан», стало «пробел»
+- **Eymen Ustun** — KVC Westerlo U18 (BEY1) · было «агент записан», стало «пробел»
+- **Gender Villarreal** — LDU de Portoviejo (EC2L) · было «агент записан», стало «пробел»
+- **Joseph León** — CD El Nacional (EC2L) · было «агент записан», стало «пробел»
+- **Tailan Matip Ngom** — Mâcon 71 (FR5F) · было «агент записан», стало «пробел»
+- **Kevin Bernal** — Tauro FC (PN1A) · было «агент записан», стало «пробел»
+- **Arbnor Aliu** — KF Llapi (KO1) · было «агент записан», стало «пробел»
+- **Jayden Smith** — Fort Wayne FC (USC3) · было «агент записан», стало «пробел»
+- **Téva Gardies** — NK Maribor (SL1) · было «агент записан», стало «пробел»
+- **Aljaz Zalaznik** — NS Mura (SL1) · было «агент записан», стало «пробел»
+- **Du Queiroz** — Sabah FK (AZ1) · было «агент записан», стало «пробел»
+- **Emmanuel Hackman** — Turan-Tovuz IK (AZ1) · было «агент записан», стало «пробел»
+- **Douglas Sequeira** — Deportivo Saprissa (CRPD) · было «агент записан», стало «пробел»
+- **Dariel Castrillo** — Puntarenas FC (CRPD) · было «агент записан», стало «пробел»
+- **Carlos Pinta** — LDU Quito U19 (ECY2) · было «агент записан», стало «пробел»
+- **Sinisa Stanisavic** — FK Decic Tuzi (MNE1) · было «агент записан», стало «пробел»
+- **Cadu** — FK Banga Gargzdai (LI1) · было «агент записан», стало «пробел»
+- **Maksim Andrejev** — FK Banga Gargzdai (LI1) · было «агент записан», стало «пробел»
+- **Davit Gotsiridze** — FC Kolkheti-1913 Poti (GEO2) · было «агент записан», стало «пробел»
+- **Halldór Snaer Georgsson** — KR Reykjavík (IS1) · было «агент записан», стало «семья»
+- **David Schnoor** — 1.FC Kaiserslautern U17 (17DD) · было «агент записан», стало «пробел»
+- **Tyler Fey** — Arminia Bielefeld U19 (19D9) · было «агент записан», стало «семья»
+- **Dylan Ruward** — PEC Zwolle U21 (211F) · было «агент записан», стало «пробел»
+- **Fode Camara** — Tikves Kavadarci (MAZ1) · было «агент записан», стало «пробел»
+- **Vince Sardjoe** — Go Ahead Eagles Deventer U21 (211F) · было «агент записан», стало «нет агента»
+- **Claudio Santis** — Club Esportiu Carroi (AND1) · было «агент записан», стало «пробел»
+- **Douglas Sequeira** — Deportivo Saprissa (CRPV) · было «агент записан», стало «пробел»
+- **Thomas Carosio** — CA San Miguel (ARG2) · было «агент записан», стало «пробел»
+- **Ahmed Bonnah** — FC Zimbru Chisinau (MO1N) · было «агент записан», стало «пробел»
+- **Ilya Balyasnikov** — Rubin 2 Kazan (2DVB) · было «агент записан», стало «пробел»
+- **Daniil Kiryagin** — Rubin 2 Kazan (2DVB) · было «агент записан», стало «пробел»
+- **Volodymyr Makhankov** — Без клуба (FREE) · было «агент записан», стало «нет агента»
+- **Rémy Vita** — Без клуба (FREE) · было «агент записан», стало «пробел»
 
-## Появился агент — убрать из работы — 596
+## Появился агент — убрать из работы — 657
 
-- Salaman Mohammed — Rivers United FC · теперь агент записан
-- Guberly López — Unión Santo Domingo · теперь агент записан
-- Uchechukwu Onuoha — Kun Khalifat Football Club · теперь агент записан
-- Vicenzo Santti — ASA FC de Chancay · теперь агент записан
-- Franco Torres — Club de Gimnasia y Esgrima La Plata · теперь агент записан
-- Enrique Landa — Ecosem Pasco · теперь агент записан
-- Franco Torres — Club de Gimnasia y Esgrima La Plata · теперь агент записан
-- Giuliano Cerato — Instituto ACC · теперь агент записан
-- Jhordy Vargas — Defensor Arguedas · теперь агент записан
-- Luciano Centurión — Sporting Company · теперь агент записан
-- Brandon Márquez — CA Sarmiento (Junin) · теперь агент записан
-- Giuliano Cerato — Instituto ACC · теперь агент записан
-- Brandon Márquez — CA Sarmiento (Junin) · теперь агент записан
-- Sal Olivas — Philadelphia Union · теперь агент записан
-- Hiroshi Omori — Fagiano Okayama · теперь агент записан
-- Jeffery Aibangbee — AFC Bournemouth U18 · теперь агент записан
-- Christian Lila — West Ham United U18 · теперь агент записан
-- Courtney Coffi Smith — Tottenham Hotspur U18 · теперь агент записан
-- Cosmin Matei — CSM Olimpia Satu Mare · теперь агент записан
-- Marc Rădulescu — Sport Club Popesti Leordeni · теперь агент записан
-- Bruce Arroyo — AD Nueve de Octubre U19 · теперь агент записан
-- Gonçalo Cadete — Moreirense FC Sub-23 · теперь агент записан
-- Romário Cunha — SC Braga U23 · теперь агент записан
-- Kauã Paes — SC Farense U23 · теперь агент записан
-- Kassoum Diakite — CF Estrela Amadora U23 · теперь агент записан
-- Sean Canada — Hartford Athletic · теперь агент записан
-- Arne Engels — West Ham United · теперь агент записан
-- Joachim Kayi Sanda — Southampton FC · теперь агент записан
-- Pedro Mello — Cuiabá Esporte Clube (MT) · теперь агент записан
-- Louis Millard — Swindon Town · теперь агент записан
-- Italo Brito — América Futebol Clube (MG) · теперь агент записан
-- Nicola Grandu — Cagliari Primavera · теперь агент записан
-- Matteo Stornelli — Lazio U20 · теперь агент записан
-- Edoardo Tartaglia — AC Milan Primavera · теперь агент записан
-- Adrian Isabirye — BUL Jinja FC · теперь агент записан
-- Thomas Lissi — Inter Milan Primavera · теперь агент записан
-- Ivo Kestler — Arsenal FC · теперь агент записан
-- Ousmane Barry — Lamontville Golden Arrows · теперь агент записан
-- Owusu Ansah — Port City FC · теперь агент записан
-- Khoder Kaddour — Sydney Olympic FC · теперь агент записан
-- Mohamed Yassine Ben Soltana — CS Hammam-Lif · теперь агент записан
-- Mehdi Cheshmberah — Persepolis FC · теперь агент записан
-- Eder García — Córdoba CF · теперь агент записан
-- Ibai Sanz — Córdoba CF · теперь агент записан
-- Claudio Pugliese — SSC Napoli · теперь агент записан
-- Simone Ghidotti — Parma Calcio 1913 · теперь агент записан
-- Nicola Grandu — Cagliari Calcio · теперь агент записан
-- Tommaso Maggioni — SS Juve Stabia · теперь агент записан
-- Tommaso Milanese — Ascoli Calcio · теперь агент записан
-- Jesús Peñaloza — Unión Magdalena · теперь агент записан
-- Agustín Alles — CA Costa Brava · теперь агент записан
-- Juan Pablo Ibargüen — Deportes Quindío · теперь агент записан
-- Cristóbal Valbuena — Club Deportivo Rincón · теперь агент записан
-- Dimitar Mitkov — Madura United FC · теперь агент записан
-- Jesús Peñaloza — Unión Magdalena · теперь агент записан
-- Rica Rocha — Vitória Guimarães SC B · теперь агент записан
-- Juan Pablo Ibargüen — Deportes Quindío · теперь агент записан
-- Bruninho — CF Os Belenenses · теперь агент записан
-- Miguel Vila Cova — Varzim SC · теперь агент записан
-- Diogo Outeiro — USC Paredes · теперь агент записан
-- Ertuğrul Kurtuluş — Eskisehirspor · теперь агент записан
-- Gabriele Federico — AC Bra · теперь агент записан
-- Nicolas Naso — AC Saluzzo · теперь агент записан
-- Mateusz Żyro — Widzew Lodz · теперь агент записан
-- Hamzah Ghaleb — Al-Gharraf SC · теперь агент записан
-- Nathan Doualla — Al-Merrikh SC · теперь агент записан
-- Santiago Cisneros — Club León U21 · теперь агент записан
-- Santiago Cisneros — Club León U21 · теперь агент записан
-- Daniel González — FC Juárez U21 · теперь агент записан
-- Daniel González — FC Juárez U21 · теперь агент записан
-- Alessandro Pacileo — Milan Under 18 · теперь агент записан
-- Stefano Arui — Como Under 18 · теперь агент записан
-- Alexandru Apetrei — Frosinone Under 18 · теперь агент записан
-- Tommaso Benatti — Inter Under 18 · теперь агент записан
-- Mustafa Efe Berber — Orduspor 1967 SK · теперь агент записан
-- Kevin Pinto — SL Benfica B · теперь агент записан
-- Kauã Paes — SC Farense · теперь агент записан
-- Samad Popoola — CD Feirense · теперь агент записан
-- Francisco Machado — Lusitânia FC Lourosa · теперь агент записан
-- Paulinho — Leixões SC · теперь агент записан
-- Mariano Gancedo — Sportivo Belgrano (San Francisco) · теперь агент записан
-- Rica Rocha — Vitória Guimarães SC · теперь агент записан
-- Patryk Stępiński — Resovia Rzeszow · теперь агент записан
-- Mariusz Slawek — Zawisza Bydgoszcz · теперь агент записан
-- Mario Stroeykens — RSC Anderlecht · теперь агент записан
-- Jorthy Mokio — Ajax Amsterdam · теперь агент записан
-- Mees de Wit — AZ Alkmaar · теперь агент записан
-- Daniel Mbaïtoloum — Samsunspor U19 · теперь агент записан
-- Iwan Henstra — SC Cambuur Leeuwarden · теперь агент записан
-- Ilias Tselios — Panserraikos · теперь агент записан
-- Giannis Tsilingiris — Panserraikos · теперь агент записан
-- Yoshiya Okawa — Niendorfer TSV · теперь агент записан
-- Vasilios Biotis — Anagennisi Karditsa · теперь агент записан
-- Jesús Cáceres — Independiente FBC · теперь агент записан
-- Claudio Pugliese — Napoli Primavera · теперь агент записан
-- Andrea Chiummariello — Napoli Primavera · теперь агент записан
-- Bahattin Karahan — 68 Aksarayspor · теперь агент записан
-- Borys Sygut — Wisla Cracow U19 · теперь агент записан
-- Matias Monaldi — Frosinone Primavera · теперь агент записан
-- Francesco Molina — Frosinone Primavera · теперь агент записан
-- Giuseppe Aiello — Nuova Igea Virtus · теперь агент записан
-- Pasquale Faccetti — Nuova Igea Virtus · теперь агент записан
-- Riccardo Corallini — FC Trapani 1905 · теперь агент записан
-- Joshua King — Al-Khaleej FC · теперь агент записан
-- Agustin Leonori — US Vibonese · теперь агент записан
-- Tommaso Tuzzolino — Calcio Avola 1949 · теперь агент записан
-- Francesco Crucito — Gelbison · теперь агент записан
-- Filip Ladenberger — Karkonosze Jelenia Gora · теперь агент записан
-- Vincenzo Tagliarino — Fidelis Andria 2018 · теперь агент записан
-- Oscar Etoundi — Montpellier HSC · теперь агент записан
-- Yannis Nahounou — AS Nancy-Lorraine · теперь агент записан
-- Donato Solaro — Real Aversa 1925 · теперь агент записан
-- Florian Rombogouera — Dijon FCO · теперь агент записан
-- Moïse Adilehou — AS Melfi · теперь агент записан
-- Borys Sygut — Wisla Krakow II · теперь агент записан
-- Francesco Davighi — AC Crema 1908 · теперь агент записан
-- Youssef Hassan — Oltrepò FBC · теперь агент записан
-- Ange N'Guessan — SK Slavia Prague · теперь агент записан
-- Willyan Mimbela — CD Unión Comercio · теперь агент записан
-- Neiton Alejandría — Deportivo Llacuabamba · теперь агент записан
-- Cheikh Tidiane Thiam — Villarreal CF B · теперь агент записан
-- Álvaro Alcaide — Villarreal CF B · теперь агент записан
-- Albert García — Villarreal CF B · теперь агент записан
-- Steven Aponzá — Estudiantil CNI · теперь агент записан
-- Zahit Çınar — 1461 Trabzon FK · теперь агент записан
-- Min-soo Kim — Pyeongtaek Citizen · теперь агент записан
-- Abdulkerim Canlı — Sakaryaspor · теперь агент записан
-- Ilias Elyazidi — 1.FC Köln II · теперь агент записан
-- Hasan Onur — Rot-Weiß Oberhausen · теперь агент записан
-- Malte Wesberg — 1.FC Gievenbeck · теперь агент записан
-- Jonas Berg — Bonner SC · теперь агент записан
-- Finn Stromberg — SV Bergisch Gladbach 09 · теперь агент записан
-- Lucas Sarasketa — Bilbao Athletic · теперь агент записан
-- David Fernandes — FC Zürich U21 · теперь агент записан
-- Matteo Costantino — Sampdoria Primavera · теперь агент записан
-- Iván Martínez — CP Cacereño · теперь агент записан
-- Simon Papaux — FC Bulle · теперь агент записан
-- Mattia Bencini — Mantova Primavera · теперь агент записан
-- Cosmin Matei — CFR Cluj · теперь агент записан
-- Theo Harz — Greifswalder FC · теперь агент записан
-- Matthew Cence — Sarasota Paradise · теперь агент записан
-- Artem Gusev — FC Nizhniy Novgorod II · теперь агент записан
-- Jawad Kadah — Hapoel Raanana · теперь агент записан
-- Muhamad Daood — SC Kfar Qasem · теперь агент записан
-- Christian Acella — Club Milano · теперь агент записан
-- Luka Ilic — Pro Palazzolo · теперь агент записан
-- Emanuele Marcaletti — US Fiorenzuola 1922 · теперь агент записан
-- Brian Gutiérrez — Montevideo City Torque · теперь агент записан
-- Brian Gutiérrez — Montevideo City Torque · теперь агент записан
-- Kamil Chiliński — Kotwica Kórnik · теперь агент записан
-- Brian Gutiérrez — Montevideo City Torque · теперь агент записан
-- Jeong-geun Lee — Yangpyeong FC · теперь агент записан
-- Ivan Morylyak — Sambir-Nyva-2 Ternopil · теперь агент записан
-- Yannis Frerck — SV Viktoria Aschaffenburg · теперь агент записан
-- Jaehyeok Park — US Feulen · теперь агент записан
-- Josip Palic — NK Dubrava Zagreb · теперь агент записан
-- Martin Vrdoljak — NK Dubrava Zagreb · теперь агент записан
-- Lovro Dukic — NK Kustosija Zagreb · теперь агент записан
-- Gustav Wietz — Roskilde B.1906 U19 · теперь агент записан
-- Salim Diakité — SM Caen · теперь агент записан
-- Victor Guy — AC Amager Academy U19 · теперь агент записан
-- Jovanie Tchouatcha — FC Fleury 91 · теперь агент записан
-- Nahuel Donadell — San Marcos de Arica · теперь агент записан
-- Esteban Neira — Magallanes · теперь агент записан
-- Brayams Viveros — Deportes Recoleta · теперь агент записан
-- Felipe Báez — Deportes Recoleta · теперь агент записан
-- Mady Camara — PAOK Thessaloniki · теперь агент записан
-- Arjun Gouda M — FC Bengaluru United · теперь агент записан
-- Chunsaba Bariam — FC Bengaluru United · теперь агент записан
-- Marco De Stefani — Calcio Sandonà · теперь агент записан
-- Albert Gabaraev — Fakel Voronezh · теперь агент записан
-- Niklas Bredholt Ljøterud — Sandefjord Fotball II · теперь агент записан
-- Martin Bachev — Pirin Blagoevgrad · теперь агент записан
-- Davy N'Landu — FC Ganshoren · теперь агент записан
-- Arvin Moulai — SV Mesum · теперь агент записан
-- Nicolás Aedo — Audax Italiano · теперь агент записан
-- Alejandro Santiago — RCD Espanyol B · теперь агент записан
-- Lazarus Laku — IFK Göteborg · теперь агент записан
-- Joseba Bermejo — SD Eibar B · теперь агент записан
-- Jesús Hoyos — Atlético Astorga · теперь агент записан
-- Mamadou Diallo Sow — FC Wiltz 71 · теперь агент записан
-- Erick Puerto — BATE Borisov · теперь агент записан
-- Jerry Essombé Mambingo — Umeå FC · теперь агент записан
-- Vladislav Solanovich — Belshina Bobruisk · теперь агент записан
-- Kevin Tadayon — Vasalunds IF · теперь агент записан
-- Christopher Sliwo — Vasalunds IF · теперь агент записан
-- Elias Ländin Sjöblom — Assyriska FF · теперь агент записан
-- Felix Felder Aaltonen — Assyriska FF · теперь агент записан
-- Jakub Neveril — FC Zlin B · теперь агент записан
-- Paweł Szostek — MFK Karvina B · теперь агент записан
-- Daniil Nugumanov — Xorazm Urganch · теперь агент записан
-- Adama Sylla — Amiens SC U17 · теперь агент записан
-- Tino Mondoloni — Paris FC U17 · теперь агент записан
-- Achraf Onambélé Nsangou — Quevilly - Rouen Métropole U17 · теперь агент записан
-- Dimitrios Limnios — APOEL Nicosia · теперь агент записан
-- Clifford Aboagye — Anorthosis Famagusta · теперь агент записан
-- Destiny Avenbuan — Lucan United · теперь агент записан
-- Ousmane Dione — AS des Douanes · теперь агент записан
-- Pablo Cacho — CD Motagua Tegucigalpa · теперь агент записан
-- Virgil Bachy — K Lierse SK · теперь агент записан
-- Klemen Mlakar — ND Beltinci · теперь агент записан
-- Tadej Petancic — NK Krka · теперь агент записан
-- Jan Popov — SC Spelle-Venhaus · теперь агент записан
-- Lovro Turinek — ND Dravinja Kostroj · теперь агент записан
-- Miika Koskela — FK Haugesund · теперь агент записан
-- Tuomas Pippola — Sogndal IL · теперь агент записан
-- Mauricio Maslovski — Santiago City · теперь агент записан
-- Hissam Oubarrahou — C'Chartres Football U19 · теперь агент записан
-- Abd El Kader Mekrous Mdjahri — Quevilly - Rouen Métropole U19 · теперь агент записан
-- Casper Nilsson — BK Olympic · теперь агент записан
-- Humphrey Aroko Omondi — FC Rosengård · теперь агент записан
-- Alie Dumbuya — FC Rosengård · теперь агент записан
-- Marko Vukcevic — Tobol Kostanay · теперь агент записан
-- Ivan Kuzmichev — Okzhetpes Kokshetau · теперь агент записан
-- Harun Avdagic — NK Bratstvo Gracanica · теперь агент записан
-- Soru Harada — Tokyo Verdy U18 · теперь агент записан
-- Jakob Wansch — LASK Amateure OÖ · теперь агент записан
-- Fabian Jindra — LASK Amateure OÖ · теперь агент записан
-- Elias Zaki — SV Wallern · теперь агент записан
-- Fernando Benitez — Sportivo Luqueño · теперь агент записан
-- Fernando Bobadilla — Sportivo Luqueño · теперь агент записан
-- Usman Taiwo — FC Mecklenburg Schwerin · теперь агент записан
-- Alan Fernández — Club Sportivo 2 de Mayo · теперь агент записан
-- Elvis Mehanovic — KVK Wellen · теперь агент записан
-- Fernando Benitez — Sportivo Luqueño · теперь агент записан
-- Fernando Bobadilla — Sportivo Luqueño · теперь агент записан
-- Alan Fernández — Club Sportivo 2 de Mayo · теперь агент записан
-- Emil Rådahl — Helsingborgs IF · теперь агент записан
-- Simen Østby — Pors Fotball · теперь агент записан
-- Mohamed Kamara — IFK Värnamo · теперь агент записан
-- Axel Ahlander — IL Bjarg · теперь агент записан
-- Jakob Rømo Skille — IK Brage · теперь агент записан
-- Lorenzo Cesandri — Frosinone Under 17 · теперь агент записан
-- Mauricio Maslovski — Santiago City · теперь агент записан
-- Eoin Farrell — The New Saints · теперь агент записан
-- Matteo Locatelli — Monza Under 17 · теперь агент записан
-- Boris Bencivinni — Monza Under 17 · теперь агент записан
-- Samuil Tsonov — Botev Plovdiv · теперь агент записан
-- Emanuil Nyagolov — Cherno More Varna · теперь агент записан
-- Daniel Pavlov — Spartak Varna · теперь агент записан
-- Emil Hohenthaner — AKA Rapid Wien U18 · теперь агент записан
-- Basil Thalappillil — AKA St. Pölten U18 · теперь агент записан
-- Jakob Wansch — AKA LASK OÖ U18 · теперь агент записан
-- Deskney Davis Owie — OFK Beograd U19 · теперь агент записан
-- Balsa Sipcic — FK Partizan Belgrade U19 · теперь агент записан
-- Tobias Jørgensen — Aalborg BK U19 · теперь агент записан
-- Benjamin Jørgensen — Aalborg BK U19 · теперь агент записан
-- Noah Sterring — Viborg FF U19 · теперь агент записан
-- Niklas Nielsen — Randers FC U19 · теперь агент записан
-- Mame Thiam Bara — Associação Naval 1893 · теперь агент записан
-- Sebastian Carlo — HB Köge U19 · теперь агент записан
-- Ismaël Foucher Allanos — Paris FC U19 · теперь агент записан
-- Romário Cunha — SC Braga B · теперь агент записан
-- Blagojche Agovski — NS Mura U19 · теперь агент записан
-- Aiden Harangi — Zalaegerszegi TE FC · теперь агент записан
-- Weverton Gudula — North District · теперь агент записан
-- Aziz Diabagate — Red Star FC U17 · теперь агент записан
-- Nikolai Baden Frederiksen — WSG Tirol · теперь агент записан
-- Matteo Di Giusto — FC Luzern · теперь агент записан
-- Luka Vukoje — FK Čukarički U17 · теперь агент записан
-- David Stamenic — FK Partizan Belgrade U17 · теперь агент записан
-- Aleksa Udic — FK Partizan Belgrade U17 · теперь агент записан
-- Milos Tomasevic — FK Teleoptik Zemun U17 · теперь агент записан
-- Lovro Dukic — HNK Gorica · теперь агент записан
-- Messi Kikongo — FC Zürich U17 · теперь агент записан
-- David Rodrigues Coutinho — FC Lausanne-Sport U17 · теперь агент записан
-- Jaakko Moisio — SJK Seinäjoki · теперь агент записан
-- Kone Kleyba Boukari — FC Van · теперь агент записан
-- Seo Ram Lee — Eastern Suburbs AFC · теперь агент записан
-- Albert Masson — EA Guingamp B · теперь агент записан
-- Yair Jaén — CSD Xelajú MC · теперь агент записан
-- Fabian Cuero — Deportivo Mixco · теперь агент записан
-- Emmanuel Longelo — Motherwell FC · теперь агент записан
-- Amar Ibrisimovic — FK Zeljeznicar Sarajevo · теперь агент записан
-- Kacy Coutin — Gallia Club Lucciana FC · теперь агент записан
-- Oscar Latteur — R Charleroi SC U18 · теперь агент записан
-- Ethan Eliasy Ravola — KVC Westerlo U18 · теперь агент записан
-- Marc-Henri Mukaz — VV St. Truiden U18 · теперь агент записан
-- Thorbjørn Pløger — Vejle Boldklub · теперь агент записан
-- Ishaan Raghunanda — SC Bengaluru · теперь агент записан
-- Simone Catino — Juventus Under 17 · теперь агент записан
-- Amir Rigacci — Pisa Under 17 · теперь агент записан
-- Giuseppe Santagata — Torino Under 17 · теперь агент записан
-- Babacar Fall — FC Nantes B · теперь агент записан
-- Dylan Ciappara — Balzan FC · теперь агент записан
-- Sekala Guehi — Balzan FC · теперь агент записан
-- Azeez Oseni — Al-Ramtha SC · теперь агент записан
-- Caio Rocha — Al-Baqaa · теперь агент записан
-- Ronaldo Johnson — AD Nueve de Octubre · теперь агент записан
-- Ramazon Bakhtaliev — FK Khujand · теперь агент записан
-- Rudy Ottou — Stade Laval U19 · теперь агент записан
-- Youssef Firar — Stade Laval U19 · теперь агент записан
-- Pa Modou Sohna — Paide Linnameeskond · теперь агент записан
-- Oscar Latteur — Zébra Élites · теперь агент записан
-- Ibrahima Camara — FC St. Pauli U17 · теперь агент записан
-- Victor Tablero — FC Ordino · теперь агент записан
-- Claudio Santis — Club Esportiu Carroi · теперь агент записан
-- Liam McLeish — Airdrieonians FC · теперь агент записан
-- Obaid Saidi — Bayer 04 Leverkusen U17 · теперь агент записан
-- Cameron Elliott — East Kilbride FC · теперь агент записан
-- Adam Listchgi — Olympique Rovenain U17 · теперь агент записан
-- Sebastian Jünke — TSV 1860 München U19 · теперь агент записан
-- Bora Dinc — FC Lahti II · теперь агент записан
-- Thierno Diallo — SC Freiburg U19 · теперь агент записан
-- Seo Ram Lee — Eastern Suburbs AFC · теперь агент записан
-- Jonás Cabrera — CSD Defensa y Justicia II · теперь агент записан
-- Román Saravia — CA Tigre II · теперь агент записан
-- Leo Aporeigah — 1.FC Köln U17 · теперь агент записан
-- Mateo Pace — SV Darmstadt 98 U19 · теперь агент записан
-- Lasha Kalandadze — FC Gareji · теперь агент записан
-- Tato Zhividze — FC Telavi · теперь агент записан
-- Rubio Berliat — Olympique Lyon U17 · теперь агент записан
-- Muqit Ajao — Hallescher FC U17 · теперь агент записан
-- Samih Jaber — Hallescher FC U17 · теперь агент записан
-- Leo Aporeigah — 1.FC Köln U17 · теперь агент записан
-- Arsenije Cepic — FK Mladost Donja Gorica · теперь агент записан
-- Rokas Filipavičius — FK Banga Gargzdai · теперь агент записан
-- Silvio Terlouw — De Graafschap Doetinchem U19 · теперь агент записан
-- Ali Sheriff — FC Twente Enschede U19 · теперь агент записан
-- Simon Vitzthum — SSV Jahn Regensburg U17 · теперь агент записан
-- Delovan Khidir — SSV Jahn Regensburg U17 · теперь агент записан
-- Alitri Dodo — FC Lorient U17 · теперь агент записан
-- Klein Godon — FC Lorient U17 · теперь агент записан
-- Tom Hollmeyer — SV Werder Bremen U17 · теперь агент записан
-- Anton Egorushkin — Zenit Penza · теперь агент записан
-- Agustín Graneros — Club Atlético San Martín (Tucumán) · теперь агент записан
-- Diego Becker — Club Tristán Suárez · теперь агент записан
-- Gabriel Cañete — CA Los Andes · теперь агент записан
-- Mariano Gancedo — Sportivo Belgrano (San Francisco) · теперь агент записан
-- Agustín Alles — CA Costa Brava · теперь агент записан
-- Cristóbal Valbuena — Club Deportivo Rincón · теперь агент записан
-- Jonás Cabrera — CSD Defensa y Justicia II · теперь агент записан
-- Román Saravia — CA Tigre II · теперь агент записан
 - Joseph Vargas — Juventud Santo Domingo · теперь агент записан
 - Leandro Córdoba — Racing Club · теперь агент записан
 - Francisco Álvarez — AA Argentinos Juniors · теперь агент записан
@@ -924,2923 +607,403 @@ _собрано 2026-11-30 03:30 UTC_
 - Anton Kölbel — RB Leipzig U17 · теперь агент записан
 - Dmitriy Biryukov — Saturn Ramenskoe · теперь агент записан
 - Federico Oliva — Club Sol de Mayo · теперь агент записан
+- Nicolás Morgantini — CA Lanús · теперь агент записан
+- Marcus Caldeira — Minnesota United FC · теперь агент записан
+- Luis Lulo — Deportivo Coopsol · теперь агент записан
+- Sergi Solans — Real Salt Lake City · теперь агент записан
+- Kimani Stewart-Baynes — Colorado Rapids · теперь агент записан
+- Emad Zarei — Esteghlal B FC · теперь агент записан
+- Zander Craik — Cumnock Juniors FC · теперь агент записан
+- Sota Yamamoto — Kyoto Sanga · теперь агент записан
+- Harry Holt — Blackburn Rovers U18 · теперь агент записан
+- Lamine Cissé — SK Slavia Prague U20 · теперь агент записан
+- Krystof Jan Dusak — FC Slovan Liberec B · теперь агент записан
+- Joe Mikel Obeng-John — Fulham FC U18 · теперь агент записан
+- Theo Houston — Aston Villa U18 · теперь агент записан
+- Cayon Hanson — Tottenham Hotspur U18 · теперь агент записан
+- Hugo Collins — Norwich City U18 · теперь агент записан
+- Wilmer Santacruz — Leones FC U19 · теперь агент записан
+- Boluwatife Adesanya — Bank El Ahly · теперь агент записан
+- El Limby — Modern Sport Club · теперь агент записан
+- Pedro Rodríguez — Barcelona SC Guayaquil U19 · теперь агент записан
+- Abdelrahman Medhat — Petrol Asyut · теперь агент записан
+- Svante Ingelsson — Stoke City · теперь агент записан
+- Martim Vasconcelos — SL Benfica U23 · теперь агент записан
+- Zé Franco — CD Santa Clara U23 · теперь агент записан
+- Rayan Kolli — Queens Park Rangers · теперь агент записан
+- Nash Taishi Higakure — RB Omiya Ardija · теперь агент записан
+- Salvador Rosales — Estoril Praia U23 · теперь агент записан
+- Shinta Hojo — Reilac Shiga · теперь агент записан
+- Federico Croci — Fiorentina Primavera · теперь агент записан
+- Leonardo Fajardo — Lecce Primavera · теперь агент записан
+- Isaac Smith — Barnsley FC · теперь агент записан
+- Minel Kujrakovic — Bologna Primavera · теперь агент записан
+- Denzel Seedorf — AC Milan Primavera · теперь агент записан
+- Dylan Scibilia — Torino Primavera · теперь агент записан
+- Lewys Twamley — Southend United · теперь агент записан
+- Keaton Ward — Barrow AFC · теперь агент записан
+- Facundo Gómez — Club Sportivo Italiano · теперь агент записан
+- Kai Jennings — Crawley Town · теперь агент записан
+- Jonatan Bogado — CA Brown (Adrogué) · теперь агент записан
+- Luciano Romero — CA Argentino (Merlo) · теперь агент записан
+- Giovanni Crociata — Igdir FK · теперь агент записан
+- Ethan Warne — King's Lynn Town · теперь агент записан
+- Carlos Dos Santos — Marine FC · теперь агент записан
+- Nathan Garrow — Stellenbosch FC · теперь агент записан
+- Marin France — Sydney FC II · теперь агент записан
+- Michael Abrokwa — Swedru All Blacks United FC · теперь агент записан
+- Boitumelo Malatjie — Kruger United FC · теперь агент записан
+- Aleksandar Vojnovic — Hwaseong FC · теперь агент записан
+- Ahoora Nabizadeh — Esteghlal FC · теперь агент записан
+- Milad Kor — Gol Gohar Sirjan FC · теперь агент записан
+- Maxime Ndong-Penda — TSG 1899 Hoffenheim II · теперь агент записан
+- Haythem Dhaou — Esperance Tunis · теперь агент записан
+- Abdelkader Guesmi — AS Marsa · теперь агент записан
+- Farouk Bougatfa — Club Athlétique Bizertin · теперь агент записан
+- Joshua Eze — SC Verl · теперь агент записан
+- Edoardo Torrielli — Virtus Entella · теперь агент записан
+- Daniel Ogunleye — Ebbsfleet United · теперь агент записан
+- Axel Kostelak — Club Social y Atlético Guillermo Brown · теперь агент записан
+- Ignacio Vallejos — Club Social y Atlético Guillermo Brown · теперь агент записан
+- Federico Croci — ACF Fiorentina · теперь агент записан
+- Juan Familia-Castillo — RKC Waalwijk · теперь агент записан
+- Weiner Martínez — Envigado FC · теперь агент записан
+- Santiago Jara — Club Sol de Mayo · теперь агент записан
+- Ben Lhassine Kone — Frosinone Calcio · теперь агент записан
+- Lasse Abildgaard — FC Eindhoven · теперь агент записан
+- Alberto Manzoni — Atalanta U23 · теперь агент записан
+- Sebastian Strappini — AC Perugia Calcio · теперь агент записан
+- Francesco Attanasio — AC Perugia Calcio · теперь агент записан
+- Francesco Zallu — AS Gubbio 1910 · теперь агент записан
+- Francesco Fabri — US Grosseto 1912 · теперь агент записан
+- Hubert Zwoźny — Korona Kielce · теперь агент записан
+- Musa Juwara — Pogon Szczecin · теперь агент записан
+- Jefferson Brenes — Bhayangkara Presisi Lampung FC · теперь агент записан
+- Szymon Danielewski — Lechia Gdansk · теперь агент записан
+- Jan Strzecki — Arka Gdynia · теперь агент записан
+- Pierce Holbrook — Philadelphia Union II · теперь агент записан
+- Skylar Kaplan — Los Angeles FC 2 · теперь агент записан
+- Sloan Morrison — Inter Miami CF II · теперь агент записан
+- Christian Yawanendji — Kigali FC · теперь агент записан
+- Lody Rodrigue Mwinyi — Amagaju FC · теперь агент записан
+- Riccardo Porcu — Cagliari Under 18 · теперь агент записан
+- Mirko Zaru — Cagliari Under 18 · теперь агент записан
+- Marco Cimaglia — Frosinone Under 18 · теперь агент записан
+- Mattia Michelis — Juventus Under 18 · теперь агент записан
+- Kelvin Palacios — CD Cruz Azul U21 · теперь агент записан
+- Simone Cecere — SSD Imperia 1923 · теперь агент записан
+- Kelvin Palacios — CD Cruz Azul U21 · теперь агент записан
+- Lynnt Audoor — Club Brugge KV · теперь агент записан
+- Louis Patris — Union Saint-Gilloise · теперь агент записан
+- Ángel Cassu — Academia Puerto Cabello B · теперь агент записан
+- José Araguache — Monagas SC B · теперь агент записан
+- Ángel Mota — Monagas SC B · теперь агент записан
+- Hernan Salazar — Monagas SC B · теперь агент записан
+- José Querales — Monagas SC B · теперь агент записан
+- Gabriel Molina — Atletico Avila F.C · теперь агент записан
+- Régis N'Do — Avs Futebol · теперь агент записан
+- Patryk Zaucha — Stal Stalowa Wola · теперь агент записан
+- Jan Kosmalski — Znicz Pruszkow · теперь агент записан
+- Furkan Çetinkaya — Corum FK · теперь агент записан
+- Mustafa Coşkun Tosun — Caykur Rizespor · теперь агент записан
+- Oğuzhan Ertem — Trabzonspor U19 · теперь агент записан
+- Ianis Stoica — CF Estrela Amadora · теперь агент записан
+- Tim Breithaupt — FC Augsburg · теперь агент записан
+- Kevin Villegas — Real Potosí · теперь агент записан
+- Peng Peng — Shenzhen Peng City · теперь агент записан
+- Congyao Yin — Henan FC · теперь агент записан
+- Song Nan — Qingdao West Coast · теперь агент записан
+- Zhaolei Kuang — Qingdao Hainiu · теперь агент записан
+- Constantin Kresin — FC Memmingen · теперь агент записан
+- Benjamin Omenlo — Schwaben Augsburg · теперь агент записан
+- Elvir Zukaj — Stuttgarter Kickers · теперь агент записан
+- Youri Baas — Ajax Amsterdam · теперь агент записан
+- Brynjólfur Willumsson — FC Groningen · теперь агент записан
+- Sebastian Strappini — Perugia Primavera · теперь агент записан
+- Francesco Gisotti — US Catanzaro U19 · теперь агент записан
+- Alessandro Dezio — Avellino Primavera · теперь агент записан
+- Abdul Majeed Al-Balushi — Al-Seeb Club · теперь агент записан
+- Vincenzo Testa — Napoli Primavera · теперь агент записан
+- Manuel Papa — Latina Primavera · теперь агент записан
+- Isaac Nortey — Bahla Club · теперь агент записан
+- Umberto Landucci — Pisa Primavera · теперь агент записан
+- Housem Ferchichi — ASD Modica Calcio · теперь агент записан
+- Papi — ASD Digiesse PraiaTortora · теперь агент записан
+- Matías Quiñónez — Independiente FBC · теперь агент записан
+- Allan Hardes — ASD Castrumfavara · теперь агент записан
+- Nassim Zouhri — Enna Calcio · теперь агент записан
+- Yan Priemko — Polonia Warsaw U19 · теперь агент записан
+- Filip Skwarczyński — Korona Kielce U19 · теперь агент записан
+- Anas Benomar — Raja Club Athletic · теперь агент записан
+- Anass Mostakim — Difaâ El Jadida · теперь агент записан
+- Przemyslaw Tobola — Sleza Wroclaw · теперь агент записан
+- Filip Tuliszka — Warta Gorzow Wielkopolski · теперь агент записан
+- Nikodem Juraszczyk — ROW 1964 Rybnik · теперь агент записан
+- Alessio Infrano — GS Arconatese · теперь агент записан
+- Gabriele Giardinelli — Siena FC · теперь агент записан
+- Antonio Pastore — Martina Calcio 1947 · теперь агент записан
+- Francesco Batignani — ASD Terranuova Traiana · теперь агент записан
+- Filippo Di Lieto — Mezzolara Calcio · теперь агент записан
+- Federico Dini — ASD Grassina · теперь агент записан
+- Panos Katseris — FC Lorient · теперь агент записан
+- Filip Skwarczyński — Korona Kielce II · теперь агент записан
+- Henri Bollmann — SG Wattenscheid 09 · теперь агент записан
+- Tristan Arndt — SV Bergisch Gladbach 09 · теперь агент записан
+- Luigi Romano — Paganese Calcio 1926 · теперь агент записан
+- Igor Brzyski — SK Sigma Olomouc · теперь агент записан
+- Allan Ackra — Clermont Foot 63 · теперь агент записан
+- Samy Chouchane — Dijon FCO · теперь агент записан
+- Abraham Ochante — Ayacucho FC · теперь агент записан
+- Tyler-Joel Boost — FSV Zwickau · теперь агент записан
+- Boil Tsvetkov — SV Schlebusch · теперь агент записан
+- Natanael Lundén — IFK Göteborg · теперь агент записан
+- Casper Andersson — Kalmar FF · теперь агент записан
+- Rami Kaib — Halmstads BK · теперь агент записан
+- Luis Morcillo — CD Extremadura 1924 · теперь агент записан
+- Celal Aydogan — KFC Uerdingen 05 · теперь агент записан
+- Yusuf İslam Atay — Serik Spor · теперь агент записан
+- Muhammed Eren — 12 Bingöl Spor · теперь агент записан
+- Christian De Amicis — SSD Atletico Ascoli · теперь агент записан
+- Alaa Jafer — Hapoel Acre · теперь агент записан
+- Zakhar Kravtsov — SKA Khabarovsk · теперь агент записан
+- Matvey Shavel — KamAZ Naberezhnye Chelny · теперь агент записан
+- Paolo Bighetti — Cremonese Primavera · теперь агент записан
+- Leonardo Invernizzi — Cremonese Primavera · теперь агент записан
+- Davide Buccheri — Lecco Primavera · теперь агент записан
+- Antonio Pisano — Lecco Primavera · теперь агент записан
+- Alberto Gilli — Reggiana Primavera · теперь агент записан
+- Sebastian Costantino — Virtus Entella Primavera · теперь агент записан
+- Hei-Wai Ma — Shaanxi Union · теперь агент записан
+- Haoyu Song — Shijiazhuang Gongfu · теперь агент записан
+- Oskar Mielcarek — KKS 1925 Kalisz · теперь агент записан
+- Yahya Idrissi-Regragui — Milan Futuro · теперь агент записан
+- Dragoș Albu — Corvinul Hunedoara · теперь агент записан
+- Gabriel Apur — Corvinul Hunedoara · теперь агент записан
+- Kévin Landry Bakinen — Türkischer SV Singen · теперь агент записан
+- Daniil Tushich — Dynamo Moscow II · теперь агент записан
+- Nemanja Jovic — Kalba FC · теперь агент записан
+- Facundo Velazco — CD Cobreloa · теперь агент записан
+- Nicolás Astete — Deportes Temuco · теперь агент записан
+- Dylan Arias — Club Deportes Iquique · теперь агент записан
+- Adriano Galleguillos — San Marcos de Arica · теперь агент записан
+- Cristóbal Nanning — CD Puerto Montt · теперь агент записан
+- Alan Di Pippa — Correcaminos de la UAT · теперь агент записан
+- Filip Stankovic — US Triestina · теперь агент записан
+- Alan Di Pippa — Correcaminos de la UAT · теперь агент записан
+- Kelvin Palacios — CD Cruz Azul Hidalgo · теперь агент записан
+- Adam Knotek — FC Zbrojovka Brno U19 · теперь агент записан
+- Vyacheslav Bardybakhin — Akron Tolyatti · теперь агент записан
+- Andrés Alarcón — Dinamo Makhachkala · теперь агент записан
+- Ivano Matas — NK BSK Bijelo Brdo · теперь агент записан
+- Amadou Camara — NK Opatija · теперь агент записан
+- Leon Ivanovic — OFK Beograd · теперь агент записан
+- Ale Martínez — CD Atlético Paso · теперь агент записан
+- Ryan Roberto — Shakhtar Donetsk · теперь агент записан
+- Maximiliano Zelaya — Miramar Misiones · теперь агент записан
+- Leonit Tahiri — FC Iserlohn 46/49 · теперь агент записан
+- Maximiliano Zelaya — Miramar Misiones · теперь агент записан
+- Alibek Davronov — Nasaf Qarshi · теперь агент записан
+- Artem Potapov — FC Andijon · теперь агент записан
+- Aimar Sher — Sarpsborg 08 FF · теперь агент записан
+- Foster Apetorgbor — Sandefjord Fotball · теперь агент записан
+- Sander Kartum — Aalesunds FK · теперь агент записан
+- Zymer Bytyqi — Kristiansund BK · теперь агент записан
+- Arturo Pedreño — Real Murcia Imperial · теперь агент записан
+- Mostafa Najafzadeh — KFUM-Kameratene Oslo · теперь агент записан
+- Jérémy Kumbi — Crossing Schaerbeek · теперь агент записан
+- Issam Rezig — Stade Mouscronnois · теперь агент записан
+- Lorrys Sob Fefen — USG Tertre-Hautrage · теперь агент записан
+- Alieu Badra Fatty — SV Viktoria Potsdam · теперь агент записан
+- Fabian André Jakobsen — FK Haugesund II · теперь агент записан
+- Eliano Mara — OFI Crete U19 · теперь агент записан
+- Mathias Dessingué — Madla IL · теперь агент записан
+- Grigorios Golfinos — AEK Athens U19 · теперь агент записан
+- Dimitrios Sioutas — AEK Athens U19 · теперь агент записан
+- Vasilios Maglogiannis — Atromitos Athens U19 · теперь агент записан
+- Benjamín Moreno — CD Cobresal · теперь агент записан
+- Mario Chorén — CF Calamocha · теперь агент записан
+- John Lagbel — Avshar Ararat · теперь агент записан
+- Balla Camara — Jamono Fatick FC · теперь агент записан
+- Melinos Kais — Pafos FC · теперь агент записан
+- André Amaral — Kaspiy Aktau · теперь агент записан
+- Bas Van den Eynden — Beerschot VA · теперь агент записан
+- Matteo Bisarre — RFC Seraing · теперь агент записан
+- Boby Bossu — 1.FC Düren · теперь агент записан
+- Al-Amin Khalid — FK Kauno Zalgiris B · теперь агент записан
+- Kabir Adetunji — FK Jonava · теперь агент записан
+- Ivan Anistratenko — FK Ekranas Panevezys (2020) · теперь агент записан
+- Danny Faundez — Louisville City FC · теперь агент записан
+- Óscar Barrios — Juticalpa FC · теперь агент записан
+- Delmar Suazo — Club Atlético Independiente · теперь агент записан
+- Isaac Arias — CD Choloma · теперь агент записан
+- Lamin Modou Ngum — ND Ilirija 1911 · теперь агент записан
+- Kévin Pegourie — Paris Saint-Germain U17 · теперь агент записан
+- Dominik Simic — NK Rudar Velenje · теперь агент записан
+- Maj Skoflek — ND Dravinja Kostroj · теперь агент записан
+- Tomislav Grdenic — NK Brezice 1919 · теперь агент записан
+- Oleksandr Postemskyi — Lokomotyv Kyiv · теперь агент записан
+- Francisco Jesús Ledesma — FC Fiorentino · теперь агент записан
+- Fabian André Jakobsen — FK Haugesund · теперь агент записан
+- Berat Gjoni — FC Luzern U19 · теперь агент записан
+- Elijah Agho — FC Aarau U19 · теперь агент записан
+- Samuel Pehe — C'Chartres Football U19 · теперь агент записан
+- Timur Ivanov — ML Vitebsk · теперь агент записан
+- Julian Stange — 1.FC Köln U17 · теперь агент записан
+- Bennet Wagner — 1.FSV Mainz 05 U17 · теперь агент записан
+- Bennet Birtner — Borussia Dortmund U17 · теперь агент записан
+- Jonathan John — Naftan Novopolotsk · теперь агент записан
+- Niklas Herber — FC Bayern Munich U17 · теперь агент записан
+- Burak Uzun — FC Schalke 04 U17 · теперь агент записан
+- Eray Sayik — FC Schalke 04 U17 · теперь агент записан
+- Lukas Girkin — Fortuna Düsseldorf U17 · теперь агент записан
+- Danylo Malikov — Fortuna Düsseldorf U17 · теперь агент записан
+- Oumar Diene — US Ouakam · теперь агент записан
+- Matías Beltrán — Concón National · теперь агент записан
+- Vicente Armijo — Atlético Colina · теперь агент записан
+- El Hadji Ibrahima Sow — AS Dakar Sacré Cœur · теперь агент записан
+- Matías Beltrán — Concón National · теперь агент записан
+- Vicente Armijo — Atlético Colina · теперь агент записан
+- Mauricio Roldán — Club Rubio Ñu · теперь агент записан
+- Ismaël Houmadi — Istres Football Club · теперь агент записан
+- Colin Algner — SCR Altach Juniors · теперь агент записан
+- Anes Imocanin — HNK Capljina · теперь агент записан
+- Riyad Boussaha — Nîmes Olympique U17 · теперь агент записан
+- Keshawn Pownall — Fortuna Heddesheim · теперь агент записан
+- Ryan Williams — Bengaluru FC · теперь агент записан
+- Konsam Akash Singh — FC Goa · теперь агент записан
+- Saturnin Allagbé — FC Chauray · теперь агент записан
+- Mauricio Roldán — Club Rubio Ñu · теперь агент записан
+- Guy Hadida — Maccabi Petah Tikva · теперь агент записан
+- Junior Nhampule — Eintracht Frankfurt U19 · теперь агент записан
+- Osagie Okungbowa — SC Freiburg U19 · теперь агент записан
+- Elias Frey — SV Werder Bremen U19 · теперь агент записан
+- Marco Reiterer — Deutschlandsberger SC · теперь агент записан
+- Adel Cikotic — FC Koper U19 · теперь агент записан
+- Otto Håkansson — FC Rosengård · теперь агент записан
+- Liam Bengtsson — Hässleholms IF · теперь агент записан
+- Mylan Houtekie-Pellegrino — AS Monaco U19 · теперь агент записан
+- Zé Franco — CD Santa Clara B · теперь агент записан
+- Guilherme Desembargador — FC Serpa · теперь агент записан
+- Antonio Di Gregorio — Avellino Under 17 · теперь агент записан
+- Leon Ivanovic — OFK Beograd U19 · теперь агент записан
+- Lutfi Dalipi — FC Vaduz · теперь агент записан
+- Agon Wang — AKA St. Pölten U16 · теперь агент записан
+- Felix Hummer — AKA St. Pölten U18 · теперь агент записан
+- Agon Wang — AKA St. Pölten U18 · теперь агент записан
+- Riccardo Angelini — Bologna Under 17 · теперь агент записан
+- Vittorio Tesei — Cesena Under 17 · теперь агент записан
+- Milad Hassanzada — AKA Tirol U18 · теперь агент записан
+- Jordan Courtney-Perkins — Sydney FC · теперь агент записан
+- Marin France — Sydney FC · теперь агент записан
+- Brajdi Koci — KS Burreli · теперь агент записан
+- Rayane Ayikoue — FC Metz U17 · теперь агент записан
+- Samba Junior Doumbia — LOSC Lille U17 · теперь агент записан
+- Emmanuel Vanbeselaere — RC Lens U17 · теперь агент записан
+- Marck Okanza — Red Star FC U17 · теперь агент записан
+- Mike Monsio Ossoulo — FC Valenciennes U17 · теперь агент записан
+- Yanis Parisot — AS Nancy-Lorraine U19 · теперь агент записан
+- Cristiano De Castro Rolo — FC Metz U19 · теперь агент записан
+- Mohammad Choumer — Akhaa Al-Ahly SC · теперь агент записан
+- Romaric Yapi — FC Lahti · теперь агент записан
+- Mohammed Abdelrahman — Al-Khor SC · теперь агент записан
+- Dylan Nzamba — US Orléans B · теперь агент записан
+- Afrim Drmaku — FC Luzern U17 · теперь агент записан
+- Jovan Ivanisevic — FK Sarajevo · теперь агент записан
+- Dukan Ahmeti — NK Istra 1961 · теперь агент записан
+- Jean Cieslinski — RSC Anderlecht U18 · теперь агент записан
+- Mahamat-Abba Abakar — Standard Liège U18 · теперь агент записан
+- Yaasir Faz — KVC Westerlo U18 · теперь агент записан
+- Marco Francisco — Atlético Fútbol Club · теперь агент записан
+- Bilal Bayor-Issakou — VV St. Truiden U18 · теперь агент записан
+- Adrián Popoff — San Francisco FC · теперь агент записан
+- Joel Valencia — CD Árabe Unido · теперь агент записан
+- David Castillo — Herrera FC · теперь агент записан
+- Madi Tandia — Angers SCO U19 · теперь агент записан
+- Rin Ahmeti — FC Prishtina · теперь агент записан
+- Jaden Choisy — Stade Brest 29 U19 · теперь агент записан
+- Lis Demiri — FC Vushtrria · теперь агент записан
+- Axel Aldana Gallegos — Richmond Kickers · теперь агент записан
+- Theo Klein — Union Omaha · теперь агент записан
+- Tomislav Jagic — NK Aluminij Kidricevo · теперь агент записан
+- Yun-sung Chang — East Coast Bays AFC · теперь агент записан
+- Muhammed Diame Pape — Duqara Club · теперь агент записан
+- Mama Baldé — FC Sochaux-Montbéliard U17 · теперь агент записан
+- Allan Tshimanga — Renaissance AEC Mons · теперь агент записан
+- Samir Taylor — Deportivo Saprissa · теперь агент записан
+- José Arturo Tello — Escorpiones de Belén · теперь агент записан
+- Claudy Matanda Makuala — Beerschot VA U21 · теперь агент записан
+- William-Samuel Katiete Wanga — Beerschot VA U21 · теперь агент записан
+- Jerson Lora — Matagalpa FC · теперь агент записан
+- Sheriff Mohammed Sheriff — FK Banga Gargzdai · теперь агент записан
+- Vaidas Magdušauskas — FK Banga Gargzdai · теперь агент записан
+- Augustas Valuckas — FA Siauliai · теперь агент записан
+- Magnus Dadi Ottesen — Fylkir Reykjavík · теперь агент записан
+- Julián Montenegro — FK Lovcen Cetinje · теперь агент записан
+- Karl Gameni Wassom — Riga FC · теперь агент записан
+- Ibrahim Rogo — FK Zeljeznicar Sarajevo U17 · теперь агент записан
+- Eloi Gómez — Ajax Amsterdam U19 · теперь агент записан
+- Mekhrubon Karimov — Ravshan Kulob · теперь агент записан
+- Jaydion Polonius — Sparta Rotterdam U19 · теперь агент записан
+- Alessandro Granatello — Karlsruher SC U17 · теперь агент записан
+- Ben Herr — SC Freiburg U17 · теперь агент записан
+- Francesco Ruggero — SV Waldhof Mannheim U17 · теперь агент записан
+- Paul Wiegand — SV Waldhof Mannheim U17 · теперь агент записан
+- Yme Bruinsma — SC Cambuur-Leeuwarden U21 · теперь агент записан
+- Noah Alao — 1.FC Nürnberg U17 · теперь агент записан
+- Luis Kusche — 1.FC Nürnberg U17 · теперь агент записан
+- Niklas Herber — FC Bayern Munich U17 · теперь агент записан
+- Veit Bartsch — TSV 1860 München U17 · теперь агент записан
+- Erion Saiti — TSV 1860 München U17 · теперь агент записан
+- Shevin-Heinz Matondo — FC Viktoria Köln U19 · теперь агент записан
+- Junior Niaoré — FC Nantes U17 · теперь агент записан
+- Luka Jakovic — Arminia Bielefeld U17 · теперь агент записан
+- Arthur Kloos — SV Werder Bremen U17 · теперь агент записан
+- Favor James-Omobude — SV Werder Bremen U17 · теперь агент записан
+- Samir Taylor — Deportivo Saprissa · теперь агент записан
+- Ali Omar — Dumbarton FC · теперь агент записан
+- Marko Bajars — Hertha BSC U19 · теперь агент записан
+- Ulices Delgado — CA All Boys · теперь агент записан
+- Emilio Di Fulvio — CA Colegiales · теперь агент записан
+- Axel Kostelak — Club Social y Atlético Guillermo Brown · теперь агент записан
+- Ignacio Vallejos — Club Social y Atlético Guillermo Brown · теперь агент записан
+- Julian Stange — 1.FC Köln U17 · теперь агент записан
+- Emilio Velosa — FSV Frankfurt U17 · теперь агент записан
+- Jerome Glücklich — FSV Frankfurt U17 · теперь агент записан
+- Blendion Krasniqi — SV Darmstadt 98 U17 · теперь агент записан
+- Benjamin Jusufovic — SV Sandhausen U17 · теперь агент записан
+- Elias Seemann — TSG 1899 Hoffenheim U17 · теперь агент записан
+- Santiago Jara — Club Sol de Mayo · теперь агент записан
+- Damian Striver — FC Twente Enschede U19 · теперь агент записан
+- Bennet Wagner — 1.FSV Mainz 05 U17 · теперь агент записан
+- Lukas Girkin — Fortuna Düsseldorf U17 · теперь агент записан
+- Danylo Malikov — Fortuna Düsseldorf U17 · теперь агент записан
+- Junior Nhampule — Eintracht Frankfurt U19 · теперь агент записан
+- Fernando Rodríguez — CA Boca Juniors II · теперь агент записан
+- Dodji Amegan — SpVgg Greuther Fürth U19 · теперь агент записан
+- Valentin Kaminski — Rot-Weiß Erfurt U19 · теперь агент записан
+- Ángel Acosta — CA Vélez Sarsfield II · теперь агент записан
+- Facundo Salinas — CA Vélez Sarsfield II · теперь агент записан
+- Ramiro Gagliardi — CSD Defensa y Justicia II · теперь агент записан
+- Julian Islas — CA Independiente II · теперь агент записан
+- Thomás Villafañe — Instituto ACC II · теперь агент записан
+- Lisandro Musso — CA Central Córdoba (SdE) II · теперь агент записан
+- Alejo Navarro — CA Newell's Old Boys II · теперь агент записан
+- Tommy Merand — Montpellier HSC U17 · теперь агент записан
+- Hugo Serra-Ricard — Olympique Rovenain U17 · теперь агент записан
+- Vyacheslav Shataev — FC Tver · теперь агент записан
+- Danila Smirnov — Dinamo St. Petersburg · теперь агент записан
+- Rostislav Zaretskiy — SKA Khabarovsk 2 · теперь агент записан
+- Fernando Rodríguez — CA Boca Juniors II · теперь агент записан
+- Ángel Acosta — CA Vélez Sarsfield II · теперь агент записан
+- Facundo Salinas — CA Vélez Sarsfield II · теперь агент записан
+- Ramiro Gagliardi — CSD Defensa y Justicia II · теперь агент записан
+- Julian Islas — CA Independiente II · теперь агент записан
+- Thomás Villafañe — Instituto ACC II · теперь агент записан
+- Lisandro Musso — CA Central Córdoba (SdE) II · теперь агент записан
+- Alejo Navarro — CA Newell's Old Boys II · теперь агент записан
 
-## Сменил клуб — 5264
+## Сменил клуб — 5672
 
-- Matías Satas: CA Boca Juniors II → CA Boca Juniors
-- Matías Satas: CA Boca Juniors II → CA Boca Juniors
-- Mateo Martínez: Racing Club II → Racing Club
-- Mateo Martínez: Racing Club II → Racing Club
-- Álvaro Busso: CA Vélez Sarsfield II → CA Vélez Sarsfield
-- Franco Villalba: CA Vélez Sarsfield II → CA Vélez Sarsfield
-- Agustín Cortez: CA Vélez Sarsfield II → CA Vélez Sarsfield
-- Leo Cristaldo: CA Vélez Sarsfield II → CA Vélez Sarsfield
-- Simón Prima: CA Vélez Sarsfield II → CA Vélez Sarsfield
-- Álvaro Busso: CA Vélez Sarsfield II → CA Vélez Sarsfield
-- Franco Villalba: CA Vélez Sarsfield II → CA Vélez Sarsfield
-- Agustín Cortez: CA Vélez Sarsfield II → CA Vélez Sarsfield
-- Leo Cristaldo: CA Vélez Sarsfield II → CA Vélez Sarsfield
-- Thiago Baroni: CA Talleres II → CA Talleres
-- Gonzalo Nuccio: CA Talleres II → CA Talleres
-- Simón Prima: CA Vélez Sarsfield II → CA Vélez Sarsfield
-- Bruno Trey: CA Talleres II → CA Talleres
-- Lautaro Ortiz: CA Talleres II → CA Talleres
-- Ignacio Alastra: CA Talleres II → CA Talleres
-- Thiago Laplace: CA Lanús II → CA Lanús
-- Santino Gianini: AA Argentinos Juniors II → AA Argentinos Juniors
-- Santiago Silveira: AA Argentinos Juniors II → AA Argentinos Juniors
-- Facundo Carrizo: AA Argentinos Juniors II → AA Argentinos Juniors
-- Gastón Bouhier: AA Argentinos Juniors II → AA Argentinos Juniors
-- Alan Alcaraz: AA Argentinos Juniors II → AA Argentinos Juniors
-- Benjamín Rey: AA Argentinos Juniors II → AA Argentinos Juniors
-- Thiago Baroni: CA Talleres II → CA Talleres
-- Gonzalo Nuccio: CA Talleres II → CA Talleres
-- Bruno Trey: CA Talleres II → CA Talleres
-- Lautaro Ortiz: CA Talleres II → CA Talleres
-- Ignacio Alastra: CA Talleres II → CA Talleres
-- Thiago Laplace: CA Lanús II → CA Lanús
-- Santino Gianini: AA Argentinos Juniors II → AA Argentinos Juniors
-- Santiago Silveira: AA Argentinos Juniors II → AA Argentinos Juniors
-- Joel Medina: CA Independiente II → CA Independiente
-- Facundo Carrizo: AA Argentinos Juniors II → AA Argentinos Juniors
-- Gastón Bouhier: AA Argentinos Juniors II → AA Argentinos Juniors
-- Alan Alcaraz: AA Argentinos Juniors II → AA Argentinos Juniors
-- Benjamín Rey: AA Argentinos Juniors II → AA Argentinos Juniors
-- Pablo Aguiar: Club de Gimnasia y Esgrima La Plata II → Club de Gimnasia y Esgrima La Plata
-- Joel Medina: CA Independiente II → CA Independiente
-- Martín Úbeda: Gimnasia y Esgrima de Mendoza II → Gimnasia y Esgrima de Mendoza
-- Pablo Aguiar: Club de Gimnasia y Esgrima La Plata II → Club de Gimnasia y Esgrima La Plata
-- Joaquín Medina: Instituto ACC II → Instituto ACC
-- Lorenzo Albarracín: Instituto ACC II → Instituto ACC
-- Martín Úbeda: Gimnasia y Esgrima de Mendoza II → Gimnasia y Esgrima de Mendoza
-- Joaquín Medina: Instituto ACC II → Instituto ACC
-- Lorenzo Albarracín: Instituto ACC II → Instituto ACC
-- Tiziano Ramirez: CA Central Córdoba (SdE) II → CA Central Córdoba (SdE)
-- Tiziano Ramirez: CA Central Córdoba (SdE) II → CA Central Córdoba (SdE)
-- Erkka Oikarinen: Jippo Joensuu → Jippo Joensuu II
-- Verneri Vainikainen: Jippo Joensuu → Jippo Joensuu II
-- Eeli Kinnunen: Jippo Joensuu → Jippo Joensuu II
-- Terrence Smith: Jippo Joensuu → Jippo Joensuu II
-- Timi Heikkinen: Mikkelin Palloilijat → Mikkelin Palloilijat II
-- Ville Laiho: Mikkelin Palloilijat → Mikkelin Palloilijat II
-- Aatu Tarvainen: Mikkelin Palloilijat U18 → Mikkelin Palloilijat II
-- Oliver Häyhänen: Mikkelin Palloilijat → Mikkelin Palloilijat II
-- Joel Huovinen: JJK Jyväskylä U18 → JJK Jyväskylä II
-- Otto Hänninen: JJK Jyväskylä U18 → JJK Jyväskylä II
-- Ville Nalli: JJK Jyväskylä U18 → JJK Jyväskylä II
-- Samuel Kähäri: JJK Jyväskylä U18 → JJK Jyväskylä II
-- Mico Nykänen: JJK Jyväskylä U18 → JJK Jyväskylä II
-- Luka Kautto: JJK Jyväskylä U18 → JJK Jyväskylä II
-- Aksel Pitkänen: JJK Jyväskylä U18 → JJK Jyväskylä II
-- Valtteri Nenonen: JJK Jyväskylä U18 → JJK Jyväskylä II
-- Eetu Kasakkamäki: JJK Jyväskylä U18 → JJK Jyväskylä II
-- Matias Nygrén: JJK Jyväskylä U18 → JJK Jyväskylä II
-- Laszlo Matias Korsos: JJK Jyväskylä U18 → JJK Jyväskylä II
-- Misael Lahtinen: JJK Jyväskylä U18 → JJK Jyväskylä II
-- Leevi Katainen: JJK Jyväskylä U18 → JJK Jyväskylä II
-- Neo Nygren: JJK Jyväskylä U18 → JJK Jyväskylä II
-- Veeti Liukkonen: JJK Jyväskylä U18 → JJK Jyväskylä II
-- Toivo Jalava: JJK Jyväskylä U18 → JJK Jyväskylä II
-- Joona Lilja: JJK Jyväskylä U18 → JJK Jyväskylä II
-- Heikki Pitkänen: JJK Jyväskylä U18 → JJK Jyväskylä II
-- Max Nykänen: JJK Jyväskylä U18 → JJK Jyväskylä II
-- Mico Kinnunen: Kuopion Palloseura U18 → Kuopion Palloseura III
-- Jere Hinkkanen: PEPO Lappeenranta → LAUTP Lauritsala
-- Younes Rached: Без клуба → Al-Tahaddy SC
-- Anthony Motosuna: Kashima Antlers U18 → Kashima Antlers
-- Minato Yoshida: Kashima Antlers U18 → Kashima Antlers
-- Asuto Fujita: Kawasaki Frontale U18 → Kawasaki Frontale
-- Tianhai Quan: Kawasaki Frontale U18 → Kawasaki Frontale
-- Hiroto Ogawa: Kawasaki Frontale U18 → Kawasaki Frontale
-- Leedo Morii: Sanfrecce Hiroshima U18 → Sanfrecce Hiroshima
-- Rento Noguchi: Sanfrecce Hiroshima U18 → Sanfrecce Hiroshima
-- Hiroto Ota: Sanfrecce Hiroshima U18 → Sanfrecce Hiroshima
-- Minato Hara: Sanfrecce Hiroshima U18 → Sanfrecce Hiroshima
-- Narumi Takahashi: Sanfrecce Hiroshima U18 → Sanfrecce Hiroshima
-- Raku Sato: Kashiwa Reysol U18 → Kashiwa Reysol
-- Ryo Igarashi: Kashiwa Reysol U18 → Kashiwa Reysol
-- Kaiji Chonan: Kashiwa Reysol U18 → Kashiwa Reysol
-- Yuito Kamo: Kashiwa Reysol U18 → Kashiwa Reysol
-- Matthew Watanabe: FC Tokyo U18 → FC Tokyo
-- Yuma Nobata: Gamba Osaka U18 → Gamba Osaka
-- Yuya Yokoi: Gamba Osaka U18 → Gamba Osaka
-- Kaita Maruoka: Gamba Osaka U18 → Gamba Osaka
-- Kosuke Murata: Gamba Osaka U18 → Gamba Osaka
-- Yoshiki Fujimoto: Gamba Osaka U18 → Gamba Osaka
-- Arata Okamoto: Gamba Osaka U18 → Gamba Osaka
-- Stepan Dyntar: AC Sparta Prague U19 → AC Sparta Prague B
-- Chinguun Bolorbold: AC Sparta Prague U19 → AC Sparta Prague B
-- Ondrej Penxa: AC Sparta Praha → AC Sparta Prague B
-- Ondrej Bleha: FK Pribram → FK Pribram B
-- Roger Faye: FK Pribram → FK Pribram B
-- Filip Zapotocny: FK Pribram → FK Pribram B
-- Alexandr Barta: FK Pribram → FK Pribram B
-- Daniel Rousar: FK Pribram → FK Pribram B
-- Adam Cadek: FK Pribram → FK Pribram B
-- Danyil Dolechek: FK Pribram → FK Pribram B
-- Zekinho Apea: FK Pribram → FK Pribram B
-- David Barcot: SK Slavia Prague B → SK Slavia Prague U20
-- Ondrej Cervenka: SK Slavia Prague U19 → SK Slavia Prague U20
-- Ibrahim El Nagaawy: SK Slavia Prague B → SK Slavia Prague U20
-- Victor Uduebo: SK Slavia Prague B → SK Slavia Prague U20
-- Adam Prochazka: SK Slavia Prague U19 → SK Slavia Prague U20
-- Michal Folprecht: FK Dukla Prague U19 → FK Dukla Prague B
-- Denis Zamazal: FK Dukla Prague → FK Dukla Prague B
-- Lukas Kostka: FK Dukla Prague → FK Dukla Prague B
-- Michal Kroupa: FK Dukla Prague → FK Dukla Prague B
-- Arouna Ouattara: FK Pardubice → FK Pardubice B
-- David Holcapek: FK Pardubice U19 → FK Pardubice B
-- Jiri Zima: FK Pardubice → FK Pardubice B
-- Martin Reil: FK Pardubice → FK Pardubice B
-- Matej Fajt: FK Pardubice U19 → FK Pardubice B
-- Ludek Nemecek: FK Teplice → FK Teplice B
-- Artem Garzha: FK Teplice → FK Teplice B
-- Matyas Vagner: FC Hradec Kralove → FC Hradec Kralove B
-- Stepan Ponikelsky: FC Hradec Kralove → FC Hradec Kralove B
-- Tadeas Marousek: SK Dynamo Ceske Budejovice U19 → SK Dynamo Ceske Budejovice
-- Petr Filip: SK Dynamo Ceske Budejovice U19 → SK Dynamo Ceske Budejovice
-- Ivan Grygoruk: SK Dynamo Ceske Budejovice U19 → SK Dynamo Ceske Budejovice
-- Krystof Karban: FK Jablonec → FK Jablonec B
-- David Nykrin: FK Jablonec → FK Jablonec B
-- Haruki Watanabe: Tokyo Verdy U18 → Tokyo Verdy
-- Cheick Sezar Camara: Tokyo Verdy U18 → Tokyo Verdy
-- Matej Hacaperka: FC Viktoria Plzen U19 → FC Viktoria Plzen B
-- Chisom Taichi Odeike: Nagoya Grampus U18 → Nagoya Grampus
-- Yuzo Takeuchi: Nagoya Grampus U18 → Nagoya Grampus
-- Sakuto Fukaya: Nagoya Grampus U18 → Nagoya Grampus
-- Rekuto Shiraogawa: Nagoya Grampus U18 → Nagoya Grampus
-- Nicolas Chumlen: FC Viktoria Plzen U19 → FC Viktoria Plzen B
-- Jindrich Musil: FC Slovan Liberec → FC Slovan Liberec B
-- Takezo Fujikawa: Avispa Fukuoka U18 → Avispa Fukuoka
-- Shohei Takemoto: Avispa Fukuoka U18 → Avispa Fukuoka
-- Jakub Siman: Bohemians Prague 1905 → Bohemians Prague 1905 B
-- Hikaru Maeda: Avispa Fukuoka U18 → Avispa Fukuoka
-- Jakub Tichy: Bohemians Prague 1905 → Bohemians Prague 1905 B
-- Oliver Mikuda: Bohemians Prague 1905 → Bohemians Prague 1905 B
-- Matej Suryn: Bohemians Prague 1905 → Bohemians Prague 1905 B
-- Marek Obdrzalek: FK Mlada Boleslav → FK Mlada Boleslav B
-- Filip Kolar: FK Mlada Boleslav → FK Mlada Boleslav B
-- Jan Knobloch: FK Mlada Boleslav U19 → FK Mlada Boleslav B
-- Matyas Kodera: FK Mlada Boleslav U19 → FK Mlada Boleslav B
-- Jan Jinoch: FK Mlada Boleslav → FK Mlada Boleslav B
-- Arnie Kasa: Gala Fairydean Rovers FC → Berwick Rangers FC
-- Andrei Dăncuș: FCSB → Concordia Chiajna
-- Mihai Toma: FCSB → Concordia Chiajna
-- David Popa: FCSB → Concordia Chiajna
-- Alexandru Stoian: FCSB → Concordia Chiajna
-- Tudor Coșa: FC Universitatea Cluj → Politehnica Timișoara
-- Alin Techereș: FC Universitatea Cluj → Politehnica Timișoara
-- Ciaran Diver: Johnstone Burgh FC → Kilwinning Rangers FC
-- Alexandru Maxim: Universitatea Craiova → CSM Slatina
-- Mihnea Rădulescu: Universitatea Craiova → CSM Slatina
-- György Papp: FK Csikszereda Miercurea Ciuc → CSA Steaua
-- Luca Noveli: FK Csikszereda Miercurea Ciuc → CSA Steaua
-- Előd Tóth-Pál: FK Csikszereda Miercurea Ciuc → CSA Steaua
-- Felipe Castillo: Técnico Universitario → Técnico Universitario U19
-- Cristhian Ortiz: Orense SC → Orense SC U19
-- Viktor Kun: CFR Cluj → CSM Olimpia Satu Mare
-- Mateo Miclăuș: CFR Cluj → CSM Olimpia Satu Mare
-- Răzvan Gligor: CFR Cluj → CSM Olimpia Satu Mare
-- Cosmin Matei: CFR Cluj → CSM Olimpia Satu Mare
-- Denis Zanc: Corvinul Hunedoara → Gloria Bistrita
-- Luca Banu: FCV Farul Constanta → FC Metaloglobus Bucharest
-- Bogdan Ungureanu: FC Rapid 1923 → CSL Ștefăneștii de Jos
-- Ştefan Senciuc: FC Rapid 1923 → CSL Ștefăneștii de Jos
-- Andrei Șucu: FC Rapid 1923 → CSL Ștefăneștii de Jos
-- Janne Hietalahti: HJK Klubi 04 Helsinki → HJK Helsinki U18
-- Dion Zaberxha: HJK Klubi 04 Helsinki → HJK Helsinki U18
-- Ruben Barrett: HJK Klubi 04 Helsinki → HJK Helsinki U18
-- Adam Zaitra: HJK Klubi 04 Helsinki → HJK Helsinki U18
-- Neko Peltola: HJK Klubi 04 Helsinki → HJK Helsinki U18
-- Robert Mihhalevski: HJK Klubi 04 Helsinki → HJK Helsinki U18
-- Qurib Adetola: HJK Klubi 04 Helsinki → HJK Helsinki U18
-- Jay De Nascimento: HJK Klubi 04 Helsinki → HJK Helsinki U18
-- Samuel Salo: HJK Klubi 04 Helsinki → HJK Helsinki U18
-- Noah Rossi: IF Gnistan → IF Gnistan U18
-- Samuel Heikari: IF Gnistan → IF Gnistan U18
-- Jeff Selenge: IF Gnistan → IF Gnistan U18
-- Kosmo Launiala: IF Gnistan → IF Gnistan U18
-- Lucas Huttunen: SJK Seinäjoki III → SJK Seinäjoki U18
-- Eeli Mäkelä: SJK Seinäjoki III → SJK Seinäjoki U18
-- Iiro Kangasniemi: SJK Seinäjoki II → SJK Seinäjoki U18
-- Oliver Pihlaja: SJK-j Seinäjoki → SJK Seinäjoki U18
-- Oliver Eteläaho: SJK Seinäjoki III → SJK Seinäjoki U18
-- Jaakko Matinlauri: SJK Seinäjoki III → SJK Seinäjoki U18
-- Eeli Lähteenmäki: SJK-j Seinäjoki → SJK Seinäjoki U18
-- Arvo Asumus: SJK Seinäjoki III → SJK Seinäjoki U18
-- Luka Kuusisto: SJK Seinäjoki III → SJK Seinäjoki U18
-- Daniel Mbumba: SJK Seinäjoki III → SJK Seinäjoki U18
-- Hermanni Honkola: SJK Seinäjoki III → SJK Seinäjoki U18
-- Riku Piekkanen: Käpylän Pallo → Käpylän Pallo U18
-- Otto Heinonen: Käpylän Pallo → Käpylän Pallo U18
-- Chris Malinen: Käpylän Pallo → Käpylän Pallo U18
-- Toivo Koivuranta: Käpylän Pallo → Käpylän Pallo U18
-- Sisu Saarinen: Grankulla IFK II → Grankulla IFK U18
-- Topias Kärkkäinen: Grankulla IFK II → Grankulla IFK U18
-- Gonçalo da Silva: SL Benfica B → SL Benfica U23
-- Rui Silva: SL Benfica B → SL Benfica U23
-- José Neto: SL Benfica → SL Benfica U23
-- Leandro Martins: SL Benfica B → SL Benfica U23
-- Duarte Soares: SL Benfica B → SL Benfica U23
-- Diogo Coelho: SL Benfica B → SL Benfica U23
-- Henrik Asula: Turun Palloseura → Turun Palloseura U18
-- Miguel Figueiredo: SL Benfica B → SL Benfica U23
-- Olivio Tomé: SL Benfica B → SL Benfica U23
-- Dudu: SL Benfica B → SL Benfica U23
-- Tiago Rodrigues: SL Benfica B → SL Benfica U23
-- Francisco Silva: SL Benfica B → SL Benfica U23
-- Peter Edokpolor: SL Benfica B → SL Benfica U23
-- Felipe Lima: SL Benfica B → SL Benfica U23
-- Miguel Gouveia: Sporting CP B → Sporting CP U23
-- Atanásio: Sporting CP B → Sporting CP U23
-- Rafael Mota: Sporting CP B → Sporting CP U23
-- Afonso Lee: Sporting CP B → Sporting CP U23
-- Diego Coxi: Sporting CP B → Sporting CP U23
-- Rayhan Momade: Sporting CP B → Sporting CP U23
-- Catarino: Sporting CP B → Sporting CP U23
-- Rafael Besugo: Sporting CP B → Sporting CP U23
-- Rafael Camacho: Sporting CP B → Sporting CP U23
-- Leonardo Varela: Sporting CP B → Sporting CP U23
-- Sebastián Osorio: Sporting CP B → Sporting CP U23
-- Gabriel Silva: Sporting CP B → Sporting CP U23
-- Gabriel Cabral: FC Famalicão → FC Famalicão U23
-- Vojin Serafimovic: FC Famalicão → FC Famalicão U23
-- Matheus Mattara: FC Famalicão → FC Famalicão U23
-- Mathis Jangéal: FC Famalicão → FC Famalicão U23
-- Aleksandar Vulic: FC Vizela → FC Vizela U23
-- Pedro Souza: FC Vizela → FC Vizela U23
-- Atte Salmi: JJK Jyväskylä → JJK Jyväskylä U18
-- Lauri Suutarinen: JJK Jyväskylä → JJK Jyväskylä U18
-- Veikko Ojala: JJK Jyväskylä → JJK Jyväskylä U18
-- Luis Mina: FC Vizela → FC Vizela U23
-- Daniel Wacklin: JJK Jyväskylä → JJK Jyväskylä U18
-- Jesse Hautanen: Äänekosken Huima → JJK Jyväskylä U18
-- Nikolas Liimatainen: JJK Jyväskylä → JJK Jyväskylä U18
-- Moustapha Sanogo: FC Vizela → FC Vizela U23
-- Cristián Cañozales: FC Vizela → FC Vizela U23
-- Lucas Antañón: FC Vizela → FC Vizela U23
-- Daniel Nolasco: Leixões SC → Leixões SC U23
-- Lenni Rainerma: JJK Jyväskylä → JJK Jyväskylä U18
-- Veikka Rättö: FC Lahti → FC Lahti U18
-- António Gonçalves: Leixões SC → Leixões SC U23
-- Agustin De Armas: Leixões SC → Leixões SC U23
-- João Assunção: Leixões SC → Leixões SC U23
-- Arthur Baggio: Leixões SC → Leixões SC U23
-- Kaique: Leixões SC → Leixões SC U23
-- Morufdeen Moshood: Leixões SC → Leixões SC U23
-- Janderson: Moreirense FC → Moreirense FC Sub-23
-- Afonso Assis: Moreirense FC → Moreirense FC Sub-23
-- Jimi Gower: Moreirense FC → Moreirense FC Sub-23
-- Afonso Vieira: Moreirense FC → Moreirense FC Sub-23
-- Michael Dacosta: Moreirense FC → Moreirense FC Sub-23
-- Neneca: CD Santa Clara → CD Santa Clara U23
-- Tomé Sousa: CD Santa Clara B → CD Santa Clara U23
-- Rodrigo Dias: CD Santa Clara B → CD Santa Clara U23
-- Zé Franco: CD Santa Clara B → CD Santa Clara U23
-- Edgar Antunes: CD Santa Clara B → CD Santa Clara U23
-- João Vilela: CD Santa Clara B → CD Santa Clara U23
-- Cristiano Fructuoso: CD Santa Clara B → CD Santa Clara U23
-- Seydou Fofana: CD Santa Clara B → CD Santa Clara U23
-- Kamika: CD Santa Clara B → CD Santa Clara U23
-- Fredy: CD Santa Clara → CD Santa Clara U23
-- Martim Madeira: CD Santa Clara B → CD Santa Clara U23
-- Afonso Duarte: CD Santa Clara → CD Santa Clara U23
-- Tiago Duarte: CD Santa Clara B → CD Santa Clara U23
-- Osvaldo Miranda: CD Santa Clara B → CD Santa Clara U23
-- João Barros: CD Santa Clara B → CD Santa Clara U23
-- Renato Amorim: SC Braga B → SC Braga U23
-- Romário Cunha: SC Braga B → SC Braga U23
-- João Salvador: SC Braga B → SC Braga U23
-- Edgar Mota: SC Braga B → SC Braga U23
-- Gui Barbosa: SC Braga B → SC Braga U23
-- Rodrigo Abreu: SC Braga B → SC Braga U23
-- Eino Ehrnrooth: Vaasan Palloseura → Vaasan Palloseura U18
-- Rodrigo Marques: SC Braga B → SC Braga U23
-- António Gil: SC Braga B → SC Braga U23
-- João Aragão: SC Braga B → SC Braga U23
-- Daniel Rozzuvaylo: SC Braga B → SC Braga U23
-- Flinto Costa: SC Braga B → SC Braga U23
-- Tomás Müller: SC Braga B → SC Braga U23
-- Guilherme Moraes: SC Braga B → SC Braga U23
-- Alex Myntti: Vaasan Palloseura → Vaasan Palloseura U18
-- Nuno Patrício: SC Braga B → SC Braga U23
-- Eduardo Esteves: FC Felgueiras 1932 → FC Felgueiras Sub-23
-- Frederico Namora: FC Felgueiras 1932 → FC Felgueiras Sub-23
-- Bakary Haidara: FC Felgueiras 1932 → FC Felgueiras Sub-23
-- Beni Jetour: FC Felgueiras 1932 → FC Felgueiras Sub-23
-- Danilo: SC União Torreense → SCU Torreense Sub-23
-- Nuutti Krivetz: Mikkelin Palloilijat → Mikkelin Palloilijat U18
-- Mico Snellman: Mikkelin Palloilijat → Mikkelin Palloilijat U18
-- Paavo Haapalainen: Mikkelin Palloilijat → Mikkelin Palloilijat U18
-- Eelis Taavettila: JS Hercules → JS Hercules U18
-- Aaron Siivikko: JS Hercules II → JS Hercules U18
-- Lukas Siika-Aho: JS Hercules II → JS Hercules U18
-- Santeri Vaihoja: JS Hercules → JS Hercules U18
-- Eetu Keskitalo: JS Hercules → JS Hercules U18
-- Santeri Holappa: JS Hercules II → JS Hercules U18
-- Nikolas Romppainen: JS Hercules II → JS Hercules U18
-- Kasper Lindgren: JS Hercules II → JS Hercules U18
-- Ahti Karppelin: JS Hercules → JS Hercules U18
-- Sakari Lehtosaari: JS Hercules → JS Hercules U18
-- Samuel Alves: Rio Ave FC → Rio Ave FC U23
-- Sébastien Cibois: Portimonense SAD → Portimonense SAD U23
-- Lagartinho: Portimonense SAD → Portimonense SAD U23
-- Caleb Okereke: Portimonense SAD → Portimonense SAD U23
-- Gonçalo Águas: Portimonense SAD → Portimonense SAD U23
-- Zinho: Portimonense SAD → Portimonense SAD U23
-- Paulinho: Portimonense SAD → Portimonense SAD U23
-- Tiago Ferreira: Gil Vicente FC → Gil Vicente U23
-- Gonçalo Maia: Gil Vicente FC → Gil Vicente U23
-- Leo Mascaró: UD Leiria → UD Leiria Under 23
-- Bernardo Gomes: UD Leiria → UD Leiria Under 23
-- Stefan: UD Leiria → UD Leiria Under 23
-- Francisco Silva: CS Marítimo → CS Marítimo U23
-- Nélio Batista: CS Marítimo → CS Marítimo U23
-- Kauã Paes: SC Farense → SC Farense U23
-- Bernardo Antunes: SC Farense → SC Farense U23
-- Rodrigo Laranjeira: SC Farense → SC Farense U23
-- Henrique Poniewas: CF Estrela Amadora → CF Estrela Amadora U23
-- Meireles Injai: FC Penafiel → FC Penafiel Sub-23
-- Duarte Oliveira: FC Penafiel → FC Penafiel Sub-23
-- Carlinhos Augusto: FC Penafiel → FC Penafiel Sub-23
-- Tomás Teixeira: FC Penafiel → FC Penafiel Sub-23
-- Beneyam Belay: Hawasa Ketema SC → Sidama Bunna FC
-- Seth Osei: Bahirdar Ketema SC → Wolwalo Adigrat University FC
-- Mohammed Rahaman: Medeama SC → Wolwalo Adigrat University FC
-- Simon Yu Mendy: RKU Kashiwa High School → RB Omiya Ardija
-- Soma Furukawa: RKU Kashiwa High School → RB Omiya Ardija
-- Katsuto Yamagishi: Yokohama FC U18 → Yokohama FC
-- Yudai Fukuoka: Yokohama FC U18 → Yokohama FC
-- Kakeru Saito: Yokohama FC U18 → Yokohama FC
-- Kyrell Malcolm: AFC Fylde → Salford City
-- Danni Anisjko: Bedford Town → Chesterfield FC
-- Lorenzo Ginelli: Como Under 18 → Como Primavera
-- Dylan Sgarbi: Como Under 18 → Como Primavera
-- Mattia Arioli: Como Under 18 → Como Primavera
-- Matteo Zanaria: Como Under 18 → Como Primavera
-- Sebastian Burlacu: Como Under 18 → Como Primavera
-- Thomas Boccia: Como Under 18 → Como Primavera
-- Francesco Lembo: Como Under 18 → Como Primavera
-- Zebedee Kennedy: Como Under 17 → Como Primavera
-- Diego Martínez: Como Under 18 → Como Primavera
-- Leonardo Casati: Como Under 18 → Como Primavera
-- Lorenzo Costoli: Genoa Under 18 → Genoa U20
-- Alessio Scelta: Genoa Under 18 → Genoa U20
-- Lorenzo Damonte: Genoa Under 17 → Genoa U20
-- Yahvan Niat: Genoa Under 18 → Genoa U20
-- Surya Yudha: Dewa United Banten FC → Dewa United Banten U20
-- Giuseppe Bonanno: Genoa Under 18 → Genoa U20
-- Levente Kilvinger: Roma Under 18 → Roma U20
-- Evandra Florasta: Bhayangkara Presisi Lampung FC → Bhayangkara Presisi Lampung FC U20
-- Daniele Paul: Roma Under 18 → Roma U20
-- Giampaolo Bonifazi: Roma Under 18 → Roma U20
-- Gioele Giammattei: Roma Under 18 → Roma U20
-- Mattia Guaglianone: Roma Under 18 → Roma U20
-- Mandjou Camara: Roma Under 18 → Roma U20
-- Miguel Romero: Roma Under 18 → Roma U20
-- Lorenzo Pinzani: Fiorentina Under 18 → Fiorentina Primavera
-- Fortune Egharevba: Fiorentina Under 18 → Fiorentina Primavera
-- Zac Hambury: Braintree Town → Leyton Orient
-- Mbengue Serigne Fallou: Empoli Under 17 → Empoli Primavera
-- Gioele Venuti: Sassuolo Under 18 → Sassuolo Primavera
-- Jeffrey Baffoh: Sassuolo Under 18 → Sassuolo Primavera
-- Owen Boateng: Sassuolo Under 18 → Sassuolo Primavera
-- Dmytro Panko: Cagliari Under 18 → Cagliari Primavera
-- Mouhamed Sow: Cagliari Under 18 → Cagliari Primavera
-- Amine Bahlaouan: Cagliari Under 18 → Cagliari Primavera
-- Giuseppe Piredda: Cagliari Under 18 → Cagliari Primavera
-- Antonio Romano: Cagliari Under 18 → Cagliari Primavera
-- Christian Lupo: Lecce Under 18 → Lecce Primavera
-- Andrea Fontanarosa: Lecce Under 18 → Lecce Primavera
-- Giuseppe Cafasso: Lecce Under 18 → Lecce Primavera
-- Emanuele Persano: Lecce Under 18 → Lecce Primavera
-- Riccardo Milan: Bologna Under 18 → Bologna Primavera
-- Muhammad Ilham: Persebaya Surabaya → Persebaya Surabaya U20
-- Matteo Andreotti: Bologna Under 18 → Bologna Primavera
-- Giovanni Baldini: Bologna Under 18 → Bologna Primavera
-- Adomas Buikus: Bologna Under 18 → Bologna Primavera
-- Pasquale Pellicanò: Torino Under 17 → Torino Primavera
-- Yannick Boerleider: Torino Under 18 → Torino Primavera
-- Davide Gaffurini: Torino Under 18 → Torino Primavera
-- Carlo Mukerjee: Torino Under 18 → Torino Primavera
-- Dylan Scibilia: Torino Under 18 → Torino Primavera
-- Gianfilippo Materazzi: Torino Under 18 → Torino Primavera
-- Kenjy Malidor: Torino Under 18 → Torino Primavera
-- Edoardo Martini: Torino Under 18 → Torino Primavera
-- Nicola Russo: Torino Under 18 → Torino Primavera
-- Giulio Bianconi: Cesena Under 18 → Cesena Primavera
-- Marco Parisi: Cesena Under 18 → Cesena Primavera
-- Severino Petito: Cesena Under 18 → Cesena Primavera
-- Riccardo Bartoli: Cesena Under 18 → Cesena Primavera
-- Emanuele Riggi: Lazio Under 18 → Lazio U20
-- Matteo Morelli: Lazio Under 18 → Lazio U20
-- Dragoș Kirali: Hellas Verona Under 18 → Hellas Verona Primavera
-- Gabriel Bugli: Atalanta U23 → Atalanta Primavera
-- Ferdinand Ugwu: Atalanta Under 18 → Atalanta Primavera
-- Manuel Maffessoli: Atalanta U23 → Atalanta Primavera
-- Alessandro Rinaldi: Atalanta U23 → Atalanta Primavera
-- Mbakhane Kane: Atalanta BC U17 → Atalanta Primavera
-- Isaac Isoa: Atalanta U23 → Atalanta Primavera
-- Salim Berrima: Atalanta Under 18 → Atalanta Primavera
-- Gerard Ruiz: Atalanta U23 → Atalanta Primavera
-- Francesco Gasparello: Atalanta Under 18 → Atalanta Primavera
-- Giovanni Zanatta: Atalanta Under 18 → Atalanta Primavera
-- Poetro Negoro: PSM Makassar → PSM Makassar U20
-- Marcello Fugazzola: Atalanta Under 18 → Atalanta Primavera
-- Alessandro Bianchi: Milan Under 18 → AC Milan Primavera
-- Astin Mbaye: Milan Under 18 → AC Milan Primavera
-- Yanis Messaoudi: Milan Under 18 → AC Milan Primavera
-- Dino Kurbegovic: Milan Under 18 → AC Milan Primavera
-- Mattia Mercogliano: Milan Under 18 → AC Milan Primavera
-- Mattia Angelicchio: Milan Under 18 → AC Milan Primavera
-- Thomas Martini: Milan Under 18 → AC Milan Primavera
-- Ablaye Samb: Milan Under 18 → AC Milan Primavera
-- Leonardo Colombo: Milan Under 18 → AC Milan Primavera
-- Ludovico Di Nella: Milan Under 18 → AC Milan Primavera
-- Daniele Petrone: Milan Under 18 → AC Milan Primavera
-- John Okurut: Kigezi Homeboyz FC → BUL Jinja FC
-- Alessandro Balestreri: Monza Under 18 → Monza Primavera
-- Konstantinos Varesis: Monza Under 18 → Monza Primavera
-- Dennis Pierange Scifo: Monza Under 18 → Monza Primavera
-- Josh Tobin: Farnham Town → Bromley FC
-- Henrikas Adomavičius: Inter Under 18 → Inter Milan Primavera
-- Simon Lleshi: Inter Under 18 → Inter Milan Primavera
-- Lorenzo Puricelli: Inter Under 18 → Inter Milan Primavera
-- Amadou Konteh: Inter Under 18 → Inter Milan Primavera
-- Mahdi Maghlout: Inter Under 18 → Inter Milan Primavera
-- Filippo Generali: UC AlbinoLeffe → AlbinoLeffe Primavera
-- Matteo Trapletti: UC AlbinoLeffe → AlbinoLeffe Primavera
-- Mario Botti: UC AlbinoLeffe → AlbinoLeffe Primavera
-- Diego Ceresoli: UC AlbinoLeffe → AlbinoLeffe Primavera
-- Filippo Delcarro: UC AlbinoLeffe → AlbinoLeffe Primavera
-- Andrea Colombi: UC AlbinoLeffe → AlbinoLeffe Primavera
-- Nicolò Gamba: UC AlbinoLeffe → AlbinoLeffe Primavera
-- Fiachra Pagel: Maidenhead United → Forest Green Rovers
-- Sean Patton: Reading FC → Forest Green Rovers
-- George Ward: Hednesford Town → Boston United
-- Courtney Baker-Richardson: Tranmere Rovers → Altrincham FC
-- Campbell Darcy: Hebburn Town → Hartlepool United
-- Joon-hyung Kim: Geoje Citizen → Gimpo FC
-- Luca Moore: Crewe Alexandra → Macclesfield FC
-- Vladimir Paternoster: Braintree Town → Bedford Town
-- Ethan Moore: Kidderminster Harriers → Hebburn Town
-- Ben Jackson: Barrow AFC → Radcliffe FC
-- Kian Harratt: Worksop Town → Spalding United
-- Gus Hoefsloot: Sydney FC → Sydney FC II
-- Ethan Dyer: Sydney FC → Sydney FC II
-- Tyler Williams: Sydney FC → Sydney FC II
-- Wataru Kamijo: Sydney FC → Sydney FC II
-- Joseph Lacey: Sydney FC → Sydney FC II
-- Tiago Quintal: Sydney FC → Sydney FC II
-- Marin France: Sydney FC → Sydney FC II
-- Akol Akon: Sydney FC → Sydney FC II
-- Mathias Macallister: Sydney FC → Sydney FC II
-- Tristan Vidackovic: Western Sydney Wanderers → Western Sydney Wanderers II
-- Emile Katrib: Western Sydney Wanderers → Western Sydney Wanderers II
-- Nathan Barrie: Western Sydney Wanderers → Western Sydney Wanderers II
-- Ricky Fransen: Western Sydney Wanderers → Western Sydney Wanderers II
-- Marcus Savic: Western Sydney Wanderers → Western Sydney Wanderers II
-- Ben Mewett: Western Sydney Wanderers → Western Sydney Wanderers II
-- Oscar Morrison: Western Sydney Wanderers → Western Sydney Wanderers II
-- Joshua Cetinic: Western Sydney Wanderers → Western Sydney Wanderers II
-- Jai Rose: Western Sydney Wanderers → Western Sydney Wanderers II
-- Awan Lual: Western Sydney Wanderers → Western Sydney Wanderers II
-- Alaat Abdul-Rahman: Western Sydney Wanderers → Western Sydney Wanderers II
-- Georgio Hassarati: Western Sydney Wanderers → Western Sydney Wanderers II
-- Mauro Furtado: Girona FC B → Girona FC
-- Lucas Lavagnino: Real Valladolid Promesas → Real Valladolid CF
-- Hugo Burcio: Celta de Vigo → RC Celta Fortuna
-- Brandon Chury: Llaneros FC → CD Eldense
-- Valeri Vladimirov: Milan Futuro → AC Milan
-- Antonio Arena: Roma U20 → AS Roma
-- Claudio Pugliese: Napoli Primavera → SSC Napoli
-- Federico Croci: Fiorentina Primavera → ACF Fiorentina
-- Ricardo Bordon: Lazio U20 → SS Lazio
-- Bruno Galassi: Lazio U20 → SS Lazio
-- Federico Serra: Lazio U20 → SS Lazio
-- Simone Marsi: Cremonese Primavera → US Cremonese
-- Gabriel Herzuah: Cremonese Primavera → US Cremonese
-- Andrea Luongo: Torino Primavera → Torino FC
-- Rendijs Mihelsons: Genoa U20 → Genoa CFC
-- Mamedi Doucouré: Genoa U20 → Genoa CFC
-- Lukas Klišys: Genoa U20 → Genoa CFC
-- Marcelo Vaz: Genoa U20 → Genoa CFC
-- Robinho Junior: Genoa U20 → Genoa CFC
-- Andrea Maran: Modena Primavera → Modena FC
-- Pietro Arnaboldi: Modena Primavera → Modena FC
-- Tito Fabbri: Modena Primavera → Modena FC
-- Treasure Egharevba: Modena Primavera → Modena FC
-- Thomás De Martis: Parma Primavera → Parma Calcio 1913
-- Nicola Grandu: Cagliari Primavera → Cagliari Calcio
-- Demi Akarakiri: Cagliari Primavera → Cagliari Calcio
-- Alessio Cragno: Без клуба → FC Südtirol
-- Aljaz Strajnar: Monza Primavera → AC Monza
-- Lúkas Petersson: TSG 1899 Hoffenheim → TSG 1899 Hoffenheim II
-- Sean Dulic: TSG 1899 Hoffenheim → TSG 1899 Hoffenheim II
-- Natnael Abraha: TSG 1899 Hoffenheim → TSG 1899 Hoffenheim II
-- Luis Engelns: TSG 1899 Hoffenheim → TSG 1899 Hoffenheim II
-- Plamen Penev: Lecce Primavera → US Lecce
-- Luca Berreth: VfB Stuttgart U19 → VfB Stuttgart II
-- Collin Schramm: VfB Stuttgart U19 → VfB Stuttgart II
-- Yanik Spalt: VfB Stuttgart → VfB Stuttgart II
-- Ertugrul Yigit: VfB Stuttgart → VfB Stuttgart II
-- Jarzinho Malanga: VfB Stuttgart → VfB Stuttgart II
-- Neno Zezelj: VfB Stuttgart U19 → VfB Stuttgart II
-- Brayann Kenmoe: VfB Stuttgart U19 → VfB Stuttgart II
-- Romero Gerres: Rot-Weiss Essen II → Rot-Weiss Essen
-- David Zimmer: SV Waldhof Mannheim U21 → SV Waldhof Mannheim
-- Francesco Reita: US Catanzaro U19 → US Catanzaro
-- Kian Ramadani: SV Waldhof Mannheim U21 → SV Waldhof Mannheim
-- Matteo Del Gaudio: Benevento Primavera → Benevento Calcio
-- Matteo Donatiello: Benevento Primavera → Benevento Calcio
-- Patrik Polda: FC Nomme United U21 → FC Nomme United U19
-- Robin Ortega: FC Nomme United U21 → FC Nomme United U19
-- Jakob Käis: FC Nomme United U21 → FC Nomme United U19
-- Karl Zilmer: FC Nomme United U21 → FC Nomme United U19
-- Mark Marmei: FC Nomme United U21 → FC Nomme United U19
-- Ottomar Rootsma: FC Nomme United U21 → FC Nomme United U19
-- Karl-Kaspar Piht: FC Nomme United U21 → FC Nomme United U19
-- Silver Veske: FC Nomme United U21 → FC Nomme United U19
-- Vincenzo Battista: Benevento Primavera → Benevento Calcio
-- Marco Giugliano: Benevento Primavera → Benevento Calcio
-- Ricardo Kranberg: FC Nomme United U21 → FC Nomme United U19
-- Sten Mihelson: FC Nomme United U21 → FC Nomme United U19
-- Romet Leppik: FC Nomme United U21 → FC Nomme United U19
-- Ken Mölder: FC Nomme United U21 → FC Nomme United U19
-- Lars Ossep: FC Nomme United U21 → FC Nomme United U19
-- Steven Tamm: FC Nomme United U21 → FC Nomme United U19
-- Kaspar Anton: FC Nomme United U21 → FC Nomme United U19
-- Bruno Ounapuu: FC Nomme United U21 → FC Nomme United U19
-- Kert Tomingas: FC Nomme United U21 → FC Nomme United U19
-- Rocco Dente: Ascoli Picchio Primavera → Ascoli Calcio
-- Filippo Diamanti: Ascoli Picchio Primavera → Ascoli Calcio
-- Fiete Bock: FC Hansa Rostock II → FC Hansa Rostock
-- Antonio Russo: Ascoli Picchio Primavera → Ascoli Calcio
-- Mikhail Lakutsevits: Tallinn JK Legion → Tallinn JK Legion U19
-- Patriik Andreas: Tallinn JK Legion → Tallinn JK Legion U19
-- Arseni Balahnitsjov: Tallinn JK Legion → Tallinn JK Legion U19
-- Miroslav Tsistjakov: Tallinn JK Legion → Tallinn JK Legion U19
-- Aleksandr Vassiljev: Tallinn JK Legion → Tallinn JK Legion U19
-- Oskar Järvine: FC Tallinn → FC Tallinn U19
-- Ismail Soroka: FC Tallinn → FC Tallinn U19
-- Mihhail Hansman: FC Tallinn → FC Tallinn U19
-- Ervin Irha: FC Tallinn → FC Tallinn U19
-- Julian Fuest: SC Verl II → SC Verl
-- Lennart Stollenwerk: SC Fortuna Köln U23 → SC Fortuna Köln
-- Timo Schmitz: SV Meppen II → SV Meppen
-- Jonas Goldenstein: SV Meppen II → SV Meppen
-- Henrik Wittrock: SV Meppen II → SV Meppen
-- Mika Herrmann: SV Meppen II → SV Meppen
-- Kaspar Vahepold: Kalju FC U21 → Kalju FC U19
-- Artemi Provodin: Kalju FC U21 → Kalju FC U19
-- Harly Ollin: Harju JK Laagri → Harju JK Laagri U19
-- Steven Kangur: Harju JK Laagri → Harju JK Laagri U19
-- Artur Savenkov: Johvi FC Phoenix → Johvi FC Phoenix U19
-- Jegor Titov: Johvi FC Phoenix → Johvi FC Phoenix U19
-- Jasper Enok: Johvi FC Phoenix → Johvi FC Phoenix U19
-- Nikita Kuzmenkov: Johvi FC Phoenix → Johvi FC Phoenix U19
-- Artjom Kuzmenkov: Johvi FC Phoenix → Johvi FC Phoenix U19
-- Gavriil Karhanin: Johvi FC Phoenix → Johvi FC Phoenix U19
-- Cole McGhee: Sheffield Wednesday → Torquay United
-- Ben Worman: Solihull Moors → Chelmsford City
-- Joeri Heerkens: Ajax Amsterdam → Ajax Amsterdam U21
-- Stevie Bausor: Slough Town → Dorking Wanderers
-- Mohamed Abdalla: Ajax Amsterdam → Ajax Amsterdam U21
-- Abdellah Ouazane: Ajax Amsterdam → Ajax Amsterdam U21
-- Andrea Natali: AZ Alkmaar → AZ Alkmaar U21
-- Rion Ichihara: AZ Alkmaar → AZ Alkmaar U21
-- Charlie Sayers: Dorking Wanderers → Salisbury FC
-- Hessel de Wit: AZ Alkmaar → AZ Alkmaar U21
-- Jerolldino Bergraaf: AZ Alkmaar → AZ Alkmaar U21
-- Bendegúz Kovács: AZ Alkmaar → AZ Alkmaar U21
-- Tijn Smolenaars: PSV Eindhoven → PSV Eindhoven U21
-- Fabian Merién: PSV Eindhoven → PSV Eindhoven U21
-- Giosue Bellagambi: Ebbsfleet United → Farnborough FC
-- Shuryjano Cornecion: PSV Eindhoven → PSV Eindhoven U21
-- Amir Bouhamdi: PSV Eindhoven → PSV Eindhoven U21
-- Mikkel Bro Hansen: PSV Eindhoven → PSV Eindhoven U21
-- Jereno van Gom: Almere City FC U23 → Almere City FC
-- Denzel Eijken: De Graafschap Doetinchem U21 → De Graafschap Doetinchem
-- Leco Zeevalkink: FC Twente Enschede U21 → Heracles Almelo
-- Klaudio Krasniqi: Crawley Town → Walton & Hersham FC
-- Giandro Sambo: FC Twente Enschede U21 → Heracles Almelo
-- Sil Blokhuis: FC Twente Enschede U21 → Heracles Almelo
-- Diego van Oorschot: FC Twente Enschede U21 → Heracles Almelo
-- Tarık Hamamioğlu: FC Twente Enschede U21 → Heracles Almelo
-- Dan Pybus: Dorking Wanderers → Farnham Town
-- Kevin Gadellaa: FC Utrecht → FC Utrecht U21
-- Mees Eppink: FC Utrecht → FC Utrecht U21
-- Per Kloosterboer: FC Utrecht → FC Utrecht U21
-- Oualid Agougil: FC Utrecht → FC Utrecht U21
-- Levi Rietveld: FC Utrecht U19 → FC Utrecht U21
-- Jesper Eujen: FC Utrecht U19 → FC Utrecht U21
-- Emmanuel Chigozie Owen: FC Utrecht → FC Utrecht U21
-- Conrad Hunt: Farnham Town → Tonbridge Angels
-- Wilmer Bustamante: Dvo. Rayo Zuliano → Real Santander
-- Francesco Falbo: Bari Primavera → SSC Bari
-- Andrea Di Bari: Monopoli Primavera → SS Monopoli 1966
-- Jesse Jay Bennett: Monopoli Primavera → SS Monopoli 1966
-- Carmelo Rantuccio: Cosenza Primavera → Cosenza Calcio
-- Thiago Balieiro: Vitória Guimarães SC → Vitória Guimarães SC B
-- Francisco Dias: Vitória Guimarães SC → Vitória Guimarães SC B
-- Rica Rocha: Vitória Guimarães SC → Vitória Guimarães SC B
-- Santi Verdi: Vitória Guimarães SC → Vitória Guimarães SC B
-- Wilmer Bustamante: Dvo. Rayo Zuliano → Real Santander
-- Niccolò Romero: Varese FC → USD Sestri Levante 1919
-- Nicolo Avellino: Athletic Club Palermo → AC Bra
-- Mateusz Pruchniewski: Lech Poznan II → Lech Poznań
-- Aleks Olsztyn: Lech Poznan II → Lech Poznań
-- Wiktor Obremski: Lech Poznan II → Lech Poznań
-- Eryk Śledziński: Lech Poznan II → Lech Poznań
-- Nikodem Całko: Raków Częstochowa II → Raków Częstochowa
-- Jan Bienduga: Legia Warsaw II → Legia Warszawa
-- Mateusz Lauryn: Legia Warsaw II → Legia Warszawa
-- Bartosz Korżynski: Legia Warsaw II → Legia Warszawa
-- Filip Przybyłko: Legia Warsaw II → Legia Warszawa
-- Erik Mikanovich: Legia Warsaw II → Legia Warszawa
-- Haochen Peng: Chengdu Rongcheng → Chengdu Rongcheng B
-- Samuel Kovacik: Legia Warsaw II → Legia Warszawa
-- Mateusz Szczepaniak: Legia Warsaw II → Legia Warszawa
-- Franciszek Stępniewski: Legia Warsaw II → Legia Warszawa
-- Siliang Chen: Chengdu Rongcheng → Chengdu Rongcheng B
-- Ziteng Wang: Chengdu Rongcheng → Chengdu Rongcheng B
-- Moyu Li: Chengdu Rongcheng → Chengdu Rongcheng B
-- Ezimet Qeyser: Chengdu Rongcheng → Chengdu Rongcheng B
-- Weihao Shuai: Chengdu Rongcheng → Chengdu Rongcheng B
-- Jianqiu He: Wuhan Three Towns → Wuhan Three Towns B
-- Tianle Yu: Wuhan Three Towns → Wuhan Three Towns B
-- Franciszek Nowak: Zaglebie Lubin II → Zaglebie Lubin
-- Maciej Urbański: Zaglebie Lubin II → Zaglebie Lubin
-- Mateusz Dziewiatowski: Zaglebie Lubin II → Zaglebie Lubin
-- Kang Wang: Wuhan Three Towns → Wuhan Three Towns B
-- Zihao Xia: Wuhan Three Towns → Wuhan Three Towns B
-- Zixi Min: Wuhan Three Towns → Wuhan Three Towns B
-- Szymon Łyczko: Zaglebie Lubin II → Zaglebie Lubin
-- Kamil Nowogoński: Zaglebie Lubin II → Zaglebie Lubin
-- Cyprian Popielec: Zaglebie Lubin II → Zaglebie Lubin
-- Jakub Ligocki: Zaglebie Lubin II → Zaglebie Lubin
-- Sebastian Bonecki: Zaglebie Lubin II → Zaglebie Lubin
-- Seweryn Marek: Zaglebie Lubin II → Zaglebie Lubin
-- Lixun Jiang: Wuhan Three Towns → Wuhan Three Towns B
-- Junhao Zeng: Dalian Yingbo → Dalian Yingbo B
-- Shunjie Peng: Dalian Yingbo → Dalian Yingbo B
-- Chengrui Zhang: Dalian Yingbo → Dalian Yingbo B
-- Mingrui Yang: Dalian Yingbo → Dalian Yingbo B
-- Lirong Xiao: Dalian Yingbo → Dalian Yingbo B
-- Hubert Śliczniak: Slask Wroclaw II → Slask Wroclaw
-- Dominik Klint: Slask Wroclaw II → Slask Wroclaw
-- Adrian Żulewski: Slask Wroclaw II → Slask Wroclaw
-- Patryk Sokołowski: Slask Wroclaw II → Slask Wroclaw
-- Przemyslaw Mazan: Slask Wroclaw II → Slask Wroclaw
-- Adam Ciućka: Slask Wroclaw II → Slask Wroclaw
-- Maksymilian Stangret: Slask Wroclaw II → Slask Wroclaw
-- Thomas Cereceres: Club León U19 → Club León U21
-- Alan Hernández: Club León U19 → Club León U21
-- Diego Galván: Club León U19 → Club León U21
-- Michael Corona: Club León U19 → Club León U21
-- Donovan Suárez: Club León U19 → Club León U21
-- Luis Rangel: Club León U19 → Club León U21
-- Issac Espinosa: Club León U19 → Club León U21
-- Karín Hernández: Club León U19 → Club León U21
-- Santiago Cisneros: Club León U19 → Club León U21
-- Pedro Budib: CF Pachuca → CF Pachuca U21
-- Ian Zavala: CF Pachuca U19 → CF Pachuca U21
-- Jonatan Ramírez: CF Pachuca U19 → CF Pachuca U21
-- Yaro Martínez: CF Pachuca U19 → CF Pachuca U21
-- Emmanuel Ochoa: CD Cruz Azul → CD Cruz Azul U21
-- Bruno Salgado: CD Cruz Azul Hidalgo → CD Cruz Azul U21
-- Eric Villegas: CD Cruz Azul Hidalgo → CD Cruz Azul U21
-- Víctor Velázquez: CD Cruz Azul Hidalgo → CD Cruz Azul U21
-- Ian Ramírez: CD Cruz Azul Hidalgo → CD Cruz Azul U21
-- Kelvin Palacios: CD Cruz Azul Hidalgo → CD Cruz Azul U21
-- Mateo Levy: CD Cruz Azul → CD Cruz Azul U21
-- Emiliano Castañeda: CD Cruz Azul U19 → CD Cruz Azul U21
-- Santiago Lomelin: CF Monterrey U19 → CF Monterrey U21
-- Derek Hernández: CF Monterrey U19 → CF Monterrey U21
-- Sergio Larraga: CF Monterrey U19 → CF Monterrey U21
-- César Bustos: CF Monterrey → CF Monterrey U21
-- Milton Zaldívar: CF Monterrey U19 → CF Monterrey U21
-- Diego Ruiz: CF Monterrey U19 → CF Monterrey U21
-- Alfonso Arguelles: CF Monterrey U19 → CF Monterrey U21
-- Adán Sánchez: CF Monterrey U19 → CF Monterrey U21
-- Ícaro da Conceição: CF América → CF América U21
-- Diego Arriaga: CF América → CF América U21
-- Alejandro Cárdenas: CF América → CF América U21
-- Javier Orantes: Club Necaxa → Club Necaxa U21
-- Gabriel Beltrán: Club Necaxa U19 → Club Necaxa U21
-- Dylan Martínez: Club Necaxa U19 → Club Necaxa U21
-- Leroy Davis IV: Club Necaxa U19 → Club Necaxa U21
-- Israel Tello: Club Necaxa → Club Necaxa U21
-- Thomas Cereceres: Club León U19 → Club León U21
-- Alan Hernández: Club León U19 → Club León U21
-- Diego Galván: Club León U19 → Club León U21
-- Michael Corona: Club León U19 → Club León U21
-- Leonardo Arvizo: Club Necaxa U19 → Club Necaxa U21
-- Maximiliano Coronado: Querétaro FC U19 → Querétaro FC U21
-- Luis Gutiérrez: Querétaro FC U19 → Querétaro FC U21
-- Sergio Garcia Brothers: Querétaro FC → Querétaro FC U21
-- Emilio Albarran: Querétaro FC U19 → Querétaro FC U21
-- Donovan Suárez: Club León U19 → Club León U21
-- Luis Rangel: Club León U19 → Club León U21
-- Issac Espinosa: Club León U19 → Club León U21
-- Karín Hernández: Club León U19 → Club León U21
-- Santiago Cisneros: Club León U19 → Club León U21
-- Miguel Montellano: Querétaro FC U19 → Querétaro FC U21
-- Érik Dueñas: Querétaro FC → Querétaro FC U21
-- Álex Alcalá: Querétaro FC → Querétaro FC U21
-- Jesús Arellano: Querétaro FC → Querétaro FC U21
-- Álex Valencia: Santos Laguna U19 → Querétaro FC U21
-- Pedro Budib: CF Pachuca → CF Pachuca U21
-- Guillermo Santana: UNAM Pumas U19 → UNAM Pumas U21
-- Jonathan Flores: UNAM Pumas U19 → UNAM Pumas U21
-- Diego Villaluz: UNAM Pumas U19 → UNAM Pumas U21
-- Ángel Rico: UNAM Pumas → UNAM Pumas U21
-- Ian Zavala: CF Pachuca U19 → CF Pachuca U21
-- Jonatan Ramírez: CF Pachuca U19 → CF Pachuca U21
-- Yaro Martínez: CF Pachuca U19 → CF Pachuca U21
-- Emmanuel Ochoa: CD Cruz Azul → CD Cruz Azul U21
-- Bruno Salgado: CD Cruz Azul Hidalgo → CD Cruz Azul U21
-- Julio Domínguez: UNAM Pumas U19 → UNAM Pumas U21
-- Jaime Obregón: UNAM Pumas U19 → UNAM Pumas U21
-- David Shrem: Deportivo Toluca → Deportivo Toluca U21
-- Diego Vargas: Deportivo Toluca U19 → Deportivo Toluca U21
-- Eric Villegas: CD Cruz Azul Hidalgo → CD Cruz Azul U21
-- Víctor Velázquez: CD Cruz Azul Hidalgo → CD Cruz Azul U21
-- Ian Ramírez: CD Cruz Azul Hidalgo → CD Cruz Azul U21
-- Kelvin Palacios: CD Cruz Azul Hidalgo → CD Cruz Azul U21
-- Mateo Levy: CD Cruz Azul → CD Cruz Azul U21
-- Emiliano Castañeda: CD Cruz Azul U19 → CD Cruz Azul U21
-- José Estrada: Deportivo Toluca U19 → Deportivo Toluca U21
-- Santiago Lomelin: CF Monterrey U19 → CF Monterrey U21
-- Derek Hernández: CF Monterrey U19 → CF Monterrey U21
-- Sergio Larraga: CF Monterrey U19 → CF Monterrey U21
-- César Bustos: CF Monterrey → CF Monterrey U21
-- Emilio Herrera: Deportivo Toluca U19 → Deportivo Toluca U21
-- Yerevan Barrón: FC Juárez U19 → FC Juárez U21
-- Brayan Molina: FC Juárez U19 → FC Juárez U21
-- Milton Zaldívar: CF Monterrey U19 → CF Monterrey U21
-- Diego Ruiz: CF Monterrey U19 → CF Monterrey U21
-- Alfonso Arguelles: CF Monterrey U19 → CF Monterrey U21
-- Adán Sánchez: CF Monterrey U19 → CF Monterrey U21
-- Xavier Madrigal: FC Juárez U19 → FC Juárez U21
-- Ícaro da Conceição: CF América → CF América U21
-- Diego Arriaga: CF América → CF América U21
-- Nelson Cedillo: Santos Laguna → Santos Laguna U21
-- José Manuel Sifuentes: Santos Laguna U19 → Santos Laguna U21
-- Luis Gómez: Santos Laguna → Santos Laguna U21
-- Magnus Francisco López: Santos Laguna U19 → Santos Laguna U21
-- Guillermo Ortega: Puebla FC U19 → Puebla FC U21
-- Alejandro Cárdenas: CF América → CF América U21
-- Javier Orantes: Club Necaxa → Club Necaxa U21
-- Gabriel Beltrán: Club Necaxa U19 → Club Necaxa U21
-- Dylan Martínez: Club Necaxa U19 → Club Necaxa U21
-- Leroy Davis IV: Club Necaxa U19 → Club Necaxa U21
-- Santiago Cruz: Puebla FC U19 → Puebla FC U21
-- Israel Tello: Club Necaxa → Club Necaxa U21
-- Leonardo Arvizo: Club Necaxa U19 → Club Necaxa U21
-- Antonio Carrera: Tigres UANL → Tigres UANL U21
-- Maximiliano Coronado: Querétaro FC U19 → Querétaro FC U21
-- Luis Gutiérrez: Querétaro FC U19 → Querétaro FC U21
-- Sergio Garcia Brothers: Querétaro FC → Querétaro FC U21
-- Emilio Albarran: Querétaro FC U19 → Querétaro FC U21
-- Bryan Salazar: Tigres UANL U19 → Tigres UANL U21
-- Aldo Torres: Tigres UANL U19 → Tigres UANL U21
-- Diego Ramírez: Tigres UANL U19 → Tigres UANL U21
-- Miguel Montellano: Querétaro FC U19 → Querétaro FC U21
-- Érik Dueñas: Querétaro FC → Querétaro FC U21
-- Álex Alcalá: Querétaro FC → Querétaro FC U21
-- Jesús Arellano: Querétaro FC → Querétaro FC U21
-- Álex Valencia: Santos Laguna U19 → Querétaro FC U21
-- Guillermo Santana: UNAM Pumas U19 → UNAM Pumas U21
-- Erick Aguilar: Deportivo Guadalajara U19 → Deportivo Guadalajara U21
-- Gerson Gutiérrez: Deportivo Guadalajara U19 → Deportivo Guadalajara U21
-- Diego Covarrubias: CD Tapatío → Deportivo Guadalajara U21
-- Jonathan Flores: UNAM Pumas U19 → UNAM Pumas U21
-- Diego Villaluz: UNAM Pumas U19 → UNAM Pumas U21
-- Ángel Rico: UNAM Pumas → UNAM Pumas U21
-- Julio Domínguez: UNAM Pumas U19 → UNAM Pumas U21
-- Leonel Calderón: CD Tapatío → Deportivo Guadalajara U21
-- Jaime Obregón: UNAM Pumas U19 → UNAM Pumas U21
-- David Shrem: Deportivo Toluca → Deportivo Toluca U21
-- Diego Vargas: Deportivo Toluca U19 → Deportivo Toluca U21
-- Alberto Castillo: Club Tijuana U19 → Club Tijuana U21
-- José Estrada: Deportivo Toluca U19 → Deportivo Toluca U21
-- Luis Valencia: Atlas Guadalajara U19 → Atlas Guadalajara U21
-- Emilio Herrera: Deportivo Toluca U19 → Deportivo Toluca U21
-- Yerevan Barrón: FC Juárez U19 → FC Juárez U21
-- Brayan Molina: FC Juárez U19 → FC Juárez U21
-- Xavier Madrigal: FC Juárez U19 → FC Juárez U21
-- Nelson Cedillo: Santos Laguna → Santos Laguna U21
-- José Manuel Sifuentes: Santos Laguna U19 → Santos Laguna U21
-- Luis Gómez: Santos Laguna → Santos Laguna U21
-- Magnus Francisco López: Santos Laguna U19 → Santos Laguna U21
-- Guillermo Ortega: Puebla FC U19 → Puebla FC U21
-- Luis Chino: Atlético de San Luis U19 → Atlético de San Luis U21
-- Ángel Reyes: Atlético de San Luis U19 → Atlético de San Luis U21
-- Santiago Cruz: Puebla FC U19 → Puebla FC U21
-- Antonio Carrera: Tigres UANL → Tigres UANL U21
-- Pietro Faccioli: Milan Futuro → Milan Under 18
-- Emanuele Carbone: Milan Under 17 → Milan Under 18
-- Abdou Seye: Milan Under 17 → Milan Under 18
-- Gabriele Borsa: Milan Under 17 → Milan Under 18
-- Bryan Salazar: Tigres UANL U19 → Tigres UANL U21
-- Aldo Torres: Tigres UANL U19 → Tigres UANL U21
-- Diego Ramírez: Tigres UANL U19 → Tigres UANL U21
-- Mattia Barbone: Fiorentina Under 17 → Fiorentina Under 18
-- Lorenzo Bernamonte: Fiorentina Under 17 → Fiorentina Under 18
-- Erick Aguilar: Deportivo Guadalajara U19 → Deportivo Guadalajara U21
-- Gerson Gutiérrez: Deportivo Guadalajara U19 → Deportivo Guadalajara U21
-- Diego Covarrubias: CD Tapatío → Deportivo Guadalajara U21
-- Leonel Calderón: CD Tapatío → Deportivo Guadalajara U21
-- Francesco Amenta: Fiorentina Under 17 → Fiorentina Under 18
-- Alberto Castillo: Club Tijuana U19 → Club Tijuana U21
-- Francesco Luongo: Bologna Primavera → Bologna Under 18
-- Luis Valencia: Atlas Guadalajara U19 → Atlas Guadalajara U21
-- Luis Chino: Atlético de San Luis U19 → Atlético de San Luis U21
-- Ángel Reyes: Atlético de San Luis U19 → Atlético de San Luis U21
-- Marco Avitto: Frosinone Under 17 → Frosinone Under 18
-- Massimo Anzidei: Frosinone Primavera → Frosinone Under 18
-- Yankhoba Ndao: Frosinone Primavera → Frosinone Under 18
-- Jacopo Couto Rissone: Frosinone Primavera → Frosinone Under 18
-- Gianfilippo Casagrande: Frosinone Primavera → Frosinone Under 18
-- Lorenzo Giurdanella: Frosinone Primavera → Frosinone Under 18
-- Alessandro Pandian: Hellas Under 17 → Hellas Verona Under 18
-- Nicolas Blaj: Monza Under 17 → Monza Under 18
-- Emanuele Mazzola: Monza Under 17 → Monza Under 18
-- Andrea D'Avanzo: Monza Under 17 → Monza Under 18
-- Alberto Spagnolo: Monza Under 17 → Monza Under 18
-- Antonio Amendola: Napoli Primavera → Napoli Under 18
-- Davide Picardi: Napoli Primavera → Napoli Under 18
-- Andrea Zappalà: Napoli Primavera → Napoli Under 18
-- Giorgio Russo: Napoli Primavera → Napoli Under 18
-- Luigi Riccio: Napoli Primavera → Napoli Under 18
-- Riccardo Chiaiese: Napoli Primavera → Napoli Under 18
-- Adrian D'Angelo: Napoli Primavera → Napoli Under 18
-- Marco De Michele: Napoli Primavera → Napoli Under 18
-- Salvatore Pengue: Napoli Primavera → Napoli Under 18
-- Salvatore Piccolo: Napoli Under 17 → Napoli Under 18
-- Italo Sulbarán: Zamora FC → Zamora FC B
-- Jhoander Guevara: Zamora FC → Zamora FC B
-- Kevin Alexander Palacios: Zamora FC → Zamora FC B
-- Roberth Patiño: Zamora FC → Zamora FC B
-- José Flores: Zamora FC → Zamora FC B
-- Juan Bolívar: Leones FC → Aragua FC
-- Filippo Armanini: Union Brescia Primavera → Union Brescia
-- Cesare Sommacal: Cittadella Primavera → AS Cittadella
-- Giovanni Zacchera: Pro Vercelli Primavera → FC Pro Vercelli 1892
-- Gabriel Índio: SL Benfica → SL Benfica B
-- José Neto: SL Benfica → SL Benfica B
-- Daniel Banjaqui: SL Benfica → SL Benfica B
-- Anísio Cabral: SL Benfica → SL Benfica B
-- Moncef Zekri: Sporting CP → Sporting CP B
-- Rodrigo Dias: Sporting CP → Sporting CP B
-- Salvador Blopa: Sporting CP → Sporting CP B
-- Rafael Nel: Sporting CP → Sporting CP B
-- Duarte Cunha: FC Porto → FC Porto B
-- Robin Lisewski: 1.FC Nuremberg II → 1.FC Nuremberg
-- Dawid Jankowski: Polonia Warsaw U19 → Polonia Warsaw
-- Khalid Abu El Haija: 1.FC Nuremberg II → 1.FC Nuremberg
-- Eric Porstner: 1.FC Nuremberg II → 1.FC Nuremberg
-- Tobias Heß: 1.FC Nuremberg II → 1.FC Nuremberg
-- Winners Osawe: 1.FC Nuremberg II → 1.FC Nuremberg
-- Marc Kornwachs Barjuan: 1.FC Nuremberg II → 1.FC Nuremberg
-- Marko Soldic: 1.FC Nuremberg II → 1.FC Nuremberg
-- Can Moustfa: 1.FC Nuremberg II → 1.FC Nuremberg
-- Piet Scobel: 1.FC Nuremberg II → 1.FC Nuremberg
-- Mikołaj Gorzędowski: Polonia Warsaw U19 → Polonia Warsaw
-- Damian Poczwardowski: Polonia Warsaw U19 → Polonia Warsaw
-- Marwin Schmitz: FC St. Pauli II → FC St. Pauli
-- Antoni Kapusta: Polonia Warsaw U19 → Polonia Warsaw
-- Kacper Ziółkowski: Polonia Warsaw U19 → Polonia Warsaw
-- Hubert Siniecki: Miedz Legnica U19 → Miedz Legnica
-- Nick Schmidt: FC St. Pauli II → FC St. Pauli
-- Marceli Żwan: Miedz Legnica U19 → Miedz Legnica
-- Enis Kamga: 1.FC Kaiserslautern II → 1.FC Kaiserslautern
-- Sebastian Herbut: Miedz Legnica U19 → Miedz Legnica
-- James Rhodes: LKS Lodz II → LKS Lodz
-- David Schramm: 1.FC Kaiserslautern II → 1.FC Kaiserslautern
-- Dion Hofmeister: 1.FC Kaiserslautern II → 1.FC Kaiserslautern
-- Kian Scheer: 1.FC Kaiserslautern II → 1.FC Kaiserslautern
-- Owen Gibs: 1.FC Kaiserslautern II → 1.FC Kaiserslautern
-- Ben Jungfleisch: 1.FC Kaiserslautern U19 → 1.FC Kaiserslautern
-- Erik Müller: 1.FC Kaiserslautern II → 1.FC Kaiserslautern
-- Lenard Szczygieł: LKS Lodz II → LKS Lodz
-- Szymon Frakowski: LKS Lodz II → LKS Lodz
-- Fabian Olejniczak: LKS Lodz II → LKS Lodz
-- Till Wiese: Holstein Kiel U19 → Holstein Kiel
-- Mark Richter Monserrat: Holstein Kiel U19 → Holstein Kiel
-- Felix Mark: 1.FC Heidenheim 1846 U19 → 1.FC Heidenheim 1846
-- Torben Leis: 1.FC Heidenheim 1846 U19 → 1.FC Heidenheim 1846
-- Konstantin Heide: Hertha BSC II → Hertha BSC
-- Burak Özkanlı: Hertha BSC II → Hertha BSC
-- Jerome Diallo: Hertha BSC U19 → Hertha BSC
-- Mayson Grothe: Hertha BSC U19 → Hertha BSC
-- Kian Todorovic: Hertha BSC II → Hertha BSC
-- Niklas Hildebrandt: Hertha BSC II → Hertha BSC
-- Jonas Schwanke: Hannover 96 II → Hannover 96
-- Asuma Ikari: Hannover 96 II → Hannover 96
-- Joschua Siewert: Hannover 96 II → Hannover 96
-- Noah Engelbreth: Hannover 96 II → Hannover 96
-- Jasper Reinhold: Hannover 96 II → Hannover 96
-- Alexander Vogel: Hannover 96 II → Hannover 96
-- Mateusz Sokół: Stal Rzeszow U19 → Stal Rzeszow
-- Yunus Ünal: Hannover 96 II → Hannover 96
-- Taycan Kurt: Hannover 96 II → Hannover 96
-- Taycan Etcibasi: Hannover 96 II → Hannover 96
-- Tom Hobrecht: Hannover 96 II → Hannover 96
-- Merlin Sinanovic: Hannover 96 II → Hannover 96
-- Robert Kampa: 1.FC Magdeburg II → 1.FC Magdeburg
-- Tjark Möbius: 1.FC Magdeburg U19 → 1.FC Magdeburg
-- Tarek Chahed: 1.FC Magdeburg II → 1.FC Magdeburg
-- Eldin Dzogovic: 1.FC Magdeburg II → 1.FC Magdeburg
-- Magnus Baars: 1.FC Magdeburg II → 1.FC Magdeburg
-- Kevin Manthey: 1.FC Magdeburg II → 1.FC Magdeburg
-- Benedikt Börner: SV Darmstadt 98 II → SV Darmstadt 98
-- Max Pfister: SV Darmstadt 98 II → SV Darmstadt 98
-- Manolo Merx: SV Darmstadt 98 U19 → SV Darmstadt 98
-- Niklas Remus: Dynamo Dresden II → SG Dynamo Dresden
-- Aaron Riedel: Dynamo Dresden II → SG Dynamo Dresden
-- Quentin Enold: Dynamo Dresden II → SG Dynamo Dresden
-- Nick Bodon: Eintracht Braunschweig II → Eintracht Braunschweig
-- Sanoussy Ba: Eintracht Braunschweig II → Eintracht Braunschweig
-- Philip Hildesheim: Arminia Bielefeld II → Arminia Bielefeld
-- Eyyüb Yaşar: Arminia Bielefeld II → Arminia Bielefeld
-- Daniel Richter: Arminia Bielefeld II → Arminia Bielefeld
-- Vincent Ocansey: Arminia Bielefeld II → Arminia Bielefeld
-- Aaron Reschke: FC Energie Cottbus U19 → FC Energie Cottbus
-- Nikodem Gimiński: Legia Warsaw U19 → Legia Warsaw II
-- Oskar Krakowiak: Legia Warsaw U19 → Legia Warsaw II
-- Igor Owczarczyk: Legia Warsaw U19 → Legia Warsaw II
-- Oskar Putrzyński: Legia Warsaw U19 → Legia Warsaw II
-- Daniel Foks: Legia Warsaw U19 → Legia Warsaw II
-- Norbert Merchel: Legia Warsaw U19 → Legia Warsaw II
-- Marcel Laszczyk: Legia Warsaw U19 → Legia Warsaw II
-- Jakub Gliwa: Legia Warsaw U19 → Legia Warsaw II
-- Szymon Piasta: Legia Warsaw U19 → Legia Warsaw II
-- Edouard Etchemendigaray: Legia Warsaw U19 → Legia Warsaw II
-- Dominik Nowak: Slask Wroclaw U19 → Slask Wroclaw II
-- Mikołaj Słodkowski: Slask Wroclaw U19 → Slask Wroclaw II
-- Oliwier Czyzio: Slask Wroclaw U19 → Slask Wroclaw II
-- Jakub Kaszub: Slask Wroclaw U19 → Slask Wroclaw II
-- Mateusz Cegliński: Slask Wroclaw U19 → Slask Wroclaw II
-- Łukasz Zajączkowski: Slask Wroclaw U19 → Slask Wroclaw II
-- Aleksander Wołosowski: Slask Wroclaw U19 → Slask Wroclaw II
-- Mateusz Moskaluk: Slask Wroclaw U19 → Slask Wroclaw II
-- Bartosz Sadłocha: Slask Wroclaw U19 → Slask Wroclaw II
-- Konrad Sokołowski: Slask Wroclaw U19 → Slask Wroclaw II
-- Dominik Kleczewski: Slask Wroclaw U19 → Slask Wroclaw II
-- João Carvalho: SC Braga B → SC Braga
-- João Trovisco: SC Braga B → SC Braga
-- Thiago Pitarch: Real Madrid Castilla → Real Madrid
-- Jorge Cestero: Real Madrid Castilla → Real Madrid
-- Rodrigo Catraio: FC Alverca B → FC Alverca
-- Tiago Octávio: FC Alverca B → FC Alverca
-- Lucca Giuntini: FC Alverca B → FC Alverca
-- Jorge Domínguez: Atlético Madrileño → Atlético de Madrid
-- Axl De Corte: Club NXT → Club Brugge KV
-- Samba Coulibaly: Club NXT → Club Brugge KV
-- Gianluca Okon-Engstler: Club NXT → Club Brugge KV
-- Nízar El Jmili: Villarreal CF B → Villarreal CF
-- Emile Doucouré: Jong Genk → KRC Genk
-- Emmanuel Sarfo: Jong Genk → KRC Genk
-- August De Wannemacker: Jong Genk → KRC Genk
-- Giorgi Kavlashvili: Union Saint-Gilloise U23 → Union Saint-Gilloise
-- Nico Guillén: Sevilla Atlético → Sevilla FC
-- Kjell Peersman: Jong KAA Gent → KAA Gent
-- Bas Evers: Jong KAA Gent → KAA Gent
-- Mamadou Diallo: Jong KAA Gent → KAA Gent
-- Hannes Vernemmen: Jong KAA Gent → KAA Gent
-- Abdoul Ayinde: Jong KAA Gent → KAA Gent
-- Gilles De Meyer: Jong KAA Gent → KAA Gent
-- Noah Sy: Standard de Liège 16 FC → Standard Liège
-- Seydou Fofana: CD Santa Clara B → CD Santa Clara
-- Laurens Goemaere: Standard de Liège 16 FC → Standard Liège
-- Kamika: CD Santa Clara B → CD Santa Clara
-- Lowie Piselé: Young Reds → Royal Antwerp FC
-- Niels Devalckeneer: Young Reds → Royal Antwerp FC
-- Aaron Ibrahim: Young Reds → Royal Antwerp FC
-- Noé Carrillo: RC Deportivo Fabril → Deportivo A Coruña
-- Philippe Bibout: KVC Westerlo U21 → KVC Westerlo
-- Dino Delic: KVC Westerlo U21 → KVC Westerlo
-- Yanis Ngoy: STVV Youth → Sint-Truidense VV
-- Rune Verheyden: STVV Youth → Sint-Truidense VV
-- Illyès Benachour: STVV Youth → Sint-Truidense VV
-- Tijn Van Ingelgom: Jong KV Mechelen → KV Mechelen
-- Axel Willockx: Jong KV Mechelen → KV Mechelen
-- Ian Struyf: Jong KV Mechelen → KV Mechelen
-- Amine Ouahabi: Jong KV Mechelen → KV Mechelen
-- Mats Van Helden: Jong KV Mechelen → KV Mechelen
-- Yanis Asghir: Jong KV Mechelen → KV Mechelen
-- Bas Langenbick: Jong Cercle → Cercle Brugge
-- Tiemen De Bel: Jong Cercle → Cercle Brugge
-- Sebbe Gheerardyns: Jong Cercle → Cercle Brugge
-- Naël Piron: Zébra Élites → Royal Charleroi SC
-- Rafaël Teugels: Zébra Élites → Royal Charleroi SC
-- Owen Jochmans: Oud-Heverlee Leuven U23 → Oud-Heverlee Leuven
-- Marcel Van Dijck: Oud-Heverlee Leuven U23 → Oud-Heverlee Leuven
-- Christ Souanga: Oud-Heverlee Leuven U23 → Oud-Heverlee Leuven
-- Davis Opoku: Oud-Heverlee Leuven U23 → Oud-Heverlee Leuven
-- Florian Van Bever: Jong Essevee → Zulte Waregem
-- Arnaud Dobbels: Jong Essevee → Zulte Waregem
-- Niko Horvat: Jong Essevee → Zulte Waregem
-- Roko Mijatovic: FC Bayern Munich U19 → FC Bayern Munich II
-- David Santos Daiber: FC Bayern Munich → FC Bayern Munich II
-- Lucas Monteiro: RAAL La Louvière U21 → RAAL La Louvière
-- Manu Verbruggen: RAAL La Louvière U21 → RAAL La Louvière
-- Erblin Osmani: FC Bayern Munich U19 → FC Bayern Munich II
-- Tim Binder: FC Bayern Munich → FC Bayern Munich II
-- Timéo Kerckhofs: RAAL La Louvière U21 → RAAL La Louvière
-- Noah Makembo-Ntemo: RAAL La Louvière U21 → RAAL La Louvière
-- Tom Wisbereit: FC Augsburg → FC Augsburg II
-- Anthony Philips: KV Kortrijk U21 → KV Kortrijk
-- Abdoul Diop: KV Kortrijk U21 → KV Kortrijk
-- Tim Schnitzer: FC Augsburg → FC Augsburg II
-- Faik Sakar: FC Augsburg → FC Augsburg II
-- Paul Bachmann: TSV 1860 München II → TSV 1860 Munich
-- Stefan Musa: TSV 1860 München II → TSV 1860 Munich
-- Ludwig Estermann: TSV 1860 München U19 → TSV 1860 Munich
-- Edon Krasniqi: TSV 1860 München U19 → TSV 1860 Munich
-- Mathew Collins: TSV 1860 München II → TSV 1860 Munich
-- Brahim Moumou: TSV 1860 München II → TSV 1860 Munich
-- Elia Di Salvo: SpVgg Unterhaching U19 → SpVgg Unterhaching
-- Moritz Bronner: SpVgg Unterhaching U19 → SpVgg Unterhaching
-- Ferdinand Borne: SpVgg Unterhaching U19 → SpVgg Unterhaching
-- Tarik Cirak: SpVgg Unterhaching U19 → SpVgg Unterhaching
-- Marvin Walter: TSV Aubstadt II → TSV Aubstadt
-- Leon Walch: TSV Aubstadt II → TSV Aubstadt
-- Noah Djalek: TSV Aubstadt II → TSV Aubstadt
-- Jannik Reubelt: TSV Aubstadt II → TSV Aubstadt
-- Constantin Kleuker: TSV Aubstadt II → TSV Aubstadt
-- Konrad Mayer: SpVgg Bayreuth II → SpVgg Bayreuth
-- Louis Stöcker: SpVgg Bayreuth II → SpVgg Bayreuth
-- Leon Madarac: FV Illertissen 1921 II → FV Illertissen 1921
-- Felix Unger: FC Memmingen II → FC Memmingen
-- Daniel Keller: FC Memmingen II → FC Memmingen
-- Simon Möst: FC Memmingen II → FC Memmingen
-- Andy Glao: Eimsbütteler TV → Eimsbütteler TV II
-- Mannou Berger: Feyenoord U21 → Feyenoord Rotterdam
-- Tijme Wessels: Feyenoord U21 → Feyenoord Rotterdam
-- Jivayno Zinhagel: Feyenoord U21 → Feyenoord Rotterdam
-- Jerayno Schaken: Feyenoord U21 → Feyenoord Rotterdam
-- Theodoros Delianidis: Feyenoord U21 → Feyenoord Rotterdam
-- Yannick Gerritsen: FC Twente Enschede U21 → FC Twente Enschede
-- Jip Meilink: FC Twente Enschede U21 → FC Twente Enschede
-- Benjamin Nagel: FC Twente Enschede U21 → FC Twente Enschede
-- Nevzat Üzel: Göztepe → Göztepe U19
-- Ege Yıldırım: Göztepe → Göztepe U19
-- Kuzey Sapaz: Fenerbahce → Fenerbahce U19
-- Alaettin Ekici: Fenerbahce → Fenerbahce U19
-- Çağrı Balta: Fenerbahce → Fenerbahce U19
-- Jesper Mosselaar: FC Groningen U21 → FC Groningen
-- Jismerai Dillema: FC Groningen U21 → FC Groningen
-- Jahelille Hall: FC Groningen U21 → FC Groningen
-- Pascal Kuiper: Sparta Rotterdam U21 → Sparta Rotterdam
-- Denizhan Kutgi: Alanyaspor U19 → Corum FK U19
-- Furkan Çetinkaya: Corum FK → Corum FK U19
-- Egemen Aydın: Konyaspor → Konyaspor U19
-- Emir Gündoğdu: Konyaspor → Konyaspor U19
-- Ata Yanık: Konyaspor → Konyaspor U19
-- Dylan Ruward: PEC Zwolle U21 → PEC Zwolle
-- Jadiel Pereira da Gama: PEC Zwolle U21 → PEC Zwolle
-- Givaro Rahajaän: PEC Zwolle U21 → PEC Zwolle
-- Thomas Hulleman: Go Ahead Eagles Deventer U21 → Go Ahead Eagles
-- Arda Özyar: Kocaelispor → Kocaelispor U19
-- Terence Lantveld: Go Ahead Eagles Deventer U21 → Go Ahead Eagles
-- Cemilhan Aslan: Gaziantep FK → Gaziantep FK U19
-- Ofosu Boakye: Go Ahead Eagles Deventer U21 → Go Ahead Eagles
-- Jens Mathijsen: Willem II Tilburg U21 → Willem II Tilburg
-- Ali Osman Kalın: Gaziantep FK → Gaziantep FK U19
-- Ayaz Özcan: Genclerbirligi Ankara → Genclerbirligi Ankara U19
-- Azem Yortaç: Beşiktaş JK → Besiktas JK U19
-- Sem Eekhout: ADO Den Haag U21 → ADO Den Haag
-- Caleb Kramer: ADO Den Haag U21 → ADO Den Haag
-- Dani van Loenen: ADO Den Haag U21 → ADO Den Haag
-- Ege Albayrak: Kasimpasa → Kasimpasa U19
-- Salih Arıcı: Kasimpasa → Kasimpasa U19
-- Kevin van Burgsteden: Fortuna Sittard U21 → Fortuna Sittard
-- Gani Büyükhan: Fortuna Sittard U21 → Fortuna Sittard
-- Efe Yiğit Üstün: Samsunspor → Samsunspor U19
-- Damian Westerhof: SC Cambuur-Leeuwarden U21 → SC Cambuur Leeuwarden
-- Luca Stancic: Basaksehir FK → Basaksehir FK U19
-- Ege Öztürk: Basaksehir FK → Basaksehir FK U19
-- Hasan Yağız Döne: Caykur Rizespor → Caykur Rizespor U19
-- Yakup Ayan: Caykur Rizespor → Caykur Rizespor U19
-- Jose Kohler: SpVgg Unterhaching → SpVgg Unterhaching II
-- Samuel Krenzer: SpVgg Unterhaching → SpVgg Unterhaching II
-- Niklas Pfeiffer: SpVgg Unterhaching → SpVgg Unterhaching II
-- Nick Kaulfers: SpVgg Unterhaching → SpVgg Unterhaching II
-- Marinus Spann: SpVgg Unterhaching → SpVgg Unterhaching II
-- Samuel Weiß: SpVgg Unterhaching → SpVgg Unterhaching II
-- Görkem Yavuz: Konyaspor U19 → Alanyaspor U19
-- Yakup Girişen: Amed SK → Amed SK U19
-- Silas Ostrzinski: Borussia Dortmund II → Borussia Dortmund
-- Josiah Borkwei: USC Paloma Hamburg II → USC Paloma Hamburg
-- Mussa Kaba: Borussia Dortmund II → Borussia Dortmund
-- Enzo dos Santos: Borussia Dortmund U19 → Borussia Dortmund
-- Amil Siljevic: Eintracht Frankfurt II → Eintracht Frankfurt
-- Jeremiaha Maluze: Eintracht Frankfurt II → Eintracht Frankfurt
-- Niko Ilicevic: Eintracht Frankfurt II → Eintracht Frankfurt
-- Dimitrios Monastirlis: PAOK Thessaloniki → PAOK Thessaloniki B
-- Efstathios Beleris: PAOK Thessaloniki U19 → PAOK Thessaloniki B
-- Dimitrios Bataoulas: PAOK Thessaloniki → PAOK Thessaloniki B
-- Georgios Kosidis: PAOK Thessaloniki → PAOK Thessaloniki B
-- Dimitrios Tsopouroglou: PAOK Thessaloniki → PAOK Thessaloniki B
-- Konstantinos Toursounidis: PAOK Thessaloniki U19 → PAOK Thessaloniki B
-- Mohamed Yassine Azzouz: PAOK Thessaloniki U19 → PAOK Thessaloniki B
-- Dimitrios Berdos: PAOK Thessaloniki → PAOK Thessaloniki B
-- Vangelis Gravvanis: PAOK Thessaloniki U19 → PAOK Thessaloniki B
-- Rouven Tarnutzer: SC Freiburg II → SC Freiburg
-- Iason Georgakopoulos: Olympiacos Piraeus U19 → Olympiacos Piraeus B
-- Anastasios Kabagiovanis: Olympiacos Piraeus U19 → Olympiacos Piraeus B
-- Nikolaos Avramoulis: Olympiacos Piraeus U19 → Olympiacos Piraeus B
-- Vasilios Karkatsalis: Olympiacos Piraeus U19 → Olympiacos Piraeus B
-- Georgios Siozios: Olympiacos Piraeus U19 → Olympiacos Piraeus B
-- Theodoros Venetis: Olympiacos Piraeus U19 → Olympiacos Piraeus B
-- Theofanis Bakoulas: Olympiacos Piraeus → Olympiacos Piraeus B
-- Christos Filis: Olympiacos Piraeus → Olympiacos Piraeus B
-- Christos Kapellas: Olympiacos Piraeus U19 → Olympiacos Piraeus B
-- Rael Nakuzola: 1.FSV Mainz 05 II → 1.FSV Mainz 05
-- Petros Kolokotronis: Olympiacos Piraeus U19 → Olympiacos Piraeus B
-- Alynho Haidara: 1.FSV Mainz 05 II → 1.FSV Mainz 05
-- Martin James: 1.FC Köln II → 1.FC Köln
-- Gil Neves: 1.FC Köln II → 1.FC Köln
-- Malek El Mala: 1.FC Köln II → 1.FC Köln
-- Elias Lahti: Hamburger SV U19 → Hamburger SV
-- Vasilios Chatziemmanouil: Asteras Aktor → Asteras Aktor B
-- Theofilos Kakadiaris: Asteras Aktor → Asteras Aktor B
-- Konstantinos Pomonis: Asteras Aktor → Asteras Aktor B
-- Matias Zogu: Asteras Aktor → Asteras Aktor B
-- Mathieu Nguefack: Borussia Mönchengladbach II → Borussia Mönchengladbach
-- Fritz Fleck: Borussia Mönchengladbach II → Borussia Mönchengladbach
-- Iaia Manco Danfa: Borussia Mönchengladbach II → Borussia Mönchengladbach
-- Alexander Ordal: Vålerenga Fotball Elite → Vålerenga Fotball II
-- Mario Gomes: Vålerenga Fotball Elite → Vålerenga Fotball II
-- Even Forcha: Vålerenga Fotball Elite → Vålerenga Fotball II
-- Lorents Apold-Aasen: Vålerenga Fotball Elite → Vålerenga Fotball II
-- Linus Güther: 1.FC Union Berlin U19 → 1.FC Union Berlin
-- Johannes Siebeking: FC Schalke 04 II → FC Schalke 04
-- Elias Etringer: SV 07 Elversberg II → SV 07 Elversberg
-- Florian Pruhs: SC Paderborn 07 II → SC Paderborn 07
-- Tristan Zobel: SC Paderborn 07 II → SC Paderborn 07
-- Lasse Eickel: SC Paderborn 07 II → SC Paderborn 07
-- Marko Vuckovic: KFUM-Kameratene Oslo → KFUM-Kameratene Oslo II
-- Isaiah Skovsgaard: KFUM-Kameratene Oslo → KFUM-Kameratene Oslo II
-- Rasul Guseynov: FC Murom → Mashuk-KMV Pyatigorsk
-- Ilya Gorbachev: Rodina-3 Moscow → Rodina 2 Moscow
-- Aleksandr Lazarev: Rodina Moscow II → Rodina 2 Moscow
-- Aleksandr Andreev: Rodina-3 Moscow → Rodina 2 Moscow
-- Magomed Omarov: Rodina-3 Moscow → Rodina 2 Moscow
-- Ivan Vozrastov: Rodina Moscow II → Rodina 2 Moscow
-- Georgiy Natabashvili: FC Murom → Alania Vladikavkaz
-- Vladislav Dolzhenko: Khimik Dzerzhinsk → Amkar Perm
-- Vladislav Ignatenko: FC Murom → Amkar Perm
-- Egor Teterlev: FC Murom → Dinamo Bryansk
-- Nikita Rozhkov: FC Murom → Dinamo Vladivostok
-- Adel Sorokin: Dynamo Moscow II → Dynamo 2 Moscow
-- Aleksandr Shirov: Dynamo Moscow II → Dynamo 2 Moscow
-- Egor Lemkin: Dynamo Moscow II → Dynamo 2 Moscow
-- Danil Avramenko: Dynamo Moscow II → Dynamo 2 Moscow
-- Artem Shpinkov: Dynamo Moscow II → Dynamo 2 Moscow
-- Arseniy Khvalko: Dynamo Moscow II → Dynamo 2 Moscow
-- Ivan Lisovskiy: Dynamo Moscow II → Dynamo 2 Moscow
-- Islam Dashdemirov: Dynamo Moscow II → Dynamo 2 Moscow
-- Vladislav Stepanov: Dynamo Moscow II → Dynamo 2 Moscow
-- Andrey Mikhaylenko: Dynamo Moscow II → Dynamo 2 Moscow
-- Vyacheslav Yarosh: Dynamo Moscow II → Dynamo 2 Moscow
-- Pedro Guimaraes: Eintracht Frankfurt U19 → Eintracht Frankfurt II
-- Christian Prenaj: Eintracht Frankfurt U19 → Eintracht Frankfurt II
-- Batu Akgöz: SV Sandhausen U19 → SV Sandhausen
-- Luka Vukoja: SV Sandhausen U19 → SV Sandhausen
-- Leonardo Kraft: 1.FC Kaiserslautern U19 → 1.FC Kaiserslautern II
-- Ben Jungfleisch: 1.FC Kaiserslautern U19 → 1.FC Kaiserslautern II
-- Mateo Mrden: SSV Ulm 1846 U19 → SSV Ulm 1846
-- Théodore Pizarro: SC Freiburg U19 → SC Freiburg II
-- Emilio Schiertz: SC Freiburg U19 → SC Freiburg II
-- Tammo Schiertz: SC Freiburg U19 → SC Freiburg II
-- Jannik Veit: SC Freiburg U19 → SC Freiburg II
-- Chrisdy Dianzenza: SC Freiburg U19 → SC Freiburg II
-- Mladen Mijajlovic: SC Freiburg U19 → SC Freiburg II
-- David Wacht: SV Eintracht Trier 05 II → SV Eintracht Trier 05
-- Chris Filipe: SV Eintracht Trier 05 II → SV Eintracht Trier 05
-- Leon Beer: Stuttgarter Kickers U19 → Stuttgarter Kickers
-- Philipp Licht: Stuttgarter Kickers U19 → Stuttgarter Kickers
-- Lirijon Abdullahu: Stuttgarter Kickers U19 → Stuttgarter Kickers
-- Leandro Mendes: Stuttgarter Kickers U19 → Stuttgarter Kickers
-- Angelo Tramontana: Kickers Offenbach II → Kickers Offenbach
-- Nikolas Tatomirovic: Kickers Offenbach II → Kickers Offenbach
-- Finn Sauer: KSV Hessen Kassel II → KSV Hessen Kassel
-- Luke Schneider: KSV Hessen Kassel II → KSV Hessen Kassel
-- Silas Hagemann: KSV Hessen Kassel II → KSV Hessen Kassel
-- Luca Spangenberger: TSV Steinbach Haiger II → TSV Steinbach Haiger
-- Kevin Gleissner: TSV Steinbach Haiger II → TSV Steinbach Haiger
-- Lennox Erb: SG Barockstadt Fulda-Lehnerz II → SG Barockstadt Fulda-Lehnerz
-- Tarik Karaman: VfR Mannheim II → VfR Mannheim
-- Zhiliang Li: Shanghai Port B → Shanghai Port
-- Yuhang Zhang: Shanghai Port B → Shanghai Port
-- Dongcheng Wang: Shanghai Port B → Shanghai Port
-- Ruilong Li: Shanghai Port B → Shanghai Port
-- Zhezhe Cao: Shanghai Port B → Shanghai Port
-- Junjie Zhang: Shanghai Port B → Shanghai Port
-- Juncheng Cui: Shanghai Port B → Shanghai Port
-- Junxiang Wen: Shanghai Port B → Shanghai Port
-- Qiwei Liu: Shandong Taishan B → Shandong Taishan
-- Fubo Hao: Shandong Taishan B → Shandong Taishan
-- Qiancheng Qi: Shandong Taishan B → Shandong Taishan
-- Imran Memet: Shandong Taishan B → Shandong Taishan
-- Zeshi Chen: Shandong Taishan B → Shandong Taishan
-- Shuaijun Mei: Shandong Taishan B → Shandong Taishan
-- Yixiang Peng: Shandong Taishan B → Shandong Taishan
-- Junwei Lu: Shandong Taishan B → Shandong Taishan
-- Yuxuan Wang: Shandong Taishan B → Shandong Taishan
-- Sebastian Strappini: AC Perugia Calcio → Perugia Primavera
-- Bartosz Korżynski: Legia Warsaw II → Legia Warsaw U19
-- Mateusz Lauryn: Legia Warsaw II → Legia Warsaw U19
-- Christian Dottori: AC Perugia Calcio → Perugia Primavera
-- Franciszek Stępniewski: Legia Warsaw II → Legia Warsaw U19
-- Ksawery Semik: Górnik Zabrze → Gornik Zabrze U19
-- Wiktor Obremski: Lech Poznan II → Lech Poznan U19
-- Aleks Olsztyn: Lech Poznan II → Lech Poznan U19
-- Ignacy Zakrzewski: Lech Poznan II → Lech Poznan U19
-- Jakub Falkiewicz: Lech Poznan II → Lech Poznan U19
-- Aleksander Klimkiewicz: Lech Poznan II → Lech Poznan U19
-- Piotr Bartczak: Lech Poznań → Lech Poznan U19
-- Xawier Koral: Lech Poznan II → Lech Poznan U19
-- Alan Majewski: Lech Poznan II → Lech Poznan U19
-- Antoni Klecha: Lech Poznan II → Lech Poznan U19
-- Marcel Mischke: Lech Poznan II → Lech Poznan U19
-- Serafim Bakhno: Lech Poznan II → Lech Poznan U19
-- Eryk Śledziński: Lech Poznan II → Lech Poznan U19
-- Miłosz Noski: Lech Poznan II → Lech Poznan U19
-- Wojciech Szymczak: Lech Poznan II → Lech Poznan U19
-- Igor Owczarek: Lech Poznan II → Lech Poznan U19
-- Oliwier Latosi: Lech Poznan II → Lech Poznan U19
-- Olaf Osowski: Lech Poznan II → Lech Poznan U19
-- Mateusz Węzik: Miedz Legnica II → Miedz Legnica U19
-- Bartosz Wlazło: Miedz Legnica II → Miedz Legnica U19
-- Borys Hucaluk: Miedz Legnica II → Miedz Legnica U19
-- Daniel Kwak: Miedz Legnica II → Miedz Legnica U19
-- Patryk Szuba: Miedz Legnica II → Miedz Legnica U19
-- Luigi Lamberti: Avellino Under 17 → Avellino Primavera
-- Krystian Różycki: Miedz Legnica II → Miedz Legnica U19
-- Mikolaj Jasinski: Miedz Legnica II → Miedz Legnica U19
-- Filip Wiśniewski: Miedz Legnica II → Miedz Legnica U19
-- Dawid Gacki: Miedz Legnica II → Miedz Legnica U19
-- Marcel Schabowski: Miedz Legnica II → Miedz Legnica U19
-- Mateusz Dubrowski: Zaglebie Lubin II → Zaglebie Lubin U19
-- Igor Kaftanowicz: Zaglebie Lubin II → Zaglebie Lubin U19
-- Jakub Fogt: Zaglebie Lubin II → Zaglebie Lubin U19
-- Maciej Toporowski: Zaglebie Lubin II → Zaglebie Lubin U19
-- Lapo Valori: Delfino Pescara 1936 → Pescara Primavera
-- Kajetan Feliks: Zaglebie Lubin II → Zaglebie Lubin U19
-- Filip Kołodziejski: Zaglebie Lubin II → Zaglebie Lubin U19
-- Bartosz Bondziul: Zaglebie Lubin II → Zaglebie Lubin U19
-- Emanuele Troiano: Delfino Pescara 1936 → Pescara Primavera
-- Jacopo La Barba: Delfino Pescara 1936 → Pescara Primavera
-- Luigi Morazzini: Delfino Pescara 1936 → Pescara Primavera
-- Gabriele Doretti: Spezia Calcio → Spezia Primavera
-- Przemyslaw Mazan: Slask Wroclaw II → Slask Wroclaw U19
-- Armando Cassano: Spezia Calcio → Spezia Primavera
-- Krzysztof Lewczuk: Jagiellonia Bialystok II → Jagiellonia Bialystok U19
-- Aleksander Śliwiński: Jagiellonia Bialystok II → Jagiellonia Bialystok U19
-- Dawid Biernacik: Jagiellonia Bialystok II → Jagiellonia Bialystok U19
-- Sebastian Łukaszuk: Jagiellonia Bialystok II → Jagiellonia Bialystok U19
-- Krystian Tymoszczuk: Jagiellonia Bialystok II → Jagiellonia Bialystok U19
-- Cezary Kuprianowicz: Jagiellonia Bialystok II → Jagiellonia Bialystok U19
-- Patryk Łukasiewicz: Jagiellonia Bialystok II → Jagiellonia Bialystok U19
-- Bartosz Pieczka: Jagiellonia Bialystok II → Jagiellonia Bialystok U19
-- Luca Amato: Frosinone Under 17 → Frosinone Primavera
-- Valerio Spirito: Frosinone Under 17 → Frosinone Primavera
-- Christian Sbaccanti: Latina Calcio 1932 → Latina Primavera
-- Davide De Marchi: Latina Calcio 1932 → Latina Primavera
-- Szymon Wajszczyk: Raków Częstochowa II → Rakow Czestochowa U19
-- Hubert Szulc: Raków Częstochowa II → Rakow Czestochowa U19
-- Kamil Małota: Raków Częstochowa II → Rakow Czestochowa U19
-- Maksym Pluta: Raków Częstochowa II → Rakow Czestochowa U19
-- Reece Dziedziński: Raków Częstochowa II → Rakow Czestochowa U19
-- Francesco Carbonella: Pisa Under 17 → Pisa Primavera
-- Emanuele Rossi: Foligno Calcio 1928 → Nuova Ternana 1925
-- Samuele Zona: Gelbison → Lucchese Calcio
-- Giovanni Sbrissa: Nocerina Calcio → Lucchese Calcio
-- Antonio Martínez: Campobasso FC → Nuova Igea Virtus
-- Stefano Gualtieri: Lentigione Calcio → Nuova Igea Virtus
-- Tommaso Pisciotta: US Vibonese → Ragusa Calcio
-- Felipe Perestrello Vaz: FBC Gravina → Ragusa Calcio
-- Mattia Vitale: Solbiatese Calcio 1911 → Athletic Club Palermo
-- Francesco D'Innocenzo: Ragusa Calcio → ASD Digiesse PraiaTortora
-- Adrian Damasiewicz: Jagiellonia Bialystok → Jagiellonia Bialystok II
-- Jakub Rabiczko: Jagiellonia Bialystok → Jagiellonia Bialystok II
-- Szymon Pankiewicz: Jagiellonia Bialystok → Jagiellonia Bialystok II
-- Maciej Kuczyński: Jagiellonia Bialystok → Jagiellonia Bialystok II
-- Eryk Kozłowski: Jagiellonia Bialystok → Jagiellonia Bialystok II
-- Antoni Kozłowski: Jagiellonia Bialystok → Jagiellonia Bialystok II
-- Zachary Zalewski: Jagiellonia Bialystok → Jagiellonia Bialystok II
-- Paweł Pakieła: Jagiellonia Bialystok → Jagiellonia Bialystok II
-- Maksim Kononov: Jagiellonia Bialystok → Jagiellonia Bialystok II
-- Jakub Burek: Wisla Plock → Wisla Plock II
-- Szymon Wadas: Wisla Plock → Wisla Plock II
-- Przemysław Misiak: Wisla Plock → Wisla Plock II
-- Matvey Bokhno: Wisla Plock → Wisla Plock II
-- Marcin Więckowski: Wisla Plock → Wisla Plock II
-- Nikodem Rogowski: Wisla Plock → Wisla Plock II
-- Kacper Błaszkiewicz: Wisla Plock → Wisla Plock II
-- Marcin Kościelecki: Wisla Plock → Wisla Plock II
-- Vadim Milyutin: FC Murom → Niva Dolbizno
-- Jan Krzywański: Widzew Lodz → Widzew Lodz II
-- Franciszek Golański: Widzew Lodz → Widzew Lodz II
-- Lorenzo Persichini: Unipomezia Virtus → Vigor Campagnano GialloBlu
-- Luca Di Renzo: SSD Imperia 1923 → Vigor Campagnano GialloBlu
-- Mikhail Aleksandrov: Dinamo Minsk → Dinamo-BGUFK Minsk
-- Platon Kolosovskiy: BATE Borisov → BATE 2 Borisov
-- Matvey Sukharenko: FK Minsk → FC Minsk 2
-- Konstantin Malitskiy: FK Minsk → FC Minsk 2
-- Aleksandr Ryzhchenko: FK Gomel → FC Gomel 2
-- Dmitriy Emeljanov: FK Gomel → FC Gomel 2
-- Lorenzo Putti: Vigor Campagnano GialloBlu → Aranova
-- James Tenkorang: Sporting Club Trestina → Ossese
-- Haakon Sørum: Rosenborg BK → Rosenborg BK II
-- Håkon Volden: Rosenborg BK → Rosenborg BK II
-- Ulrik Hald-Hernes: Rosenborg BK → Rosenborg BK II
-- Aleksander Borgersen: Rosenborg BK → Rosenborg BK II
-- Maciej Soboczynski: Rosenborg BK → Rosenborg BK II
-- John Provido: Ranheim IL → Ranheim IL II
-- Leander Skammelsrud: Ranheim IL → Ranheim IL II
-- Maurice Sylva: Ranheim IL → Ranheim IL II
-- Krzysztof Narożny: Miedz Legnica → Miedz Legnica II
-- Igor Maliszewski: Miedz Legnica → Miedz Legnica II
-- Wojciech Rezacz: Miedz Legnica → Miedz Legnica II
-- Szymon Pączek: Miedz Legnica → Miedz Legnica II
-- Tobias Leikanger: Aalesunds FK → Aalesunds FK II
-- Jonathan Fugelsnes: Molde FK → Molde FK II
-- Stefan Smarkalev: SV Werder Bremen → SV Werder Bremen II
-- Yanel Zézé: FC Nantes B → FC Nantes
-- Darwin Soylu: SV Werder Bremen → SV Werder Bremen II
-- Fernando Dickes: Hamburger SV → Hamburger SV II
-- Jason Bissi-Mouelle: Hamburger SV → Hamburger SV II
-- Bryan Song: FC Metz B → FC Metz
-- Jannes von Diczelski: Hamburger SV U19 → Hamburger SV II
-- Abdoulaye Agne Ba: FC Metz B → FC Metz
-- Louis Grobauer: 1.FC Phönix Lübeck II → 1.FC Phönix Lübeck
-- Christen Mensah: 1.FC Phönix Lübeck II → 1.FC Phönix Lübeck
-- Mika Meyer: 1.FC Phönix Lübeck II → 1.FC Phönix Lübeck
-- Henry Jeschonek: VfB Lübeck II → VfB Lübeck
-- Torben Sachau: VfB Lübeck II → VfB Lübeck
-- Jaromir Grimm: VfB Lübeck II → VfB Lübeck
-- Elias Al Sadi: VfB Lübeck II → VfB Lübeck
-- Noa Kotto Kotto Mouyema: FC Sochaux-Montbéliard B → FC Sochaux-Montbéliard
-- Florian Rombogouera: Dijon FCO B → Dijon FCO
-- Alfonso Sepe: AC Afragolese 1944 → Real Forio 2014
-- Ricardo Rodríguez: CD Cruz Azul Hidalgo → CD Cruz Azul
-- Raymundo Rubio: CD Cruz Azul Hidalgo → CD Cruz Azul
-- Rogelio González: CD Cruz Azul Hidalgo → CD Cruz Azul
-- Bryan Gamboa: CD Cruz Azul Hidalgo → CD Cruz Azul
-- Sebastián Liceaga: CD Tapatío → Deportivo Guadalajara
-- Patryk Letkiewicz: Wisla Kraków → Wisla Krakow II
-- Bartosz Neugebauer: Wisla Kraków → Wisla Krakow II
-- Jakub Stępak: Wisla Kraków → Wisla Krakow II
-- Jakub Kowalski: Wisla Cracow U19 → Wisla Krakow II
-- Borys Sygut: Wisla Cracow U19 → Wisla Krakow II
-- Igor Stareńczak: Wisla Cracow U19 → Wisla Krakow II
-- Konrad Furman: Wisla Cracow U19 → Wisla Krakow II
-- Dawid Szczepaniak: Wisla Cracow U19 → Wisla Krakow II
-- Kacper Trznadel: Wisla Cracow U19 → Wisla Krakow II
-- Mariusz Kutwa: Wisla Kraków → Wisla Krakow II
-- Rafał Mikulec: Wisla Kraków → Wisla Krakow II
-- Maksym Tsymbalyuk: Wisla Kraków → Wisla Krakow II
-- Mateusz Maszewski: Wisla Cracow U19 → Wisla Krakow II
-- Tomasz Sałaj: Wisla Cracow U19 → Wisla Krakow II
-- Mateusz Kania: Wisla Cracow U19 → Wisla Krakow II
-- Oliwier Pławiński: Wisla Kraków → Wisla Krakow II
-- Karol Tokarczyk: Wisla Kraków → Wisla Krakow II
-- Oliwier Siniawski: Wisla Cracow U19 → Wisla Krakow II
-- Rafał Mamla: Korona Kielce → Korona Kielce II
-- Marcel Grzejda: Korona Kielce U19 → Korona Kielce II
-- Michał Mikielewicz: Korona Kielce → Korona Kielce II
-- Stanisław Kwiatkowski: Korona Kielce U19 → Korona Kielce II
-- Franciszek Panek: Korona Kielce → Korona Kielce II
-- Kacper Mastalski: Korona Kielce U19 → Korona Kielce II
-- Mikołaj Podwysocki: Korona Kielce U19 → Korona Kielce II
-- Igor Chmielewski: Korona Kielce → Korona Kielce II
-- Konrad Ciszek: Korona Kielce → Korona Kielce II
-- Bartosz Piotrowski: Korona Kielce U19 → Korona Kielce II
-- Szymon Talarczyk: Korona Kielce U19 → Korona Kielce II
-- Filip Skwarczyński: Korona Kielce U19 → Korona Kielce II
-- Maksymilian Podwysocki: Korona Kielce U19 → Korona Kielce II
-- Kacper Minuczyc: Korona Kielce → Korona Kielce II
-- Kornel Toboła: Korona Kielce → Korona Kielce II
-- Adrian Socha: Korona Kielce U19 → Korona Kielce II
-- Kacper Zagrodzki: Wieczysta Krakow → Wieczysta Kraków II
-- Ricardo Rodríguez: CD Cruz Azul Hidalgo → CD Cruz Azul
-- Raymundo Rubio: CD Cruz Azul Hidalgo → CD Cruz Azul
-- Nikola Knezevic: Wieczysta Krakow → Wieczysta Kraków II
-- Tobiasz Mras: Wieczysta Krakow → Wieczysta Kraków II
-- Rogelio González: CD Cruz Azul Hidalgo → CD Cruz Azul
-- Bryan Gamboa: CD Cruz Azul Hidalgo → CD Cruz Azul
-- Sebastián Liceaga: CD Tapatío → Deportivo Guadalajara
-- Andrija Milicevic: FK TSC Backa Topola U19 → FK TSC Backa Topola
-- Milos Soprenic: FK TSC Backa Topola U19 → FK TSC Backa Topola
-- Maksim Cavaric: FK TSC Backa Topola U19 → FK TSC Backa Topola
-- Andrija Milasinovic: FK TSC Backa Topola U19 → FK TSC Backa Topola
-- Luka Djurdjevic: FK TSC Backa Topola U19 → FK TSC Backa Topola
-- Stefan Tomovic: FK TSC Backa Topola U19 → FK TSC Backa Topola
-- Uros Mihailovic: FK TSC Backa Topola U19 → FK TSC Backa Topola
-- Viktor Becze: FK TSC Backa Topola U19 → FK TSC Backa Topola
-- Vahid Gicic: FK TSC Backa Topola U19 → FK TSC Backa Topola
-- Anthony Pavlesic: SK Sigma Olomouc B → SK Sigma Olomouc
-- Patrik Berka: SK Sigma Olomouc B → SK Sigma Olomouc
-- Filip Urica: SK Sigma Olomouc B → SK Sigma Olomouc
-- Savo Radanovic: Red Star Belgrade U19 → Graficar Belgrad
-- Strahinja Baucal: Red Star Belgrade U19 → Graficar Belgrad
-- Ognjen Matanovic: Red Star Belgrade U19 → Graficar Belgrad
-- Dimitrije Saric: Red Star Belgrade U19 → Graficar Belgrad
-- Luka Avramovic: FK Spartak Subotica U19 → FK Spartak Subotica
-- Pedro Branco: FK Spartak Subotica U19 → FK Spartak Subotica
-- Strahinja Vasilic: FK Spartak Subotica U19 → FK Spartak Subotica
-- David Angelevski: FK Spartak Subotica U19 → FK Spartak Subotica
-- Nenad Miranovic: FK Spartak Subotica U19 → FK Spartak Subotica
-- Aleksandar Kahriman: FK Vozdovac U19 → FK Vozdovac
-- Filip Pavlovic: FK Vozdovac U19 → FK Vozdovac
-- Nikola Cejovic: FK Vozdovac U19 → FK Vozdovac
-- Ahmed Skrijelj: FK Vozdovac U19 → FK Vozdovac
-- Luka Maksimovic: FK Vozdovac U19 → FK Vozdovac
-- Danijel Kolaric: SK Artis Brno B → SK Artis Brno
-- Ismael Sylla: SK Artis Brno B → SK Artis Brno
-- Ondrej Prodelal: FC Zbrojovka Brno B → FC Zbrojovka Brno
-- Tyrese Noubissie: Racing Strasbourg B → RC Strasbourg Alsace
-- Filip Vecera: FC Zbrojovka Brno B → FC Zbrojovka Brno
-- Mateo Kesikj: FK Jedinstvo Ub U19 → FK Jedinstvo Ub
-- Djordje Todoric: FK Jedinstvo Ub U19 → FK Jedinstvo Ub
-- Nenad Grujic: FK Jedinstvo Ub U19 → FK Jedinstvo Ub
-- Matija Simic: FK Jedinstvo Ub U19 → FK Jedinstvo Ub
-- Yaya Diémé: Racing Strasbourg B → RC Strasbourg Alsace
-- Lassine Diarra: Olympique Lyon B → Olympique Lyon
-- Uros Damnjanovic: FK Jedinstvo Ub U19 → FK Jedinstvo Ub
-- Islam Mohammed Kpare: FK Jedinstvo Ub U19 → FK Jedinstvo Ub
-- Matija Budjevac: FK Jedinstvo Ub U19 → FK Jedinstvo Ub
-- Jakov Jovanovic: FK Jedinstvo Ub U19 → FK Jedinstvo Ub
-- Nikola Paunovic: FK Jedinstvo Ub U19 → FK Jedinstvo Ub
-- Alexandr Urban: 1.FC Slovacko B → 1.FC Slovacko
-- Adam Alabi: 1.FC Slovacko B → 1.FC Slovacko
-- Filip Hruska: 1.FC Slovacko B → 1.FC Slovacko
-- Ousman Ceesay: 1.FC Slovacko B → 1.FC Slovacko
-- Stepan Bachurek: FC Zlin B → FC Zlin
-- David Grygera: FC Zlin B → FC Zlin
-- Jiri Stefan: FC Zlin B → FC Zlin
-- Tomas Hellebrand: FC Zlin B → FC Zlin
-- Tomas Fojtu: FC Zlin B → FC Zlin
-- Filip Dornak: FC Zlin B → FC Zlin
-- Moustapha Touré: FC Zlin B → FC Zlin
-- Alexi Koum: Olympique de Marseille B → Olympique Marseille
-- Kelyann Bezahaf: Olympique de Marseille B → Olympique Marseille
-- Ibrahim Yayiya Kanté: Stade Brest 29 B → Stade Brestois 29
-- Mathis Lainé: Stade Brest 29 B → Stade Brestois 29
-- Maël Gernigon: Angers SCO U19 → Angers SCO
-- James Nieuwenhuizen: Melbourne City FC → Melbourne City FC U23 (VPL1)
-- Liam Bonetig: Melbourne City FC → Melbourne City FC U23 (VPL1)
-- Ryan Kalms: Melbourne City FC → Melbourne City FC U23 (VPL1)
-- Jayden Necovski: Melbourne City FC → Melbourne City FC U23 (VPL1)
-- Mathew Baker: Melbourne City FC → Melbourne City FC U23 (VPL1)
-- Peter Antoniou: Melbourne City FC → Melbourne City FC U23 (VPL1)
-- Besian Kutleshi: Melbourne City FC → Melbourne City FC U23 (VPL1)
-- Kaisei Matsubara: Edo All United → ReinMeer Aomori
-- Luka Demuth: Melbourne City FC → Melbourne City FC U23 (VPL1)
-- Alessandro Lopane: Melbourne City FC → Melbourne City FC U23 (VPL1)
-- Lawrence Wong: Melbourne City FC → Melbourne City FC U23 (VPL1)
-- Roland Ballah: Melbourne City FC → Melbourne City FC U23 (VPL1)
-- Benjamin Mazzeo: Melbourne City FC → Melbourne City FC U23 (VPL1)
-- Beckham Baker: Melbourne City FC → Melbourne City FC U23 (VPL1)
-- Akeem Gerald: Melbourne City FC → Melbourne City FC U23 (VPL1)
-- Medin Memeti: Melbourne City FC → Melbourne City FC U23 (VPL1)
-- Tae-hun Kim: Vencedor Mie United Club → Veertien Mie
-- Álvaro Lezcano: Real Madrid C → Real Madrid Castilla
-- Manex Rezola: Real Madrid C → Real Madrid Castilla
-- Javi Aznar: Atlético Madrid C → Atlético Madrileño
-- Álvaro Vega: Atlético Madrid C → Atlético Madrileño
-- Marcello Trippel: Borussia Mönchengladbach U19 → Borussia Mönchengladbach II
-- Artem Muradyan: Borussia Mönchengladbach U19 → Borussia Mönchengladbach II
-- Joseph Bellahsen: Borussia Mönchengladbach U19 → Borussia Mönchengladbach II
-- Gabriel Iovieno: Atletico Lodigiani → SS Maceratese 1922
-- Luke Fahrenhorst: Borussia Dortmund U19 → Borussia Dortmund II
-- Alfonso Palladino: Ragusa Calcio → Termoli Calcio 1920
-- Federico Capone: Ragusa Calcio → Termoli Calcio 1920
-- Fabio Scarsella: ASD Giulianova → ASD K-Sport Montecchio
-- Hugo Rölleke: VfL Bochum → VfL Bochum II
-- Leon Sawas: VfL Bochum → VfL Bochum II
-- Jason Schneider: VfL Bochum U19 → VfL Bochum II
-- Joel Gezer: VfL Bochum U19 → VfL Bochum II
-- Moritz Göttlicher: VfL Bochum U19 → VfL Bochum II
-- Alessandro Crimaldi: VfL Bochum → VfL Bochum II
-- Luis Pick: VfL Bochum → VfL Bochum II
-- Lukas van Ingen: SV Rödinghausen II → SV Rödinghausen
-- Max Koch: SV Rödinghausen II → SV Rödinghausen
-- Noah-Henry Köse: SV Rödinghausen II → SV Rödinghausen
-- Moritz Brasas: SV Rödinghausen II → SV Rödinghausen
-- Allan Firmino Dantas: SV Rödinghausen II → SV Rödinghausen
-- Lasse Zumdieck: SV Rödinghausen II → SV Rödinghausen
-- Ansgar Kuhlmann: SV Rödinghausen II → SV Rödinghausen
-- Niklas Burlage: SV Rödinghausen II → SV Rödinghausen
-- Robert Ward: Inverurie Loco Works FC → Banks O' Dee FC
-- Luca Scholl: TSV 1860 München U19 → TSV 1860 München II
-- Ludwig Estermann: TSV 1860 München U19 → TSV 1860 München II
-- Arda Efe: TSV 1860 München U19 → TSV 1860 München II
-- Edon Krasniqi: TSV 1860 München U19 → TSV 1860 München II
-- Jahi Osmani: TSV 1860 München U19 → TSV 1860 München II
-- Maximilian Riedelsberger: TSV 1860 München U19 → TSV 1860 München II
-- Oskar Lindemann: TSV 1860 München U19 → TSV 1860 München II
-- Prince Chinedu: UD Logroñés Promesas → UD Logroñés
-- Efe Karakoç: TSV 1860 München U19 → TSV 1860 München II
-- Paul Sturm: TSV 1860 München U19 → TSV 1860 München II
-- Valentin Bannert: TSV 1860 München U19 → TSV 1860 München II
-- Noë Tschanz: BSC Young Boys → BSC Young Boys U21
-- Facinet Conte: BSC Young Boys → BSC Young Boys U21
-- Doron Lichtenstein: FC Zürich → FC Zürich U21
-- Mario Greco: FC Zürich → FC Zürich U21
-- Sekou Diawara: FC Zürich → FC Zürich U21
-- Diego Mina: FC Lugano → FC Lugano II
-- Carbone: FC Lugano → FC Lugano II
-- Jason Parente: FC Lugano → FC Lugano II
-- Christian Raffa: FC Lugano → FC Lugano II
-- Ian Tiraboschi: FC Lugano → FC Lugano II
-- Nicolò Puddu: FC Lugano → FC Lugano II
-- Bryan Zurmühle: FC Lugano → FC Lugano II
-- Bennett Hoch: FC Basel 1893 → FC Basel 1893 U21
-- Cristian Norelli: Cremonese Under 17 → Cremonese Primavera
-- Adriano Onyegbule: FC Basel 1893 → FC Basel 1893 U21
-- Jérôme Bieler: FC Luzern → FC Luzern U21
-- Erblin Sadikaj: FC Luzern → FC Luzern U21
-- Tommaso Tartaglia: Vicenza Under 17 → Vicenza Primavera
-- Christian Franco: Cagliari Under 18 → Union Brescia Primavera
-- Luca Mengel: FC Carl Zeiss Jena U19 → FC Carl Zeiss Jena
-- Tristan Teuber: FC Carl Zeiss Jena U19 → FC Carl Zeiss Jena
-- William Seel: Hallescher FC U19 → Hallescher FC
-- Rick Lemke: 1.FC Magdeburg U19 → 1.FC Magdeburg II
-- Leander Beimborn: 1.FC Magdeburg U19 → 1.FC Magdeburg II
-- Osayuki Ogieriakhi: 1.FC Magdeburg U19 → 1.FC Magdeburg II
-- Christian Seibert: Hertha BSC U19 → Hertha BSC II
-- Diart Gashi: Hertha BSC U19 → Hertha BSC II
-- Oluwajimi Adetokunbo-Adelenu: Hertha BSC U19 → Hertha BSC II
-- Mika Malzahn: SV Babelsberg 03 U19 → SV Babelsberg 03
-- Ardahan Yilmaz: SV Babelsberg 03 U19 → SV Babelsberg 03
-- Janek Reetz: FSV 63 Luckenwalde II → FSV 63 Luckenwalde
-- Nikita Generalov: FC Nizhny Novgorod II → FC Nizhniy Novgorod
-- Daniil Plotnikov: Khimik Dzerzhinsk → Arsenal Tula
-- Andrey Ostrovskiy: Enisey 2 Krasnoyarsk → Enisey Krasnoyarsk
-- Vladislav Kravtsov: Enisey 2 Krasnoyarsk → Enisey Krasnoyarsk
-- Vladislav Lutashev: Enisey 2 Krasnoyarsk → Enisey Krasnoyarsk
-- Dmitriy Shalenko: Akademia FC Krasnodar U17 → FC Krasnodar II
-- Efim Burkin: FC Krasnodar → FC Krasnodar II
-- Eldar Guseynov: FC Krasnodar → FC Krasnodar II
-- Amir Musaev: Zenit St. Petersburg → Zenit St. Petersburg II
-- Egor Potapenko: Akademia Zenit St. Petersburg U17 → Zenit St. Petersburg II
-- Nikita Ivchenko: Akademia Zenit St. Petersburg U17 → Zenit St. Petersburg II
-- Artem Lisovskiy: Akademia Dynamo Moscow U17 → Dynamo Moscow II
-- Daniil Golovskoy: Akademia Dynamo Moscow U17 → Dynamo Moscow II
-- Ivan Zhunaev: Akademia Dynamo Moscow U17 → Dynamo Moscow II
-- Artem Serikov: CSKA Moscow → CSKA Moscow II
-- Leonid Salikhov: Akademia CSKA Moscow U17 → CSKA Moscow II
-- Danil Roslyakov: Rodina-3 Moscow → Rodina Moscow II
-- Artem Kriulskiy: Rodina-3 Moscow → Rodina Moscow II
-- Ivan Makarov: Rodina-3 Moscow → Rodina Moscow II
-- Denis Avdeev: Akademia Lokomotiv Moskau U17 → Lokomotiv Moscow II
-- Mikhail Zoina: Akademia Lokomotiv Moskau U17 → Lokomotiv Moscow II
-- Matvey Minets: Akademia Lokomotiv Moskau U17 → Lokomotiv Moscow II
-- Azamat Tebiev: Akademia FC Rostov U16 → FC Rostov II
-- Valeriy Gorbach: FC Rostov 2 → FC Rostov II
-- Vadim Vlasov: FC Rostov 2 → FC Rostov II
-- Nikita Levnikov: FC Rostov 2 → FC Rostov II
-- Artem Logvinenko: FC Rostov 2 → FC Rostov II
-- Bogdan Borisenko: FC Rostov 2 → FC Rostov II
-- Alim Alimov: FC Rostov 2 → FC Rostov II
-- Maksim Vanidovskiy: FC Rostov 2 → FC Rostov II
-- Maksim Gorbunov: FC Rostov 2 → FC Rostov II
-- Timur Aduev: FC Rostov Academy U17 → FC Rostov II
-- Saveliy Galyuta: FC Rostov 2 → FC Rostov II
-- Dmitriy Shantaliy: FC Rostov 2 → FC Rostov II
-- Ilya Tuniev: FC Rostov Academy U17 → FC Rostov II
-- Kristian Mikhailov: FC Rostov 2 → FC Rostov II
-- Eduard Akopyan: FC Rostov Academy U17 → FC Rostov II
-- Vadim Rassadin: FC Rostov 2 → FC Rostov II
-- Ruslan Pichienko: Spartak 2 Moscow → Spartak Moskow II
-- Pavel Egorov: Spartak 2 Moscow → Spartak Moskow II
-- Ivan Meriakri: Akademia Spartak Moscow U17 → Spartak Moskow II
-- Maksim Prokopjev: Akademia Spartak Moscow U17 → Spartak Moskow II
-- Georgiy Khanin: Spartak 2 Moscow → Spartak Moskow II
-- Nikita Zakharov: Spartak 2 Moscow → Spartak Moskow II
-- Egor Maksimov: Spartak 2 Moscow → Spartak Moskow II
-- Semen Chukhleb: Akademia Spartak Moscow U17 → Spartak Moskow II
-- Marat Shayakhmetov: Akademia Spartak Moscow U17 → Spartak Moskow II
-- Fedor Vinokurenkov: Spartak 2 Moscow → Spartak Moskow II
-- Vladimir Pavlov: Akademia Spartak Moscow U17 → Spartak Moskow II
-- Pavel Pelevin: Spartak 2 Moscow → Spartak Moskow II
-- Aleksandr Konkin: Spartak 2 Moscow → Spartak Moskow II
-- Ruslan Bystritskiy: Akademia Spartak Moskau U16 → Spartak Moskow II
-- Vadim Tsygankov: Spartak 2 Moscow → Spartak Moskow II
-- Artem Kozub: Akademia Rubin Kazan U17 → Rubin Kazan II
-- Arseniy Tolstov: Rubin 2 Kazan → Rubin Kazan II
-- Adel Gaynulin: Rubin 2 Kazan → Rubin Kazan II
-- Rival Gumerov: Rubin 2 Kazan → Rubin Kazan II
-- Vladislav Postrigan: Akron-2 Togliatti → Akron Academy Konoplev
-- Matvey Bezrogov: Akron-2 Togliatti → Akron Academy Konoplev
-- Marat Khametov: Akron-2 Togliatti → Akron Academy Konoplev
-- Kirill Simonov: Akron-2 Togliatti → Akron Academy Konoplev
-- Kirill Bazhukhin: Akron-2 Togliatti → Akron Academy Konoplev
-- Georgiy Gablia: Akron-2 Togliatti → Akron Academy Konoplev
-- Ruslan Metkalov: Akron-2 Togliatti → Akron Academy Konoplev
-- Nikita Generalov: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Tikhon Savrasov: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Yaroslav Kostyushov: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Nikolay Egorov: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Petr Kovylkin: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Evgeniy Vakhaev: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Dmitriy Rozhenkov: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Stepan Tikhonov: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Timur Agasiev: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Artem Myasoedov: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Kirill Chalaev: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Kirill Dodukh: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Vladislav Medvikus: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Dmitriy Zabotkin: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Denis Surin: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Egor Gruzdev: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Ivan Smirnov: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Konstantin Rakushin: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Artem Chikurov: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Gleb Volkov: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Roman Kirpichnikov: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Denis Novgorodtsev: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Dmitriy Bakleev: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Saveliy Dimitrioglo: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Ilya Devin: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Dmitriy Galkin: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Ivan Belyaev: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Yaroslav Sosnikhin: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Egor Pilintsov: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Artem Gusev: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Timur Sadekov: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Egor Tsarkov: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Daniil Baykov: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Matvey Fedorov: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Aleksandr Iyudin: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Ilya Klyuev: FC Nizhny Novgorod II → FC Nizhniy Novgorod II
-- Denis Gazhalov: Ural 2 Ekaterinburg → Ural Ekaterinburg II
-- Nikita Lyzlov: Ural 2 Ekaterinburg → Ural Ekaterinburg II
-- Artem Akhmedyanov: Ural 2 Ekaterinburg → Ural Ekaterinburg II
-- Arman Manukyan: Ural 2 Ekaterinburg → Ural Ekaterinburg II
-- Tigran Arabachyan: Ural 2 Ekaterinburg → Ural Ekaterinburg II
-- Oleg Karagodin: Ural 2 Ekaterinburg → Ural Ekaterinburg II
-- Ivan Metin: Ural 2 Ekaterinburg → Ural Ekaterinburg II
-- Danil Zheludkov: Ural 2 Ekaterinburg → Ural Ekaterinburg II
-- Aleksey Osipov: Chertanovo Moscow → Chertanovo Moskau II
-- Danila Manyak: Chertanovo Moscow → Chertanovo Moskau II
-- Zakhar Evdachev: Chertanovo Moscow → Chertanovo Moskau II
-- Lev Akimov: Chertanovo Moscow → Chertanovo Moskau II
-- Danil Puzanov: Chertanovo Moscow → Chertanovo Moskau II
-- Umakhan Gamzalaev: Dinamo-2 Makhachkala → Dinamo Makhachkala II
-- Gadzhi Ibragimov: Dinamo-2 Makhachkala → Dinamo Makhachkala II
-- Vagab Budaykhanov: Dinamo-2 Makhachkala → Dinamo Makhachkala II
-- Niyaz Gyulmagomedov: Dinamo-2 Makhachkala → Dinamo Makhachkala II
-- Ali Gulin: Dinamo-2 Makhachkala → Dinamo Makhachkala II
-- Abdulla Ashurov: Dinamo-2 Makhachkala → Dinamo Makhachkala II
-- Khabib Agalarov: Dinamo-2 Makhachkala → Dinamo Makhachkala II
-- Gamid Shamkhalov: Dinamo-2 Makhachkala → Dinamo Makhachkala II
-- Nicholas Saggionetto: AS Giana Erminio → US Fiorenzuola 1922
-- Ferdinand Gebert: Karlsruher SC → Karlsruher SC II
-- Eymen Laghrissi: Karlsruher SC → Karlsruher SC II
-- Stefano Di Jeva: Rovato Calcio → Calcio Brusaporto
-- Rodrigo Piñeiro: América Futebol Clube (MG) → CA Boston River
-- Dustin Fritz: TSG Balingen II → TSG Balingen
-- Samuel Schneider: TSG Balingen II → TSG Balingen
-- Silas Bader: TSG Balingen II → TSG Balingen
-- Noel Feher: TSG Balingen II → TSG Balingen
-- Fabian Hallidri: GSD Ghiviborgo VDS → Nibbiano & Valtidone
-- El Hadji Macoumba Gningue: Casatese Merate → Tritium Calcio 1908
-- Haruto Miura: SV Darmstadt 98 U19 → SV Darmstadt 98 II
-- Leo Seiler: SV Rot-Weiss Walldorf II → SV Rot-Weiss Walldorf
-- Rodrigo Piñeiro: América Futebol Clube (MG) → CA Boston River
-- Si-hyeon Gong: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
-- Ji-wan Jeon: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
-- Han-gyeol Lee: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
-- Dae-young Chung: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
-- Ju-hyeong Kim: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
-- Sang-myung Lee: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
-- Jin-woong Choi: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
-- Jae-bin Han: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
-- Su-hyung Kim: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
-- Jun-yeong Kim: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
-- Jeong-hyeok Seo: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
-- Seung-jun Hwang: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
-- Nam-ung Jang: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
-- Jun-hyuk Moon: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
-- Hyun-soo Woo: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
-- Geon-hee Lee: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
-- Tae-young Kim: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
-- Seung-min Han: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
-- Hee-byeok Kwak: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
-- Seok-jin Han: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
-- Hyun-min Park: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
-- Gyo-bin Koo: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
-- Hyun-seok Yoon: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
-- Chang-hoon Kim: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
-- Seung-min Um: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
-- Tae-hun An: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
-- Sang-woon Jeong: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
-- Jun-hwi Lim: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
-- Rodrigo Piñeiro: América Futebol Clube (MG) → CA Boston River
-- Duncan Lindhout: Sparta Rotterdam U19 → Sparta Rotterdam U21
-- Simon Schwarz: FK Pirmasens II → FK Pirmasens
-- Noah Stilb: FK Pirmasens II → FK Pirmasens
-- Benedikt Stratmann: FK Pirmasens II → FK Pirmasens
-- Till Decker: FK Pirmasens II → FK Pirmasens
-- Matheo Graf: SV 07 Elversberg U19 → SV 07 Elversberg II
-- Marlon Ambos: SV 07 Elversberg U19 → SV 07 Elversberg II
-- Anass Taouil: Al-Dhaid SC → Hatta Club
-- Danylo Garazha: FC Oleksandriya → FC Oleksandriya-2
-- Anton Varshavskyi: FC Oleksandriya U19 → FC Oleksandriya-2
-- Kiril Polishchuk: FC Oleksandriya U19 → FC Oleksandriya-2
-- Kuzma Vlasyuk: FC Oleksandriya U19 → FC Oleksandriya-2
-- Ilya Lyashko: FC Oleksandriya U19 → FC Oleksandriya-2
-- Volodymyr Sharun: Nyva Ternopil → Sambir-Nyva-2 Ternopil
-- Dmytro Paruta: Nyva Ternopil → Sambir-Nyva-2 Ternopil
-- Dmytro Pokas: Nyva Ternopil → Sambir-Nyva-2 Ternopil
-- Gerson Gutiérrez: Deportivo Guadalajara U19 → CD Tapatío
-- Emmanuel Ochoa: CD Cruz Azul → CD Cruz Azul Hidalgo
-- Emiliano Castañeda: CD Cruz Azul U19 → CD Cruz Azul Hidalgo
-- Ben Kieffer: SSV Jahn Regensburg → SSV Jahn Regensburg II
-- Zsombor Ráki: SSV Jahn Regensburg U19 → SSV Jahn Regensburg II
-- Besmir Bilali: SSV Jahn Regensburg U19 → SSV Jahn Regensburg II
-- Niklas Schicha: SSV Jahn Regensburg U19 → SSV Jahn Regensburg II
-- Miguel Peralta: Independiente del Valle U19 → Independiente del Valle
-- Felix Walther: FC Ingolstadt 04 U19 → FC Ingolstadt 04 II
-- Noel Lakatos: FC Ingolstadt 04 → FC Ingolstadt 04 II
-- Alexander Meyer: FC Ingolstadt 04 U19 → FC Ingolstadt 04 II
-- Bolívar Tobar: CS Emelec U19 → CS Emelec
-- Paulo Uruchima: Deportivo Cuenca U19 → Deportivo Cuenca
-- Rasul Guseynov: FC Murom → Mashuk-KMV Pyatigorsk
-- Ilya Gorbachev: Rodina-3 Moscow → Rodina 2 Moscow
-- Aleksandr Lazarev: Rodina Moscow II → Rodina 2 Moscow
-- Aleksandr Andreev: Rodina-3 Moscow → Rodina 2 Moscow
-- Magomed Omarov: Rodina-3 Moscow → Rodina 2 Moscow
-- Ivan Vozrastov: Rodina Moscow II → Rodina 2 Moscow
-- Georgiy Natabashvili: FC Murom → Alania Vladikavkaz
-- Vladislav Dolzhenko: Khimik Dzerzhinsk → Amkar Perm
-- Vladislav Ignatenko: FC Murom → Amkar Perm
-- Egor Teterlev: FC Murom → Dinamo Bryansk
-- Nikita Rozhkov: FC Murom → Dinamo Vladivostok
-- Adel Sorokin: Dynamo Moscow II → Dynamo 2 Moscow
-- Aleksandr Shirov: Dynamo Moscow II → Dynamo 2 Moscow
-- Egor Lemkin: Dynamo Moscow II → Dynamo 2 Moscow
-- Danil Avramenko: Dynamo Moscow II → Dynamo 2 Moscow
-- Artem Shpinkov: Dynamo Moscow II → Dynamo 2 Moscow
-- Arseniy Khvalko: Dynamo Moscow II → Dynamo 2 Moscow
-- Ivan Lisovskiy: Dynamo Moscow II → Dynamo 2 Moscow
-- Islam Dashdemirov: Dynamo Moscow II → Dynamo 2 Moscow
-- Vladislav Stepanov: Dynamo Moscow II → Dynamo 2 Moscow
-- Andrey Mikhaylenko: Dynamo Moscow II → Dynamo 2 Moscow
-- Vyacheslav Yarosh: Dynamo Moscow II → Dynamo 2 Moscow
-- Roman Salenko: Dynamo Kyiv U21 → Dynamo Kyiv
-- Vitaliy Lobko: Dynamo Kyiv U21 → Dynamo Kyiv
-- Denys Gryshkevych: Polissya-2 Zhytomyr → Polissya Zhytomyr
-- Yaroslav Karaman: Polissya-2 Zhytomyr → Polissya Zhytomyr
-- Béni Makouana: Polissya-2 Zhytomyr → Polissya Zhytomyr
-- Yaroslav Protsenko: FC Kharkiv U21 → FC Kharkiv
-- Matviy Panchenko: FC Kharkiv U21 → FC Kharkiv
-- Cauan Baptistella: FC Kharkiv U21 → FC Kharkiv
-- Kirill Samoylenko: LNZ Cherkasy U21 → LNZ Cherkasy
-- Bogdan Slyubyk: LNZ Cherkasy U21 → LNZ Cherkasy
-- Andriy Kitela: LNZ Cherkasy U21 → LNZ Cherkasy
-- Myroslav Donyk: LNZ Cherkasy U21 → LNZ Cherkasy
-- Yegor Tverdokhlib: LNZ Cherkasy U21 → LNZ Cherkasy
-- Yuriy Kokodynyak: Karpaty Lviv U21 → Karpaty Lviv
-- Ivan Chaban: Karpaty Lviv U21 → Karpaty Lviv
-- Oleksandr Dyedov: Karpaty Lviv U21 → Karpaty Lviv
-- Artem Serdyuk: Zorya Lugansk U21 → Zorya Lugansk
-- Vladyslav Shershen: Kolos Kovalivka U21 → Kolos Kovalivka
-- Vitaliy Katrych: Kolos Kovalivka U21 → Kolos Kovalivka
-- Daniil Denysenko: Kolos Kovalivka U21 → Kolos Kovalivka
-- Oleksiy Bezruchuk: Kolos Kovalivka U21 → Kolos Kovalivka
-- Ante Utrobicic: NK Lokomotiva Zagreb → NK Sesvete
-- Petar Zvonimir Kostelac: NK Lokomotiva Zagreb → NK Sesvete
-- Anes Huskic: NK Lokomotiva Zagreb → NK Sesvete
-- Bartol Kardum: HNK Gorica → NK Sesvete
-- Amad Keita: NK Lokomotiva Zagreb → NK Sesvete
-- Vitaliy Gorin: Epitsentr Kamyanets-Podilskyi U21 → Epitsentr Kamyanets-Podilskyi
-- Pavlo Stefanyuk: Veres Rivne U21 → NK Veres Rivne
-- Danyil Checher: Veres Rivne U21 → NK Veres Rivne
-- Andrey: Veres Rivne U21 → NK Veres Rivne
-- Pavlo Bagriy: Veres Rivne U21 → NK Veres Rivne
-- David Niyo: Veres Rivne U21 → NK Veres Rivne
-- Guilherme Bahia: Veres Rivne U21 → NK Veres Rivne
-- Alagie Wally: Veres Rivne U21 → NK Veres Rivne
-- Anton Vydrych: Veres Rivne U21 → NK Veres Rivne
-- Vito Medic: Slaven Belupo Koprivnica → NK Hrvace
-- Sergiy Korniychuk: Chornomorets Odesa U21 → Chornomorets Odesa
-- Oleksiy Gusev: Chornomorets Odesa U21 → Chornomorets Odesa
-- Vitaliy Faraseyenko: Chornomorets Odesa U21 → Chornomorets Odesa
-- Artur Avagimyan: Chornomorets Odesa U21 → Chornomorets Odesa
-- Domagoj Ivan Maric: HNK Rijeka → HNK Orijent Rijeka
-- Roko Valincic: HNK Rijeka → HNK Orijent Rijeka
-- Jerry Yoka: Chornomorets Odesa U21 → Chornomorets Odesa
-- Talib Sibi: HNK Rijeka → HNK Orijent Rijeka
-- Oleksandr Domolega: Livyi Bereg Kyiv U21 → Livyi Bereg Kyiv
-- Mykhaylo Kulyk: FC Kudrivka U21 → FC Kudrivka
-- Domagoj Begonja: NK Varazdin → NK Kustosija Zagreb
-- Lovro Dukic: HNK Gorica → NK Kustosija Zagreb
-- Demyan Yesin: FC Kudrivka U21 → FC Kudrivka
-- Oleksandr Yushchenko: FC Kudrivka U21 → FC Kudrivka
-- Anton Demchenko: FC Kudrivka U21 → FC Kudrivka
-- Medin Gashi: HNK Gorica → NK Kustosija Zagreb
-- Filipe Jose Quissequel: NK Varazdin → NK Kustosija Zagreb
-- David Nwolokor: HNK Rijeka → NK Opatija
-- Roko Gabric: HNK Hajduk Split → NK Croatia Zmijavci
-- Duje Milisic: HNK Hajduk Split → NK Croatia Zmijavci
-- Raymond Anthony: HNK Hajduk Split → NK Croatia Zmijavci
-- Ivano Ora: HNK Hajduk Split → NK Croatia Zmijavci
-- Sebastijan Kajtazi: HNK Hajduk Split → NK Croatia Zmijavci
-- Peter Nnaemeka Ugwuodo: HNK Hajduk Split → NK Croatia Zmijavci
-- Egor Molchan: GNK Dinamo Zagreb → GNK Dinamo Zagreb II
-- Noa Godec: NK Lokomotiva Zagreb → HNK Segesta Sisak
-- Parfait Mandanda: SM Caen B → SM Caen
-- Matisse Morville: US Orléans B → US Orléans
-- Wissam Ben Yedder: Без клуба → Paris 13 Atletico
-- Maedine Makhloufi: USL Dunkerque → FC Villefranche-Beaujolais
-- Teo Hupfauf: AKA Red Bull Salzburg U18 → FC Liefering
-- Ifeanyichukwu Onwuzulike: AKA Red Bull Salzburg U18 → FC Liefering
-- Rafael Feldinger: AKA Red Bull Salzburg U18 → FC Liefering
-- Josh O'Dwyer: AKA Red Bull Salzburg U18 → FC Liefering
-- Christoph Schaider: AKA Red Bull Salzburg U18 → FC Liefering
-- Said Nisic: AKA Red Bull Salzburg U18 → FC Liefering
-- Marcel Alphonsus: AKA Austria Wien U18 → Young Violets Austria Wien
-- Elhadj Bah: AKA Austria Wien U18 → Young Violets Austria Wien
-- Devran Gündük: AKA Austria Wien U18 → Young Violets Austria Wien
-- Can Danis: AKA Austria Wien U18 → Young Violets Austria Wien
-- Silas Schoppitsch: AKA Austria Wien U18 → Young Violets Austria Wien
-- Nico Knezevic: AKA Steiermark - Sturm Graz U18 → SK Sturm Graz II
-- Nikolas Horinek: FC Banik Ostrava B → FC Banik Ostrava U19
-- Paul Lechner: AKA Steiermark - Sturm Graz U18 → SK Sturm Graz II
-- Janne Gratzei: AKA Steiermark - Sturm Graz U18 → SK Sturm Graz II
-- Connor Hönlein: AKA Steiermark - Sturm Graz U18 → SK Sturm Graz II
-- Peter Moser: AKA Steiermark - Sturm Graz U18 → SK Sturm Graz II
-- Timo Petritsch: AKA Steiermark - Sturm Graz U18 → SK Sturm Graz II
-- Dijon Shala: AKA Steiermark - Sturm Graz U18 → SK Sturm Graz II
-- Philip Hedl: AKA Rapid Wien U18 → SK Rapid Wien II
-- Ferenc Lányi: AKA Rapid Wien U18 → SK Rapid Wien II
-- Danko Filipovic: AKA Rapid Wien U18 → SK Rapid Wien II
-- Krystof Kostelny: FC Zbrojovka Brno B → FC Zbrojovka Brno U19
-- Edin Jakupi: AKA Rapid Wien U18 → SK Rapid Wien II
-- Muhammed Tazı: AKA Rapid Wien U18 → SK Rapid Wien II
-- Oliver Adametz: FC Zbrojovka Brno B → FC Zbrojovka Brno U19
-- Ruben Ferlay: FC Zbrojovka Brno B → FC Zbrojovka Brno U19
-- Lukas Limbeck: Admira Wacker Panthers → Admira Wacker
-- Fabian Feiner: Admira Wacker Panthers → Admira Wacker
-- August Tscheppe: SV Lafnitz → Admira Wacker
-- Enes Öztürk: Admira Wacker Panthers → Admira Wacker
-- Julian Juric: Admira Wacker Panthers → Admira Wacker
-- Sebastian Orgler: Admira Wacker Panthers → Admira Wacker
-- Jan Krivanek: FC Zbrojovka Brno B → FC Zbrojovka Brno U19
-- Tim Jagersberger: Admira Wacker Panthers → Admira Wacker
-- Denis Lorint: Admira Wacker Panthers → Admira Wacker
-- Aleksandar Djordjevic: SV Lafnitz → Admira Wacker
-- Moritz Loschy: First Vienna FC II → First Vienna FC
-- Marcel Kurz: SKN St. Pölten Juniors → SKN St. Pölten
-- Erik Baranyai-Ulvestad: SKN St. Pölten Juniors → SKN St. Pölten
-- Julian Halmich: AKA St. Pölten U18 → SKN St. Pölten
-- Yanis Traun: SKN St. Pölten Juniors → SKN St. Pölten
-- Patrizio Rupp: SKN St. Pölten Juniors → SKN St. Pölten
-- Marek Kolodziejczyk: SKN St. Pölten Juniors → SKN St. Pölten
-- Dorian-Peter Kasparek: SKN St. Pölten Juniors → SKN St. Pölten
-- Valentin Ferstl: SKN St. Pölten Juniors → SKN St. Pölten
-- David Schweinberger: SKN St. Pölten Juniors → SKN St. Pölten
-- Koloman Koppelhuber: Floridsdorfer AC II → Floridsdorfer AC
-- Zion Amon: Floridsdorfer AC II → Floridsdorfer AC
-- Nico Six: Floridsdorfer AC II → Floridsdorfer AC
-- Benjamin Hrustanovic: Floridsdorfer AC II → Floridsdorfer AC
-- Zareh Kaynak: Floridsdorfer AC II → Floridsdorfer AC
-- Andrija Vasic: Floridsdorfer AC II → Floridsdorfer AC
-- Jakub Hastik: 1.FC Slovacko B → 1.FC Slovacko U19
-- Ondrej Hastik: 1.FC Slovacko B → 1.FC Slovacko U19
-- Jakub Zemanek: 1.FC Slovacko B → 1.FC Slovacko U19
-- Tadeas Tichanek: 1.FC Slovacko B → 1.FC Slovacko U19
-- Roman Horny: 1.FC Slovacko B → 1.FC Slovacko U19
-- Martin Uhrovic: 1.FC Slovacko B → 1.FC Slovacko U19
-- Lukas Bernatik: 1.FC Slovacko B → 1.FC Slovacko U19
-- Nikola Jadrnicek: SK Sigma Olomouc B → SK Sigma Olomouc U19
-- Bernhard Scherz: SKU Amstetten II → SKU Amstetten
-- Raphael Maierhofer: SKU Amstetten II → SKU Amstetten
-- Elias Barteska: Slezsky FC Opava → Slezsky FC Opava U19
-- Gabriel Sykora: SKU Amstetten II → SKU Amstetten
-- Jonas Ablinger: SKU Amstetten II → SKU Amstetten
-- Valentino Massimiani: SKU Amstetten II → SKU Amstetten
-- Paul Grandl: SKU Amstetten II → SKU Amstetten
-- Laurenz Lanthaler: SKU Amstetten II → SKU Amstetten
-- Maximilian Baumgartner: SKU Amstetten II → SKU Amstetten
-- Michael Oberwinkler: SKU Amstetten II → SKU Amstetten
-- Tolga Öztürk: SKU Amstetten II → SKU Amstetten
-- Felix Schönegger: SKU Amstetten II → SKU Amstetten
-- Nico Zellhofer: SKU Amstetten II → SKU Amstetten
-- Devin Gregoraci: SSV Vorsfelde → SSV Vorsfelde II
-- Leander Borchers: SSV Vorsfelde → SSV Vorsfelde II
-- Janne Hietalahti: HJK Klubi 04 Helsinki → HJK Helsinki U18
-- Dion Zaberxha: HJK Klubi 04 Helsinki → HJK Helsinki U18
-- Ruben Barrett: HJK Klubi 04 Helsinki → HJK Helsinki U18
-- Adam Zaitra: HJK Klubi 04 Helsinki → HJK Helsinki U18
-- Neko Peltola: HJK Klubi 04 Helsinki → HJK Helsinki U18
-- Robert Mihhalevski: HJK Klubi 04 Helsinki → HJK Helsinki U18
-- Qurib Adetola: HJK Klubi 04 Helsinki → HJK Helsinki U18
-- Jay De Nascimento: HJK Klubi 04 Helsinki → HJK Helsinki U18
-- Samuel Salo: HJK Klubi 04 Helsinki → HJK Helsinki U18
-- Noah Rossi: IF Gnistan → IF Gnistan U18
-- Samuel Heikari: IF Gnistan → IF Gnistan U18
-- Jeff Selenge: IF Gnistan → IF Gnistan U18
-- Kosmo Launiala: IF Gnistan → IF Gnistan U18
-- Veikka Rättö: FC Lahti → FC Lahti U18
-- Sisu Saarinen: Grankulla IFK II → Grankulla IFK U18
-- Topias Kärkkäinen: Grankulla IFK II → Grankulla IFK U18
-- Eino Ehrnrooth: Vaasan Palloseura → Vaasan Palloseura U18
-- Alex Myntti: Vaasan Palloseura → Vaasan Palloseura U18
-- Nicolás Morínigo: Municipal Pérez Zeledón → Sreenidi Deccan FC
-- H Lalrempuia: Mohammedan SC (Kolkata) → Real Kashmir FC
-- Yves Gnegnene Gnago: Union Clodiense Chioggia → ASD Brian Lignano
-- HK Lalhruaitluanga: Real Kashmir FC → Chanmari FC
-- Ard Ragnar Sundal: Sogndal IL → Sogndal IL II
-- Emil Lunde Hillestad: Sogndal IL → Sogndal IL II
-- Elias Flo: Sogndal IL → Sogndal IL II
-- Håkon Hellesøy: SK Brann → SK Brann II
-- Jude Madaki: Zalaegerszegi TE FC → FC Nagykanizsa
-- Chinedu Cyprain Ononogbo: SK Brann → SK Brann II
-- Ondrej Schovanec: MFK Karvina B → MFK Karvina
-- Adam Vodicka: MFK Karvina B → MFK Karvina
-- Lukas Rajtmajer: MFK Karvina B → MFK Karvina
-- Adama Kone: MFK Karvina B → MFK Karvina
-- Yahaya Lawali: MFK Karvina B → MFK Karvina
-- James Bello: MFK Karvina B → MFK Karvina
-- Savo Radanovic: Red Star Belgrade U19 → Red Star Belgrade
-- Matej Strika: Graficar Belgrad → Red Star Belgrade
-- Andrej Sibinovic: Red Star Belgrade U19 → Red Star Belgrade
-- Dimitrije Saric: Red Star Belgrade U19 → Red Star Belgrade
-- Vojin Marinkovic: FK Teleoptik Zemun → FK Partizan Belgrade
-- Dusan Makevic: FK Teleoptik Zemun → FK Partizan Belgrade
-- Dusan Jovanovic: FK Teleoptik Zemun → FK Partizan Belgrade
-- Matija Ninic: FK Teleoptik Zemun → FK Partizan Belgrade
-- Vukasin Davidov: FK Vojvodina Novi Sad U19 → FK Vojvodina Novi Sad
-- Andrej Pivas: OFK Vrsac → FK Vojvodina Novi Sad
-- Jovan Ostojic: FK Vojvodina Novi Sad U19 → FK Vojvodina Novi Sad
-- Novak Gojkov: OFK Vrsac → FK Vojvodina Novi Sad
-- Vuk Barlov: OFK Beograd U19 → OFK Beograd
-- Leon Ivanovic: OFK Beograd U19 → OFK Beograd
-- Jovan Mrvaljevic: OFK Beograd U19 → OFK Beograd
-- Aleksa Vasilic: OFK Beograd U19 → OFK Beograd
-- Jovan Miladinovic: FK Bor 1919 → FK Zeleznicar Pancevo
-- Stefan Mitrovic: FK Smederevo 1924 → FK Zeleznicar Pancevo
-- Nemanja Zaric: FK Smederevo 1924 → FK Zeleznicar Pancevo
-- Strahinja Andjelic: FK Čukarički U19 → FK Cukaricki
-- Veljko Zuric: FK Čukarički U19 → FK Cukaricki
-- Nemanja Mirkovic: FK Čukarički U19 → FK Cukaricki
-- Mateja Prokopijevic: FK Čukarički U19 → FK Cukaricki
-- Andrej Ilic: FK Čukarički U19 → FK Cukaricki
-- Nebojsa Grujic: FK Čukarički U19 → FK Cukaricki
-- Danilo Fekete: FK Čukarički U17 → FK Cukaricki
-- Mateo Maravic: FK Čukarički U19 → FK Cukaricki
-- Haris Alic: FK Novi Pazar U19 → FK Novi Pazar
-- Bakir Bilalovic: FK Novi Pazar U19 → FK Novi Pazar
-- Hamad Sacirovic: FK Novi Pazar U19 → FK Novi Pazar
-- Ahmed Ljajic: FK Novi Pazar U19 → FK Novi Pazar
-- Matej Pribisic: FK IMT Belgrad U19 → FK IMT Belgrad
-- Andrej Milanovic: FK IMT Belgrad U19 → FK IMT Belgrad
-- Blagoje Uzunovski: FK IMT Belgrad U19 → FK IMT Belgrad
-- Tadija Cojic: FK IMT Belgrad U19 → FK IMT Belgrad
-- Djordje Radivojevic: FK IMT Belgrad U19 → FK IMT Belgrad
-- Aleksa Mitic: FK IMT Belgrad U19 → FK IMT Belgrad
-- Lazar Cvijetic: FK IMT Belgrad U19 → FK IMT Belgrad
-- Daniel Aghahowa: FK IMT Belgrad U19 → FK IMT Belgrad
-- Aleksa Milosevic: FK Mladost Lucani U19 → FK Mladost Lucani
-- Nenad Radic: FK Mladost Lucani U19 → FK Mladost Lucani
-- Jagos Djurkovic: FK Mladost Lucani U19 → FK Mladost Lucani
-- David Djokic: FK Mladost Lucani U19 → FK Mladost Lucani
-- Ognjen Alempijevic: FK Borac 1926 Cacak → FK Mladost Lucani
-- Kyrylo Torkhov: Shakhtar Donetsk U19 → Shakhtar Donetsk U21
-- Vladyslav Chympoyesh: Shakhtar Donetsk U19 → Shakhtar Donetsk U21
-- Yegor Onishchuk: Shakhtar Donetsk U19 → Shakhtar Donetsk U21
-- Vasil Kaymakanov: CSKA Sofia → CSKA Sofia II
-- Tymofiy Nivinskyi: LNZ Cherkasy U19 → LNZ Cherkasy U21
-- Roman Shupyk: LNZ Cherkasy U19 → LNZ Cherkasy U21
-- Danylo Udovychenko: LNZ Cherkasy U19 → LNZ Cherkasy U21
-- Yaroslav Poberezhets: LNZ Cherkasy U19 → LNZ Cherkasy U21
-- Volodymyr Abramov: LNZ Cherkasy U19 → LNZ Cherkasy U21
-- Yegor Shevchenko: LNZ Cherkasy U19 → LNZ Cherkasy U21
-- Vladyslav Borysenkov: FC Kharkiv U19 → FC Kharkiv U21
-- Vadym Samkov: Veres Rivne U19 → Veres Rivne U21
-- Vadym Khomych: Veres Rivne U19 → Veres Rivne U21
-- Yuriy Kurant: Veres Rivne U19 → Veres Rivne U21
-- Vadym Domantovych: Veres Rivne U19 → Veres Rivne U21
-- Rostyslav Revakovych: Veres Rivne U19 → Veres Rivne U21
-- Dmytro Konovalov: Dynamo Kyiv U19 → Dynamo Kyiv U21
-- Yevgen Zaika: Kolos Kovalivka U19 → Kolos Kovalivka U21
-- Vladyslav Samoylenko: Livyi Bereg Kyiv U19 → Livyi Bereg Kyiv U21
-- Tymur Lutsenko: Livyi Bereg Kyiv U19 → Livyi Bereg Kyiv U21
-- Yuriy Myroshnychenko: Livyi Bereg Kyiv U19 → Livyi Bereg Kyiv U21
-- Maksym Fomenko: Polissya Zhytomyr U19 → Polissya Zhytomyr U21
-- Zhan Matitsiv: Polissya Zhytomyr U19 → Polissya Zhytomyr U21
-- Daling Junior Dandjuma: Polissya Zhytomyr U19 → Polissya Zhytomyr U21
-- Arseniy Koval: Polissya Zhytomyr U19 → Polissya Zhytomyr U21
-- Svyatoslav Bandylo: Polissya Zhytomyr U19 → Polissya Zhytomyr U21
-- Nazar Semenenko: Polissya Zhytomyr U19 → Polissya Zhytomyr U21
-- Louis Van Aubel: KAS Eupen → KAS Eupen U23
-- Diego Baudon: KAS Eupen → KAS Eupen U23
-- Sacha Bescond: KAS Eupen → KAS Eupen U23
-- Victor Tihon: KAS Eupen → KAS Eupen U23
-- Raphael Di Matteo: KAS Eupen → KAS Eupen U23
-- Jaden Malhage: KAS Eupen → KAS Eupen U23
-- Matteo Filorizzo: KAS Eupen → KAS Eupen U23
-- Denys Tupchiyenko: Obolon Kyiv U19 → Obolon Kyiv U21
-- Stanislav Ustimov: Obolon Kyiv U19 → Obolon Kyiv U21
-- Kyrylo Danilov: Obolon Kyiv U19 → Obolon Kyiv U21
-- Roman Yenych: Obolon Kyiv U19 → Obolon Kyiv U21
-- Maksym Krupskyi: Obolon Kyiv U19 → Obolon Kyiv U21
-- Dimitrios Berdos: PAOK Thessaloniki → PAOK Thessaloniki U19
-- Matar Thiam: Aris Thessaloniki → Aris Thessaloniki U19
-- Christos Kamtsis: Aris Thessaloniki → Aris Thessaloniki U19
-- Sarafianos Papasarafianos: Aris Thessaloniki → Aris Thessaloniki U19
-- Konstantinos Charoupas: Aris Thessaloniki → Aris Thessaloniki U19
-- Christos Gitonas: Panathinaikos → Panathinaikos U19
-- Vasilios Lavdas: Panathinaikos → Panathinaikos U19
-- Panagiotis Biniaris: Panathinaikos → Panathinaikos U19
-- Iason Nebis: Panathinaikos → Panathinaikos U19
-- Konstantinos Lagoudakis: OFI Crete → OFI Crete U19
-- Pavlos Kenourgiakis: OFI Crete → OFI Crete U19
-- Emmanouil Chnaris: OFI Crete → OFI Crete U19
-- Athanasios Sitmalidis: OFI Crete → OFI Crete U19
-- Zois Karargyris: AEK Athens → AEK Athens U19
-- Petros Tsagdis: Atromitos Athens → Atromitos Athens U19
-- Anastasios Kotsis: Atromitos Athens → Atromitos Athens U19
-- Vangelis Paliouras: Atromitos Athens → Atromitos Athens U19
-- Fabio Refatllari: Volos FC → Volos FC U19
-- Alexandros Garavelas: Volos FC → Volos FC U19
-- Efthymios Papazois: Panetolikos → Panetolikos U19
-- Endri Goxhaj: Panetolikos → Panetolikos U19
-- Aristidis Albanis: Panetolikos → Panetolikos U19
-- Mohamed Ndiaye: Levadiakos → Levadiakos U19
-- Loukas Stamellos: Kifisia FC → Kifisia FC U19
-- Georgios Zygouras: Kifisia FC → Kifisia FC U19
-- Pavlos Varelas: Kalamata FC → Kalamata FC U19
-- Adeniyi Anthony Samuel: FC Murom → Alga Bishkek
-- Nurtilek Sulaymanov: Spartak Tambov → Asia Talas
-- Ruslan Dzhioev: Dynamo 2 Moscow → Akademia Dinamo Moskau U16
-- Stepan Safronov: FC Rostov 2 → Akademia FC Rostov U16
-- Oskar Cotton: IK Oddevold → IF Brommapojkarna
-- Till Wiese: Holstein Kiel U19 → Holstein Kiel II
-- Mark Richter Monserrat: Holstein Kiel U19 → Holstein Kiel II
-- Simo Lampinen-Skaug: Strømsgodset IF → Strømsgodset IF II
-- André Stavås Skistad: Strømsgodset IF → Strømsgodset IF II
-- Ole Enersen: Strømsgodset IF → Strømsgodset IF II
-- Mats Spiten: Strømsgodset IF → Strømsgodset IF II
-- William Da Rocha: Kongsvinger IL → Kongsvinger IL II
-- Daniel Lysgård: Kongsvinger IL → Kongsvinger IL II
-- Philip Fjellman: Kongsvinger IL → Kongsvinger IL II
-- Elias Berstad Tenden: Kongsvinger IL → Kongsvinger IL II
-- Markus Flores: Kongsvinger IL → Kongsvinger IL II
-- Vetle Lysell: Kongsvinger IL → Kongsvinger IL II
-- Björn Hedlöf: Hammarby IF → Hammarby TFF
-- Gleb Yakushevich: Khimik Dzerzhinsk → Belshina Bobruisk
-- Musab Abdi Mohamud: Västerås SK → Enköpings SK
-- Isaac Yawe Höök: IK Sirius → IF Karlstad Fotboll
-- Axel Sandbacka: Ekenäs IF → Ekenäs IF II
-- August Björklund: Ekenäs IF → Ekenäs IF II
-- Arttu Sivonen: Ekenäs IF → Ekenäs IF II
-- August Andersson: Grankulla IFK → Grankulla IFK II
-- Tuukka Pekkala: Grankulla IFK → Grankulla IFK II
-- Ville Mäkelä: Grankulla IFK → Grankulla IFK II
-- Kosti Laaksonen: Grankulla IFK → Grankulla IFK II
-- Jami Bergman: Grankulla IFK → Grankulla IFK II
-- Arthur Bar: Paris Saint-Germain U19 → Paris Saint-Germain U17
-- Feroz Baharudin: Johor Darul Ta'zim → Johor Darul Ta'zim II
-- Junior Eldstal: Johor Darul Ta'zim → Johor Darul Ta'zim II
-- Dani Bolt: Johor Darul Ta'zim → Johor Darul Ta'zim II
-- Syahmi Safari: Johor Darul Ta'zim → Johor Darul Ta'zim II
-- Syamer Kutty: Johor Darul Ta'zim → Johor Darul Ta'zim II
-- Hong Wan: Johor Darul Ta'zim → Johor Darul Ta'zim II
-- Daniesh Amirruddin: Johor Darul Ta'zim → Johor Darul Ta'zim II
-- Mohamadou Sumareh: Johor Darul Ta'zim → Johor Darul Ta'zim II
-- Jon Yeabsera: Johor Darul Ta'zim → Johor Darul Ta'zim II
-- Celso Bermejo: Johor Darul Ta'zim → Johor Darul Ta'zim II
-- Zainal Abidin Jamil: Negeri Sembilan FC → Negeri Sembilan FC II
-- Filip Andersen: Negeri Sembilan FC → Negeri Sembilan FC II
-- Zuryhakim Zafran: Negeri Sembilan FC → Negeri Sembilan FC II
-- Raimi Shamsul: Negeri Sembilan FC → Negeri Sembilan FC II
-- Afiq Fitri: Negeri Sembilan FC → Negeri Sembilan FC II
-- Haiqal Haqeemi: Negeri Sembilan FC → Negeri Sembilan FC II
-- Wan Kuzri: Negeri Sembilan FC → Negeri Sembilan FC II
-- Adam Haikal Azizol: Negeri Sembilan FC → Negeri Sembilan FC II
-- Anuar Ceesay: Negeri Sembilan FC → Negeri Sembilan FC II
-- Izrin Ibrahim: Negeri Sembilan FC → Negeri Sembilan FC II
-- Rahman Daud: Negeri Sembilan FC → Negeri Sembilan FC II
-- Vetle Auklend: Viking FK II → Viking FK
-- Sharul Nazeem: Selangor FC → Selangor FC II
-- Muhammad Abu Khalil: Selangor FC → Selangor FC II
-- Pedro Ataíde: Selangor FC → Selangor FC II
-- Øystein Norheim: Tromsø IL II → Tromsø IL
-- Aleksander Elvebu: Tromsø IL II → Tromsø IL
-- Bop Guèye: Sarpsborg 08 FF II → Sarpsborg 08 FF
-- Alf Lukas Grønneberg: Sandefjord Fotball II → Sandefjord Fotball
-- Stefan Hagerup: Lillestrøm SK II → Lillestrøm SK
-- Seun Akanji: Lillestrøm SK II → Lillestrøm SK
-- Mirko Vukovic: FK Majevica → FK Radnik Bijeljina U19
-- Matej Cetic: FK Majevica → FK Radnik Bijeljina U19
-- Danylo Suntsov: Polissya Zhytomyr U19 → Polissya-2 Zhytomyr
-- Arsenije Milicevic: FK Zvijezda 09 → FK Zvijezda 09 U19
-- Junhao Zeng: Dalian Yingbo → Dalian Yingbo B
-- Shunjie Peng: Dalian Yingbo → Dalian Yingbo B
-- Chengrui Zhang: Dalian Yingbo → Dalian Yingbo B
-- Mingrui Yang: Dalian Yingbo → Dalian Yingbo B
-- Lirong Xiao: Dalian Yingbo → Dalian Yingbo B
-- Eron Avdullahu: Grasshopper Club Zurich → Grasshopper Club Zürich U21
-- Yannick Bettkober: Grasshopper Club Zurich → Grasshopper Club Zürich U21
-- Denis Sahin: Grasshopper Club Zurich → Grasshopper Club Zürich U21
-- Stefan Furundzic: Grasshopper Club Zürich U19 → Grasshopper Club Zürich U21
-- Demis Fiechter: Grasshopper Club Zurich → Grasshopper Club Zürich U21
-- Diego Ferrazza: Grasshopper Club Zurich → Grasshopper Club Zürich U21
-- Dario Wälti: FC Thun → FC Thun U21
-- Leo Stucki: FC Thun → FC Thun U21
-- Louis Passavant: FC Thun → FC Thun U21
-- Mats Seiler: FC Thun → FC Thun U21
-- Adam Ilic: FC Thun → FC Thun U21
-- Alen Abdic: ND Ilirija 1911 U19 → ND Ilirija 1911
-- Gabriel Pevc Carrera: ND Ilirija 1911 U19 → ND Ilirija 1911
-- Jan Nikolic: ND Ilirija 1911 U19 → ND Ilirija 1911
-- Blaz Komic: ND Ilirija 1911 U19 → ND Ilirija 1911
-- Kristians Feldmanis: SV Meppen U19 → SV Meppen II
-- Alen Muminovic: ND Ilirija 1911 U19 → ND Ilirija 1911
-- Lukas Dikic: ND Ilirija 1911 U19 → ND Ilirija 1911
-- Nejc Vöröš: ND Beltinci U19 → ND Beltinci
-- Mihailo Zobenica: ND Beltinci U19 → ND Beltinci
-- Anej Mihajlovic: ND Beltinci U19 → ND Beltinci
-- Maurits Nagel: SV Drochtersen/Assel → SV Drochtersen/Assel II
-- Anej Doric: NK Triglav Kranj U19 → NK Triglav Kranj
-- Jakup Supuk: NK Triglav Kranj U19 → NK Triglav Kranj
-- Tim Istenic: NK Triglav Kranj U19 → NK Triglav Kranj
-- Blaz Jemec: NK Triglav Kranj U19 → NK Triglav Kranj
-- Bor Bergant: NK Triglav Kranj U19 → NK Triglav Kranj
-- Davud Jusic: NK Rudar Velenje U19 → NK Rudar Velenje
-- Luka Pek: NK Rudar Velenje U19 → NK Rudar Velenje
-- Jure Bernjak: NK Rudar Velenje U19 → NK Rudar Velenje
-- Lan Husejnovic: NK Rudar Velenje U19 → NK Rudar Velenje
-- Adel Avdic: NK Dekani U19 → NK Dekani
-- Marko Cvijetic: NK Dekani U19 → NK Dekani
-- Enej Jurinčič: NK Dekani U19 → NK Dekani
-- Matija Grmek: NK Dekani U19 → NK Dekani
-- Jaka Baznik: NK Brezice 1919 U19 → NK Brezice 1919
-- Rafael Markulin: NK Brezice 1919 U19 → NK Brezice 1919
-- Petar Bilicic: NK Brezice 1919 U19 → NK Brezice 1919
-- Miha Bajs: NK Brezice 1919 U19 → NK Brezice 1919
-- Melvin Ramundo: Lommel SK → Lommel SK U23
-- Henri Sørlie: Stabæk Fotball II → Stabæk Fotball
-- Emile Vandecraen: Lommel SK → Lommel SK U23
-- Josias Lama: Lommel SK → Lommel SK U23
-- Lucas Myklebust: Stabæk Fotball II → Stabæk Fotball
-- Oskar Oppedal: Stabæk Fotball II → Stabæk Fotball
-- Frank Stople: FK Haugesund II → FK Haugesund
-- Pål Engseth Lie: FK Haugesund II → FK Haugesund
-- Vegard Solheim: FK Haugesund II → FK Haugesund
-- Almar Grindhaug: FK Haugesund II → FK Haugesund
-- Fabian André Jakobsen: FK Haugesund II → FK Haugesund
-- Ismaël Seone: FK Haugesund II → FK Haugesund
-- Storm Leander Øines: Odds BK II → Odds BK
-- Godwill Ambrose: Odds BK II → Odds BK
-- Mukhtar Adamu: Odds BK II → Odds BK
-- Kristian Rodgers Holte: Odds BK II → Odds BK
-- Abduljeleel Abdulateef: Odds BK II → Odds BK
-- Lukas Salkovic: Slovan Bratislava U19 → Slovan Bratislava B
-- Leo Hofstädter: Slovan Bratislava → Slovan Bratislava B
-- Matus Tomasko: Slovan Bratislava → Slovan Bratislava B
-- Manasse Kianga: Slovan Bratislava → Slovan Bratislava B
-- Lukas Fedor: Tatran Liptovsky Mikulas U19 → Tatran Liptovsky Mikulas
-- Tamas Tarcsi: MSK Zilina → MSK Zilina B
-- Bruno Valko: MSK Zilina U19 → MSK Zilina B
-- Michal Kopal: MSK Zilina U19 → MSK Zilina B
-- Lukas Zilincik: MSK Zilina U19 → MSK Zilina B
-- Artyom Davidov: BKMA Yerevan → BKMA Yerevan II
-- Dominik Pecsuk: MSK Zilina U19 → MSK Zilina B
-- Mario Charamza: MSK Zilina U19 → MSK Zilina B
-- Marco Prekop: MSK Zilina U19 → MSK Zilina B
-- Artur Manukyan: BKMA Yerevan → BKMA Yerevan II
-- Ernest Kacou: FC Ararat Yerevan → FC Ararat Yerevan II
-- Alen Mkrtchyan: FC Ararat Yerevan → FC Ararat Yerevan II
-- Gagik Simonyan: FC Ararat Yerevan → FC Ararat Yerevan II
-- Emil Papikyan: FC Shirak Gyumri → FC Shirak Gyumri II
-- Jakob Sieve: Blau-Weiß Lohne → Blau-Weiß Lohne II
-- Niklas Vocks: Blau-Weiß Lohne → Blau-Weiß Lohne II
-- Mickaël Leroy: Racing Club de France U19 → Racing Club de France
-- Mats Wegner: Blau-Weiß Lohne → Blau-Weiß Lohne II
-- Mats Günther: Blau-Weiß Lohne → Blau-Weiß Lohne II
-- Zadig Lanssade: LOSC Lille B → LOSC Lille U19
-- Sabaly Ndiaye: SK Super Nova → AC Le Havre U19
-- Nurkhan Kagazbaev: Shakhter Karaganda U18 → Shakhter Karaganda
-- Daniyal Nazarov: Shakhter Karaganda U18 → Shakhter Karaganda
-- Noel Lundgren: Falkenbergs FF → Tvååkers IF
-- Alen Pak: Shakhter Karaganda U18 → Shakhter Karaganda
-- Batyrkhan Serikbay: Kairat Almaty U18 → Kairat-Zhas
-- Danila Buch: Kairat Almaty → Kairat-Zhas
-- Rayimbek Kenesbekov: Kairat Almaty U18 → Kairat-Zhas
-- Daniyar Tashpulatov: Kairat Almaty → Kairat-Zhas
-- Sanat Nurbolat: Kairat Almaty U18 → Kairat-Zhas
-- Adlan Nurgaliev: Kairat Almaty → Kairat-Zhas
-- Aliden Musaipov: Kairat Almaty U18 → Kairat-Zhas
-- Evgeniy Petrik: Kairat Almaty U18 → Kairat-Zhas
-- Tore Ismagulov: Kairat Almaty U18 → Kairat-Zhas
-- Mukhamedali Abish: Kairat Almaty → Kairat-Zhas
-- Abylay Zhilkaydar: Kairat Almaty U18 → Kairat-Zhas
-- Mansur Birkurmanov: Kairat Almaty → Kairat-Zhas
-- Abylay Toleukhan: Kairat Almaty U18 → Kairat-Zhas
-- Daulet Orynbasar: Kairat Almaty U18 → Kairat-Zhas
-- Adilet Sabyrov: FC Aktobe U18 → FC Aktobe II
-- Rinat Beybitov: FC Aktobe U18 → FC Aktobe II
-- Azamat Musaev: FC Aktobe U18 → FC Aktobe II
-- Miras Umaniyazov: FC Aktobe → FC Aktobe II
-- Nurdaulet Toregali: FC Aktobe → FC Aktobe II
-- Dalen Usik: FC Aktobe U18 → FC Aktobe II
-- Alisher Kenzhegulov: FC Aktobe → FC Aktobe II
-- Zhasnur Zheksenbay: FC Aktobe U18 → FC Aktobe II
-- Bikzhan Zhanaev: FC Aktobe U18 → FC Aktobe II
-- Beybarys Kaldybay: Kaspiy Aktau → Kaspiy-M Aktau
-- Erlan Kadyrbaev: Kaspiy Aktau → Kaspiy-M Aktau
-- Aryn Kanat: Kaspiy Aktau U18 → Kaspiy-M Aktau
-- Amaniyaz Oryngaliev: Kaspiy Aktau U18 → Kaspiy-M Aktau
-- Magzum Zholaman: Kaspiy Aktau U18 → Kaspiy Aktau
-- Magzum Zholaman: Kaspiy Aktau U18 → Kaspiy-M Aktau
-- Alikhan Zhumabay: Kaspiy Aktau U18 → Kaspiy-M Aktau
-- Almas Armenov: Kaspiy Aktau → Kaspiy-M Aktau
-- Abilkayir Zharmukhamet: Kaspiy Aktau U18 → Kaspiy-M Aktau
-- Tamerlan Zhanabergenov: FC Astana U18 → FC Astana-M
-- Mansur Alikhan: FC Astana U18 → FC Astana-M
-- Ali Askerbekov: FC Astana U18 → FC Astana-M
-- Julian Schmutz: FC Basel 1893 U21 → FC Basel 1893 U19
-- Benjamin Dautovic: FC Basel 1893 U17 → FC Basel 1893 U19
-- Abdulmanaf Kerim: FC Basel 1893 U21 → FC Basel 1893 U19
-- Jon Ajvazi: FC Basel 1893 U17 → FC Basel 1893 U19
-- Saber-Mohamed Feghoul: FC Basel 1893 U17 → FC Basel 1893 U19
-- Meyrzhan Serik: FC Astana U18 → FC Astana-M
-- Aytuar Token: FC Astana → FC Astana-M
-- Ruslan Valikhan: FC Astana → FC Astana-M
-- Sanzhar Kuandyk: FC Astana U18 → FC Astana-M
-- Gabriel Roskovic: FC Zürich U21 → FC Zürich U19
-- Sanzhar Sansyzbaev: Yelimay Semey → Yelimay-M Semey
-- Ermek Abdulla: Yelimay Semey → Yelimay-M Semey
-- Mateja Sevic: FC Red Star Zürich → FC Zürich U19
-- Asan Baygaliev: Yelimay Semey → Yelimay-M Semey
-- Artem Zhilin: Yelimay Semey → Yelimay-M Semey
-- Alizhan Baygaliev: Yelimay Semey → Yelimay-M Semey
-- Amanzhol Bakitzhanov: Tobol Kostanay → Tobol-M Kostanay
-- Nikita Lisokhmar: Tobol Kostanay U18 → Tobol-M Kostanay
-- Azamat Zinadin: Tobol Kostanay → Tobol-M Kostanay
-- Roman Gavrilyuk: Tobol Kostanay U18 → Tobol-M Kostanay
-- Thomas Heller: FC Lugano II → FC Lugano U19
-- Andrea Riva: FC Lugano II → FC Lugano U19
-- Yassine Ourais: FC Lugano II → FC Lugano U19
-- Kenan Jakupovic: FC Lugano II → FC Lugano U19
-- Felix Stuber: BSC Young Boys U17 → BSC Young Boys U19
-- Arnaud Premand: FC Sierre → FC Sion U19
-- Romain Vultagio: FC Sierre → FC Sion U19
-- Andrin Kubli: Grasshopper Club Zürich U17 → Grasshopper Club Zürich U19
-- Branko Curdo: HSK Zrinjski Mostar → NK GOSK Gabela
-- Hamza Ljukovac: HSK Zrinjski Mostar → NK GOSK Gabela
-- Antonio Arapovic: HSK Zrinjski Mostar → NK GOSK Gabela
-- Tristàn Burkart: FCO St. Gallen U19 → FC St. Gallen 1879 U21
-- Noah Brogli: FC Winterthur → FC Winterthur U21
-- Tobias Okafor: FC Winterthur → FC Winterthur U21
-- Giuliano Foro: FC Winterthur → FC Winterthur U21
-- Haris Mujanic: FK Sarajevo → FK Radnik Hadzici
-- Daris Dizdarevic: FK Sarajevo → FK Radnik Hadzici
-- Petar Miskovic: FK Sarajevo → FK Radnik Hadzici
-- Albert Mendy: FK Sarajevo → FK Radnik Hadzici
-- Anes Mehmedovic: FK Sarajevo Academy U19 → FK Radnik Hadzici
-- Amar Ceric: FK Sarajevo → FK Radnik Hadzici
-- Andreja Ristic: FK Sarajevo → FK Radnik Hadzici
-- Faruk Setic: FK Velez Mostar → FK Igman Konjic
-- Kenan Djuliman: FK Velez Mostar → FK Igman Konjic
-- Dzenan Puce: FK Velez Mostar → FK Igman Konjic
-- Faris Dzevahiric: FK Velez Mostar → FK Igman Konjic
-- Vedad Spahic: NK Celik Zenica → FK Rudar Kakanj
-- Kerim Beganovic: NK Celik Zenica → FK Rudar Kakanj
-- Yaroslav Gorislov: Akademia ZSKA Moskau U16 → Akademia CSKA Moscow U17
-- Petr Malikov: Akademia ZSKA Moskau U16 → Akademia CSKA Moscow U17
-- Arseniy Gurevich: Akademia FC Krasnodar U16 → Akademia FC Krasnodar U17
-- Stepan Safronov: FC Rostov 2 → FC Rostov Academy U17
-- Valeriy Gorbach: FC Rostov 2 → FC Rostov Academy U17
-- Aleksandr Borzenko: Akademia FC Rostov U16 → FC Rostov Academy U17
-- Aleksandr Belukha: FC Rostov 2 → FC Rostov Academy U17
-- Mukhamad Safarov: Akademia FC Rostov U16 → FC Rostov Academy U17
-- Timur Norbaev: Akademia Spartak Moskau U16 → Akademia Spartak Moscow U17
-- Nikita Zakharov: Spartak 2 Moscow → Akademia Spartak Moscow U17
-- Fedor Vinokurenkov: Spartak 2 Moscow → Akademia Spartak Moscow U17
-- Egor Kavtrev: Chertanovo Moscow → Akademia Chertanovo Moscow U17
-- Ilya Starodubtsev: Akademia Dinamo Moskau U16 → Akademia Dynamo Moscow U17
-- Lev Zherebyatjev: Akademia Rodina Moskau U16 → Akademia Rodina Moskau U17
-- Ivan Makarov: Rodina-3 Moscow → Akademia Rodina Moskau U17
-- Dominykas Čekavičius: FK Zalgiris Vilnius → FK Zalgiris Vilnius B
-- Patrik Matyžonok: FK Zalgiris Vilnius → FK Zalgiris Vilnius B
-- Martynas Šetkus: FK Zalgiris Vilnius → FK Zalgiris Vilnius B
-- Christof Katzmayr: AKA LASK OÖ U18 → LASK Amateure OÖ
-- Aldino Turbic: AKA LASK OÖ U18 → LASK Amateure OÖ
-- Luca Ortner: AKA LASK OÖ U18 → LASK Amateure OÖ
-- Jakob Wansch: AKA LASK OÖ U18 → LASK Amateure OÖ
-- Ryan Rodriguez German: AKA LASK OÖ U18 → LASK Amateure OÖ
-- Kajus Bička: FK Zalgiris Vilnius → FK Zalgiris Vilnius B
-- Luca Miksch: AKA LASK OÖ U18 → LASK Amateure OÖ
-- David Osifo: AKA LASK OÖ U18 → LASK Amateure OÖ
-- Paul Krapf: AKA LASK OÖ U18 → LASK Amateure OÖ
-- Lukas Bozsoki: AKA LASK OÖ U18 → LASK Amateure OÖ
-- Peyton Presson: AKA LASK OÖ U18 → LASK Amateure OÖ
-- Matthias Hartl: AKA LASK OÖ U18 → LASK Amateure OÖ
-- Augustas Tamaševičius: FK TransINVEST → FK TransINVEST B
-- Nojus Petkus: FK TransINVEST → FK TransINVEST B
-- Danilo Matovic: AKA SV Ried U18 → SV Ried II
-- Gregor Indrist: AKA SV Ried U18 → SV Ried II
-- Valentin Holzer: AKA SV Ried U18 → SV Ried II
-- Leon Gruber: AKA SV Ried U18 → SV Ried II
-- Fabian Rodriguez De Medici: AKA SV Ried U18 → SV Ried II
-- Lukas Kolendo: FC Hegelmann → FC Hegelmann B
-- Raphael Kosakiewic: FC Liefering → TSV St. Johann
-- Lukas Jonaitis: FC Hegelmann → FC Hegelmann B
-- Domas Sinkevičius: FC Hegelmann → FC Hegelmann B
-- Joris Aliukonis: FK Kauno Žalgiris → FK Kauno Zalgiris B
-- Gustas Geštautas: FA Siauliai → FA Siauliai B
-- Ugnius Vaitiekaitis: FA Siauliai → FA Siauliai B
-- Alexander Hillebrand: FC Liefering → UFC Hallein
-- Simon Caillet: FC Sion → FC Sion U21
-- Damien Möschinger: FC Sion → FC Sion U21
-- Nevio Biner: FC Sion → FC Sion U21
-- Edison Berisha: FC Sion U19 → FC Sion U21
-- Jason Almeida: FC Sion → FC Sion U21
-- Altin Shala: FC Sion → FC Sion U21
-- Adrien Llukes: FC Sion → FC Sion U21
-- Rayan Stoll: FC Sion → FC Sion U21
-- Emilien Grosso: FC Lausanne-Sport → FC Lausanne-Sport II
-- Rodolfo Lippo: FC Lausanne-Sport → FC Lausanne-Sport II
-- Paul Piffer: SCR Altach → SCR Altach Juniors
-- Henrique Bell: SCR Altach → SCR Altach Juniors
-- Adrian Vonbrül: SCR Altach → SCR Altach Juniors
-- Felix Libiseller: WSG Tirol → WSG Tirol II
-- Souleymane N'Diaye: FC Lausanne-Sport → FC Lausanne-Sport II
-- Hippolyte Samouiller: FC Lausanne-Sport U19 → FC Lausanne-Sport II
-- Michael Neuner: WSG Tirol → WSG Tirol II
-- David Falkner: WSG Tirol → WSG Tirol II
-- Louis Rieder: Servette FC → Servette FC U21
-- Leon Sylejmani: Servette FC U19 → Servette FC U21
-- Houdjy Reinhart: Servette FC U19 → Servette FC U21
-- Benoît Sida: Servette FC → Servette FC U21
-- Ilyane Chegra: Servette FC U19 → Servette FC U21
-- Matthew Wood: Servette FC U19 → Servette FC U21
-- Milo Pereira: Team BEJUNE U19 → FC La Chaux-de-Fonds
-- Harald Postl: TSV Hartberg → TSV Hartberg II
-- Simon Freund: TSV Hartberg → TSV Hartberg II
-- Paul Bratschko: TSV Hartberg → TSV Hartberg II
-- Jonas Karner: TSV Hartberg → TSV Hartberg II
-- Chilohem Onuoha: TSV Hartberg → TSV Hartberg II
-- David Korherr: TSV Hartberg → TSV Hartberg II
-- Matthias Postl: TSV Hartberg → TSV Hartberg II
-- David Skubl: Wolfsberger AC → Wolfsberger AC II
-- Julian Vogt: AKA Wolfsberger AC U18 → Wolfsberger AC II
-- Fabio Orieschnig: AKA Wolfsberger AC U18 → Wolfsberger AC II
-- Adama Dramé: Wolfsberger AC → Wolfsberger AC II
-- Taavi Taalikka: Vantaan Jalkapalloseura → Vantaan Jalkapalloseura II
-- Tuomas Koponen: Vantaan Jalkapalloseura → Vantaan Jalkapalloseura II
-- Valtteri Salo: Vantaan Jalkapalloseura → Vantaan Jalkapalloseura II
-- Michael Schweiger: Wolfsberger AC → Wolfsberger AC II
-- David Pötsch: AKA Wolfsberger AC U18 → Wolfsberger AC II
-- Chris Jazbar: AKA Wolfsberger AC U18 → Wolfsberger AC II
-- Moritz Korak: AKA Wolfsberger AC U18 → Wolfsberger AC II
-- Sebastian Herrnhofer: AKA Wolfsberger AC U18 → Wolfsberger AC II
-- Jesper Johansson: Vantaan Jalkapalloseura → Vantaan Jalkapalloseura II
-- Oskari Blommendahl: Vantaan Jalkapalloseura → Vantaan Jalkapalloseura II
-- Robbie Millar: Puotinkylän Valtti U18 → Puotinkylän Valtti
-- Umut Bekirov: Lazio U20 → SS Lazio U17
-- Michele Elena: Lazio U20 → SS Lazio U17
-- Olsen Djédjé: Oud-Heverlee Leuven U18 → Oud-Heverlee Leuven U23
-- Ryane Redouane: Oud-Heverlee Leuven U18 → Oud-Heverlee Leuven U23
-- Lukas Cakoni: Oud-Heverlee Leuven U18 → Oud-Heverlee Leuven U23
-- Mohamed Amine Moustache: Oud-Heverlee Leuven U18 → Oud-Heverlee Leuven U23
-- Anton Bojenko: KVC Westerlo U18 → KFC Houtvenne
-- Jarne Lafosse: KVC Westerlo U21 → KFC Houtvenne
-- Robbe Van Diest: KVC Westerlo U21 → KFC Houtvenne
-- Enzo Thelemaque: Gazélec Ajaccio → GFC Ajaccio U19
-- Elia Mondino: Südtirol Primavera → Südtirol Under 17
-- Xavier Mina: Südtirol Primavera → Südtirol Under 17
-- Jannik Leitner: Südtirol Primavera → Südtirol Under 17
-- Thomas Nasso: Südtirol Primavera → Südtirol Under 17
-- Ludovico Costa: Venezia Primavera → Venezia Under 17
-- Sven Caruana: Marsaxlokk FC → Kalkara FC
-- Neil Said: Dingli Swallows FC → Lija Athletic FC
-- Miguel Caruana: Attard FC → Marsa FC
-- Mario Jude Dominicius: Kalkara FC → Marsa FC
-- Matthew Schembri: Swieqi United FC → Qrendi FC
-- Matthias Döller: AKA Admira Wacker U18 → Admira Wacker Panthers
-- Markus Haubenwallner: AKA Admira Wacker U18 → Admira Wacker Panthers
-- Riad Islamaj: AKA Admira Wacker U18 → Admira Wacker Panthers
-- Elias Vollnhofer: AKA Admira Wacker U18 → Admira Wacker Panthers
-- Filip Sikleski: AKA Admira Wacker U18 → Admira Wacker Panthers
-- Amel Duran: AKA Admira Wacker U18 → Admira Wacker Panthers
-- Ben Wieselthaler: AKA Admira Wacker U18 → Admira Wacker Panthers
-- Nico Elbl: AKA Admira Wacker U18 → Admira Wacker Panthers
-- Daniel Glitia: AKA Admira Wacker U18 → Admira Wacker Panthers
-- Abul Hossaini: AKA Admira Wacker U18 → Admira Wacker Panthers
-- David Wallner: AKA Admira Wacker U18 → Admira Wacker Panthers
-- Andrej Stojanovic: AKA Red Bull Salzburg U16 → AKA Red Bull Salzburg U18
-- Michael Maleschek: AKA Red Bull Salzburg U16 → AKA Red Bull Salzburg U18
-- Andreas Ekhator: AKA Red Bull Salzburg U16 → AKA Red Bull Salzburg U18
-- Felix Neuhäuser: AKA Red Bull Salzburg U16 → AKA Red Bull Salzburg U18
-- Diego Lobos: AKA Red Bull Salzburg U16 → AKA Red Bull Salzburg U18
-- Jakob Gauglhofer: AKA Red Bull Salzburg U16 → AKA Red Bull Salzburg U18
-- Lennard Kavakebi: AKA Red Bull Salzburg U16 → AKA Red Bull Salzburg U18
-- Michael Habisohn: AKA Red Bull Salzburg U16 → AKA Red Bull Salzburg U18
-- Aldin Delimehic: AKA Red Bull Salzburg U16 → AKA Red Bull Salzburg U18
-- Ahmet Can Poyraz: AKA Red Bull Salzburg U16 → AKA Red Bull Salzburg U18
-- Nikola Vasic: AKA Rapid Wien U16 → AKA Rapid Wien U18
-- Robert Takacs: AKA Rapid Wien U16 → AKA Rapid Wien U18
-- Sinan Federmair: AKA Rapid Wien U16 → AKA Rapid Wien U18
-- Adrian Stankovic: AKA Rapid Wien U16 → AKA Rapid Wien U18
-- Mirac Seckin: AKA Rapid Wien U16 → AKA Rapid Wien U18
-- Yannick Saurer: AKA St. Pölten U16 → AKA St. Pölten U18
-- Milos Tesanovic: AKA St. Pölten U16 → AKA St. Pölten U18
-- Agon Wang: AKA St. Pölten U16 → AKA St. Pölten U18
-- Tobias Gössler: AKA Steiermark - Sturm Graz U16 → AKA Steiermark - Sturm Graz U18
-- Gasper Jesenko: AKA Steiermark - Sturm Graz U16 → AKA Steiermark - Sturm Graz U18
-- Theodor Fürpaß: AKA Steiermark - Sturm Graz U16 → AKA Steiermark - Sturm Graz U18
-- Aldin Sandal: AKA Steiermark - Sturm Graz U16 → AKA Steiermark - Sturm Graz U18
-- Niko Mezga: AKA Steiermark - Sturm Graz U16 → AKA Steiermark - Sturm Graz U18
-- Augustin Konstantiniuk: AKA Steiermark - Sturm Graz U16 → AKA Steiermark - Sturm Graz U18
-- Nathan Simo: AKA LASK OÖ U16 → AKA LASK OÖ U18
-- Nico Cakic: AKA LASK OÖ U16 → AKA LASK OÖ U18
-- Gikho Sagardzhiev: AKA LASK OÖ U16 → AKA LASK OÖ U18
-- Eray Bakar: AKA LASK OÖ U16 → AKA LASK OÖ U18
-- Matteo Simmel: AKA LASK OÖ U16 → AKA LASK OÖ U18
-- Anilberk Eliacik: AKA Vorarlberg U16 → AKA Vorarlberg U18
-- Semih Kaan Ucar: AKA Vorarlberg U16 → AKA Vorarlberg U18
-- Matthias Nemetschek: AKA Austria Wien U16 → AKA Austria Wien U18
-- Felix Ahorn: AKA Austria Wien U16 → AKA Austria Wien U18
-- Daniel Vulovic: AKA Austria Wien U16 → AKA Austria Wien U18
-- Kayra Sahinbaz: AKA Austria Wien U16 → AKA Austria Wien U18
-- Nenad Petric: AKA Austria Wien U16 → AKA Austria Wien U18
-- Emilio Orman: AKA Austria Wien U16 → AKA Austria Wien U18
-- Luca Käfel: AKA Wolfsberger AC U16 → AKA Wolfsberger AC U18
-- Jakob Lechner: AKA Wolfsberger AC U16 → AKA Wolfsberger AC U18
-- Niklas Petschnig: AKA Wolfsberger AC U16 → AKA Wolfsberger AC U18
-- Aras Sen: AKA Wolfsberger AC U16 → AKA Wolfsberger AC U18
-- Lionel Zotz: AKA Tirol U16 → AKA Tirol U18
-- Michael Maurer: AKA Tirol U16 → AKA Tirol U18
-- Mathias Schmid: WSG Tirol II → AKA Tirol U18
-- Ahmet Yarim: WSG Tirol II → AKA Tirol U18
-- Elias Reiter: WSG Tirol II → AKA Tirol U18
-- Fabian Halder: AKA Tirol U16 → AKA Tirol U18
-- Clemens Kerschbaumer: WSG Tirol II → AKA Tirol U18
-- Maximilian Fankhauser: WSG Tirol II → AKA Tirol U18
-- Theodor Hamerle: WSG Tirol II → AKA Tirol U18
-- Sejran Sejrani: AKA Tirol U16 → AKA Tirol U18
-- Matthias Duregger: AKA Tirol U16 → AKA Tirol U18
-- Albin Nicklas: AKA Tirol U16 → AKA Tirol U18
-- David Veskovic: WSG Tirol II → AKA Tirol U18
-- Simon Schüllner: WSG Tirol II → AKA Tirol U18
-- Enis Kovacevic: Völser SV → AKA Tirol U18
-- Noah Schreter: SV Telfs → AKA Tirol U18
-- Stefan Strauß: AKA SV Ried U16 → AKA SV Ried U18
-- Alexander Müller: AKA SV Ried U16 → AKA SV Ried U18
-- Julian Schmidt: AKA Admira Wacker U16 → AKA Admira Wacker U18
-- Amar Ahmetovic: AKA Admira Wacker U16 → AKA Admira Wacker U18
-- Konstantin Kaufmann: AKA Admira Wacker U16 → AKA Admira Wacker U18
-- Felix Gfrerer: AKA Admira Wacker U16 → AKA Admira Wacker U18
-- Mateo Duric: AKA Admira Wacker U16 → AKA Admira Wacker U18
-- Maximilian Brillmann: AKA Admira Wacker U16 → AKA Admira Wacker U18
-- Bilal Yilmaz: AKA Admira Wacker U16 → AKA Admira Wacker U18
-- Daniel Nunhardt: AKA Burgenland U16 → AKA Burgenland U18
-- Samuel Weinzettl: AKA Burgenland U16 → AKA Burgenland U18
-- Daniel Janitsch: AKA Burgenland U16 → AKA Burgenland U18
-- Danilo Koljcevic: Red Star Belgrade U17 → Red Star Belgrade U19
-- Luka Trpevski: Red Star Belgrade U17 → Red Star Belgrade U19
-- Filip Lazovic: Red Star Belgrade U17 → Red Star Belgrade U19
-- Mihajlo Radovic: Red Star Belgrade U17 → Red Star Belgrade U19
-- Sergej Manovic: FK Mladost Lucani U17 → FK Mladost Lucani U19
-- Vuk Bradic: FK Mladost Lucani U17 → FK Mladost Lucani U19
-- Vasilije Guberinic: FK Mladost Lucani U17 → FK Mladost Lucani U19
-- Thomas Lamster: SG ASV Neudorf/Parndorf II → SC/ESV Parndorf
-- Michael Böhm: AKA Burgenland U16 → SV Oberwart
-- Dusan Kostadinovic: FK Vojvodina Novi Sad U17 → FK Vojvodina Novi Sad U19
-- Dusan Cupara: FK Vojvodina Novi Sad U17 → FK Vojvodina Novi Sad U19
-- Pavle Ilic: FK Vojvodina Novi Sad U17 → FK Vojvodina Novi Sad U19
-- Filip Kalanin: FC Kosice → FC Kosice U19
-- Tomas Durko: FC Kosice → FC Kosice U19
-- Lubomir Malik: Zemplin Michalovce → Zemplin Michalovce U19
-- Konstantinos Oikonomou: Zemplin Michalovce → Zemplin Michalovce U19
-- Oleg Zahradnik: Zemplin Michalovce → Zemplin Michalovce U19
-- Niclas Zefferer: AKA Burgenland U18 → Mattersburger SV 2020
-- Benjamin Sinanovic: AKA Burgenland U18 → Mattersburger SV 2020
-- Simon Kostial: MFK Dukla Banska Bystrica → MFK Dukla Banska Bystrica U19
-- Sami Beldi: Al-Rayyan NextGen → Al-Rayyan SC
-- Sami Mazen Dauleh: Al-Rayyan NextGen → Al-Rayyan SC
-- Michal Duraj: Zeleziarne Podbrezova → FK Zeleziarne Podbrezova U19
-- Vladimir Janos: Zeleziarne Podbrezova → FK Zeleziarne Podbrezova U19
-- Youssef Ayman: Al-Rayyan NextGen → Al-Rayyan SC
-- Mohammed Saleh: Al-Rayyan NextGen → Al-Rayyan SC
-- Hassan Mohammed Al-Ghareeb: Al-Rayyan NextGen → Al-Rayyan SC
-- Hazem Ahmed: Al-Rayyan NextGen → Al-Rayyan SC
-- Mostafa Osama Abouelela: Al-Rayyan NextGen → Al-Rayyan SC
-- Jassem Al-Sharshani: Al-Rayyan NextGen → Al-Rayyan SC
-- Ali Al-Qahtani: Al-Rayyan NextGen → Al-Rayyan SC
-- Mostafa El Sayed: Al-Rayyan NextGen → Al-Rayyan SC
-- Ahmed Kone: Eithad Al-Gharafa → Al-Gharafa SC
-- Hamad Kahiout: Eithad Al-Gharafa → Al-Gharafa SC
-- Mahmood Gamal: Eithad Al-Gharafa → Al-Gharafa SC
-- Mason Holgate: Eithad Al-Gharafa → Al-Gharafa SC
-- Mostafa Essam: Eithad Al-Gharafa → Al-Gharafa SC
-- Chalpan Abdulnasir: Eithad Al-Gharafa → Al-Gharafa SC
-- Yousef Al-Khalif: Eithad Al-Gharafa → Al-Gharafa SC
-- Ibrahim Tamer: Eithad Al-Gharafa → Al-Gharafa SC
-- Jamil Friakh: Eithad Al-Gharafa → Al-Gharafa SC
-- Amjad Nassar Mohamed: Eithad Al-Gharafa → Al-Gharafa SC
-- Yousef Saaed Ahmed: Eithad Al-Gharafa → Al-Gharafa SC
-- Ali Mohammed: Al-Shamal Future → Al-Shamal SC
-- Youssouf Sabaly: Al-Shamal Future → Al-Shamal SC
-- Adel Bader: Al-Shamal Future → Al-Shamal SC
-- Marvin Nasnas: FC Copenhagen → FC Copenhagen U19
-- Kingsley Bimpong: AC Horsens → AC Horsens U19
-- Emil Özelt: AKA Burgenland U18 → SC Bad Sauerbrunn
-- David Buvac: NK Radomlje → NK Radomlje U19
-- Vid Chinoso Juvancic: NK Radomlje → NK Radomlje U19
-- Enej Kramberger: NK Aluminij Kidricevo → NK Aluminij Kidricevo U19
-- Maj Blazic: NK Aluminij Kidricevo → NK Aluminij Kidricevo U19
-- Filip Pongracic: NK Aluminij Kidricevo → NK Aluminij Kidricevo U19
-- Luka Bele: NK Olimpija Ljubljana → NK Olimpija Ljubljana U19
-- Artur Vinicius: NK Olimpija Ljubljana → NK Olimpija Ljubljana U19
-- Jan Jurgec: NK Olimpija Ljubljana → NK Olimpija Ljubljana U19
-- Job Brecelj: NK Olimpija Ljubljana → NK Olimpija Ljubljana U19
-- Di Cardoso: GD Chaves → GD Chaves B
-- Lucas Lima: GD Chaves → GD Chaves B
-- Divin Muteba: GD Chaves → GD Chaves B
-- Zan Luka Sega: NK Celje → NK Celje U19
-- Dejan Suhovrsnik: NK Celje → NK Celje U19
-- Mark Kavrecic: FC Koper → FC Koper U19
-- Nejc Antonic: NS Mura → NS Mura U19
-- Samo Seckar: NS Mura → NS Mura U19
-- Luka Svjetlanovic: NS Mura → NS Mura U19
-- Val Bislimaj: NS Mura → NS Mura U19
-- Tanej Handanovic: NK Maribor → NK Maribor U19
-- Matej Tadic: NK Maribor → NK Maribor U19
-- Jovan Djalovic: FK Sloga Meridian → FK Kozara Gradiska
-- Andrija Losic: FK Radnik Bijeljina → FK Drina Zvornik
-- Dániel Radnóti: Soroksár SC → Ferencvárosi TC
-- Csongor Lakatos: Soroksár SC → Ferencvárosi TC
-- Ádám Bagi: Soroksár SC → Ferencvárosi TC
-- Szilárd Szabó: Soroksár SC → Ferencvárosi TC
-- Benjámin Gólik: Soroksár SC → Ferencvárosi TC
-- Noel Csorba: FC Ajka → ETO FC
-- Ádám Décsy: FC Ajka → ETO FC
-- Milijan Kovacevic: FK BSK Banja Luka → FK Potkozarje Aleksandrovac
-- Mirkó Bozó: Aqvital FC Csákvár → Puskás Akadémia FC
-- Barna Pál: Aqvital FC Csákvár → Puskás Akadémia FC
-- Srdjan Nedic: FK Radnik Bijeljina → FK Majevica
-- Malik Chamseddine: FK Radnik Bijeljina → FK Majevica
-- Bence Somfalvi: Aqvital FC Csákvár → Puskás Akadémia FC
-- Igor Spaic: FK Radnik Bijeljina U19 → FK Majevica
-- Andrej Krstic: FK Radnik Bijeljina → FK Majevica
-- Krisztián László: Kozármisleny FC → MTK Budapest
-- Marko Bardak: FK Radnik Bijeljina → FK Majevica
-- Bálint Tuska: Karcagi SC → Debreceni VSC
-- Dénes Szakál: Karcagi SC → Debreceni VSC
-- Máté Kohut: Karcagi SC → Debreceni VSC
-- János Galambos: Szentlőrinc SE → Paksi FC
-- György Ottucsák: Mezőkövesd Zsóry FC → Vasas FC
-- Patrik Kovács: Mezőkövesd Zsóry FC → Vasas FC
-- Myroslav Babyak: Kazincbarcikai SC → Kisvárda FC
-- Gennadiy Szikszai: Kazincbarcikai SC → Kisvárda FC
-- Pascal Okoronkwo: Kazincbarcikai SC → Kisvárda FC
-- Máté Rózsa: FC Nagykanizsa → Zalaegerszegi TE FC
-- Zétény Garai: FC Nagykanizsa → Zalaegerszegi TE FC
-- Máté Kiss: FC Nagykanizsa → Zalaegerszegi TE FC
-- Elias Lorenz: SK Sturm Graz II → SK Sturm Graz
-- Fabian Schillinger: LASK Amateure OÖ → LASK
-- Nael Kane: LASK Amateure OÖ → LASK
-- Laurenz Orgler: SK Rapid Wien II → Rapid Vienna
-- Yan Feres: CD Santa Clara U23 → CD Santa Clara B
-- Jaime Medeiros: CD Santa Clara U23 → CD Santa Clara B
-- Diego Tavares: CD Santa Clara U23 → CD Santa Clara B
-- Fredy: CD Santa Clara → CD Santa Clara B
-- Afonso Duarte: CD Santa Clara → CD Santa Clara B
-- Gonçalo Antunes: CD Santa Clara U23 → CD Santa Clara B
-- Kenan Jusic: Young Violets Austria Wien → Austria Vienna
-- Jonas Feddersen: Young Violets Austria Wien → Austria Vienna
-- Valentin Toifl: Young Violets Austria Wien → Austria Vienna
-- Wilhelm Vorsager: Young Violets Austria Wien → Austria Vienna
-- Daniel Nnodim: Young Violets Austria Wien → Austria Vienna
-- Romeo Mörth: Young Violets Austria Wien → Austria Vienna
-- Hasan Deshishku: Young Violets Austria Wien → Austria Vienna
-- Dominik Stöger: SV Ried II → SV Ried
-- Alessandro Goiginger: SV Ried II → SV Ried
-- Nermin Mesic: SV Ried II → SV Ried
-- Conrad Scholl: SV Ried II → SV Ried
-- Fabian Lechner: SV Ried II → SV Ried
-- Leonit Zeqiri: SV Ried II → SV Ried
-- Raphael Pesu: SV Ried II → SV Ried
-- Frederic Flatz: SC Austria Lustenau II → SC Austria Lustenau
-- Novak Rajic: SC Austria Lustenau II → SC Austria Lustenau
-- Melih Akbulut: SC Austria Lustenau II → SC Austria Lustenau
-- Jean Doucouré: FC Basel 1893 U21 → FC Basel 1893
-- Hircane Graça: GD Vitória Sernache → Vitória Setúbal FC
-- Yannick Bujard: FC St. Gallen 1879 U21 → FC St. Gallen 1879
-- Mostafa Heydari: FC St. Gallen 1879 U21 → FC St. Gallen 1879
-- Pascal Büttiker: FC St. Gallen 1879 U21 → FC St. Gallen 1879
-- Kauan Santana: FC Lugano U19 → FC Lugano U17
-- Wille Nuñez: IFK Mariehamn II → IFK Mariehamn
-- Ted Söderström: FF Jaro II → FF Jaro
-- Julen Carrasco: FC Stade-Lausanne-Ouchy → FC Stade-Lausanne-Ouchy II
-- Jonathan Dula: FC Stade-Lausanne-Ouchy → FC Stade-Lausanne-Ouchy II
-- Noah Marec: EA Guingamp → EA Guingamp B
-- Idriss Planeix: EA Guingamp → EA Guingamp B
-- Antoine Le Goas: FC Lannion → Lannion Football Club
-- Baptiste Davaï: FC Lannion → Lannion Football Club
-- Ylias Ollivier: FC Lannion → Lannion Football Club
-- Quentin Tamic: FC Lannion → Lannion Football Club
-- Félix Menn: FC Lannion → Lannion Football Club
-- Ylan Cefbert: FC Lannion → Lannion Football Club
-- Florian Kerger: FC Lannion → Lannion Football Club
-- Enzo Herpe: FC Lannion → Lannion Football Club
-- Alexandre Normand: FC Lannion → Lannion Football Club
-- Marius Poncel: FC Lannion → Lannion Football Club
-- Alexi Boucaud: FC Lannion → Lannion Football Club
-- Maxen Kapo: FC Lannion → Lannion Football Club
-- Romain Le Méhauté: FC Lannion → Lannion Football Club
-- Mattéo Morin: FC Lannion → Lannion Football Club
-- Romain Carron: FC Lannion → Lannion Football Club
-- Sullyan Poha: FC Lannion → Lannion Football Club
-- Paul Houlbert: FC Lannion → Lannion Football Club
-- Louka Morin: FC Lannion → Lannion Football Club
-- Steve Devaux: FC Lannion → Lannion Football Club
-- Théo Boucaud: FC Lannion → Lannion Football Club
-- Mewan Le Bonniec: FC Lannion → Lannion Football Club
-- Benoît Alagapin: FC Lannion → Lannion Football Club
-- Aristide Bureau: FC Lannion → Lannion Football Club
-- Yvan Djemba Mbappé: Montpellier HSC → Montpellier HSC B
-- Vic Debusschere: Jong Genk → KRC Genk U18
-- Daan Van Laere: Jong Genk → KRC Genk U18
-- Lander Borgers: Jong Genk → KRC Genk U18
-- Prince N'Salambi: Jong Genk → KRC Genk U18
-- Shakhmurat Dauletov: Jong Genk → KRC Genk U18
-- Sam Fraipont: Standard de Liège 16 FC → Standard Liège U18
-- Yanis Malamba: Standard de Liège 16 FC → Standard Liège U18
-- Yhanis Onehese: Standard de Liège 16 FC → Standard Liège U18
-- Luca Rousseaux: Zébra Élites → R Charleroi SC U18
-- Oscar Latteur: Zébra Élites → R Charleroi SC U18
-- Leandro Diaz Rodriguez: Zébra Élites → R Charleroi SC U18
-- Noa Vandenabeele: Jong KAA Gent → KAA Gent U18
-- Mikelis Menniks: Jong KAA Gent → KAA Gent U18
-- Stefan Ostoici: Club NXT → Club Brugge U18
-- Mateo Haesaert: Club NXT → Club Brugge U18
-- Emmanuel Fejokwu: Club NXT → Club Brugge U18
-- Miio Höglund: FC Inter Turku U18 → FC Inter Turku II
-- Albion Rashica: FC Inter Turku U18 → FC Inter Turku II
-- Paavo Aalto: FC Inter Turku U18 → FC Inter Turku II
-- Nestori Meltoranta: FC Inter Turku U18 → FC Inter Turku II
-- Niilo Kopperoinen: FC Inter Turku U18 → FC Inter Turku II
-- Rasmus Mendolin: FC Inter Turku U18 → FC Inter Turku II
-- Johannes Pentti: AC Oulu → Oulun Luistinseura
-- Tobias Backman: Oulun Luistinseura U18 → Oulun Luistinseura
-- Otso-Pekka Parkkila: AC Oulu → Oulun Luistinseura
-- Leevi Laru: Oulun Luistinseura U18 → Oulun Luistinseura
-- Ilari Arvola: Oulun Luistinseura U18 → Oulun Luistinseura
-- Hugo Taumberger: Oulun Luistinseura U18 → Oulun Luistinseura
-- Lenni Teppo: Oulun Luistinseura U18 → Oulun Luistinseura
-- Aaron Korkala: Oulun Luistinseura U18 → Oulun Luistinseura
-- Eemeli Eronen: Oulun Luistinseura U18 → Oulun Luistinseura
-- Konsta Kauppinen: Kuopion Palloseura U18 → Kuopion Palloseura II
-- Kevin Haarma: Kuopion Palloseura U18 → Kuopion Palloseura II
-- Tatu Hukkanen: Kuopion Palloseura U18 → Kuopion Palloseura II
-- Reko Ronkainen: Kuopion Palloseura U18 → Kuopion Palloseura II
-- Roopert Tahkola: Kuopion Palloseura U18 → Kuopion Palloseura II
-- Veikko Lahtela: Kuopion Palloseura U18 → Kuopion Palloseura II
-- Volkan Mutlu: Kuopion Palloseura U18 → Kuopion Palloseura II
-- Henry Nguyen: Kuopion Palloseura III → Kuopion Palloseura II
-- Vilho Virén: JJK Jyväskylä II → JJK Jyväskylä
-- Samuel Kähäri: JJK Jyväskylä U18 → JJK Jyväskylä
-- Eevert Sainila: JJK Jyväskylä II → JJK Jyväskylä
-- Niki Patjas: JJK Jyväskylä II → JJK Jyväskylä
-- Jonatan Laakso: JJK Jyväskylä II → JJK Jyväskylä
-- Alvar Tuppurainen: JJK Jyväskylä II → JJK Jyväskylä
-- Valtteri Holopainen: Pallokerho Keski-Uusimaa U18 → Pallokerho Keski-Uusimaa
-- Ossi Niemi: Pallokerho Keski-Uusimaa U18 → Pallokerho Keski-Uusimaa
-- Aku Ahla: Vantaan Jalkapalloseura U18 → Vantaan Jalkapalloseura
-- Lenni-Elias Aalto: Vantaan Jalkapalloseura U18 → Vantaan Jalkapalloseura
-- Elias Hannula: Vantaan Jalkapalloseura U18 → Vantaan Jalkapalloseura
-- Kaarel Ruus: FCI Levadia U21 → Levadia Tallinn U19
-- Teodor Sibul: FCI Levadia U21 → Levadia Tallinn U19
-- Daniil Abramenko: FCI Levadia U21 → Levadia Tallinn U19
-- Jan Hamburg: FCI Levadia U21 → Levadia Tallinn U19
-- Tristan Zahovaiko: FCI Levadia U21 → Levadia Tallinn U19
-- Hubert Liiv: FCI Levadia U21 → Levadia Tallinn U19
-- Alexey Sazin: FCI Levadia U21 → Levadia Tallinn U19
-- Karl Kompus: FCI Levadia U21 → Levadia Tallinn U19
-- Mohamed Ouertani: FCI Levadia U21 → Levadia Tallinn U19
-- Artem Fesenko: FCI Levadia U21 → Levadia Tallinn U19
-- Andreas Kompus: FCI Levadia U21 → Levadia Tallinn U19
-- Vjatseslav Pavlovits: FCI Levadia U21 → Levadia Tallinn U19
-- Hugo Sonitsar: FCI Levadia U21 → Levadia Tallinn U19
-- Nikita Muravljov: FCI Levadia U21 → Levadia Tallinn U19
-- Artjom Timakov: FCI Levadia U21 → Levadia Tallinn U19
-- Patrik Polda: FC Nomme United U21 → FC Nomme United U19
-- Robin Ortega: FC Nomme United U21 → FC Nomme United U19
-- Jakob Käis: FC Nomme United U21 → FC Nomme United U19
-- Karl Zilmer: FC Nomme United U21 → FC Nomme United U19
-- Mark Marmei: FC Nomme United U21 → FC Nomme United U19
-- Ottomar Rootsma: FC Nomme United U21 → FC Nomme United U19
-- Karl-Kaspar Piht: FC Nomme United U21 → FC Nomme United U19
-- Silver Veske: FC Nomme United U21 → FC Nomme United U19
-- Ricardo Kranberg: FC Nomme United U21 → FC Nomme United U19
-- Sten Mihelson: FC Nomme United U21 → FC Nomme United U19
-- Romet Leppik: FC Nomme United U21 → FC Nomme United U19
-- Ken Mölder: FC Nomme United U21 → FC Nomme United U19
-- Lars Ossep: FC Nomme United U21 → FC Nomme United U19
-- Steven Tamm: FC Nomme United U21 → FC Nomme United U19
-- Kaspar Anton: FC Nomme United U21 → FC Nomme United U19
-- Bruno Ounapuu: FC Nomme United U21 → FC Nomme United U19
-- Kert Tomingas: FC Nomme United U21 → FC Nomme United U19
-- Diego Berger: FC Winterthur U19 → FC Schaffhausen II
-- Elia Calvi: FC Zürich U19 → FC Seefeld Zürich
-- Kaspar Vahepold: Kalju FC U21 → Kalju FC U19
-- Artemi Provodin: Kalju FC U21 → Kalju FC U19
-- David Djédjé: SC Bastia → SC Bastia B
-- Samba Só: Associação Naval 1893 → FC Rapperswil-Jona
-- Altin Azemi: Team BEJUNE U19 → Neuchâtel Xamax FCS
-- Marcis Kazainis: Riga FC II → Riga FC
-- Eriks Maurs-Boks: Riga FC II → Riga FC
-- Savelijs Boroviks: FC RFS II → FC RFS
-- Ingi Arngrímsson: Víkingur Gøta → Víkingur Göta II
-- Jónatan Lervig: Víkingur Gøta → Víkingur Göta II
-- Áki Magnussen: Víkingur Gøta → Víkingur Göta II
-- Rani Hansen: Víkingur Gøta → Víkingur Göta II
-- Toms Petrovics: SK Super Nova II → SK Super Nova
-- Tróndur Sjúrdarson: HB Tórshavn → HB Tórshavn II
-- Jógvan í Lon: HB Tórshavn → HB Tórshavn II
-- Silas Joensen: HB Tórshavn → HB Tórshavn II
-- Alens Grikovs: SK Super Nova II → SK Super Nova
-- Aram Baghdasaryan: SK Super Nova II → SK Super Nova
-- Georgijs Bombans: SK Super Nova II → SK Super Nova
-- Jógvan í Skála: HB Tórshavn → HB Tórshavn II
-- Dánjal Reginsson: HB Tórshavn → HB Tórshavn II
-- Hans Jørgensen: B36 Tórshavn → B36 Tórshavn II
-- Rói Hansen: B36 Tórshavn → B36 Tórshavn II
-- Tórur Eliasen: B36 Tórshavn → B36 Tórshavn II
-- Tobias Hansen: B36 Tórshavn → B36 Tórshavn II
-- Fayo Kruse: EB/Streymur → EB/Streymur II
-- Alekss Kuprins: FK Tukums 2000 II → FK Tukums 2000
-- Kristaps Uzis: FK Tukums 2000 II → FK Tukums 2000
-- Thomas Bjørn Miezan: EB/Streymur → EB/Streymur II
-- Ábraham Joensen: EB/Streymur → EB/Streymur II
-- Jákup Hummeland: EB/Streymur → EB/Streymur II
-- Sverri Mariusarson: EB/Streymur → EB/Streymur II
-- Tóki Johannesen: EB/Streymur → EB/Streymur II
-- Hans Pauli á Bö: EB/Streymur → EB/Streymur II
-- Ilja Atligins: FK Tukums 2000 II → FK Tukums 2000
-- Jón Petur Thomsen: NSÍ Runavík → NSÍ Runavík II
-- Benadiktus Olsen: NSÍ Runavík → NSÍ Runavík II
-- Jógvan Ósá: B36 Tórshavn II → B36 Tórshavn
-- Fridi Jarnskor: Víkingur Göta II → Víkingur Gøta
-- Verneri Henttunen: JS Hercules → JS Hercules II
-- Dylan Gardiner: Wellington Phoenix FC Reserves → Wellington Phoenix
-- Ben Trenberth: Wellington Phoenix FC Reserves → Wellington Phoenix
-- Niko Ilicevic: Eintracht Frankfurt II → Eintracht Frankfurt U19
-- Joosep Joendi: Kalev Tallinn U19 → Kalev Tallinn U21
-- Marko Tomingas: Kalev Tallinn U17 → Kalev Tallinn U21
-- Karl Treumuth: Kalev Tallinn U17 → Kalev Tallinn U21
-- Jelissei Reinol: JK Trans Narva U19 → JK Narva Trans U21
-- Arseni Dmitrijev: JK Trans Narva U19 → JK Narva Trans U21
-- Nikolai Fedossejev: JK Trans Narva U19 → JK Narva Trans U21
-- Michael Astapov: JK Trans Narva U19 → JK Narva Trans U21
-- Danil Geveller: JK Trans Narva U19 → JK Narva Trans U21
-- Maksim Gerstman: JK Trans Narva U19 → JK Narva Trans U21
-- Aleksander Solodov: JK Trans Narva U19 → JK Narva Trans U21
-- Emilis Petkus: JK Trans Narva U19 → JK Narva Trans U21
-- Arseni Mihhailov: JK Trans Narva U19 → JK Narva Trans U21
-- Maxim Stepanov: JK Trans Narva U19 → JK Narva Trans U21
-- Timur Zubkov: JK Trans Narva U19 → JK Narva Trans U21
-- Daniil Mihhailov: JK Trans Narva U19 → JK Narva Trans U21
-- Jaroslav Jerjomin: JK Trans Narva U19 → JK Narva Trans U21
-- Saveli Tarassenkov: JK Trans Narva U19 → JK Narva Trans U21
-- Stepan Spak: JK Trans Narva U19 → JK Narva Trans U21
-- Rodion Aleksandrov: JK Trans Narva U19 → JK Narva Trans U21
-- Viktor Pavlov: JK Trans Narva U19 → JK Narva Trans U21
-- Gennadi Gorki: JK Trans Narva U19 → JK Narva Trans U21
-- Maksim Borsts: JK Trans Narva U19 → JK Narva Trans U21
-- Veniamin Torchakov: JK Trans Narva U19 → JK Narva Trans U21
-- Rocco Siigur: Pärnu JK Vaprus U19 → Pärnu JK Vaprus U21
-- Kristian Rohtlaan: Levadia Tallinn U19 → FCI Levadia U19
-- Dmitri Koop: Levadia Tallinn U19 → FCI Levadia U19
-- Siim Kotkas: Levadia Tallinn U19 → FCI Levadia U19
-- Gleb Gurin: Levadia Tallinn U19 → FCI Levadia U19
-- Kennert Koiv: Levadia Tallinn U19 → FCI Levadia U19
-- Matvei Guljajev: Levadia Tallinn U19 → FCI Levadia U19
-- Arseni Aronson: Levadia Tallinn U19 → FCI Levadia U19
-- Ruslan Turabov: Levadia Tallinn U19 → FCI Levadia U19
-- Marko Karacic: HSK Zrinjski Mostar U19 → HSK Zrinjski Mostar U17
-- Zak Agic: FK Zeljeznicar Sarajevo U19 → FK Zeljeznicar Sarajevo U17
-- Sanah Camara: FC Nantes B → FC Nantes U19
-- Chinemerem Godwin: Mosta FC → Kalju FC
-- Christopher Boussemart: US Chantilly → USC Corte
-- Andria Chkhaidze: FC Kolkheti-1913 Poti → FC Gagra
-- Jannis Link: Hannover 96 U17 → Hannover 96 U19
-- Konstantin Sommer: SC Paderborn 07 II → SC Paderborn 07 U19
-- Paul Wollenberg: SC Paderborn 07 II → SC Paderborn 07 U19
-- Vigo Wernet: SC Paderborn 07 II → SC Paderborn 07 U19
-- Benno Kaltefleiter: RB Leipzig → RB Leipzig U19
-- Julian Wenta: RB Leipzig U17 → RB Leipzig U19
-- Gennaro Wijks: RB Leipzig U17 → RB Leipzig U19
-- Fadl Kamal: SpVgg Greuther Fürth II → SpVgg Greuther Fürth U19
-- Henri Rothkegel: SpVgg Greuther Fürth II → SpVgg Greuther Fürth U19
-- Kaelen Dougan: SpVgg Greuther Fürth II → SpVgg Greuther Fürth U19
-- Oliver Berezjuk: Kalju FC U21 → Kalju FC U17
-- Andres Kiisel: Kalju FC U21 → Kalju FC U17
-- Walter Berts: Vaasan Palloseura U18 → Vaasan Palloseura II
-- Aleksi Ahonen: Vaasan Palloseura U18 → Vaasan Palloseura II
-- Jaapo Antila: Vaasan Palloseura U18 → Vaasan Palloseura II
-- Alexander Wik: Vaasan Palloseura U18 → Vaasan Palloseura II
-- Lari Piiroinen: Vaasan Palloseura U18 → Vaasan Palloseura II
-- Arttu Matilainen: Vaasan Palloseura U18 → Vaasan Palloseura II
-- Oskar Sparv: Vaasan Palloseura U18 → Vaasan Palloseura II
-- Aaro Lakso: Vaasan Palloseura U18 → Vaasan Palloseura II
-- Tuomo Kinnunen: FC Vaajakoski II → FC Vaajakoski
-- Okko Vaara: FC Vaajakoski II → FC Vaajakoski
-- Masi Lohi: FC Vaajakoski II → FC Vaajakoski
-- Basir Muradi: FC Vaajakoski II → FC Vaajakoski
-- Mohammed Kareem: FC Vaajakoski II → FC Vaajakoski
-- Leevi Pätynen: FC Vaajakoski II → FC Vaajakoski
-- Tomi Koskiahde: FC Vaajakoski II → FC Vaajakoski
-- Xiang-Yu Yang: Kaohsiung Attackers Reserves → Kaohsiung Attackers
-- Yuu Yamada: Kaohsiung Attackers Reserves → Kaohsiung Attackers
-- Ping-En Liu: Kaohsiung Attackers Reserves → Kaohsiung Attackers
-- Meng-Kuang Tsai: Athletic Club Taipei Reserves → Athletic Club Taipei
-- Hayato Takayama: Athletic Club Taipei Reserves → Athletic Club Taipei
-- Yi-Lei Hsu: Athletic Club Taipei Reserves → Athletic Club Taipei
-- Hsuan-An Yang: Athletic Club Taipei Reserves → Athletic Club Taipei
-- Jui-Yang Tung: Hang Yuan FC Reserves → Hang Yuan FC
-- Yen-Ju Lee: Hang Yuan FC Reserves → Hang Yuan FC
-- Wen-Hsiang Chang: Hang Yuan FC Reserves → Hang Yuan FC
-- Carlo Finotti: Hang Yuan FC Reserves → Hang Yuan FC
-- Pin-Tse Lin: Hang Yuan FC Reserves → Hang Yuan FC
-- Hao-Lin Wang: Hang Yuan FC Reserves → Hang Yuan FC
-- Ding-Rui Fu: Hang Yuan FC Reserves → Hang Yuan FC
-- Je-Wei Chiuan: Hang Yuan FC Reserves → Hang Yuan FC
-- Lapo Klee: SpVgg Unterhaching II → SpVgg Unterhaching U19
-- Philipp Knörchen: SpVgg Unterhaching II → SpVgg Unterhaching U19
-- Luis Hasenstab: SpVgg Unterhaching II → SpVgg Unterhaching U19
-- David Babic: SpVgg Unterhaching II → SpVgg Unterhaching U19
-- Daris Ibrakovic: SpVgg Unterhaching II → SpVgg Unterhaching U19
-- Luis Lemke: SpVgg Unterhaching II → SpVgg Unterhaching U19
-- Felix Müller: SpVgg Unterhaching II → SpVgg Unterhaching U19
-- Kaapo Mantere: Lahden Reipas → FC Lahti II
-- Joel Viljanen: Lahden Reipas → FC Lahti II
-- Nico Biedermann: TSG 1899 Hoffenheim II → TSG 1899 Hoffenheim U19
-- Maximilian Theuer: TSG 1899 Hoffenheim II → TSG 1899 Hoffenheim U19
-- Finn Sherlock: TSG 1899 Hoffenheim II → TSG 1899 Hoffenheim U19
-- Krystof Cizek: TSG 1899 Hoffenheim II → TSG 1899 Hoffenheim U19
-- Zain Biazid: TSG 1899 Hoffenheim II → TSG 1899 Hoffenheim U19
-- Samuel Passariello: TSG 1899 Hoffenheim U17 → TSG 1899 Hoffenheim U19
-- Martín Campos: Club Ferro Carril Oeste → Club Ferro Carril Oeste II
-- Levi Haps: Feyenoord U19 → Feyenoord U21
-- Mateo Sasso: Círculo Deportivo → CA Aldosivi II
-- Alexis Devesa: CB Ramón Santamarina → CA Aldosivi II
-- Lucas Acosta: CA San Martín (San Juan) → CA San Martín (San Juan) II
-- Colin Kurz: 1.FC Heidenheim 1846 U19 → 1.FC Heidenheim 1846 U17
-- Jakob Ott: 1.FC Heidenheim 1846 U19 → 1.FC Heidenheim 1846 U17
-- Lennard Becker: 1.FC Saarbrücken U19 → 1.FC Saarbrücken U17
-- Adams Dreimanis: FS Jelgava → FS Jelgava U19
-- Marcis Susts: FK Tukums 2000 → FK Tukums 2000 U19
-- James Gnagnon: Rot-Weiss Essen → Rot-Weiss Essen U19
-- Rami Malaeb: Rot-Weiss Essen → Rot-Weiss Essen U19
-- Fadih Vasic: Rot-Weiss Essen → Rot-Weiss Essen U19
-- Julius Långbacka: Töölön Taisto → Jyrkkälän Tykit
-- Samuel Friday James: SJK Seinäjoki → SJK Seinäjoki II
-- Carsten Mutiganda: Vaasan Palloseura U18 → Sporting Kristina
-- Filip Särs: Vaasan Palloseura U18 → Sporting Kristina
-- Tiago Codinha: FC Volendam → FC Volendam U21
-- Jayden Siecker: Vitesse Arnhem → Vitesse Arnhem U21
-- Youssef Ouallil: Vitesse Arnhem → Vitesse Arnhem U21
-- Koen te Veluwe: Vitesse Arnhem → Vitesse Arnhem U21
-- Thomas Goos: NAC Breda → NAC Breda U21
-- Rayan van Aarst: NAC Breda → NAC Breda U21
-- Mylan Brouwers: NAC Breda → NAC Breda U21
-- Karim Mperanyi: NAC Breda → NAC Breda U21
-- Elijah Ikpia: NAC Breda → NAC Breda U21
-- Dean Hogervorst: FC Dordrecht → FC Dordrecht U21
-- Finn Oldenstam: FC Dordrecht → FC Dordrecht U21
-- Rochanio Lenz: FC Dordrecht → FC Dordrecht U21
-- Dion van Zanten: FC Dordrecht → FC Dordrecht U21
-- Mohamed Kessrioui: FC Dordrecht → FC Dordrecht U21
-- Yunus Younous: FC Dordrecht → FC Dordrecht U21
-- Brent Jonkers: PSV Eindhoven U21 → PSV Eindhoven U19
-- Giandro Sambo: FC Twente Enschede U21 → FC Twente Enschede U19
-- Tarık Hamamioğlu: FC Twente Enschede U21 → FC Twente Enschede U19
-- Ivan Ivashchenko: FC Orenburg → FC Orenburg-2
-- Mikhail Pykhcheev: FC Orenburg → FC Orenburg-2
-- Omar Minatulaev: FC Orenburg → FC Orenburg-2
-- Karim Madrakhimov: FC Rostov → FC Rostov 2
-- Ivan Sorokin: Spartak Moscow → Spartak 2 Moscow
-- Pavel Polekh: Spartak Moscow → Spartak 2 Moscow
-- Mateo Sasso: Círculo Deportivo → CA Aldosivi II
-- Alexis Devesa: CB Ramón Santamarina → CA Aldosivi II
-- Abdul Awudu: FC Vizela → Без клуба
 - Nadir Al-Ghandouz: Al-Watan SC → Al-Ahli SC
 - Ahmed Al-Kaami: Olympic Azzawiya SC → Al-Ittihad SC
 - Abdallah Imhamad Al Orfi: Al-Ahli SC → Swehly SC
@@ -6191,554 +3354,3331 @@ _собрано 2026-11-30 03:30 UTC_
 - Mbaye Diagne: Amed SK → Без клуба
 - Phellipe: Istanbulspor → Без клуба
 - Josip Pejić: NK Rudes → Без клуба
+- Sam Williams: Colorado Springs Switchbacks FC → Chicago Fire FC
+- Omari Glasgow: Monterey Bay FC → Chicago Fire FC
+- Tareq Al-Ghrbali: Al-Watan SC → Al-Ahli SC
+- Yutaro Tsukada: Rhode Island FC → Orlando City SC
+- Santiago Espíndola: CA River Plate II → CA River Plate
+- Matías Satas: CA Boca Juniors II → CA Boca Juniors
+- CJ Olney Jr.: Brooklyn FC → Philadelphia Union
+- Stas Korzeniowski: Rhode Island FC → Philadelphia Union
+- Eddy Davis III: Loudoun United FC → Philadelphia Union
+- Osama Al-Sarit: Al-Ahly SC → Al-Nasr SC
+- Paul Walters: Bohemian Football Club → FC Cincinnati
+- Sanad Khemissi: Al-Wefaq Ajdabiya SC → Al-Nasr SC
+- Brian Schaefer: Tampa Bay Rowdies → FC Cincinnati
+- Ahmed Khazam: Al-Shomooa SC → Al-Madina SC
+- Moataz Maarof: Olympic Azzawiya SC → Al-Madina SC
+- Adem Sipic: Gefle IF → Nashville SC
+- Saleh El Rgeig: Al-Madina SC → Al-Shomooa SC
+- Abdallah Ballem: Al-Ta'awon SC → Al-Shomooa SC
+- Álvaro Busso: CA Vélez Sarsfield II → CA Vélez Sarsfield
+- Franco Villalba: CA Vélez Sarsfield II → CA Vélez Sarsfield
+- Agustín Cortez: CA Vélez Sarsfield II → CA Vélez Sarsfield
+- Mohammed Al-Mariami: Shabab Al-Ghar Club → Al-Shomooa SC
+- Chituru Odunze: Phoenix Rising FC → Charlotte FC
+- Leo Cristaldo: CA Vélez Sarsfield II → CA Vélez Sarsfield
+- Garrison Tubbs: Orange County SC → D.C. United
+- Richie Aman: Loudoun United FC → D.C. United
+- Hakim Karamoko: Forward Madison FC → D.C. United
+- Thiago Baroni: CA Talleres II → CA Talleres
+- Gonzalo Nuccio: CA Talleres II → CA Talleres
+- Bruno Trey: CA Talleres II → CA Talleres
+- Lautaro Ortiz: CA Talleres II → CA Talleres
+- Quinton Elliot: Monterey Bay FC → Columbus Crew
+- Ignacio Alastra: CA Talleres II → CA Talleres
+- Tiago: San Antonio FC → New England Revolution
+- Keegan Hughes: Birmingham Legion FC → New England Revolution
+- Eric Klein: Rhode Island FC → New England Revolution
+- Thiago Laplace: CA Lanús II → CA Lanús
+- Gonzalo Lobos: CA Lanús II → CA Lanús
+- Tarek Al-Saeti: Union Military SC → Al-Tahaddy SC
+- Jack Panayotou: Loudoun United FC → New England Revolution
+- Malcolm Fry: Lexington SC → New England Revolution
+- Santino Gianini: AA Argentinos Juniors II → AA Argentinos Juniors
+- Facundo Carrizo: AA Argentinos Juniors II → AA Argentinos Juniors
+- Alan Alcaraz: AA Argentinos Juniors II → AA Argentinos Juniors
+- Salah Al Mehdewi: Al-Nasr SC → El Ettihad Al-Misraty SC
+- Serge Ngoma: Birmingham Legion FC → Red Bull New York
+- Muad Alamami: Al-Hilal SC → Al-Akhdar SC
+- Britton Fischer: Hartford Athletic → Minnesota United FC
+- Joel Medina: CA Independiente II → CA Independiente
+- Tomás Parmo: CA Independiente II → CA Independiente
+- Joshua Yaro: Athletic Club Boise → St. Louis CITY SC
+- Jacob Jackson: Monterey Bay FC → San Diego FC
+- Wilson Eisner: FC Tulsa → San Diego FC
+- Emad Shenina: Al-Afreeki Sports Club → Assabah SC
+- Eid Mugadam: Shabab Al-Ghar Club → Assabah SC
+- Peter Nworah: Al-Watan SC → Assabah SC
+- Yu Tsukanome: Pittsburgh Riverhounds SC → Seattle Sounders FC
+- Mohammed Fathi: Union Military SC → Libyan Stadium
+- Martín Úbeda: Gimnasia y Esgrima de Mendoza II → Gimnasia y Esgrima de Mendoza
+- Tyler Wolff: Sacramento Republic FC → Real Salt Lake City
+- Jesús Barea: Athletic Club Boise → Real Salt Lake City
+- Joaquín Medina: Instituto ACC II → Instituto ACC
+- Ryan Schewe: Louisville City FC → Sporting Kansas City
+- Ethan Bartlow: Tampa Bay Rowdies → Sporting Kansas City
+- Cielo Tschantret: Lexington SC → Sporting Kansas City
+- Sydney Wathuta: Orange County SC → Colorado Rapids
+- Bryce Jamison: Colorado Springs Switchbacks FC → Colorado Rapids
+- Ascel Essengue: Loudoun United FC → Los Angeles Galaxy
+- Tucker Lepley: Oakland Roots SC → Los Angeles Galaxy
+- Gino Vivi: Tampa Bay Rowdies → Los Angeles Galaxy
+- Tiziano Ramirez: CA Central Córdoba (SdE) II → CA Central Córdoba (SdE)
+- Erkka Oikarinen: Jippo Joensuu → Jippo Joensuu II
+- Verneri Vainikainen: Jippo Joensuu → Jippo Joensuu II
+- Eeli Kinnunen: Jippo Joensuu → Jippo Joensuu II
+- Terrence Smith: Jippo Joensuu → Jippo Joensuu II
+- Timi Heikkinen: Mikkelin Palloilijat → Mikkelin Palloilijat II
+- Ville Laiho: Mikkelin Palloilijat → Mikkelin Palloilijat II
+- Aatu Tarvainen: Mikkelin Palloilijat U18 → Mikkelin Palloilijat II
+- Oliver Häyhänen: Mikkelin Palloilijat → Mikkelin Palloilijat II
+- Tuomo Kinnunen: FC Vaajakoski → FC Vaajakoski II
+- Okko Vaara: FC Vaajakoski → FC Vaajakoski II
+- Masi Lohi: FC Vaajakoski → FC Vaajakoski II
+- Basir Muradi: FC Vaajakoski → FC Vaajakoski II
+- Mohammed Kareem: FC Vaajakoski → FC Vaajakoski II
+- Tomi Koskiahde: FC Vaajakoski → FC Vaajakoski II
+- Leevi Pätynen: FC Vaajakoski → FC Vaajakoski II
+- Joel Huovinen: JJK Jyväskylä U18 → JJK Jyväskylä II
+- Otto Hänninen: JJK Jyväskylä U18 → JJK Jyväskylä II
+- Ville Nalli: JJK Jyväskylä U18 → JJK Jyväskylä II
+- Samuel Kähäri: JJK Jyväskylä U18 → JJK Jyväskylä II
+- Mico Nykänen: JJK Jyväskylä U18 → JJK Jyväskylä II
+- Luka Kautto: JJK Jyväskylä U18 → JJK Jyväskylä II
+- Aksel Pitkänen: JJK Jyväskylä U18 → JJK Jyväskylä II
+- Valtteri Nenonen: JJK Jyväskylä U18 → JJK Jyväskylä II
+- Eetu Kasakkamäki: JJK Jyväskylä U18 → JJK Jyväskylä II
+- Matias Nygrén: JJK Jyväskylä U18 → JJK Jyväskylä II
+- Laszlo Matias Korsos: JJK Jyväskylä U18 → JJK Jyväskylä II
+- Misael Lahtinen: JJK Jyväskylä U18 → JJK Jyväskylä II
+- Leevi Katainen: JJK Jyväskylä U18 → JJK Jyväskylä II
+- Neo Nygren: JJK Jyväskylä U18 → JJK Jyväskylä II
+- Veeti Liukkonen: JJK Jyväskylä U18 → JJK Jyväskylä II
+- Toivo Jalava: JJK Jyväskylä U18 → JJK Jyväskylä II
+- Joona Lilja: JJK Jyväskylä U18 → JJK Jyväskylä II
+- Heikki Pitkänen: JJK Jyväskylä U18 → JJK Jyväskylä II
+- Max Nykänen: JJK Jyväskylä U18 → JJK Jyväskylä II
+- Mico Kinnunen: Kuopion Palloseura U18 → Kuopion Palloseura III
+- Asghar Khosravi: Shahin Tehran → Keshavarz Robat Karim
+- Reza Naderi: Shahin Tehran → FC Arka City
+- Yuta Ueda: JEF United Chiba → Kyoto Sanga
+- Uwabright Hayakawa: Gainare Tottori → Mito HollyHock
+- Harvey Higgins: Blackburn Rovers → Blackburn Rovers U18
+- Ibrahim Abdullahi: Ikorodu City FC → Abia Warriors FC
+- Stepan Dyntar: AC Sparta Prague U19 → AC Sparta Prague B
+- Chinguun Bolorbold: AC Sparta Prague U19 → AC Sparta Prague B
+- Ondrej Penxa: AC Sparta Praha → AC Sparta Prague B
+- Ondrej Bleha: FK Pribram → FK Pribram B
+- Roger Faye: FK Pribram → FK Pribram B
+- Filip Zapotocny: FK Pribram → FK Pribram B
+- Alexandr Barta: FK Pribram → FK Pribram B
+- Daniel Rousar: FK Pribram → FK Pribram B
+- Adam Cadek: FK Pribram → FK Pribram B
+- Danyil Dolechek: FK Pribram → FK Pribram B
+- Zekinho Apea: FK Pribram → FK Pribram B
+- David Barcot: SK Slavia Prague B → SK Slavia Prague U20
+- Ondrej Cervenka: SK Slavia Prague U19 → SK Slavia Prague U20
+- Ibrahim El Nagaawy: SK Slavia Prague B → SK Slavia Prague U20
+- Ondrej Masek: SK Slavia Prague B → SK Slavia Prague U20
+- Victor Uduebo: SK Slavia Prague B → SK Slavia Prague U20
+- Adam Prochazka: SK Slavia Prague U19 → SK Slavia Prague U20
+- Michal Folprecht: FK Dukla Prague U19 → FK Dukla Prague B
+- Denis Zamazal: FK Dukla Prague → FK Dukla Prague B
+- Lukas Kostka: FK Dukla Prague → FK Dukla Prague B
+- Michal Kroupa: FK Dukla Prague → FK Dukla Prague B
+- Arouna Ouattara: FK Pardubice → FK Pardubice B
+- David Holcapek: FK Pardubice U19 → FK Pardubice B
+- Jiri Zima: FK Pardubice → FK Pardubice B
+- Martin Reil: FK Pardubice → FK Pardubice B
+- Matej Fajt: FK Pardubice U19 → FK Pardubice B
+- Ludek Nemecek: FK Teplice → FK Teplice B
+- Artem Garzha: FK Teplice → FK Teplice B
+- Matyas Vagner: FC Hradec Kralove → FC Hradec Kralove B
+- Stepan Ponikelsky: FC Hradec Kralove → FC Hradec Kralove B
+- Tadeas Marousek: SK Dynamo Ceske Budejovice U19 → SK Dynamo Ceske Budejovice
+- Petr Filip: SK Dynamo Ceske Budejovice U19 → SK Dynamo Ceske Budejovice
+- Ivan Grygoruk: SK Dynamo Ceske Budejovice U19 → SK Dynamo Ceske Budejovice
+- Krystof Karban: FK Jablonec → FK Jablonec B
+- David Nykrin: FK Jablonec → FK Jablonec B
+- Andrei Dăncuș: FCSB → Concordia Chiajna
+- Matej Hacaperka: FC Viktoria Plzen U19 → FC Viktoria Plzen B
+- Mihai Toma: FCSB → Concordia Chiajna
+- David Popa: FCSB → Concordia Chiajna
+- Alexandru Stoian: FCSB → Concordia Chiajna
+- Nicolas Chumlen: FC Viktoria Plzen U19 → FC Viktoria Plzen B
+- Jindrich Musil: FC Slovan Liberec → FC Slovan Liberec B
+- Tudor Coșa: FC Universitatea Cluj → Politehnica Timișoara
+- Alin Techereș: FC Universitatea Cluj → Politehnica Timișoara
+- Alexandru Maxim: Universitatea Craiova → CSM Slatina
+- Jakub Siman: Bohemians Prague 1905 → Bohemians Prague 1905 B
+- Jakub Tichy: Bohemians Prague 1905 → Bohemians Prague 1905 B
+- Sebastian Șerban: Universitatea Craiova → CSM Slatina
+- Mihnea Rădulescu: Universitatea Craiova → CSM Slatina
+- Oliver Mikuda: Bohemians Prague 1905 → Bohemians Prague 1905 B
+- Matej Suryn: Bohemians Prague 1905 → Bohemians Prague 1905 B
+- György Papp: FK Csikszereda Miercurea Ciuc → CSA Steaua
+- Luca Noveli: FK Csikszereda Miercurea Ciuc → CSA Steaua
+- Előd Tóth-Pál: FK Csikszereda Miercurea Ciuc → CSA Steaua
+- Viktor Kun: CFR Cluj → CSM Olimpia Satu Mare
+- Mateo Miclăuș: CFR Cluj → CSM Olimpia Satu Mare
+- Răzvan Gligor: CFR Cluj → CSM Olimpia Satu Mare
+- Cosmin Matei: CFR Cluj → CSM Olimpia Satu Mare
+- Denis Zanc: Corvinul Hunedoara → Gloria Bistrita
+- Marek Obdrzalek: FK Mlada Boleslav → FK Mlada Boleslav B
+- Filip Kolar: FK Mlada Boleslav → FK Mlada Boleslav B
+- Jan Knobloch: FK Mlada Boleslav U19 → FK Mlada Boleslav B
+- Matyas Kodera: FK Mlada Boleslav U19 → FK Mlada Boleslav B
+- Jan Jinoch: FK Mlada Boleslav → FK Mlada Boleslav B
+- Luca Banu: FCV Farul Constanta → FC Metaloglobus Bucharest
+- Bogdan Ungureanu: FC Rapid 1923 → CSL Ștefăneștii de Jos
+- Ştefan Senciuc: FC Rapid 1923 → CSL Ștefăneștii de Jos
+- Lucas Huttunen: SJK Seinäjoki III → SJK Seinäjoki U18
+- Eeli Mäkelä: SJK Seinäjoki III → SJK Seinäjoki U18
+- Andrei Șucu: FC Rapid 1923 → CSL Ștefăneștii de Jos
+- Oliver Pihlaja: SJK-j Seinäjoki → SJK Seinäjoki U18
+- Oliver Eteläaho: SJK Seinäjoki III → SJK Seinäjoki U18
+- Jaakko Matinlauri: SJK Seinäjoki III → SJK Seinäjoki U18
+- Eeli Lähteenmäki: SJK-j Seinäjoki → SJK Seinäjoki U18
+- Arvo Asumus: SJK Seinäjoki III → SJK Seinäjoki U18
+- Luka Kuusisto: SJK Seinäjoki III → SJK Seinäjoki U18
+- Daniel Mbumba: SJK Seinäjoki III → SJK Seinäjoki U18
+- Hermanni Honkola: SJK Seinäjoki III → SJK Seinäjoki U18
+- Lauri Koski: Grankulla IFK → Grankulla IFK U18
+- Sisu Saarinen: Grankulla IFK II → Grankulla IFK U18
+- Emil Frondelius: Grankulla IFK → Grankulla IFK U18
+- Samuel Tuuva: Grankulla IFK → Grankulla IFK U18
+- Topias Kärkkäinen: Grankulla IFK II → Grankulla IFK U18
+- Adam Alomari: Grankulla IFK → Grankulla IFK U18
+- Joni Mustalampi: Grankulla IFK → Grankulla IFK U18
+- Musa Hietakangas: FC Honka → FC Honka U18
+- Casper Langhoff: FC Honka → FC Honka U18
+- Veikko Karppinen: FC Honka → FC Honka U18
+- Daniel Vadell: FC Honka → FC Honka U18
+- Mustafa Mahmood: FC Honka → FC Honka U18
+- Veikka Koistinen: FC Honka → FC Honka U18
+- Felipe Castillo: Técnico Universitario → Técnico Universitario U19
+- Cristhian Ortiz: Orense SC → Orense SC U19
+- Veeti Karonen: JJK Jyväskylä II → JJK Jyväskylä U18
+- Jesse Hautanen: Äänekosken Huima → JJK Jyväskylä U18
+- Jussi Mynttinen: Lahden Reipas → FC Lahti U18
+- Hermanni Nykänen: Lahden Reipas → FC Lahti U18
+- Miika Vatanen: Lahden Reipas → FC Lahti U18
+- Leevi Järvinen: Lahden Reipas → FC Lahti U18
+- Emeraude Ndabawedje: Lahden Reipas → FC Lahti U18
+- Oliver Helttunen: Lahden Reipas → FC Lahti U18
+- Eliel Salmensuu: Lahden Reipas → FC Lahti U18
+- Jaapo Antila: Vaasan Palloseura II → Vaasan Palloseura U18
+- Walter Berts: Vaasan Palloseura II → Vaasan Palloseura U18
+- Aleksi Ahonen: Vaasan Palloseura II → Vaasan Palloseura U18
+- Alexander Wik: Vaasan Palloseura II → Vaasan Palloseura U18
+- Carsten Mutiganda: Sporting Kristina → Vaasan Palloseura U18
+- Lari Piiroinen: Vaasan Palloseura II → Vaasan Palloseura U18
+- Arttu Matilainen: Vaasan Palloseura II → Vaasan Palloseura U18
+- Oskar Sparv: Vaasan Palloseura II → Vaasan Palloseura U18
+- Aaro Lakso: Vaasan Palloseura II → Vaasan Palloseura U18
+- Filip Särs: Sporting Kristina → Vaasan Palloseura U18
+- Anton Ljungqvist: Ilves Tampere II → Ilves Tampere U18
+- Miska Laaksonen: Ilves Tampere II → Ilves Tampere U18
+- Elias Veijonen: Ilves Tampere II → Ilves Tampere U18
+- Touko Vento: Ilves Tampere II → Ilves Tampere U18
+- Aaro Salo: Ilves Tampere II → Ilves Tampere U18
+- Niilo Kyllönen: Ilves Tampere II → Ilves Tampere U18
+- Rasmus Halonen: Ilves Tampere II → Ilves Tampere U18
+- Aaro Sinkkilä: Ilves Tampere II → Ilves Tampere U18
+- Miguel Peralta: Independiente del Valle → Independiente del Valle U19
+- Viljami Valkealahti: Ilves Tampere II → Ilves Tampere U18
+- Valtteri Lehtomäki: Ilves Tampere II → Ilves Tampere U18
+- Rasmus Rautavirta: Ilves Tampere II → Ilves Tampere U18
+- Luka Lehtonen: Ilves Tampere II → Ilves Tampere U18
+- Eelis Taavettila: JS Hercules II → JS Hercules U18
+- Aaron Siivikko: JS Hercules II → JS Hercules U18
+- Lukas Siika-Aho: JS Hercules II → JS Hercules U18
+- Santeri Vaihoja: JS Hercules → JS Hercules U18
+- Eetu Keskitalo: JS Hercules → JS Hercules U18
+- Santeri Holappa: JS Hercules II → JS Hercules U18
+- Nikolas Romppainen: JS Hercules II → JS Hercules U18
+- Kasper Lindgren: JS Hercules II → JS Hercules U18
+- Ahti Karppelin: JS Hercules → JS Hercules U18
+- Sakari Lehtosaari: JS Hercules → JS Hercules U18
+- Paulo Uruchima: Deportivo Cuenca → Deportivo Cuenca U19
+- Bolívar Tobar: CS Emelec → CS Emelec U19
+- Kauan Lindes: Athletic Club → Botafogo de Futebol e Regatas
+- Dudu Miraíma: São Bernardo FC → Esporte Clube Vitória
+- Felipe Guimarães: Atlético Clube Goianiense → Coritiba Foot Ball Club
+- David da Hora: Associação Atlética Ponte Preta → Coritiba Foot Ball Club
+- Perotti: Sport Club do Recife → Associação Chapecoense de Futebol
+- Gonçalo da Silva: SL Benfica B → SL Benfica U23
+- Rui Silva: SL Benfica B → SL Benfica U23
+- José Neto: SL Benfica B → SL Benfica U23
+- Leandro Martins: SL Benfica B → SL Benfica U23
+- Duarte Soares: SL Benfica B → SL Benfica U23
+- Diogo Coelho: SL Benfica B → SL Benfica U23
+- Miguel Figueiredo: SL Benfica B → SL Benfica U23
+- Olivio Tomé: SL Benfica B → SL Benfica U23
+- Dudu: SL Benfica B → SL Benfica U23
+- Tiago Rodrigues: SL Benfica B → SL Benfica U23
+- Francisco Silva: SL Benfica B → SL Benfica U23
+- Peter Edokpolor: SL Benfica B → SL Benfica U23
+- Felipe Lima: SL Benfica B → SL Benfica U23
+- Miguel Gouveia: Sporting CP B → Sporting CP U23
+- Atanásio: Sporting CP B → Sporting CP U23
+- Rafael Mota: Sporting CP B → Sporting CP U23
+- Afonso Lee: Sporting CP B → Sporting CP U23
+- Diego Coxi: Sporting CP B → Sporting CP U23
+- Rayhan Momade: Sporting CP B → Sporting CP U23
+- Catarino: Sporting CP B → Sporting CP U23
+- Rafael Besugo: Sporting CP B → Sporting CP U23
+- Rafael Camacho: Sporting CP B → Sporting CP U23
+- Leonardo Varela: Sporting CP B → Sporting CP U23
+- Sebastián Osorio: Sporting CP B → Sporting CP U23
+- Gabriel Silva: Sporting CP B → Sporting CP U23
+- Gabriel Cabral: FC Famalicão → FC Famalicão U23
+- Vojin Serafimovic: FC Famalicão → FC Famalicão U23
+- Mathis Jangéal: FC Famalicão → FC Famalicão U23
+- Aleksandar Vulic: FC Vizela → FC Vizela U23
+- Pedro Souza: FC Vizela → FC Vizela U23
+- Luis Mina: FC Vizela → FC Vizela U23
+- Moustapha Sanogo: FC Vizela → FC Vizela U23
+- Cristián Cañozales: FC Vizela → FC Vizela U23
+- Lucas Antañón: FC Vizela → FC Vizela U23
+- Daniel Nolasco: Leixões SC → Leixões SC U23
+- António Gonçalves: Leixões SC → Leixões SC U23
+- Agustin De Armas: Leixões SC → Leixões SC U23
+- João Assunção: Leixões SC → Leixões SC U23
+- Arthur Baggio: Leixões SC → Leixões SC U23
+- Kaique: Leixões SC → Leixões SC U23
+- Morufdeen Moshood: Leixões SC → Leixões SC U23
+- Janderson: Moreirense FC → Moreirense FC Sub-23
+- Afonso Assis: Moreirense FC → Moreirense FC Sub-23
+- Jimi Gower: Moreirense FC → Moreirense FC Sub-23
+- Afonso Vieira: Moreirense FC → Moreirense FC Sub-23
+- Michael Dacosta: Moreirense FC → Moreirense FC Sub-23
+- Neneca: CD Santa Clara → CD Santa Clara U23
+- Tomé Sousa: CD Santa Clara B → CD Santa Clara U23
+- Yan Feres: CD Santa Clara B → CD Santa Clara U23
+- Rodrigo Dias: CD Santa Clara B → CD Santa Clara U23
+- Zé Franco: CD Santa Clara B → CD Santa Clara U23
+- Edgar Antunes: CD Santa Clara B → CD Santa Clara U23
+- João Vilela: CD Santa Clara B → CD Santa Clara U23
+- Cristiano Fructuoso: CD Santa Clara B → CD Santa Clara U23
+- Jaime Medeiros: CD Santa Clara B → CD Santa Clara U23
+- Seydou Fofana: CD Santa Clara → CD Santa Clara U23
+- Diego Tavares: CD Santa Clara B → CD Santa Clara U23
+- Kamika: CD Santa Clara → CD Santa Clara U23
+- Fredy: CD Santa Clara → CD Santa Clara U23
+- Martim Madeira: CD Santa Clara B → CD Santa Clara U23
+- Afonso Duarte: CD Santa Clara → CD Santa Clara U23
+- Gonçalo Antunes: CD Santa Clara B → CD Santa Clara U23
+- Tiago Duarte: CD Santa Clara B → CD Santa Clara U23
+- Osvaldo Miranda: CD Santa Clara B → CD Santa Clara U23
+- João Barros: CD Santa Clara B → CD Santa Clara U23
+- Renato Amorim: SC Braga B → SC Braga U23
+- Romário Cunha: SC Braga B → SC Braga U23
+- João Salvador: SC Braga B → SC Braga U23
+- Edgar Mota: SC Braga B → SC Braga U23
+- Gui Barbosa: SC Braga B → SC Braga U23
+- Rodrigo Abreu: SC Braga B → SC Braga U23
+- Rodrigo Marques: SC Braga B → SC Braga U23
+- António Gil: SC Braga B → SC Braga U23
+- João Aragão: SC Braga B → SC Braga U23
+- Daniel Rozzuvaylo: SC Braga B → SC Braga U23
+- Flinto Costa: SC Braga B → SC Braga U23
+- Tomás Müller: SC Braga B → SC Braga U23
+- Guilherme Moraes: SC Braga B → SC Braga U23
+- Nuno Patrício: SC Braga B → SC Braga U23
+- Eduardo Esteves: FC Felgueiras 1932 → FC Felgueiras Sub-23
+- Frederico Namora: FC Felgueiras 1932 → FC Felgueiras Sub-23
+- Bakary Haidara: FC Felgueiras 1932 → FC Felgueiras Sub-23
+- Beni Jetour: FC Felgueiras 1932 → FC Felgueiras Sub-23
+- Danilo: SC União Torreense → SCU Torreense Sub-23
+- Samuel Alves: Rio Ave FC → Rio Ave FC U23
+- Sébastien Cibois: Portimonense SAD → Portimonense SAD U23
+- Lagartinho: Portimonense SAD → Portimonense SAD U23
+- Caleb Okereke: Portimonense SAD → Portimonense SAD U23
+- Gonçalo Águas: Portimonense SAD → Portimonense SAD U23
+- Zinho: Portimonense SAD → Portimonense SAD U23
+- Paulinho: Portimonense SAD → Portimonense SAD U23
+- Tiago Ferreira: Gil Vicente FC → Gil Vicente U23
+- Gonçalo Maia: Gil Vicente FC → Gil Vicente U23
+- Leo Mascaró: UD Leiria → UD Leiria Under 23
+- Bernardo Gomes: UD Leiria → UD Leiria Under 23
+- Stefan: UD Leiria → UD Leiria Under 23
+- Francisco Silva: CS Marítimo → CS Marítimo U23
+- Nélio Batista: CS Marítimo → CS Marítimo U23
+- Kauã Paes: SC Farense → SC Farense U23
+- Bernardo Antunes: SC Farense → SC Farense U23
+- Rodrigo Laranjeira: SC Farense → SC Farense U23
+- Henrique Poniewas: CF Estrela Amadora → CF Estrela Amadora U23
+- Meireles Injai: FC Penafiel → FC Penafiel Sub-23
+- Duarte Oliveira: FC Penafiel → FC Penafiel Sub-23
+- Carlinhos Augusto: FC Penafiel → FC Penafiel Sub-23
+- Tomás Teixeira: FC Penafiel → FC Penafiel Sub-23
+- Alfons Migau: Persinab Nabire → Persekabpas Pasuruan
+- Burhan Afiludin: Pasuruan United → Persekabpas Pasuruan
+- Orgenes Hotjum: Pasuruan United → Persekabpas Pasuruan
+- Takumi Matsumura: JEF United Chiba → Gainare Tottori
+- Charlie Waller: Worthing FC → Milton Keynes Dons
+- Stefano Arui: Como 1907 U18 → Como Primavera
+- Kelvin Abrefa: Forest Green Rovers → Reading FC
+- Zebedee Kennedy: Como Under 17 → Como Primavera
+- Rendijs Mihelsons: Genoa CFC → Genoa U20
+- Mamedi Doucouré: Genoa CFC → Genoa U20
+- Lukas Klišys: Genoa CFC → Genoa U20
+- Lorenzo Damonte: Genoa Under 17 → Genoa U20
+- Marcelo Vaz: Genoa CFC → Genoa U20
+- Robinho Júnior: Genoa CFC → Genoa U20
+- Adam Moseley: Southport FC → Wigan Athletic
+- Antonio Arena: AS Roma → Roma U20
+- Federico Croci: ACF Fiorentina → Fiorentina Primavera
+- Thomás De Martis: Parma Calcio 1913 → Parma Primavera
+- Joe Knight: Sutton United → Stevenage FC
+- Nicola Grandu: Cagliari Calcio → Cagliari Primavera
+- Demi Akarakiri: Cagliari Calcio → Cagliari Primavera
+- Plamen Penev: US Lecce → Lecce Primavera
+- Maziar Kouhyar: Kidderminster Harriers → Notts County
+- Connor Barratt: Galway United FC → Barnsley FC
+- Georgie Gent: Boston United → Barnsley FC
+- Andrea Luongo: Torino FC → Torino Primavera
+- Tommaso Mazzi: Cesena FC → Cesena Primavera
+- Ben Hughes: Braintree Town → Cambridge United
+- Matteo Casadei: Cesena FC → Cesena Primavera
+- Enea Casadei: Cesena FC → Cesena Primavera
+- Filippo Bertaccini: Cesena FC → Cesena Primavera
+- Ricardo Bordon: SS Lazio → Lazio U20
+- Bruno Galassi: SS Lazio → Lazio U20
+- Ed Leach: King's Lynn Town → AFC Wimbledon
+- Dillon Addai: Walton & Hersham FC → Bromley FC
+- Federico Serra: SS Lazio → Lazio U20
+- Mbakhane Kane: Atalanta BC U17 → Atalanta Primavera
+- Nicolò Artesani: Atalanta U23 → Atalanta Primavera
+- Noé Maël Tagne: Hellas Verona → Hellas Verona Primavera
+- Ruben Akalé: Hellas Verona → Hellas Verona Primavera
+- Aljaž Strajnar: AC Monza → Monza Primavera
+- Davide Sorino: Inter U23 → Inter Milan Primavera
+- Niall Huggins: Без клуба → Gateshead FC
+- Caleb Roberts: Torquay United → Gateshead FC
+- Ryan Howley: Tamworth FC → Bristol Rovers
+- Charlie McArthur: York City → Woking FC
+- Josh Ayres: Walton & Hersham FC → Woking FC
+- Dipo Akinyemi: York City → Eastleigh FC
+- Killian Barrett: Slough Town → Barrow AFC
+- Hamish Douglas: Rotherham United → Barrow AFC
+- Kelsey Mooney: Accrington Stanley → Barrow AFC
+- Ernie Weaver: Sheffield Wednesday → Hornchurch FC
+- Isaac England: AFC Telford United → Shrewsbury Town
+- Jay Bird: Salford City → Boreham Wood FC
+- Matt Gould: Yeovil Town → Yeovil Town FC
+- Jos Barker: Yeovil Town → Yeovil Town FC
+- Mason Terry: Yeovil Town → Yeovil Town FC
+- Ben Radcliffe: Yeovil Town → Yeovil Town FC
+- Joy Mukena: Yeovil Town → Yeovil Town FC
+- Hayden Muller: Yeovil Town → Yeovil Town FC
+- Loick Ayina: Yeovil Town → Yeovil Town FC
+- Joe Gubbins: Yeovil Town → Yeovil Town FC
+- Jordan Norville-Williams: Yeovil Town → Yeovil Town FC
+- Jack Kingdon: Yeovil Town → Yeovil Town FC
+- Dan Ellison: Salisbury FC → Yeovil Town FC
+- Ryan Jones: Yeovil Town → Yeovil Town FC
+- Seb Naylor: Yeovil Town → Yeovil Town FC
+- Archie Davies: Yeovil Town → Yeovil Town FC
+- Brett McGavin: Yeovil Town → Yeovil Town FC
+- Zain Westbrooke: Yeovil Town → Yeovil Town FC
+- Johl Powell: Yeovil Town → Yeovil Town FC
+- Joe Haigh: Yeovil Town → Yeovil Town FC
+- Charlie Lennon: Yeovil Town → Yeovil Town FC
+- James Daly: Yeovil Town → Yeovil Town FC
+- Mason Obeng: Yeovil Town → Yeovil Town FC
+- Owen Dean: Yeovil Town → Yeovil Town FC
+- Slavi Spasov: Yeovil Town → Yeovil Town FC
+- Connor McBride: Boston United → Altrincham FC
+- Declan Howe: Scunthorpe United → Altrincham FC
+- Pele Arganese-McDermott: Tonbridge Angels → Crawley Town
+- Callum Stewart: Shrewsbury Town → Kidderminster Harriers
+- Layton Love: King's Lynn Town → Kidderminster Harriers
+- Jack Cook: Hampton & Richmond Borough → Wealdstone FC
+- Cameron Green: Chelmsford City → Solihull Moors
+- Ryan Woods: Solihull Moors → Oldham Athletic
+- Toby Byron: Slough Town → Sutton United
+- Noah Nzuzi: Maidstone United → Sutton United
+- Edward Satulo: Uganda People's Defence Force FC → BUL Jinja FC
+- Chico da Costa: Cruzeiro Esporte Clube → Fortaleza Esporte Clube
+- Kayky Almeida: Fluminense Football Club → Sport Club do Recife
+- Murilo Rhikman: Cruzeiro Esporte Clube → Sport Club do Recife
+- Thalisson: Coritiba Foot Ball Club → Ceará Sporting Club
+- Igor Cariús: Mirassol Futebol Clube (SP) → Vila Nova Futebol Clube (GO)
+- Marcelo Henrique: Athletic Club → Cuiabá Esporte Clube (MT)
+- Lyncon: Clube de Regatas Vasco da Gama → Clube de Regatas Brasil (AL)
+- Carlinhos: CR Flamengo → Athletic Club
+- Ronald: Esporte Clube Vitória → Criciúma EC
+- Nathan Broome: Bolton Wanderers → Morecambe FC
+- Dylan Crowe: FC Halifax Town → Morecambe FC
+- Stephen Walker: Yeovil Town → Morecambe FC
+- David Terans: Fluminense Football Club → Atlético Clube Goianiense
+- Kian Ryley: Solihull Moors → AFC Telford United
+- George Ward: Boston United → Hednesford Town
+- Guilherme Aquino: Coritiba Foot Ball Club → Avaí FC
+- Iwan Murray: Connah's Quay Nomads → Southport FC
+- Sam Murray: Spennymoor Town → Macclesfield FC
+- Callum Reynolds: Boreham Wood FC → Bedford Town
+- Josh Steele: Hemel Hempstead Town → Bedford Town
+- Geovane Meurer: Coritiba Foot Ball Club → Londrina Esporte Clube (PR)
+- Gonzalo Mastriani: Club Athletico Paranaense → América Futebol Clube (MG)
+- Ben Fox: Harrogate Town → Buxton FC
+- Sergio Palacios: Red Bull Bragantino → Associação Atlética Ponte Preta
+- Brandão: Coritiba Foot Ball Club → Associação Atlética Ponte Preta
+- Haydn Hollis: Tamworth FC → Darlington FC
+- Dan Jones: Spennymoor Town → Darlington FC
+- Kyle Crossley: South Shields FC → Darlington FC
+- Campbell Darcy: Hartlepool United → Hebburn Town
+- Neil Kengni: Forest Green Rovers → Marine FC
+- Rohan Vaughan: Harrogate Town → Scarborough Athletic
+- David Ferguson: Gateshead FC → Spennymoor Town
+- Chinonso Chibueze: South Shields FC → Spennymoor Town
+- Terry Bondo: Hartlepool United → Spennymoor Town
+- David Eguaibor: Gateshead FC → Spennymoor Town
+- Min-kyu Kim: Gimcheon Sangmu → Seoul E-Land
+- Min-hyung Lee: Sejong SA FC → Chungbuk Cheongju FC
+- Hong-min Song: Jincheon HR FC → Gyeongnam FC
+- Min-seo Choi: Jinju Citizen → Gyeongnam FC
+- Luca Berreth: VfB Stuttgart U19 → VfB Stuttgart II
+- Collin Schramm: VfB Stuttgart U19 → VfB Stuttgart II
+- Justin Diehl: VfB Stuttgart → VfB Stuttgart II
+- Neno Zezelj: VfB Stuttgart U19 → VfB Stuttgart II
+- Enis Redzepi: VfB Stuttgart U19 → VfB Stuttgart II
+- Brayann Kenmoe: VfB Stuttgart U19 → VfB Stuttgart II
+- Romero Gerres: Rot-Weiss Essen II → Rot-Weiss Essen
+- Chaouki Ben Khader: Shabab Al-Ghar Club → CS Sfaxien
+- Louis Blume: MSV Duisburg U19 → MSV Duisburg
+- Mate Sauri: Real Oviedo Vetusta → Real Oviedo
+- Aliakbar Fahimi: Shahrdari Nowshahr → Paykan FC
+- Timo Schmitz: SV Meppen II → SV Meppen
+- Jonas Goldenstein: SV Meppen II → SV Meppen
+- Henrik Wittrock: SV Meppen II → SV Meppen
+- Mika Herrmann: SV Meppen II → SV Meppen
+- Patrik Polda: FC Nomme United U21 → FC Nomme United U19
+- Robin Ortega: FC Nomme United U21 → FC Nomme United U19
+- Jakob Käis: FC Nomme United U21 → FC Nomme United U19
+- Karl Zilmer: FC Nomme United U21 → FC Nomme United U19
+- Mark Marmei: FC Nomme United U21 → FC Nomme United U19
+- Ottomar Rootsma: FC Nomme United U21 → FC Nomme United U19
+- Karl-Kaspar Piht: FC Nomme United U21 → FC Nomme United U19
+- Silver Veske: FC Nomme United U21 → FC Nomme United U19
+- Gert Kabal: FC Nomme United → FC Nomme United U19
+- Ricardo Kranberg: FC Nomme United U21 → FC Nomme United U19
+- Sten Mihelson: FC Nomme United U21 → FC Nomme United U19
+- Artsemi Radomski: FC Nomme United → FC Nomme United U19
+- Romet Leppik: FC Nomme United U21 → FC Nomme United U19
+- Ivan Krasnov: FC Nomme United → FC Nomme United U19
+- Ken Mölder: FC Nomme United U21 → FC Nomme United U19
+- Artjom Truuväärt: FC Nomme United → FC Nomme United U19
+- Lars Ossep: FC Nomme United U21 → FC Nomme United U19
+- Steven Tamm: FC Nomme United U21 → FC Nomme United U19
+- Kaspar Anton: FC Nomme United U21 → FC Nomme United U19
+- Bruno Ounapuu: FC Nomme United U21 → FC Nomme United U19
+- Kert Tomingas: FC Nomme United U21 → FC Nomme United U19
+- Jelissei Reinol: JK Narva Trans U21 → JK Trans Narva U19
+- Ilya Rebrik: JK Narva Trans → JK Trans Narva U19
+- Arseni Dmitrijev: JK Narva Trans U21 → JK Trans Narva U19
+- Michael Astapov: JK Narva Trans U21 → JK Trans Narva U19
+- Nikolai Fedossejev: JK Narva Trans U21 → JK Trans Narva U19
+- Maksim Gerstman: JK Narva Trans U21 → JK Trans Narva U19
+- Danil Geveller: JK Narva Trans U21 → JK Trans Narva U19
+- Aleksander Solodov: JK Narva Trans U21 → JK Trans Narva U19
+- Emilis Petkus: JK Narva Trans U21 → JK Trans Narva U19
+- Arseni Mihhailov: JK Narva Trans U21 → JK Trans Narva U19
+- Timur Zubkov: JK Narva Trans U21 → JK Trans Narva U19
+- Maxim Stepanov: JK Narva Trans U21 → JK Trans Narva U19
+- Stepan Spak: JK Narva Trans U21 → JK Trans Narva U19
+- Daniil Mihhailov: JK Narva Trans U21 → JK Trans Narva U19
+- Saveli Tarassenkov: JK Narva Trans U21 → JK Trans Narva U19
+- Jaroslav Jerjomin: JK Narva Trans U21 → JK Trans Narva U19
+- Rodion Aleksandrov: JK Narva Trans U21 → JK Trans Narva U19
+- Gennadi Gorki: JK Narva Trans U21 → JK Trans Narva U19
+- Viktor Pavlov: JK Narva Trans U21 → JK Trans Narva U19
+- Arnas Besigirskis: JK Narva Trans → JK Trans Narva U19
+- Veniamin Torchakov: JK Narva Trans U21 → JK Trans Narva U19
+- Maksim Borsts: JK Narva Trans U21 → JK Trans Narva U19
+- Joosep Joendi: Kalev Tallinn U21 → Kalev Tallinn U19
+- Mikhail Lakutsevits: Tallinn JK Legion → Tallinn JK Legion U19
+- Patriik Andreas: Tallinn JK Legion → Tallinn JK Legion U19
+- Arseni Balahnitsjov: Tallinn JK Legion → Tallinn JK Legion U19
+- Miroslav Tsistjakov: Tallinn JK Legion → Tallinn JK Legion U19
+- Aleksandr Vassiljev: Tallinn JK Legion → Tallinn JK Legion U19
+- Frank Pihela: FC Tallinn U17 → FC Tallinn U19
+- Kirill Lepmets: FC Tallinn U17 → FC Tallinn U19
+- Oskar Järvine: FC Tallinn → FC Tallinn U19
+- Artjom Klimenko: FC Tallinn U17 → FC Tallinn U19
+- Denys Vasylenko: FC Tallinn U17 → FC Tallinn U19
+- Dawid Bembnista: Empoli Primavera → FC Empoli
+- Denis Lipnikov: FC Tallinn U17 → FC Tallinn U19
+- Aleksandr Valeniek: FC Tallinn U17 → FC Tallinn U19
+- Ismail Soroka: FC Tallinn → FC Tallinn U19
+- Mihhail Hansman: FC Tallinn → FC Tallinn U19
+- Ervin Irha: FC Tallinn → FC Tallinn U19
+- Ernest Golovatjuk: FC Tallinn U17 → FC Tallinn U19
+- Artjom Koparev: FC Tallinn U17 → FC Tallinn U19
+- Rocco Siigur: Pärnu JK Vaprus U21 → Pärnu JK Vaprus U19
+- Jet Dyer: Braintree Town → Dagenham & Redbridge FC
+- Kaspar Vahepold: Kalju FC U21 → Kalju FC U19
+- Louis Britton: Weston-super-Mare AFC → Dorking Wanderers
+- Artemi Provodin: Kalju FC U21 → Kalju FC U19
+- Harly Ollin: Harju JK Laagri → Harju JK Laagri U19
+- Steven Kangur: Harju JK Laagri → Harju JK Laagri U19
+- Artur Savenkov: Johvi FC Phoenix → Johvi FC Phoenix U19
+- Jegor Titov: Johvi FC Phoenix → Johvi FC Phoenix U19
+- Jasper Enok: Johvi FC Phoenix → Johvi FC Phoenix U19
+- Nikita Kuzmenkov: Johvi FC Phoenix → Johvi FC Phoenix U19
+- Artjom Kuzmenkov: Johvi FC Phoenix → Johvi FC Phoenix U19
+- Gavriil Karhanin: Johvi FC Phoenix → Johvi FC Phoenix U19
+- Jackson Izquierdo: Crawley Town → Walton & Hersham FC
+- Kahro Randma: FC Tallinn U17 → FC Tallinn U18
+- Daniil Maltsev: FC Tallinn U17 → FC Tallinn U18
+- Riko Vorobjov: FC Tallinn U17 → FC Tallinn U18
+- Damian Adamson: FC Tallinn U17 → FC Tallinn U18
+- Maksim Ivanov: FC Tallinn U17 → FC Tallinn U18
+- Artem Lyeshchov: FC Tallinn U17 → FC Tallinn U18
+- Daniel Dragoljuk: FC Tallinn U17 → FC Tallinn U18
+- Denys Ostrivets: FC Tallinn U17 → FC Tallinn U18
+- Jan Maramzin: FC Tallinn U17 → FC Tallinn U18
+- Martin Limarev: FC Tallinn U17 → FC Tallinn U18
+- Artjom Hohlov: FC Tallinn U17 → FC Tallinn U18
+- Dubem Eze: Chesham United → Folkestone Invicta
+- Tyler Frost: Farnborough FC → Hampton & Richmond Borough
+- Valeri Vladimirov: Milan Futuro → AC Milan
+- Abdellah Ouazane: Ajax Amsterdam → Ajax Amsterdam U21
+- Thomas Goos: NAC Breda U21 → NAC Breda
+- Rayan van Aarst: NAC Breda U21 → NAC Breda
+- Mylan Brouwers: NAC Breda U21 → NAC Breda
+- Karim Mperanyi: NAC Breda U21 → NAC Breda
+- Elijah Ikpia: NAC Breda U21 → NAC Breda
+- Giandro Sambo: FC Twente Enschede U19 → Heracles Almelo
+- Tarık Hamamioğlu: FC Twente Enschede U19 → Heracles Almelo
+- Jayden Siecker: Vitesse Arnhem U21 → Vitesse Arnhem
+- Youssef Ouallil: Vitesse Arnhem U21 → Vitesse Arnhem
+- Koen te Veluwe: Vitesse Arnhem U21 → Vitesse Arnhem
+- Dean Hogervorst: FC Dordrecht U21 → FC Dordrecht
+- Finn Oldenstam: FC Dordrecht U21 → FC Dordrecht
+- Rochanio Lenz: FC Dordrecht U21 → FC Dordrecht
+- Dion van Zanten: FC Dordrecht U21 → FC Dordrecht
+- Mohamed Kessrioui: FC Dordrecht U21 → FC Dordrecht
+- Yunus Younous: FC Dordrecht U21 → FC Dordrecht
+- Levi Rietveld: FC Utrecht U19 → FC Utrecht U21
+- Jesper Eujen: FC Utrecht U19 → FC Utrecht U21
+- Tiago Codinha: FC Volendam U21 → FC Volendam
+- Wilmer Bustamante: Dvo. Rayo Zuliano → Real Santander
+- Gabriele Doretti: Spezia Primavera → Spezia Calcio
+- Armando Cassano: Spezia Primavera → Spezia Calcio
+- Jacopo La Barba: Pescara Primavera → Delfino Pescara 1936
+- Luigi Morazzini: Pescara Primavera → Delfino Pescara 1936
+- Sebastian Strappini: Perugia Primavera → AC Perugia Calcio
+- Christian Dottori: Perugia Primavera → AC Perugia Calcio
+- Christian Sbaccanti: Latina Primavera → Latina Calcio 1932
+- Davide De Marchi: Latina Primavera → Latina Calcio 1932
+- Aleks Olsztyn: Lech Poznan U19 → Lech Poznań
+- Wiktor Obremski: Lech Poznan U19 → Lech Poznań
+- Piotr Bartczak: Lech Poznan U19 → Lech Poznań
+- Eryk Śledziński: Lech Poznan U19 → Lech Poznań
+- Jan Krzywański: Widzew Lodz II → Widzew Lodz
+- Franciszek Golański: Widzew Lodz II → Widzew Lodz
+- Adrian Damasiewicz: Jagiellonia Bialystok II → Jagiellonia Bialystok
+- Jakub Rabiczko: Jagiellonia Bialystok II → Jagiellonia Bialystok
+- Szymon Pankiewicz: Jagiellonia Bialystok II → Jagiellonia Bialystok
+- Maciej Kuczyński: Jagiellonia Bialystok II → Jagiellonia Bialystok
+- Eryk Kozłowski: Jagiellonia Bialystok II → Jagiellonia Bialystok
+- Antoni Kozłowski: Jagiellonia Bialystok II → Jagiellonia Bialystok
+- Olaf Pawelczyk: Jagiellonia Bialystok II → Jagiellonia Bialystok
+- Zachary Zalewski: Jagiellonia Bialystok II → Jagiellonia Bialystok
+- Paweł Pakieła: Jagiellonia Bialystok II → Jagiellonia Bialystok
+- Maksim Kononov: Jagiellonia Bialystok II → Jagiellonia Bialystok
+- Ksawery Semik: Gornik Zabrze U19 → Górnik Zabrze
+- Rafał Mamla: Korona Kielce II → Korona Kielce
+- Michał Mikielewicz: Korona Kielce II → Korona Kielce
+- Franciszek Panek: Korona Kielce II → Korona Kielce
+- Igor Chmielewski: Korona Kielce II → Korona Kielce
+- Konrad Ciszek: Korona Kielce II → Korona Kielce
+- Kacper Minuczyc: Korona Kielce II → Korona Kielce
+- Kornel Toboła: Korona Kielce II → Korona Kielce
+- Mateusz Lauryn: Legia Warsaw U19 → Legia Warszawa
+- Bartosz Korżynski: Legia Warsaw U19 → Legia Warszawa
+- Franciszek Stępniewski: Legia Warsaw U19 → Legia Warszawa
+- Patryk Letkiewicz: Wisla Krakow II → Wisla Kraków
+- Jakub Stępak: Wisla Krakow II → Wisla Kraków
+- Bartosz Neugebauer: Wisla Krakow II → Wisla Kraków
+- Mariusz Kutwa: Wisla Krakow II → Wisla Kraków
+- Rafał Mikulec: Wisla Krakow II → Wisla Kraków
+- Maksym Tsymbalyuk: Wisla Krakow II → Wisla Kraków
+- Oliwier Pławiński: Wisla Krakow II → Wisla Kraków
+- Karol Tokarczyk: Wisla Krakow II → Wisla Kraków
+- Kacper Zagrodzki: Wieczysta Kraków II → Wieczysta Krakow
+- Nikola Knezevic: Wieczysta Kraków II → Wieczysta Krakow
+- Tobiasz Mras: Wieczysta Kraków II → Wieczysta Krakow
+- Jakub Burek: Wisla Plock II → Wisla Plock
+- Szymon Wadas: Wisla Plock II → Wisla Plock
+- Przemysław Misiak: Wisla Plock II → Wisla Plock
+- Matvey Bokhno: Wisla Plock II → Wisla Plock
+- Marcin Więckowski: Wisla Plock II → Wisla Plock
+- Nikodem Rogowski: Wisla Plock II → Wisla Plock
+- Kacper Błaszkiewicz: Wisla Plock II → Wisla Plock
+- Marcin Kościelecki: Wisla Plock II → Wisla Plock
+- Muhammad Ilham: Persebaya Surabaya U20 → Persebaya Surabaya
+- Przemyslaw Mazan: Slask Wroclaw U19 → Slask Wroclaw
+- Surya Yudha: Dewa United Banten U20 → Dewa United Banten FC
+- Evandra Florasta: Bhayangkara Presisi Lampung FC U20 → Bhayangkara Presisi Lampung FC
+- Poetro Negoro: PSM Makassar U20 → PSM Makassar
+- Curt Calov: San Antonio FC → Minnesota United FC 2
+- Babacar Niang: Louisville City FC → Minnesota United FC 2
+- Momoh Kamara: IF Elfsborg → Minnesota United FC 2
+- Logan Dorsey: FC Tulsa → Minnesota United FC 2
+- Dawid Jankowski: Polonia Warsaw U19 → Polonia Warsaw
+- Diego Gonzalez: Portland Hearts of Pine → Houston Dynamo FC 2
+- Mamadi Jiana: Fort Wayne FC → Houston Dynamo FC 2
+- Mikołaj Gorzędowski: Polonia Warsaw U19 → Polonia Warsaw
+- Damian Poczwardowski: Polonia Warsaw U19 → Polonia Warsaw
+- Antoni Kapusta: Polonia Warsaw U19 → Polonia Warsaw
+- Kacper Ziółkowski: Polonia Warsaw U19 → Polonia Warsaw
+- Hubert Siniecki: Miedz Legnica U19 → Miedz Legnica
+- Liam Butts: Loudoun United FC → Atlanta United 2
+- Marceli Żwan: Miedz Legnica U19 → Miedz Legnica
+- Sebastian Herbut: Miedz Legnica U19 → Miedz Legnica
+- James Rhodes: LKS Lodz II → LKS Lodz
+- Lenard Szczygieł: LKS Lodz II → LKS Lodz
+- Szymon Frakowski: LKS Lodz II → LKS Lodz
+- Fabian Olejniczak: LKS Lodz II → LKS Lodz
+- Cheikhou Niang: Detroit City FC → FC Cincinnati 2
+- Jabari De Coteau: Colorado Springs Switchbacks FC → Colorado Rapids 2
+- Mateusz Sokół: Stal Rzeszow U19 → Stal Rzeszow
+- Oskar Nerc: Stal Rzeszow U19 → Stal Rzeszow
+- Jędrzej Glapiak: Stal Rzeszow U19 → Stal Rzeszow
+- Antonio Gomez: Sporting Club Jacksonville → Austin FC II
+- Hubert Leniart: Stal Rzeszow U19 → Stal Rzeszow
+- CJ Williams: Rhode Island FC → Carolina Core FC
+- Keegan Ancelin: Drogheda United FC → Chattanooga FC
+- Emanuele Carbone: Milan Under 17 → Milan Under 18
+- Abdou Seye: Milan Under 17 → Milan Under 18
+- Gabriele Borsa: Milan Under 17 → Milan Under 18
+- Haochen Peng: Chengdu Rongcheng → Chengdu Rongcheng B
+- Siliang Chen: Chengdu Rongcheng → Chengdu Rongcheng B
+- Ziteng Wang: Chengdu Rongcheng → Chengdu Rongcheng B
+- Moyu Li: Chengdu Rongcheng → Chengdu Rongcheng B
+- Ezimet Qeyser: Chengdu Rongcheng → Chengdu Rongcheng B
+- Weihao Shuai: Chengdu Rongcheng → Chengdu Rongcheng B
+- Jianqiu He: Wuhan Three Towns → Wuhan Three Towns B
+- Tianle Yu: Wuhan Three Towns → Wuhan Three Towns B
+- Kang Wang: Wuhan Three Towns → Wuhan Three Towns B
+- Zihao Xia: Wuhan Three Towns → Wuhan Three Towns B
+- Zixi Min: Wuhan Three Towns → Wuhan Three Towns B
+- Lixun Jiang: Wuhan Three Towns → Wuhan Three Towns B
+- Alessandro Pandian: Hellas Under 17 → Hellas Verona Under 18
+- Junhao Zeng: Dalian Yingbo → Dalian Yingbo B
+- Shunjie Peng: Dalian Yingbo → Dalian Yingbo B
+- Thiago Balieiro: Vitória Guimarães SC → Vitória Guimarães SC B
+- Francisco Dias: Vitória Guimarães SC → Vitória Guimarães SC B
+- Rica Rocha: Vitória Guimarães SC → Vitória Guimarães SC B
+- Umberto Costante: Inter Under 17 → Inter Under 18
+- Tommaso Locatelli: Inter Under 17 → Inter Under 18
+- Chengrui Zhang: Dalian Yingbo → Dalian Yingbo B
+- Mingrui Yang: Dalian Yingbo → Dalian Yingbo B
+- Lirong Xiao: Dalian Yingbo → Dalian Yingbo B
+- Santi Verdi: Vitória Guimarães SC → Vitória Guimarães SC B
+- Nicolas Blaj: Monza Under 17 → Monza Under 18
+- Emanuele Mazzola: Monza Under 17 → Monza Under 18
+- Andrea D'Avanzo: Monza Under 17 → Monza Under 18
+- Alberto Spagnolo: Monza Under 17 → Monza Under 18
+- Giuseppe Lepre: Napoli Primavera → Napoli Under 18
+- Emmanuel Ochoa: CD Cruz Azul → CD Cruz Azul U21
+- Bruno Salgado: CD Cruz Azul Hidalgo → CD Cruz Azul U21
+- Eric Villegas: CD Cruz Azul Hidalgo → CD Cruz Azul U21
+- Víctor Velázquez: CD Cruz Azul Hidalgo → CD Cruz Azul U21
+- Ian Ramírez: CD Cruz Azul Hidalgo → CD Cruz Azul U21
+- Kelvin Palacios: CD Cruz Azul Hidalgo → CD Cruz Azul U21
+- Mateo Levy: CD Cruz Azul → CD Cruz Azul U21
+- Emiliano Castañeda: CD Cruz Azul Hidalgo → CD Cruz Azul U21
+- Pedro Budib: CF Pachuca → CF Pachuca U21
+- Rafael Ibara Yoka: Genoa Under 18 → Sassuolo Under 18
+- Thomas Espert: US Orléans U19 → Sassuolo Under 18
+- Carlo Mukerjee: Torino Primavera → Torino Under 18
+- Gianfilippo Materazzi: Torino Primavera → Torino Under 18
+- César Bustos: CF Monterrey → CF Monterrey U21
+- Kenjy Malidor: Torino Primavera → Torino Under 18
+- Nicola Russo: Torino Primavera → Torino Under 18
+- Ícaro da Conceição: CF América → CF América U21
+- Diego Arriaga: CF América → CF América U21
+- Alejandro Cárdenas: CF América → CF América U21
+- Javier Orantes: Club Necaxa → Club Necaxa U21
+- Israel Tello: Club Necaxa → Club Necaxa U21
+- Sergio Garcia Brothers: Querétaro FC → Querétaro FC U21
+- Érik Dueñas: Querétaro FC → Querétaro FC U21
+- Álex Alcalá: Querétaro FC → Querétaro FC U21
+- Jesús Arellano: Querétaro FC → Querétaro FC U21
+- Ángel Rico: UNAM Pumas → UNAM Pumas U21
+- David Shrem: Deportivo Toluca → Deportivo Toluca U21
+- Nelson Cedillo: Santos Laguna → Santos Laguna U21
+- Luis Gómez: Santos Laguna → Santos Laguna U21
+- Antonio Carrera: Tigres UANL → Tigres UANL U21
+- Gerson Gutiérrez: CD Tapatío → Deportivo Guadalajara U21
+- Diego Covarrubias: CD Tapatío → Deportivo Guadalajara U21
+- Leonel Calderón: CD Tapatío → Deportivo Guadalajara U21
+- Mattia Mencagli: Nibbiano & Valtidone → Derthona FBC
+- Emmanuel Ochoa: CD Cruz Azul → CD Cruz Azul U21
+- Bruno Salgado: CD Cruz Azul Hidalgo → CD Cruz Azul U21
+- Eric Villegas: CD Cruz Azul Hidalgo → CD Cruz Azul U21
+- Víctor Velázquez: CD Cruz Azul Hidalgo → CD Cruz Azul U21
+- Ian Ramírez: CD Cruz Azul Hidalgo → CD Cruz Azul U21
+- Kelvin Palacios: CD Cruz Azul Hidalgo → CD Cruz Azul U21
+- Mateo Levy: CD Cruz Azul → CD Cruz Azul U21
+- Emiliano Castañeda: CD Cruz Azul Hidalgo → CD Cruz Azul U21
+- Pedro Budib: CF Pachuca → CF Pachuca U21
+- César Bustos: CF Monterrey → CF Monterrey U21
+- Ícaro da Conceição: CF América → CF América U21
+- Diego Arriaga: CF América → CF América U21
+- Alejandro Cárdenas: CF América → CF América U21
+- Javier Orantes: Club Necaxa → Club Necaxa U21
+- Israel Tello: Club Necaxa → Club Necaxa U21
+- Sergio Garcia Brothers: Querétaro FC → Querétaro FC U21
+- Destiny Elimoghale: Juventus Primavera → Juventus Next Gen
+- Érik Dueñas: Querétaro FC → Querétaro FC U21
+- Álex Alcalá: Querétaro FC → Querétaro FC U21
+- Jesús Arellano: Querétaro FC → Querétaro FC U21
+- Ángel Rico: UNAM Pumas → UNAM Pumas U21
+- David Shrem: Deportivo Toluca → Deportivo Toluca U21
+- Alessandro Rossi: Valenzana Mado SSD → AC Bra
+- Fabio Gonella: AC Saluzzo → AC Bra
+- Nelson Cedillo: Santos Laguna → Santos Laguna U21
+- Luis Gómez: Santos Laguna → Santos Laguna U21
+- Antonio Carrera: Tigres UANL → Tigres UANL U21
+- Gerson Gutiérrez: CD Tapatío → Deportivo Guadalajara U21
+- Diego Covarrubias: CD Tapatío → Deportivo Guadalajara U21
+- Leonel Calderón: CD Tapatío → Deportivo Guadalajara U21
+- Filippo Generali: AlbinoLeffe Primavera → UC AlbinoLeffe
+- Matteo Trapletti: AlbinoLeffe Primavera → UC AlbinoLeffe
+- Mario Botti: AlbinoLeffe Primavera → UC AlbinoLeffe
+- Diego Ceresoli: AlbinoLeffe Primavera → UC AlbinoLeffe
+- Filippo Delcarro: AlbinoLeffe Primavera → UC AlbinoLeffe
+- Andrea Colombi: AlbinoLeffe Primavera → UC AlbinoLeffe
+- Nicolò Gamba: AlbinoLeffe Primavera → UC AlbinoLeffe
+- Axl De Corte: Club NXT → Club Brugge KV
+- Samba Coulibaly: Club NXT → Club Brugge KV
+- Gianluca Okon-Engstler: Club NXT → Club Brugge KV
+- Emile Doucouré: Jong Genk → KRC Genk
+- Emmanuel Sarfo: Jong Genk → KRC Genk
+- August De Wannemacker: Jong Genk → KRC Genk
+- Giorgi Kavlashvili: Union Saint-Gilloise U23 → Union Saint-Gilloise
+- Kjell Peersman: Jong KAA Gent → KAA Gent
+- Bas Evers: Jong KAA Gent → KAA Gent
+- Mamadou Diallo: Jong KAA Gent → KAA Gent
+- Hannes Vernemmen: Jong KAA Gent → KAA Gent
+- Abdoul Ayinde: Jong KAA Gent → KAA Gent
+- Gilles De Meyer: Jong KAA Gent → KAA Gent
+- Noah Sy: Standard de Liège 16 FC → Standard Liège
+- Laurens Goemaere: Standard de Liège 16 FC → Standard Liège
+- Lowie Piselé: Young Reds → Royal Antwerp FC
+- Niels Devalckeneer: Young Reds → Royal Antwerp FC
+- Aaron Ibrahim: Young Reds → Royal Antwerp FC
+- Philippe Bibout: KVC Westerlo U21 → KVC Westerlo
+- Dino Delic: KVC Westerlo U21 → KVC Westerlo
+- Yanis Ngoy: STVV Youth → Sint-Truidense VV
+- Rune Verheyden: STVV Youth → Sint-Truidense VV
+- Illyès Benachour: STVV Youth → Sint-Truidense VV
+- Tijn Van Ingelgom: Jong KV Mechelen → KV Mechelen
+- Axel Willockx: Jong KV Mechelen → KV Mechelen
+- Ian Struyf: Jong KV Mechelen → KV Mechelen
+- Amine Ouahabi: Jong KV Mechelen → KV Mechelen
+- Mats Van Helden: Jong KV Mechelen → KV Mechelen
+- Yanis Asghir: Jong KV Mechelen → KV Mechelen
+- Bas Langenbick: Jong Cercle → Cercle Brugge
+- Tiemen De Bel: Jong Cercle → Cercle Brugge
+- Sebbe Gheerardyns: Jong Cercle → Cercle Brugge
+- Naël Piron: Zébra Élites → Royal Charleroi SC
+- Rafaël Teugels: Zébra Élites → Royal Charleroi SC
+- Owen Jochmans: Oud-Heverlee Leuven U23 → Oud-Heverlee Leuven
+- Marcel Van Dijck: Oud-Heverlee Leuven U23 → Oud-Heverlee Leuven
+- Christ Souanga: Oud-Heverlee Leuven U23 → Oud-Heverlee Leuven
+- Davis Opoku: Oud-Heverlee Leuven U23 → Oud-Heverlee Leuven
+- Florian Van Bever: Jong Essevee → Zulte Waregem
+- Franz Tangala: Jong Essevee → Zulte Waregem
+- Niko Horvat: Jong Essevee → Zulte Waregem
+- Melvin Ramundo: Lommel SK U23 → Lommel SK
+- Emile Vandecraen: Lommel SK U23 → Lommel SK
+- Josias Lama: Lommel SK U23 → Lommel SK
+- Lucas Monteiro: RAAL La Louvière U21 → RAAL La Louvière
+- Manu Verbruggen: RAAL La Louvière U21 → RAAL La Louvière
+- Timéo Kerckhofs: RAAL La Louvière U21 → RAAL La Louvière
+- Noah Makembo-Ntemo: RAAL La Louvière U21 → RAAL La Louvière
+- Abdoul Diop: KV Kortrijk U21 → KV Kortrijk
+- Italo Sulbarán: Zamora FC → Zamora FC B
+- Jhoander Guevara: Zamora FC → Zamora FC B
+- Kevin Alexander Palacios: Zamora FC → Zamora FC B
+- Roberth Patiño: Zamora FC → Zamora FC B
+- José Flores: Zamora FC → Zamora FC B
+- Juan Bolívar: Leones FC → Aragua FC
+- Adrián Manrique: Monagas SC → Monagas SC B
+- Di Cardoso: GD Chaves B → GD Chaves
+- Lucas Lima: GD Chaves B → GD Chaves
+- Divin Muteba: GD Chaves B → GD Chaves
+- Nikodem Gimiński: Legia Warsaw U19 → Legia Warsaw II
+- Jan Bienduga: Legia Warszawa → Legia Warsaw II
+- Oskar Krakowiak: Legia Warsaw U19 → Legia Warsaw II
+- Igor Owczarczyk: Legia Warsaw U19 → Legia Warsaw II
+- Mateusz Lauryn: Legia Warsaw U19 → Legia Warsaw II
+- Oskar Putrzyński: Legia Warsaw U19 → Legia Warsaw II
+- Bartosz Korżynski: Legia Warsaw U19 → Legia Warsaw II
+- Daniel Foks: Legia Warsaw U19 → Legia Warsaw II
+- Norbert Merchel: Legia Warsaw U19 → Legia Warsaw II
+- Filip Przybyłko: Legia Warszawa → Legia Warsaw II
+- Marcel Laszczyk: Legia Warsaw U19 → Legia Warsaw II
+- Jakub Gliwa: Legia Warsaw U19 → Legia Warsaw II
+- Erik Mikanovich: Legia Warszawa → Legia Warsaw II
+- Samuel Kovacik: Legia Warszawa → Legia Warsaw II
+- Mateusz Szczepaniak: Legia Warszawa → Legia Warsaw II
+- Franciszek Stępniewski: Legia Warsaw U19 → Legia Warsaw II
+- Szymon Piasta: Legia Warsaw U19 → Legia Warsaw II
+- Edouard Etchemendigaray: Legia Warsaw U19 → Legia Warsaw II
+- Ksawery Jeżewski: Legia Warsaw U19 → Legia Warsaw II
+- Dominik Klint: Slask Wroclaw → Slask Wroclaw II
+- Dominik Nowak: Slask Wroclaw U19 → Slask Wroclaw II
+- Mikołaj Słodkowski: Slask Wroclaw U19 → Slask Wroclaw II
+- Hubert Śliczniak: Slask Wroclaw → Slask Wroclaw II
+- Oliwier Czyzio: Slask Wroclaw U19 → Slask Wroclaw II
+- Jakub Kaszub: Slask Wroclaw U19 → Slask Wroclaw II
+- Adrian Żulewski: Slask Wroclaw → Slask Wroclaw II
+- Mateusz Cegliński: Slask Wroclaw U19 → Slask Wroclaw II
+- Łukasz Zajączkowski: Slask Wroclaw U19 → Slask Wroclaw II
+- Aleksander Wołosowski: Slask Wroclaw U19 → Slask Wroclaw II
+- Patryk Sokołowski: Slask Wroclaw → Slask Wroclaw II
+- Mateusz Moskaluk: Slask Wroclaw U19 → Slask Wroclaw II
+- Przemyslaw Mazan: Slask Wroclaw U19 → Slask Wroclaw II
+- Bartosz Sadłocha: Slask Wroclaw U19 → Slask Wroclaw II
+- Konrad Sokołowski: Slask Wroclaw U19 → Slask Wroclaw II
+- Dominik Kleczewski: Slask Wroclaw U19 → Slask Wroclaw II
+- Adam Ciućka: Slask Wroclaw → Slask Wroclaw II
+- Maksymilian Stangret: Slask Wroclaw → Slask Wroclaw II
+- Bruno Katz: VfL Wolfsburg U19 → VfL Wolfsburg
+- Azem Yortaç: Besiktas JK U19 → Beşiktaş JK
+- Ferdinand Gebert: Karlsruher SC II → Karlsruher SC
+- Eymen Laghrissi: Karlsruher SC II → Karlsruher SC
+- Kuzey Sapaz: Fenerbahce U19 → Fenerbahce
+- Alaettin Ekici: Fenerbahce U19 → Fenerbahce
+- Çağrı Balta: Fenerbahce U19 → Fenerbahce
+- Till Wiese: Holstein Kiel II → Holstein Kiel
+- Mark Richter Monserrat: Holstein Kiel II → Holstein Kiel
+- Luca Stancic: Basaksehir FK U19 → Basaksehir FK
+- Ege Öztürk: Basaksehir FK U19 → Basaksehir FK
+- Felix Mark: 1.FC Heidenheim 1846 U19 → 1.FC Heidenheim 1846
+- Tim Radöhl: 1.FC Heidenheim 1846 U19 → 1.FC Heidenheim 1846
+- Nevzat Üzel: Göztepe U19 → Göztepe
+- Ege Yıldırım: Göztepe U19 → Göztepe
+- Torben Leis: 1.FC Heidenheim 1846 U19 → 1.FC Heidenheim 1846
+- Konstantin Heide: Hertha BSC II → Hertha BSC
+- Burak Özkanlı: Hertha BSC II → Hertha BSC
+- Kian Todorovic: Hertha BSC II → Hertha BSC
+- Niklas Hildebrandt: Hertha BSC II → Hertha BSC
+- Furkan Çetinkaya: Corum FK U19 → Corum FK
+- Jasper Reinhold: Hannover 96 U19 → Hannover 96
+- Efe Yiğit Üstün: Samsunspor U19 → Samsunspor
+- Robert Kampa: 1.FC Magdeburg II → 1.FC Magdeburg
+- Tjark Möbius: 1.FC Magdeburg U19 → 1.FC Magdeburg
+- Tarek Chahed: 1.FC Magdeburg II → 1.FC Magdeburg
+- Hasan Yağız Döne: Caykur Rizespor U19 → Caykur Rizespor
+- Yakup Ayan: Caykur Rizespor U19 → Caykur Rizespor
+- Eldin Dzogovic: 1.FC Magdeburg II → 1.FC Magdeburg
+- Magnus Baars: 1.FC Magdeburg II → 1.FC Magdeburg
+- Kevin Manthey: 1.FC Magdeburg II → 1.FC Magdeburg
+- Ege Albayrak: Kasimpasa U19 → Kasimpasa
+- Salih Arıcı: Kasimpasa U19 → Kasimpasa
+- Egemen Aydın: Konyaspor U19 → Konyaspor
+- Emir Gündoğdu: Konyaspor U19 → Konyaspor
+- Ata Yanık: Konyaspor U19 → Konyaspor
+- Yakup Girişen: Amed SK U19 → Amed SK
+- Quentin Enold: Dynamo Dresden II → SG Dynamo Dresden
+- Ayaz Özcan: Genclerbirligi Ankara U19 → Genclerbirligi Ankara
+- Cemilhan Aslan: Gaziantep FK U19 → Gaziantep FK
+- Abdel Awali: Eintracht Braunschweig U19 → Eintracht Braunschweig
+- Philip Hildesheim: Arminia Bielefeld II → Arminia Bielefeld
+- Till Wegener: Arminia Bielefeld U19 → Arminia Bielefeld
+- Eyyüb Yaşar: Arminia Bielefeld II → Arminia Bielefeld
+- Ali Osman Kalın: Gaziantep FK U19 → Gaziantep FK
+- Daniel Richter: Arminia Bielefeld II → Arminia Bielefeld
+- Vincent Ocansey: Arminia Bielefeld II → Arminia Bielefeld
+- Arda Özyar: Kocaelispor U19 → Kocaelispor
+- Duarte Cunha: FC Porto B → FC Porto
+- Gabriel Índio: SL Benfica B → SL Benfica
+- Daniel Banjaqui: SL Benfica B → SL Benfica
+- Anísio Cabral: SL Benfica B → SL Benfica
+- Thiago Pitarch: Real Madrid Castilla → Real Madrid
+- Moncef Zekri: Sporting CP B → Sporting CP
+- Rodrigo Dias: Sporting CP B → Sporting CP
+- Salvador Blopa: Sporting CP B → Sporting CP
+- Rafael Nel: Sporting CP B → Sporting CP
+- João Carvalho: SC Braga B → SC Braga
+- Jorge Domínguez: Atlético Madrileño → Atlético de Madrid
+- João Trovisco: SC Braga B → SC Braga
+- Nízar El Jmili: Villarreal CF B → Villarreal CF
+- Rodrigo Catraio: FC Alverca B → FC Alverca
+- Tiago Octávio: FC Alverca B → FC Alverca
+- Lucca Giuntini: FC Alverca B → FC Alverca
+- José Antonio Morante: Betis Deportivo Balompié → Real Betis Balompié
+- Hugo Burcio: RC Celta Fortuna → Celta de Vigo
+- Nico Guillén: Sevilla Atlético → Sevilla FC
+- Aimar Blázquez: Valencia Mestalla → Valencia CF
+- Alejandro Santiago: RCD Espanyol B → RCD Espanyol Barcelona
+- Noah Codjo-Evora: FC Bayern Munich II → FC Bayern Munich
+- Silas Ostrzinski: Borussia Dortmund II → Borussia Dortmund
+- Mussa Kaba: Borussia Dortmund II → Borussia Dortmund
+- Yanik Spalt: VfB Stuttgart II → VfB Stuttgart
+- Ertugrul Yigit: VfB Stuttgart II → VfB Stuttgart
+- Jarzinho Malanga: VfB Stuttgart II → VfB Stuttgart
+- Lúkas Petersson: TSG 1899 Hoffenheim II → TSG 1899 Hoffenheim
+- Sean Dulic: TSG 1899 Hoffenheim II → TSG 1899 Hoffenheim
+- Natnael Abraha: TSG 1899 Hoffenheim II → TSG 1899 Hoffenheim
+- Luis Engelns: TSG 1899 Hoffenheim II → TSG 1899 Hoffenheim
+- Loris Husic: FC Augsburg II → FC Augsburg
+- Martin James: 1.FC Köln II → 1.FC Köln
+- Gil Neves: 1.FC Köln II → 1.FC Köln
+- Malek El Mala: 1.FC Köln II → 1.FC Köln
+- Elias Lahti: Hamburger SV U19 → Hamburger SV
+- Mathieu Nguefack: Borussia Mönchengladbach II → Borussia Mönchengladbach
+- Fritz Fleck: Borussia Mönchengladbach II → Borussia Mönchengladbach
+- Iaia Manco Danfa: Borussia Mönchengladbach II → Borussia Mönchengladbach
+- Linus Güther: 1.FC Union Berlin U19 → 1.FC Union Berlin
+- Johannes Siebeking: FC Schalke 04 II → FC Schalke 04
+- Florian Pruhs: SC Paderborn 07 II → SC Paderborn 07
+- Tristan Zobel: SC Paderborn 07 II → SC Paderborn 07
+- Sebastian Klaas: SC Paderborn 07 II → SC Paderborn 07
+- Luka Duric: SC Paderborn 07 II → SC Paderborn 07
+- Niklas Mohr: SC Paderborn 07 II → SC Paderborn 07
+- Albert Millgramm: SC Paderborn 07 II → SC Paderborn 07
+- Lasse Eickel: SC Paderborn 07 II → SC Paderborn 07
+- Jose Kohler: SpVgg Unterhaching → SpVgg Unterhaching II
+- Samuel Krenzer: SpVgg Unterhaching → SpVgg Unterhaching II
+- Lapo Klee: SpVgg Unterhaching U19 → SpVgg Unterhaching II
+- Philipp Knörchen: SpVgg Unterhaching U19 → SpVgg Unterhaching II
+- Luis Hasenstab: SpVgg Unterhaching U19 → SpVgg Unterhaching II
+- Niklas Pfeiffer: SpVgg Unterhaching → SpVgg Unterhaching II
+- David Babic: SpVgg Unterhaching U19 → SpVgg Unterhaching II
+- Nick Kaulfers: SpVgg Unterhaching → SpVgg Unterhaching II
+- Daris Ibrakovic: SpVgg Unterhaching U19 → SpVgg Unterhaching II
+- Marinus Spann: SpVgg Unterhaching → SpVgg Unterhaching II
+- Samuel Weiß: SpVgg Unterhaching → SpVgg Unterhaching II
+- Luis Lemke: SpVgg Unterhaching U19 → SpVgg Unterhaching II
+- Felix Müller: SpVgg Unterhaching U19 → SpVgg Unterhaching II
+- Luis Sailer: Kirchheimer SC → FC Schwabing
+- Ali Saeedi: Sepidrood Rasht FC → Palayesh Naft Bandar Abbas
+- Roko Mijatovic: FC Bayern Munich U19 → FC Bayern Munich II
+- David Santos Daiber: FC Bayern Munich → FC Bayern Munich II
+- Josiah Borkwei: USC Paloma Hamburg II → USC Paloma Hamburg
+- Erblin Osmani: FC Bayern Munich U19 → FC Bayern Munich II
+- Tim Binder: FC Bayern Munich → FC Bayern Munich II
+- Robin Lisewski: 1.FC Nuremberg → 1.FC Nuremberg II
+- Khalid Abu El Haija: 1.FC Nuremberg → 1.FC Nuremberg II
+- Eric Porstner: 1.FC Nuremberg → 1.FC Nuremberg II
+- Tobias Heß: 1.FC Nuremberg → 1.FC Nuremberg II
+- Winners Osawe: 1.FC Nuremberg → 1.FC Nuremberg II
+- Marc Kornwachs Barjuan: 1.FC Nuremberg → 1.FC Nuremberg II
+- Marko Soldic: 1.FC Nuremberg → 1.FC Nuremberg II
+- Can Moustfa: 1.FC Nuremberg → 1.FC Nuremberg II
+- Piet Scobel: 1.FC Nuremberg → 1.FC Nuremberg II
+- Tom Wisbereit: FC Augsburg → FC Augsburg II
+- Tim Schnitzer: FC Augsburg → FC Augsburg II
+- Faik Sakar: FC Augsburg → FC Augsburg II
+- Ludwig Estermann: TSV 1860 München U19 → TSV 1860 Munich
+- Edon Krasniqi: TSV 1860 München U19 → TSV 1860 Munich
+- Elia Di Salvo: SpVgg Unterhaching U19 → SpVgg Unterhaching
+- Moritz Bronner: SpVgg Unterhaching U19 → SpVgg Unterhaching
+- Ferdinand Borne: SpVgg Unterhaching U19 → SpVgg Unterhaching
+- Tarik Cirak: SpVgg Unterhaching U19 → SpVgg Unterhaching
+- Piet Burghardt: SpVgg Unterhaching U19 → SpVgg Unterhaching
+- Pedro Guimaraes: Eintracht Frankfurt U19 → Eintracht Frankfurt II
+- Christian Prenaj: Eintracht Frankfurt U19 → Eintracht Frankfurt II
+- Batu Akgöz: SV Sandhausen U19 → SV Sandhausen
+- Luka Vukoja: SV Sandhausen U19 → SV Sandhausen
+- Enis Kamga: 1.FC Kaiserslautern → 1.FC Kaiserslautern II
+- Leon Madarac: FV Illertissen 1921 II → FV Illertissen 1921
+- Leonardo Kraft: 1.FC Kaiserslautern U19 → 1.FC Kaiserslautern II
+- David Schramm: 1.FC Kaiserslautern → 1.FC Kaiserslautern II
+- Dion Hofmeister: 1.FC Kaiserslautern → 1.FC Kaiserslautern II
+- Kian Scheer: 1.FC Kaiserslautern → 1.FC Kaiserslautern II
+- Owen Gibs: 1.FC Kaiserslautern → 1.FC Kaiserslautern II
+- Ben Jungfleisch: 1.FC Kaiserslautern → 1.FC Kaiserslautern II
+- Erik Müller: 1.FC Kaiserslautern → 1.FC Kaiserslautern II
+- Justice Jacob: Concordia Hamburg → Eintracht Norderstedt II
+- Mateo Mrden: SSV Ulm 1846 U19 → SSV Ulm 1846
+- Felix Unger: FC Memmingen II → FC Memmingen
+- Daniel Keller: FC Memmingen II → FC Memmingen
+- Simon Möst: FC Memmingen II → FC Memmingen
+- Théodore Pizarro: SC Freiburg U19 → SC Freiburg II
+- Emilio Schiertz: SC Freiburg U19 → SC Freiburg II
+- Tammo Schiertz: SC Freiburg U19 → SC Freiburg II
+- Jannik Veit: SC Freiburg U19 → SC Freiburg II
+- Chrisdy Dianzenza: SC Freiburg U19 → SC Freiburg II
+- Mladen Mijajlovic: SC Freiburg U19 → SC Freiburg II
+- David Wacht: SV Eintracht Trier 05 II → SV Eintracht Trier 05
+- Chris Filipe: SV Eintracht Trier 05 II → SV Eintracht Trier 05
+- Leon Beer: Stuttgarter Kickers U19 → Stuttgarter Kickers
+- Philipp Licht: Stuttgarter Kickers U19 → Stuttgarter Kickers
+- Lirijon Abdullahu: Stuttgarter Kickers U19 → Stuttgarter Kickers
+- Leandro Mendes: Stuttgarter Kickers U19 → Stuttgarter Kickers
+- Angelo Tramontana: Kickers Offenbach II → Kickers Offenbach
+- Nikolas Tatomirovic: Kickers Offenbach II → Kickers Offenbach
+- Finn Sauer: KSV Hessen Kassel II → KSV Hessen Kassel
+- Luke Schneider: KSV Hessen Kassel II → KSV Hessen Kassel
+- Silas Hagemann: KSV Hessen Kassel II → KSV Hessen Kassel
+- Luca Spangenberger: TSV Steinbach Haiger II → TSV Steinbach Haiger
+- Kevin Gleissner: TSV Steinbach Haiger II → TSV Steinbach Haiger
+- Lennox Erb: SG Barockstadt Fulda-Lehnerz II → SG Barockstadt Fulda-Lehnerz
+- Tijn Smolenaars: PSV Eindhoven U21 → PSV Eindhoven
+- Fabian Merién: PSV Eindhoven U21 → PSV Eindhoven
+- Shuryjano Cornecion: PSV Eindhoven U21 → PSV Eindhoven
+- Amir Bouhamdi: PSV Eindhoven U21 → PSV Eindhoven
+- Mikkel Bro Hansen: PSV Eindhoven U21 → PSV Eindhoven
+- Mannou Berger: Feyenoord U21 → Feyenoord Rotterdam
+- Tijme Wessels: Feyenoord U21 → Feyenoord Rotterdam
+- Jivayno Zinhagel: Feyenoord U21 → Feyenoord Rotterdam
+- Jerayno Schaken: Feyenoord U21 → Feyenoord Rotterdam
+- Theodoros Delianidis: Feyenoord U21 → Feyenoord Rotterdam
+- Joeri Heerkens: Ajax Amsterdam U21 → Ajax Amsterdam
+- Mohamed Abdalla: Ajax Amsterdam U21 → Ajax Amsterdam
+- Andrea Natali: AZ Alkmaar U21 → AZ Alkmaar
+- Rion Ichihara: AZ Alkmaar U21 → AZ Alkmaar
+- Hessel de Wit: AZ Alkmaar U21 → AZ Alkmaar
+- Jerolldino Bergraaf: AZ Alkmaar U21 → AZ Alkmaar
+- Bendegúz Kovács: AZ Alkmaar U21 → AZ Alkmaar
+- Yannick Gerritsen: FC Twente Enschede U21 → FC Twente Enschede
+- Benjamin Nagel: FC Twente Enschede U21 → FC Twente Enschede
+- Mees Eppink: FC Utrecht U21 → FC Utrecht
+- Kevin Gadellaa: FC Utrecht U21 → FC Utrecht
+- Per Kloosterboer: FC Utrecht U21 → FC Utrecht
+- Oualid Agougil: FC Utrecht U21 → FC Utrecht
+- Emmanuel Chigozie Owen: FC Utrecht U21 → FC Utrecht
+- Jesper Mosselaar: FC Groningen U21 → FC Groningen
+- Jismerai Dillema: FC Groningen U21 → FC Groningen
+- Jahelille Hall: FC Groningen U21 → FC Groningen
+- Pascal Kuiper: Sparta Rotterdam U21 → Sparta Rotterdam
+- Thomas Hulleman: Go Ahead Eagles Deventer U21 → Go Ahead Eagles
+- Terence Lantveld: Go Ahead Eagles Deventer U21 → Go Ahead Eagles
+- Ofosu Boakye: Go Ahead Eagles Deventer U21 → Go Ahead Eagles
+- Damian Westerhof: SC Cambuur-Leeuwarden U21 → SC Cambuur Leeuwarden
+- Kevin van Burgsteden: Fortuna Sittard U21 → Fortuna Sittard
+- Alexandros Moysiadis: Olympiacos Piraeus U19 → Olympiacos Piraeus B
+- Gani Büyükhan: Fortuna Sittard U21 → Fortuna Sittard
+- Dylan Ruward: PEC Zwolle U21 → PEC Zwolle
+- Jadiel Pereira da Gama: PEC Zwolle U21 → PEC Zwolle
+- Givaro Rahajaän: PEC Zwolle U21 → PEC Zwolle
+- Jens Mathijsen: Willem II Tilburg U21 → Willem II Tilburg
+- Sem Eekhout: ADO Den Haag U21 → ADO Den Haag
+- Caleb Kramer: ADO Den Haag U21 → ADO Den Haag
+- Dani van Loenen: ADO Den Haag U21 → ADO Den Haag
+- Glenn Bijl: Без клуба → Excelsior Rotterdam
+- Matteo Del Gaudio: Benevento Calcio → Benevento Primavera
+- Matteo Donatiello: Benevento Calcio → Benevento Primavera
+- Vincenzo Battista: Benevento Calcio → Benevento Primavera
+- Marco Giugliano: Benevento Calcio → Benevento Primavera
+- Francesco Reita: US Catanzaro → US Catanzaro U19
+- Arjan Singh Plaha: Vålerenga Fotball II → Palermo Primavera
+- Matteo Raffaelli: Ascoli Calcio → Ascoli Picchio Primavera
+- Rocco Dente: Ascoli Calcio → Ascoli Picchio Primavera
+- Filippo Diamanti: Ascoli Calcio → Ascoli Picchio Primavera
+- Antonio Russo: Ascoli Calcio → Ascoli Picchio Primavera
+- Lorenzo D'Oppido: Vigor Lamezia Calcio → Avellino Primavera
+- Luigi Lamberti: Avellino Under 17 → Avellino Primavera
+- Claudio Pugliese: SSC Napoli → Napoli Primavera
+- Antonio Amendola: Napoli Under 18 → Napoli Primavera
+- Davide Picardi: Napoli Under 18 → Napoli Primavera
+- Andrea Zappalà: Napoli Under 18 → Napoli Primavera
+- Giorgio Russo: Napoli Under 18 → Napoli Primavera
+- Luigi Riccio: Napoli Under 18 → Napoli Primavera
+- Riccardo Chiaiese: Napoli Under 18 → Napoli Primavera
+- Adrian D'Angelo: Napoli Under 18 → Napoli Primavera
+- Marco De Michele: Napoli Under 18 → Napoli Primavera
+- Salvatore Pengue: Napoli Under 18 → Napoli Primavera
+- Diego Catasus: Latina Calcio 1932 → Latina Primavera
+- Carmelo Rantuccio: Cosenza Calcio → Cosenza Primavera
+- Andrea Di Bari: SS Monopoli 1966 → Monopoli Primavera
+- Jesse Jay Bennett: SS Monopoli 1966 → Monopoli Primavera
+- Francesco Falbo: SSC Bari → Bari Primavera
+- Luca Amato: Frosinone Under 17 → Frosinone Primavera
+- Valerio Spirito: Frosinone Under 17 → Frosinone Primavera
+- Massimo Anzidei: Frosinone Under 18 → Frosinone Primavera
+- Yankhoba Ndao: Frosinone Under 18 → Frosinone Primavera
+- Jacopo Couto Rissone: Frosinone Under 18 → Frosinone Primavera
+- Gianfilippo Casagrande: Frosinone Under 18 → Frosinone Primavera
+- Lorenzo Giurdanella: Frosinone Under 18 → Frosinone Primavera
+- Francesco Carbonella: Pisa Under 17 → Pisa Primavera
+- Roberto Convitto: Scafatese Calcio 1922 → Reggina 1914
+- Arturo Ordóñez: Lexington SC → US Vibonese
+- Tanasiy Kosovan: Gelbison → Nissa FC
+- Hamidou Sène: ASD Brian Lignano → Licata Calcio
+- Alessio Piazza: Gelbison → ASD Digiesse PraiaTortora
+- Riccardo Corallini: FC Trapani 1905 → ASD Castrumfavara
+- Matteo Zenoni: Angelana 1930 → ASD Castrumfavara
+- Ignacy Zakrzewski: Lech Poznan II → Lech Poznan U19
+- Jakub Falkiewicz: Lech Poznan II → Lech Poznan U19
+- Aleksander Klimkiewicz: Lech Poznan II → Lech Poznan U19
+- Rasul Guseynov: FC Murom → Mashuk-KMV Pyatigorsk
+- Xawier Koral: Lech Poznan II → Lech Poznan U19
+- Alan Majewski: Lech Poznan II → Lech Poznan U19
+- Antoni Klecha: Lech Poznan II → Lech Poznan U19
+- Marcel Mischke: Lech Poznan II → Lech Poznan U19
+- Serafim Bakhno: Lech Poznan II → Lech Poznan U19
+- Miłosz Noski: Lech Poznan II → Lech Poznan U19
+- Wojciech Szymczak: Lech Poznan II → Lech Poznan U19
+- Igor Owczarek: Lech Poznan II → Lech Poznan U19
+- Oliwier Latosi: Lech Poznan II → Lech Poznan U19
+- Olaf Osowski: Lech Poznan II → Lech Poznan U19
+- Aleksandr Lazarev: Rodina Moscow II → Rodina 2 Moscow
+- Aleksandr Andreev: Rodina-3 Moscow → Rodina 2 Moscow
+- Magomed Omarov: Rodina Moscow II → Rodina 2 Moscow
+- Ivan Vozrastov: Rodina Moscow II → Rodina 2 Moscow
+- Georgiy Natabashvili: FC Murom → Alania Vladikavkaz
+- Nikita Rozhkov: FC Murom → Dinamo Vladivostok
+- Vladislav Dolzhenko: Khimik Dzerzhinsk → Amkar Perm
+- Krzysztof Lewczuk: Jagiellonia Bialystok II → Jagiellonia Bialystok U19
+- Aleksander Śliwiński: Jagiellonia Bialystok II → Jagiellonia Bialystok U19
+- Dawid Biernacik: Jagiellonia Bialystok II → Jagiellonia Bialystok U19
+- Sebastian Łukaszuk: Jagiellonia Bialystok II → Jagiellonia Bialystok U19
+- Krystian Tymoszczuk: Jagiellonia Bialystok II → Jagiellonia Bialystok U19
+- Cezary Kuprianowicz: Jagiellonia Bialystok II → Jagiellonia Bialystok U19
+- Patryk Łukasiewicz: Jagiellonia Bialystok II → Jagiellonia Bialystok U19
+- Vladislav Ignatenko: FC Murom → Amkar Perm
+- Bartosz Pieczka: Jagiellonia Bialystok II → Jagiellonia Bialystok U19
+- Egor Teterlev: FC Murom → Dinamo Bryansk
+- Adel Sorokin: Dynamo Moscow II → Dynamo 2 Moscow
+- Aleksandr Shirov: Dynamo Moscow II → Dynamo 2 Moscow
+- Egor Lemkin: Dynamo Moscow II → Dynamo 2 Moscow
+- Danil Avramenko: Dynamo Moscow II → Dynamo 2 Moscow
+- Arseniy Khvalko: Dynamo Moscow II → Dynamo 2 Moscow
+- Ivan Lisovskiy: Dynamo Moscow II → Dynamo 2 Moscow
+- Islam Dashdemirov: Dynamo Moscow II → Dynamo 2 Moscow
+- Andrey Mikhaylenko: Dynamo Moscow II → Dynamo 2 Moscow
+- Vladislav Stepanov: Dynamo Moscow II → Dynamo 2 Moscow
+- Vyacheslav Yarosh: Dynamo Moscow II → Dynamo 2 Moscow
+- Konrad Mayer: SpVgg Bayreuth → SpVgg Bayreuth II
+- Louis Stöcker: SpVgg Bayreuth → SpVgg Bayreuth II
+- Franciszek Nowak: Zaglebie Lubin → Zaglebie Lubin II
+- Maciej Urbański: Zaglebie Lubin → Zaglebie Lubin II
+- Mateusz Dziewiatowski: Zaglebie Lubin → Zaglebie Lubin II
+- Szymon Łyczko: Zaglebie Lubin → Zaglebie Lubin II
+- Kamil Nowogoński: Zaglebie Lubin → Zaglebie Lubin II
+- Cyprian Popielec: Zaglebie Lubin → Zaglebie Lubin II
+- Jakub Ligocki: Zaglebie Lubin → Zaglebie Lubin II
+- Sebastian Bonecki: Zaglebie Lubin → Zaglebie Lubin II
+- Seweryn Marek: Zaglebie Lubin → Zaglebie Lubin II
+- Krzysztof Narożny: Miedz Legnica → Miedz Legnica II
+- Igor Maliszewski: Miedz Legnica → Miedz Legnica II
+- Wojciech Rezacz: Miedz Legnica → Miedz Legnica II
+- Szymon Pączek: Miedz Legnica → Miedz Legnica II
+- Nikodem Całko: Raków Częstochowa → Raków Częstochowa II
+- Hüseyin Altıntaş: 68 Aksarayspor → 68 Aksaray Belediye Spor
+- Arda Yazıcı: 68 Aksarayspor → 68 Aksaray Belediye Spor
+- Atalay Gökçe: 68 Aksarayspor → 68 Aksaray Belediye Spor
+- Ercan Yazıcı: 68 Aksarayspor → 68 Aksaray Belediye Spor
+- Şiyar Kepir: 68 Aksarayspor → 68 Aksaray Belediye Spor
+- Fatih Özkan: 68 Aksarayspor → 68 Aksaray Belediye Spor
+- Onur Başyiğit: 68 Aksarayspor → 68 Aksaray Belediye Spor
+- Hümeyir Albayrak: 68 Aksarayspor → 68 Aksaray Belediye Spor
+- Mehmet Yıldızaç: 68 Aksarayspor → 68 Aksaray Belediye Spor
+- Ahmet Kağan Malatyalı: 68 Aksarayspor → 68 Aksaray Belediye Spor
+- Aykut Uluç: 68 Aksarayspor → 68 Aksaray Belediye Spor
+- Furkan Almacı: 68 Aksarayspor → 68 Aksaray Belediye Spor
+- Emirhan Aslan: 68 Aksarayspor → 68 Aksaray Belediye Spor
+- Resul Kerim İnceöz: 68 Aksarayspor → 68 Aksaray Belediye Spor
+- Batuhan Günaldı: 68 Aksarayspor → 68 Aksaray Belediye Spor
+- İsmail Zehir: 68 Aksarayspor → 68 Aksaray Belediye Spor
+- Yusuf Yardımcı: 68 Aksarayspor → 68 Aksaray Belediye Spor
+- Özkan Yıldırım: 68 Aksarayspor → 68 Aksaray Belediye Spor
+- Muhammet Enes Erdem: 68 Aksarayspor → 68 Aksaray Belediye Spor
+- Ömer Karacagün: 68 Aksarayspor → 68 Aksaray Belediye Spor
+- Devran Şahin: 68 Aksarayspor → 68 Aksaray Belediye Spor
+- Bahattin Karahan: 68 Aksarayspor → 68 Aksaray Belediye Spor
+- Emirhan Arkutcu: 68 Aksarayspor → 68 Aksaray Belediye Spor
+- Efe Kurtulmuş: 68 Aksarayspor → 68 Aksaray Belediye Spor
+- Melik Derin: 68 Aksarayspor → 68 Aksaray Belediye Spor
+- Oltan Karakullukçu: 68 Aksarayspor → 68 Aksaray Belediye Spor
+- Kral Hanifi Deniz: 68 Aksarayspor → 68 Aksaray Belediye Spor
+- Kamal Rizq: SS Cittadella Modena → FC Pistoiese
+- Bilario Azizi: Santegidiese 1948 → Aurora Pro Patria
+- Alessio Arcopinto: Calcio Sandonà → SS Cittadella Modena
+- Gabriel Furghieri: AC Prato → Varesina Calcio
+- Leonardo Matteoni: FC Pistoiese → US Città di Pontedera
+- Lorenzo Bardini: AC Bra → US Città di Pontedera
+- Gregorio Angelè: USD Castellanzese 1921 → Solbiatese Calcio 1911
+- Francesco Morano: Trastevere Calcio → Lucchese Calcio
+- Andrea Basanisi: Paganese Calcio 1926 → FC Turris 1944
+- Andrea Zini: L'Aquila 1927 → Lucchese Calcio
+- Nicola Torregiani: US Triestina → AC Prato
+- Giulio Giordani: US Follonica Gavorrano → San Donato Tavarnelle
+- Marco Albano: Virtus Francavilla Calcio → AS Bisceglie 1913
+- Antonio Granata: AZ Picerno → Gladiator 1924
+- Christian Barberini: Albalonga → ASD Manfredonia Calcio
+- Elia Giovannetti: San Donato Tavarnelle → ASD Grassina
+- Tyrese Noubissie: Racing Strasbourg B → RC Strasbourg Alsace
+- Antonio D'Angelo: AC Afragolese 1944 → Ebolitana Calcio 1925
+- Yaya Diémé: Racing Strasbourg B → RC Strasbourg Alsace
+- Lassine Diarra: Olympique Lyon B → Olympique Lyon
+- Ibrahim Gomis: Olympique de Marseille B → Olympique Marseille
+- Alexi Koum: Olympique de Marseille B → Olympique Marseille
+- Kelyann Bezahaf: Olympique de Marseille B → Olympique Marseille
+- Louis Mezerette: AJ Auxerre B → AJ Auxerre
+- Alvin Petit Dol: AJ Auxerre B → AJ Auxerre
+- Mohamed Coulibaly: AJ Auxerre B → AJ Auxerre
+- Yvan Zaddy: AJ Auxerre B → AJ Auxerre
+- Mamoudou Cissokho: AJ Auxerre B → AJ Auxerre
+- Ryan Rodin: AJ Auxerre B → AJ Auxerre
+- Xiangxin Wei: AJ Auxerre B → AJ Auxerre
+- Mathis Lainé: Stade Brest 29 B → Stade Brestois 29
+- Maël Gernigon: Angers SCO U19 → Angers SCO
+- Jakub Kowalski: Wisla Cracow U19 → Wisla Krakow II
+- Borys Sygut: Wisla Cracow U19 → Wisla Krakow II
+- Igor Stareńczak: Wisla Cracow U19 → Wisla Krakow II
+- Konrad Furman: Wisla Cracow U19 → Wisla Krakow II
+- Dawid Szczepaniak: Wisla Cracow U19 → Wisla Krakow II
+- Kacper Trznadel: Wisla Cracow U19 → Wisla Krakow II
+- Mateusz Maszewski: Wisla Cracow U19 → Wisla Krakow II
+- Tomasz Sałaj: Wisla Cracow U19 → Wisla Krakow II
+- Mateusz Kania: Wisla Cracow U19 → Wisla Krakow II
+- Oliwier Siniawski: Wisla Cracow U19 → Wisla Krakow II
+- Marcel Grzejda: Korona Kielce U19 → Korona Kielce II
+- Stanisław Kwiatkowski: Korona Kielce U19 → Korona Kielce II
+- Kacper Mastalski: Korona Kielce U19 → Korona Kielce II
+- Mikołaj Podwysocki: Korona Kielce U19 → Korona Kielce II
+- Bartosz Piotrowski: Korona Kielce U19 → Korona Kielce II
+- Szymon Talarczyk: Korona Kielce U19 → Korona Kielce II
+- Filip Skwarczyński: Korona Kielce U19 → Korona Kielce II
+- Maksymilian Podwysocki: Korona Kielce U19 → Korona Kielce II
+- Adrian Socha: Korona Kielce U19 → Korona Kielce II
+- Luke Fahrenhorst: Borussia Dortmund U19 → Borussia Dortmund II
+- Konstantin Sommer: SC Paderborn 07 U19 → SC Paderborn 07 II
+- Paul Wollenberg: SC Paderborn 07 U19 → SC Paderborn 07 II
+- Vigo Wernet: SC Paderborn 07 U19 → SC Paderborn 07 II
+- Leo Seiler: SV Rot-Weiss Walldorf → SV Rot-Weiss Walldorf II
+- Lukas van Ingen: SV Rödinghausen II → SV Rödinghausen
+- Max Koch: SV Rödinghausen II → SV Rödinghausen
+- Noah-Henry Köse: SV Rödinghausen II → SV Rödinghausen
+- Moritz Brasas: SV Rödinghausen II → SV Rödinghausen
+- Allan Firmino Dantas: SV Rödinghausen II → SV Rödinghausen
+- Lasse Zumdieck: SV Rödinghausen II → SV Rödinghausen
+- Ansgar Kuhlmann: SV Rödinghausen II → SV Rödinghausen
+- Niklas Burlage: SV Rödinghausen II → SV Rödinghausen
+- Ricardo Rodríguez: CD Cruz Azul Hidalgo → CD Cruz Azul
+- Raymundo Rubio: CD Cruz Azul Hidalgo → CD Cruz Azul
+- Rogelio González: CD Cruz Azul Hidalgo → CD Cruz Azul
+- Bryan Gamboa: CD Cruz Azul Hidalgo → CD Cruz Azul
+- Sebastián Liceaga: CD Tapatío → Deportivo Guadalajara
+- Paxon Ruffin: CF Monterrey U19 → CF Monterrey
+- Ricardo Rodríguez: CD Cruz Azul Hidalgo → CD Cruz Azul
+- Raymundo Rubio: CD Cruz Azul Hidalgo → CD Cruz Azul
+- Rogelio González: CD Cruz Azul Hidalgo → CD Cruz Azul
+- Bryan Gamboa: CD Cruz Azul Hidalgo → CD Cruz Azul
+- Sebastián Liceaga: CD Tapatío → Deportivo Guadalajara
+- Paxon Ruffin: CF Monterrey U19 → CF Monterrey
+- Álvaro Lezcano: Real Madrid C → Real Madrid Castilla
+- Manex Rezola: Real Madrid C → Real Madrid Castilla
+- Pablo Pan: Atlético Madrid C → Atlético Madrileño
+- Javi Aznar: Atlético Madrid C → Atlético Madrileño
+- Álvaro Vega: Atlético Madrid C → Atlético Madrileño
+- Emanuele Di Santo: SS Monopoli 1966 → Trastevere Calcio
+- James Nieuwenhuizen: Melbourne City FC → Melbourne City FC U23 (VPL1)
+- Liam Bonetig: Melbourne City FC → Melbourne City FC U23 (VPL1)
+- Ryan Kalms: Melbourne City FC → Melbourne City FC U23 (VPL1)
+- Jayden Necovski: Melbourne City FC → Melbourne City FC U23 (VPL1)
+- Mathew Baker: Melbourne City FC → Melbourne City FC U23 (VPL1)
+- Peter Antoniou: Melbourne City FC → Melbourne City FC U23 (VPL1)
+- Besian Kutleshi: Melbourne City FC → Melbourne City FC U23 (VPL1)
+- Luka Demuth: Melbourne City FC → Melbourne City FC U23 (VPL1)
+- Alessandro Lopane: Melbourne City FC → Melbourne City FC U23 (VPL1)
+- Lawrence Wong: Melbourne City FC → Melbourne City FC U23 (VPL1)
+- Roland Ballah: Melbourne City FC → Melbourne City FC U23 (VPL1)
+- Benjamin Mazzeo: Melbourne City FC → Melbourne City FC U23 (VPL1)
+- Beckham Baker: Melbourne City FC → Melbourne City FC U23 (VPL1)
+- Akeem Gerald: Melbourne City FC → Melbourne City FC U23 (VPL1)
+- Medin Memeti: Melbourne City FC → Melbourne City FC U23 (VPL1)
+- Ewan Urain: Brindisi FC → AC Afragolese 1944
+- Mădălin Țandără: ASD Digiesse PraiaTortora → Gelbison
+- Nazar Domchak: SK Slavia Prague B → SK Slavia Prague
+- Jakub Kolísek: SK Slavia Prague B → SK Slavia Prague
+- Elias Pitak: SK Slavia Prague B → SK Slavia Prague
+- Anthony Pavlesic: SK Sigma Olomouc B → SK Sigma Olomouc
+- Patrik Berka: SK Sigma Olomouc B → SK Sigma Olomouc
+- Filip Urica: SK Sigma Olomouc B → SK Sigma Olomouc
+- Jakub Elbel: FC Banik Ostrava B → FC Banik Ostrava
+- David Latal: FC Banik Ostrava B → FC Banik Ostrava
+- Danijel Kolaric: SK Artis Brno B → SK Artis Brno
+- Ismael Sylla: SK Artis Brno B → SK Artis Brno
+- Ondrej Prodelal: FC Zbrojovka Brno B → FC Zbrojovka Brno
+- Filip Vecera: FC Zbrojovka Brno B → FC Zbrojovka Brno
+- Alexandr Urban: 1.FC Slovacko B → 1.FC Slovacko
+- Adam Alabi: 1.FC Slovacko B → 1.FC Slovacko
+- Filip Hruska: 1.FC Slovacko B → 1.FC Slovacko
+- Ousman Ceesay: 1.FC Slovacko B → 1.FC Slovacko
+- Stepan Bachurek: FC Zlin B → FC Zlin
+- David Grygera: FC Zlin B → FC Zlin
+- Jiri Stefan: FC Zlin B → FC Zlin
+- Tomas Hellebrand: FC Zlin B → FC Zlin
+- Tomas Fojtu: FC Zlin B → FC Zlin
+- Filip Dornak: FC Zlin B → FC Zlin
+- Moustapha Touré: FC Zlin B → FC Zlin
+- Yvan Djemba Mbappé: Montpellier HSC B → Montpellier HSC
+- Yanis Dahalani: Rodez Aveyron Football B → Rodez AF
+- Noa Kotto Kotto Mouyema: FC Sochaux-Montbéliard B → FC Sochaux-Montbéliard
+- Florian Rombogouera: Dijon FCO B → Dijon FCO
+- Jonas Schwanke: Hannover 96 → Hannover 96 II
+- Asuma Ikari: Hannover 96 → Hannover 96 II
+- Joschua Siewert: Hannover 96 → Hannover 96 II
+- Noah Engelbreth: Hannover 96 → Hannover 96 II
+- Jasper Reinhold: Hannover 96 U19 → Hannover 96 II
+- Alexander Vogel: Hannover 96 → Hannover 96 II
+- Yunus Ünal: Hannover 96 → Hannover 96 II
+- Taycan Kurt: Hannover 96 → Hannover 96 II
+- Taycan Etcibasi: Hannover 96 → Hannover 96 II
+- Tom Hobrecht: Hannover 96 → Hannover 96 II
+- Merlin Sinanovic: Hannover 96 → Hannover 96 II
+- Stefan Smarkalev: SV Werder Bremen → SV Werder Bremen II
+- Darwin Soylu: SV Werder Bremen → SV Werder Bremen II
+- Fernando Dickes: Hamburger SV → Hamburger SV II
+- Jason Bissi-Mouelle: Hamburger SV → Hamburger SV II
+- Jannes von Diczelski: Hamburger SV U19 → Hamburger SV II
+- Maurits Nagel: SV Drochtersen/Assel II → SV Drochtersen/Assel
+- Marwin Schmitz: FC St. Pauli → FC St. Pauli II
+- Nick Schmidt: FC St. Pauli → FC St. Pauli II
+- Louis Grobauer: 1.FC Phönix Lübeck II → 1.FC Phönix Lübeck
+- Christen Mensah: 1.FC Phönix Lübeck II → 1.FC Phönix Lübeck
+- Mika Meyer: 1.FC Phönix Lübeck II → 1.FC Phönix Lübeck
+- Henry Jeschonek: VfB Lübeck II → VfB Lübeck
+- Torben Sachau: VfB Lübeck II → VfB Lübeck
+- Jaromir Grimm: VfB Lübeck II → VfB Lübeck
+- Elias Al Sadi: VfB Lübeck II → VfB Lübeck
+- Luca Mengel: FC Carl Zeiss Jena U19 → FC Carl Zeiss Jena
+- Tristan Teuber: FC Carl Zeiss Jena U19 → FC Carl Zeiss Jena
+- William Seel: Hallescher FC U19 → Hallescher FC
+- Andy Glao: Eimsbütteler TV II → Eimsbütteler TV
+- Christian Seibert: Hertha BSC U19 → Hertha BSC II
+- Diart Gashi: Hertha BSC U19 → Hertha BSC II
+- Oluwajimi Adetokunbo-Adelenu: Hertha BSC U19 → Hertha BSC II
+- Mika Malzahn: SV Babelsberg 03 U19 → SV Babelsberg 03
+- Ardahan Yilmaz: SV Babelsberg 03 U19 → SV Babelsberg 03
+- Noë Tschanz: BSC Young Boys → BSC Young Boys U21
+- Facinet Conte: BSC Young Boys → BSC Young Boys U21
+- Gabriel Roskovic: FC Zürich U19 → FC Zürich U21
+- Doron Lichtenstein: FC Zürich → FC Zürich U21
+- Mario Greco: FC Zürich → FC Zürich U21
+- Elton Fischerström Opancar: Hammarby TFF → Hammarby IF
+- Casper Eklund: Hammarby TFF → Hammarby IF
+- Raymond Dwomoh: Hammarby TFF → Hammarby IF
+- Björn Hedlöf: Hammarby TFF → Hammarby IF
+- Sekou Diawara: FC Zürich → FC Zürich U21
+- Diego Mina: FC Lugano → FC Lugano II
+- Carbone: FC Lugano → FC Lugano II
+- Saah Moses Jr.: Hammarby TFF → Hammarby IF
+- Keyano Marrah: Östers IF → Hammarby IF
+- William Gibson: Hammarby TFF → Hammarby IF
+- Max Croon: Gefle IF → Djurgårdens IF
+- Thomas Heller: FC Lugano U19 → FC Lugano II
+- Jason Parente: FC Lugano → FC Lugano II
+- Andrea Riva: FC Lugano U19 → FC Lugano II
+- Yassine Ourais: FC Lugano U19 → FC Lugano II
+- Christian Raffa: FC Lugano → FC Lugano II
+- Ian Tiraboschi: FC Lugano → FC Lugano II
+- Nicolò Puddu: FC Lugano → FC Lugano II
+- Kenan Jakupovic: FC Lugano U19 → FC Lugano II
+- Bryan Zurmühle: FC Lugano → FC Lugano II
+- Carl Selfvén: IFK Stocksund → Djurgårdens IF
+- Abdirahim Abdulle: FC Järfälla → Djurgårdens IF
+- Milian Jansson: Karlbergs BK → Djurgårdens IF
+- Ahmed Saeed: FC Arlanda → Djurgårdens IF
+- Kalipha Jawla: Östers IF → Djurgårdens IF
+- Christopher Sliwo: Vasalunds IF → Djurgårdens IF
+- Kazper Karlsson: Degerfors IF → AIK
+- Emmanuel Gono: IK Oddevold → AIK
+- Villy Strindlund Larsen: IFK Stocksund → IK Sirius
+- Ben Magnusson: IFK Stocksund → IK Sirius
+- Isaac Yawe Höök: IF Karlstad Fotboll → IK Sirius
+- Hugo Andersson Mella: IFK Värnamo → IK Sirius
+- August Ljungberg: IFK Värnamo → IK Sirius
+- Julian Schmutz: FC Basel 1893 U19 → FC Basel 1893 U21
+- Bennett Hoch: FC Basel 1893 → FC Basel 1893 U21
+- Abdulmanaf Kerim: FC Basel 1893 U19 → FC Basel 1893 U21
+- Noel Milleskog: Degerfors IF → IK Sirius
+- Finlay Neat: Norrby IF → IK Sirius
+- Joakim Persson: BK Olympic → Malmö FF
+- William Åkesson: Landskrona BoIS → Malmö FF
+- Jean Doucouré: FC Basel 1893 → FC Basel 1893 U21
+- Medjen Llumnica: BK Olympic → Malmö FF
+- Viggo Karlsson: Trelleborgs FF → Malmö FF
+- Zakaria Loukili: Landskrona BoIS → Malmö FF
+- Jérôme Bieler: FC Luzern → FC Luzern U21
+- Erblin Sadikaj: FC Luzern → FC Luzern U21
+- Kristan Marinković: FC Trollhättan → BK Häcken
+- Johannes Engvall: Norrby IF → BK Häcken
+- Efdon Mahari: AFC Eskilstuna → BK Häcken
+- Malte Ljungkull: Norrby IF → BK Häcken
+- Natanael Lundén: FC Trollhättan → IFK Göteborg
+- Alfons Borén: Ljungskile SK → IFK Göteborg
+- Ozor Victor Okeke: IK Brage → IF Elfsborg
+- Amar Dzevlan: Nordic United FC → Mjällby AIF
+- Hugo Fagerberg: IFK Norrköping → Mjällby AIF
+- Liam Svensson: Skövde AIK → Mjällby AIF
+- Manasse Kusu: Örebro SK → Mjällby AIF
+- Aaron Cummings: Elgin City FC → Formartine United FC
+- Kimmen Nennesson: Kristianstad FC → Mjällby AIF
+- Ibrahim Adewale: Norrby IF → Mjällby AIF
+- Zakarias Råvik: IFK Värnamo → Kalmar FF
+- Awaka Djoro: IK Oddevold → Kalmar FF
+- Noah Shamoun: Randers FC → Kalmar FF
+- Filip Gustafsson: Norrby IF → GAIS
+- Simon Sjöholm: Utsiktens BK → GAIS
+- Shalom Ekong: GIF Sundsvall → GAIS
+- Daniel Bengtsson: Utsiktens BK → GAIS
+- Musab Abdi Mohamud: Enköpings SK → Västerås SK
+- Lucas Sibelius: Varbergs BoIS → Västerås SK
+- Oskar Cotton: IK Oddevold → IF Brommapojkarna
+- El Hadji Fallou Faye: Enköpings SK → IF Brommapojkarna
+- Oskar Jarde: FC Stockholm Internazionale → IF Brommapojkarna
+- Elton Hedström: Ljungskile SK → IF Brommapojkarna
+- Hjalmar Åberg: Laholms FK → Halmstads BK
+- Theo Simpson: Forfar Athletic FC → Buckie Thistle FC
+- Måns Andersson: Laholms FK → Halmstads BK
+- Olle Johansson: Laholms FK → Halmstads BK
+- Albin Ahlstrand: Hässleholms IF → Halmstads BK
+- Vincent Johansson: Laholms FK → Halmstads BK
+- Alexander Hedén Lindskog: FBK Karlstad → Degerfors IF
+- Alexander Lindgren: Nordic United FC → Degerfors IF
+- Ziyad Salifu: FC Rosengård → Degerfors IF
+- Olle Leonardsson: FC Stockholm Internazionale → Degerfors IF
+- Noé Carrillo: Deportivo A Coruña → RC Deportivo Fabril
+- Andrija Milicevic: FK TSC Backa Topola U19 → FK TSC Backa Topola
+- Milos Soprenic: FK TSC Backa Topola U19 → FK TSC Backa Topola
+- Maksim Cavaric: FK TSC Backa Topola U19 → FK TSC Backa Topola
+- Andrija Milasinovic: FK TSC Backa Topola U19 → FK TSC Backa Topola
+- Luka Djurdjevic: FK TSC Backa Topola U19 → FK TSC Backa Topola
+- Stefan Tomovic: FK TSC Backa Topola U19 → FK TSC Backa Topola
+- Uros Mihailovic: FK TSC Backa Topola U19 → FK TSC Backa Topola
+- Viktor Becze: FK TSC Backa Topola U19 → FK TSC Backa Topola
+- Vahid Gicic: FK TSC Backa Topola U19 → FK TSC Backa Topola
+- Savo Radanovic: Red Star Belgrade U19 → Graficar Belgrad
+- Strahinja Baucal: Red Star Belgrade U19 → Graficar Belgrad
+- Ognjen Matanovic: Red Star Belgrade U19 → Graficar Belgrad
+- Dimitrije Saric: Red Star Belgrade U19 → Graficar Belgrad
+- Luka Avramovic: FK Spartak Subotica U19 → FK Spartak Subotica
+- Pedro Branco: FK Spartak Subotica U19 → FK Spartak Subotica
+- Strahinja Vasilic: FK Spartak Subotica U19 → FK Spartak Subotica
+- David Angelevski: FK Spartak Subotica U19 → FK Spartak Subotica
+- Nenad Miranovic: FK Spartak Subotica U19 → FK Spartak Subotica
+- Aleksandar Kahriman: FK Vozdovac U19 → FK Vozdovac
+- Filip Pavlovic: FK Vozdovac U19 → FK Vozdovac
+- Nikola Cejovic: FK Vozdovac U19 → FK Vozdovac
+- Ahmed Skrijelj: FK Vozdovac U19 → FK Vozdovac
+- Luka Maksimovic: FK Vozdovac U19 → FK Vozdovac
+- Mateo Kesikj: FK Jedinstvo Ub U19 → FK Jedinstvo Ub
+- Djordje Todoric: FK Jedinstvo Ub U19 → FK Jedinstvo Ub
+- Nenad Grujic: FK Jedinstvo Ub U19 → FK Jedinstvo Ub
+- Matija Simic: FK Jedinstvo Ub U19 → FK Jedinstvo Ub
+- Uros Damnjanovic: FK Jedinstvo Ub U19 → FK Jedinstvo Ub
+- Islam Mohammed Kpare: FK Jedinstvo Ub U19 → FK Jedinstvo Ub
+- Matija Budjevac: FK Jedinstvo Ub U19 → FK Jedinstvo Ub
+- Jakov Jovanovic: FK Jedinstvo Ub U19 → FK Jedinstvo Ub
+- Nikola Paunovic: FK Jedinstvo Ub U19 → FK Jedinstvo Ub
+- Mihajlo Grujic: FK Teleoptik Zemun U17 → FK Teleoptik Zemun
+- Paul Bachmann: TSV 1860 Munich → TSV 1860 München II
+- Stefan Musa: TSV 1860 Munich → TSV 1860 München II
+- Luca Scholl: TSV 1860 München U19 → TSV 1860 München II
+- Ludwig Estermann: TSV 1860 München U19 → TSV 1860 München II
+- Arda Efe: TSV 1860 München U19 → TSV 1860 München II
+- Edon Krasniqi: TSV 1860 München U19 → TSV 1860 München II
+- Jahi Osmani: TSV 1860 München U19 → TSV 1860 München II
+- Maximilian Riedelsberger: TSV 1860 München U19 → TSV 1860 München II
+- Oskar Lindemann: TSV 1860 München U19 → TSV 1860 München II
+- Mathew Collins: TSV 1860 Munich → TSV 1860 München II
+- Brahim Moumou: TSV 1860 Munich → TSV 1860 München II
+- Efe Karakoç: TSV 1860 München U19 → TSV 1860 München II
+- Paul Sturm: TSV 1860 München U19 → TSV 1860 München II
+- Valentin Bannert: TSV 1860 München U19 → TSV 1860 München II
+- Benedikt Börner: SV Darmstadt 98 → SV Darmstadt 98 II
+- Max Pfister: SV Darmstadt 98 → SV Darmstadt 98 II
+- Vadim Milyutin: FC Murom → Niva Dolbizno
+- Donato Distratto: Barletta 1922 → Teramo Calcio 1913
+- Paolo Beltrame: US Triestina → L'Aquila 1927
+- Daniel Barbatosta: Correggese Calcio 1948 → ASD K-Sport Montecchio
+- Noam Agmon: Hapoel Raanana → Maccabi Jaffa
+- Angelo Bonavolontà: Fidelis Andria 2018 → US Recanatese
+- Alessio Maccari: Foligno Calcio 1928 → Sporting Club Trestina
+- Davide Cipolletti: Teramo Calcio 1913 → Santegidiese 1948
+- Mauro Soldani: Fidelis Andria 2018 → Santegidiese 1948
+- Luca Trapani: Notaresco Calcio → Santegidiese 1948
+- Pablo Banegas: AC Mestre → Santegidiese 1948
+- Mursal Banse: Calcio Budoni → Pietralunghese
+- Souleymane Coulibaly: AC Nardò → Pietralunghese
+- Nikita Generalov: FC Nizhniy Novgorod II → FC Nizhniy Novgorod
+- Julian Fuest: SC Verl → SC Verl II
+- Aleksandr Novosad: FC Chelyabinsk-2 → FK Chelyabinsk
+- Daniil Plotnikov: Khimik Dzerzhinsk → Arsenal Tula
+- Mory Touré: Greifswalder FC → Greifswalder FC II
+- Andrey Ostrovskiy: Enisey 2 Krasnoyarsk → Enisey Krasnoyarsk
+- Vladislav Kravtsov: Enisey 2 Krasnoyarsk → Enisey Krasnoyarsk
+- Vladislav Lutashev: Enisey 2 Krasnoyarsk → Enisey Krasnoyarsk
+- Andrea Maran: Modena FC → Modena Primavera
+- Pietro Arnaboldi: Modena FC → Modena Primavera
+- Tito Fabbri: Modena FC → Modena Primavera
+- Treasure Egharevba: Modena FC → Modena Primavera
+- Lorenzo Mezzotero: UC Sampdoria → Sampdoria Primavera
+- Cristian Norelli: Cremonese Under 17 → Cremonese Primavera
+- Gabriel Herzuah: US Cremonese → Cremonese Primavera
+- Ludovico Costa: Venezia Under 17 → Venezia Primavera
+- Cesare Sommacal: AS Cittadella → Cittadella Primavera
+- Tommaso Tartaglia: Vicenza Under 17 → Vicenza Primavera
+- Elia Mondino: Südtirol Under 17 → Südtirol Primavera
+- Xavier Mina: Südtirol Under 17 → Südtirol Primavera
+- Jannik Leitner: Südtirol Under 17 → Südtirol Primavera
+- Thomas Nasso: Südtirol Under 17 → Südtirol Primavera
+- Mihai Puscasu: Mantova Under 17 → Mantova Primavera
+- Simon Schwarz: FK Pirmasens II → FK Pirmasens
+- Noah Stilb: FK Pirmasens II → FK Pirmasens
+- Benedikt Stratmann: FK Pirmasens II → FK Pirmasens
+- Till Decker: FK Pirmasens II → FK Pirmasens
+- Mateusz Pruchniewski: Lech Poznań → Lech Poznan II
+- Elias Etringer: SV 07 Elversberg → SV 07 Elversberg II
+- Matheo Graf: SV 07 Elversberg U19 → SV 07 Elversberg II
+- Marlon Ambos: SV 07 Elversberg U19 → SV 07 Elversberg II
+- Pietro Faccioli: Milan Under 18 → Milan Futuro
+- Cheveyo Balentien: AC Milan Primavera → Milan Futuro
+- Gabriele Borsa: Milan Under 17 → Milan Futuro
+- Antonio Gómez: Vigor Lamezia Calcio → Chievo Verona
+- Filippo Guerini: SC Ligorna 1922 → Pro Palazzolo
+- Davide Arras: Giulianova Calcio → Nibbiano & Valtidone
+- Mouna Dioh: USD Castellanzese 1921 → Virtus Ciserano Bergamo 1909
+- Hyun-woo Kim: Gimcheon Sangmu → Daejeon Hana Citizen
+- Deok-geun Lim: Gimcheon Sangmu → Daejeon Hana Citizen
+- Jin-seong Park: Gimcheon Sangmu → Daejeon Hana Citizen
+- In-gyun Kim: Gimcheon Sangmu → Daejeon Hana Citizen
+- Si-hyeon Gong: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
+- Ji-wan Jeon: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
+- Han-gyeol Lee: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
+- Dae-young Chung: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
+- Ju-hyeong Kim: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
+- Sang-myung Lee: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
+- Jin-woong Choi: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
+- Jae-bin Han: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
+- Su-hyung Kim: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
+- Jun-yeong Kim: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
+- Jeong-hyeok Seo: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
+- Seung-jun Hwang: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
+- Nam-ung Jang: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
+- Jun-hyuk Moon: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
+- Hyun-soo Woo: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
+- Geon-hee Lee: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
+- Tae-young Kim: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
+- Seung-min Han: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
+- Hee-byeok Kwak: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
+- Seok-jin Han: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
+- Hyun-min Park: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
+- Gyo-bin Koo: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
+- Hyun-seok Yoon: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
+- Chang-hoon Kim: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
+- Seung-min Um: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
+- Tae-hun An: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
+- Sang-woon Jeong: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
+- Jun-hwi Lim: Jeonbuk Hyundai Motors → Jeonbuk Hyundai Motors Reserves
+- Hui-gyun Lee: Ulsan HD FC → Gimcheon Sangmu
+- Kyeong-hyeon Min: Gimcheon Sangmu → Incheon United
+- David Djédjé: SC Bastia B → SC Bastia
+- Parfait Mandanda: SM Caen B → SM Caen
+- Tae-joon Park: Gimcheon Sangmu → Gwangju FC
+- Matisse Morville: US Orléans B → US Orléans
+- César Obongo: Dijon FCO → US Orléans
+- Belkacem Dali-Amar: US Orléans → SC Aubagne Air Bel
+- Kenan Jusic: Austria Vienna → Young Violets Austria Wien
+- Jonas Feddersen: Austria Vienna → Young Violets Austria Wien
+- Valentin Toifl: Austria Vienna → Young Violets Austria Wien
+- Wilhelm Vorsager: Austria Vienna → Young Violets Austria Wien
+- Daniel Nnodim: Austria Vienna → Young Violets Austria Wien
+- Romeo Mörth: Austria Vienna → Young Violets Austria Wien
+- Hasan Deshishku: Austria Vienna → Young Violets Austria Wien
+- Elias Lorenz: SK Sturm Graz → SK Sturm Graz II
+- Lukas Limbeck: Admira Wacker Panthers → Admira Wacker
+- Fabian Feiner: Admira Wacker Panthers → Admira Wacker
+- Enes Öztürk: Admira Wacker Panthers → Admira Wacker
+- Julian Juric: Admira Wacker Panthers → Admira Wacker
+- Sebastian Orgler: Admira Wacker Panthers → Admira Wacker
+- Tim Jagersberger: Admira Wacker Panthers → Admira Wacker
+- Denis Lorint: Admira Wacker Panthers → Admira Wacker
+- Riad Kadrija: Admira Wacker Panthers → Admira Wacker
+- Laurenz Orgler: Rapid Vienna → SK Rapid Wien II
+- Marcel Kurz: SKN St. Pölten Juniors → SKN St. Pölten
+- Erik Baranyai-Ulvestad: SKN St. Pölten Juniors → SKN St. Pölten
+- Julian Halmich: SKN St. Pölten Juniors → SKN St. Pölten
+- Yanis Traun: SKN St. Pölten Juniors → SKN St. Pölten
+- Patrizio Rupp: SKN St. Pölten Juniors → SKN St. Pölten
+- Marek Kolodziejczyk: SKN St. Pölten Juniors → SKN St. Pölten
+- Dorian-Peter Kasparek: SKN St. Pölten Juniors → SKN St. Pölten
+- Valentin Ferstl: SKN St. Pölten Juniors → SKN St. Pölten
+- David Schweinberger: SKN St. Pölten Juniors → SKN St. Pölten
+- Gabriel Beltrán: Club Necaxa U21 → Club Necaxa U19
+- Dylan Martínez: Club Necaxa U21 → Club Necaxa U19
+- Leroy Davis IV: Club Necaxa U21 → Club Necaxa U19
+- Leonardo Arvizo: Club Necaxa U21 → Club Necaxa U19
+- Santiago Lomelin: CF Monterrey U21 → CF Monterrey U19
+- Derek Hernández: CF Monterrey U21 → CF Monterrey U19
+- Sergio Larraga: CF Monterrey U21 → CF Monterrey U19
+- Milton Zaldívar: CF Monterrey U21 → CF Monterrey U19
+- Diego Ruiz: CF Monterrey U21 → CF Monterrey U19
+- Alfonso Arguelles: CF Monterrey U21 → CF Monterrey U19
+- Adán Sánchez: CF Monterrey U21 → CF Monterrey U19
+- Bryan Salazar: Tigres UANL U21 → Tigres UANL U19
+- Aldo Torres: Tigres UANL U21 → Tigres UANL U19
+- Diego Ramírez: Tigres UANL U21 → Tigres UANL U19
+- Bernhard Scherz: SKU Amstetten II → SKU Amstetten
+- Raphael Maierhofer: SKU Amstetten II → SKU Amstetten
+- Gabriel Sykora: SKU Amstetten II → SKU Amstetten
+- Jonas Ablinger: SKU Amstetten II → SKU Amstetten
+- Valentino Massimiani: SKU Amstetten II → SKU Amstetten
+- Yerevan Barrón: FC Juárez U21 → FC Juárez U19
+- Brayan Molina: FC Juárez U21 → FC Juárez U19
+- Paul Grandl: SKU Amstetten II → SKU Amstetten
+- Laurenz Lanthaler: SKU Amstetten II → SKU Amstetten
+- Maximilian Baumgartner: SKU Amstetten II → SKU Amstetten
+- Michael Oberwinkler: SKU Amstetten II → SKU Amstetten
+- Tolga Öztürk: SKU Amstetten II → SKU Amstetten
+- Felix Schönegger: SKU Amstetten II → SKU Amstetten
+- Nico Zellhofer: SKU Amstetten II → SKU Amstetten
+- Xavier Madrigal: FC Juárez U21 → FC Juárez U19
+- Emiliano Castañeda: CD Cruz Azul Hidalgo → CD Cruz Azul U19
+- Ian Zavala: CF Pachuca U21 → CF Pachuca U19
+- Jonatan Ramírez: CF Pachuca U21 → CF Pachuca U19
+- Yaro Martínez: CF Pachuca U21 → CF Pachuca U19
+- Erick Aguilar: Deportivo Guadalajara U21 → Deportivo Guadalajara U19
+- Gerson Gutiérrez: CD Tapatío → Deportivo Guadalajara U19
+- Guillermo Ortega: Puebla FC U21 → Puebla FC U19
+- Santiago Cruz: Puebla FC U21 → Puebla FC U19
+- Luis Chino: Atlético de San Luis U21 → Atlético de San Luis U19
+- Ángel Reyes: Atlético de San Luis U21 → Atlético de San Luis U19
+- Alberto Castillo: Club Tijuana U21 → Club Tijuana U19
+- José Manuel Sifuentes: Santos Laguna U21 → Santos Laguna U19
+- Álex Valencia: Querétaro FC U21 → Santos Laguna U19
+- Magnus Francisco López: Santos Laguna U21 → Santos Laguna U19
+- Diego Vargas: Deportivo Toluca U21 → Deportivo Toluca U19
+- Emilio Herrera: Deportivo Toluca U21 → Deportivo Toluca U19
+- José Estrada: Deportivo Toluca U21 → Deportivo Toluca U19
+- Maximiliano Coronado: Querétaro FC U21 → Querétaro FC U19
+- Luis Gutiérrez: Querétaro FC U21 → Querétaro FC U19
+- Emilio Albarran: Querétaro FC U21 → Querétaro FC U19
+- Miguel Montellano: Querétaro FC U21 → Querétaro FC U19
+- Guillermo Santana: UNAM Pumas U21 → UNAM Pumas U19
+- Jonathan Flores: UNAM Pumas U21 → UNAM Pumas U19
+- Diego Villaluz: UNAM Pumas U21 → UNAM Pumas U19
+- Julio Domínguez: UNAM Pumas U21 → UNAM Pumas U19
+- Jaime Obregón: UNAM Pumas U21 → UNAM Pumas U19
+- Luis Valencia: Atlas Guadalajara U21 → Atlas Guadalajara U19
+- Thomas Cereceres: Club León U21 → Club León U19
+- Alan Hernández: Club León U21 → Club León U19
+- Diego Galván: Club León U21 → Club León U19
+- Michael Corona: Club León U21 → Club León U19
+- Donovan Suárez: Club León U21 → Club León U19
+- Luis Rangel: Club León U21 → Club León U19
+- Issac Espinosa: Club León U21 → Club León U19
+- Karín Hernández: Club León U21 → Club León U19
+- Santiago Cisneros: Club León U21 → Club León U19
+- Ben Kieffer: SSV Jahn Regensburg → SSV Jahn Regensburg II
+- Zsombor Ráki: SSV Jahn Regensburg U19 → SSV Jahn Regensburg II
+- Besmir Bilali: SSV Jahn Regensburg U19 → SSV Jahn Regensburg II
+- Arian Dizdarevic: SSV Jahn Regensburg → SSV Jahn Regensburg II
+- Niklas Schicha: SSV Jahn Regensburg U19 → SSV Jahn Regensburg II
+- Tomislav Bagaric: FC Ingolstadt 04 → FC Ingolstadt 04 II
+- Felix Walther: FC Ingolstadt 04 U19 → FC Ingolstadt 04 II
+- Noel Lakatos: FC Ingolstadt 04 → FC Ingolstadt 04 II
+- Sejdo Durakov: FC Ingolstadt 04 → FC Ingolstadt 04 II
+- Alexander Meyer: FC Ingolstadt 04 U19 → FC Ingolstadt 04 II
+- Dmitriy Shalenko: Akademia FC Krasnodar U17 → FC Krasnodar II
+- Efim Burkin: FC Krasnodar → FC Krasnodar II
+- Eldar Guseynov: FC Krasnodar → FC Krasnodar II
+- Amir Musaev: Zenit St. Petersburg → Zenit St. Petersburg II
+- Artem Lisovskiy: Akademia Dynamo Moscow U17 → Dynamo Moscow II
+- Daniil Golovskoy: Akademia Dynamo Moscow U17 → Dynamo Moscow II
+- Ivan Zhunaev: Akademia Dynamo Moscow U17 → Dynamo Moscow II
+- Leonid Salikhov: Akademia CSKA Moscow U17 → CSKA Moscow II
+- Ivan Makarov: Akademia Rodina Moskau U17 → Rodina Moscow II
+- Denis Avdeev: Akademia Lokomotiv Moskau U17 → Lokomotiv Moscow II
+- Mikhail Zoina: Akademia Lokomotiv Moskau U17 → Lokomotiv Moscow II
+- Matvey Minets: Akademia Lokomotiv Moskau U17 → Lokomotiv Moscow II
+- Azamat Tebiev: Akademia FC Rostov U16 → FC Rostov II
+- Valeriy Gorbach: FC Rostov Academy U17 → FC Rostov II
+- Timur Aduev: FC Rostov Academy U17 → FC Rostov II
+- Ilya Tuniev: FC Rostov Academy U17 → FC Rostov II
+- Eduard Akopyan: FC Rostov Academy U17 → FC Rostov II
+- Ivan Meriakri: Akademia Spartak Moscow U17 → Spartak Moskow II
+- Maksim Prokopjev: Akademia Spartak Moscow U17 → Spartak Moskow II
+- Nikita Zakharov: Akademia Spartak Moscow U17 → Spartak Moskow II
+- Semen Chukhleb: Akademia Spartak Moscow U17 → Spartak Moskow II
+- Marat Shayakhmetov: Akademia Spartak Moscow U17 → Spartak Moskow II
+- Fedor Vinokurenkov: Akademia Spartak Moscow U17 → Spartak Moskow II
+- Vladimir Pavlov: Akademia Spartak Moscow U17 → Spartak Moskow II
+- Ruslan Bystritskiy: Akademia Spartak Moskau U16 → Spartak Moskow II
+- Artem Kozub: Akademia Rubin Kazan U17 → Rubin Kazan II
+- Duncan Lindhout: Sparta Rotterdam U19 → Sparta Rotterdam U21
+- Marlon Silva Neves: Sparta Rotterdam U19 → Sparta Rotterdam U21
+- Rasul Guseynov: FC Murom → Mashuk-KMV Pyatigorsk
+- Aleksandr Lazarev: Rodina Moscow II → Rodina 2 Moscow
+- Aleksandr Andreev: Rodina-3 Moscow → Rodina 2 Moscow
+- Magomed Omarov: Rodina Moscow II → Rodina 2 Moscow
+- Ivan Vozrastov: Rodina Moscow II → Rodina 2 Moscow
+- Georgiy Natabashvili: FC Murom → Alania Vladikavkaz
+- Ibuki Vincent Junior Ejike: Sagan Tosu → Sagan Tosu U18
+- Riku Izawa: Sagan Tosu → Sagan Tosu U18
+- Takezo Fujikawa: Avispa Fukuoka → Avispa Fukuoka U18
+- Shohei Takemoto: Avispa Fukuoka → Avispa Fukuoka U18
+- Hikaru Maeda: Avispa Fukuoka → Avispa Fukuoka U18
+- Hinata Nishino: Júbilo Iwata → Júbilo Iwata U18
+- Nikita Rozhkov: FC Murom → Dinamo Vladivostok
+- Kento Nishioka: Júbilo Iwata → Júbilo Iwata U18
+- Yuma Okuda: Júbilo Iwata → Júbilo Iwata U18
+- Vladislav Dolzhenko: Khimik Dzerzhinsk → Amkar Perm
+- Chisom Taichi Odeike: Nagoya Grampus → Nagoya Grampus U18
+- Yuzo Takeuchi: Nagoya Grampus → Nagoya Grampus U18
+- Vladislav Ignatenko: FC Murom → Amkar Perm
+- Sakuto Fukaya: Nagoya Grampus → Nagoya Grampus U18
+- Rekuto Shiraogawa: Nagoya Grampus → Nagoya Grampus U18
+- Egor Teterlev: FC Murom → Dinamo Bryansk
+- Gabriel Beltrán: Club Necaxa U21 → Club Necaxa U19
+- Dylan Martínez: Club Necaxa U21 → Club Necaxa U19
+- Leroy Davis IV: Club Necaxa U21 → Club Necaxa U19
+- Yuma Nobata: Gamba Osaka → Gamba Osaka U18
+- Kaita Maruoka: Gamba Osaka → Gamba Osaka U18
+- Yuya Yokoi: Gamba Osaka → Gamba Osaka U18
+- Israel Tello: Club Necaxa → Club Necaxa U19
+- Leonardo Arvizo: Club Necaxa U21 → Club Necaxa U19
+- Santiago Lomelin: CF Monterrey U21 → CF Monterrey U19
+- Derek Hernández: CF Monterrey U21 → CF Monterrey U19
+- Sergio Larraga: CF Monterrey U21 → CF Monterrey U19
+- Kosuke Murata: Gamba Osaka → Gamba Osaka U18
+- Yoshiki Fujimoto: Gamba Osaka → Gamba Osaka U18
+- Milton Zaldívar: CF Monterrey U21 → CF Monterrey U19
+- Diego Ruiz: CF Monterrey U21 → CF Monterrey U19
+- Adel Sorokin: Dynamo Moscow II → Dynamo 2 Moscow
+- Aleksandr Shirov: Dynamo Moscow II → Dynamo 2 Moscow
+- Egor Lemkin: Dynamo Moscow II → Dynamo 2 Moscow
+- Danil Avramenko: Dynamo Moscow II → Dynamo 2 Moscow
+- Arseniy Khvalko: Dynamo Moscow II → Dynamo 2 Moscow
+- Ivan Lisovskiy: Dynamo Moscow II → Dynamo 2 Moscow
+- Arata Okamoto: Gamba Osaka → Gamba Osaka U18
+- Alfonso Arguelles: CF Monterrey U21 → CF Monterrey U19
+- Adán Sánchez: CF Monterrey U21 → CF Monterrey U19
+- Bryan Salazar: Tigres UANL U21 → Tigres UANL U19
+- Islam Dashdemirov: Dynamo Moscow II → Dynamo 2 Moscow
+- Andrey Mikhaylenko: Dynamo Moscow II → Dynamo 2 Moscow
+- Vladislav Stepanov: Dynamo Moscow II → Dynamo 2 Moscow
+- Vyacheslav Yarosh: Dynamo Moscow II → Dynamo 2 Moscow
+- Aldo Torres: Tigres UANL U21 → Tigres UANL U19
+- Diego Ramírez: Tigres UANL U21 → Tigres UANL U19
+- Yerevan Barrón: FC Juárez U21 → FC Juárez U19
+- Brayan Molina: FC Juárez U21 → FC Juárez U19
+- Xavier Madrigal: FC Juárez U21 → FC Juárez U19
+- Emiliano Castañeda: CD Cruz Azul Hidalgo → CD Cruz Azul U19
+- Ian Zavala: CF Pachuca U21 → CF Pachuca U19
+- Jonatan Ramírez: CF Pachuca U21 → CF Pachuca U19
+- Yaro Martínez: CF Pachuca U21 → CF Pachuca U19
+- Erick Aguilar: Deportivo Guadalajara U21 → Deportivo Guadalajara U19
+- Gerson Gutiérrez: CD Tapatío → Deportivo Guadalajara U19
+- Leedo Morii: Sanfrecce Hiroshima → Sanfrecce Hiroshima U18
+- Hiroto Ota: Sanfrecce Hiroshima → Sanfrecce Hiroshima U18
+- Rento Noguchi: Sanfrecce Hiroshima → Sanfrecce Hiroshima U18
+- Guillermo Ortega: Puebla FC U21 → Puebla FC U19
+- Santiago Cruz: Puebla FC U21 → Puebla FC U19
+- Minato Hara: Sanfrecce Hiroshima → Sanfrecce Hiroshima U18
+- Narumi Takahashi: Sanfrecce Hiroshima → Sanfrecce Hiroshima U18
+- Luis Chino: Atlético de San Luis U21 → Atlético de San Luis U19
+- Ángel Reyes: Atlético de San Luis U21 → Atlético de San Luis U19
+- Alberto Castillo: Club Tijuana U21 → Club Tijuana U19
+- José Manuel Sifuentes: Santos Laguna U21 → Santos Laguna U19
+- Álex Valencia: Querétaro FC U21 → Santos Laguna U19
+- Magnus Francisco López: Santos Laguna U21 → Santos Laguna U19
+- Diego Vargas: Deportivo Toluca U21 → Deportivo Toluca U19
+- Emilio Herrera: Deportivo Toluca U21 → Deportivo Toluca U19
+- José Estrada: Deportivo Toluca U21 → Deportivo Toluca U19
+- Maximiliano Coronado: Querétaro FC U21 → Querétaro FC U19
+- Luis Gutiérrez: Querétaro FC U21 → Querétaro FC U19
+- Emilio Albarran: Querétaro FC U21 → Querétaro FC U19
+- Miguel Montellano: Querétaro FC U21 → Querétaro FC U19
+- Guillermo Santana: UNAM Pumas U21 → UNAM Pumas U19
+- Jonathan Flores: UNAM Pumas U21 → UNAM Pumas U19
+- Diego Villaluz: UNAM Pumas U21 → UNAM Pumas U19
+- Julio Domínguez: UNAM Pumas U21 → UNAM Pumas U19
+- Jaime Obregón: UNAM Pumas U21 → UNAM Pumas U19
+- Luis Valencia: Atlas Guadalajara U21 → Atlas Guadalajara U19
+- Thomas Cereceres: Club León U21 → Club León U19
+- Alan Hernández: Club León U21 → Club León U19
+- Diego Galván: Club León U21 → Club León U19
+- Michael Corona: Club León U21 → Club León U19
+- Donovan Suárez: Club León U21 → Club León U19
+- Luis Rangel: Club León U21 → Club León U19
+- Issac Espinosa: Club León U21 → Club León U19
+- Karín Hernández: Club León U21 → Club León U19
+- Santiago Cisneros: Club León U21 → Club León U19
+- Félix Triñanes: Club Sportivo 2 de Mayo → Deportes Temuco
+- Jacopo Castellan: FC Calvi Noale → Calcio Sandonà
+- Emanuele Bartoli: USD Sestri Levante 1919 → Calcio Sandonà
+- Octavio Casalongue: Vigor Lamezia Calcio → FC Obermais
+- Emmanuel Ochoa: CD Cruz Azul → CD Cruz Azul Hidalgo
+- Ard Ragnar Sundal: Sogndal IL → Sogndal IL II
+- Emil Lunde Hillestad: Sogndal IL → Sogndal IL II
+- Elias Flo: Sogndal IL → Sogndal IL II
+- Ivan Sorokin: Spartak 2 Moscow → Spartak Moscow
+- Pavel Polekh: Spartak 2 Moscow → Spartak Moscow
+- Karim Madrakhimov: FC Rostov 2 → FC Rostov
+- Kirill Cheburakov: FC Rostov 2 → FC Rostov
+- Ivan Ivashchenko: FC Orenburg-2 → FC Orenburg
+- Mikhail Pykhcheev: FC Orenburg-2 → FC Orenburg
+- Omar Minatulaev: FC Orenburg-2 → FC Orenburg
+- Devin Gregoraci: SSV Vorsfelde → SSV Vorsfelde II
+- Leander Borchers: SSV Vorsfelde → SSV Vorsfelde II
+- Savo Radanovic: Red Star Belgrade U19 → Red Star Belgrade
+- Matej Strika: Graficar Belgrad → Red Star Belgrade
+- Andrej Sibinovic: Red Star Belgrade U19 → Red Star Belgrade
+- Dimitrije Saric: Red Star Belgrade U19 → Red Star Belgrade
+- Vojin Marinkovic: FK Teleoptik Zemun → FK Partizan Belgrade
+- Dusan Makevic: FK Teleoptik Zemun → FK Partizan Belgrade
+- Dusan Jovanovic: FK Teleoptik Zemun → FK Partizan Belgrade
+- Matija Ninic: FK Teleoptik Zemun → FK Partizan Belgrade
+- Vukasin Davidov: FK Vojvodina Novi Sad U19 → FK Vojvodina Novi Sad
+- Andrej Pivas: OFK Vrsac → FK Vojvodina Novi Sad
+- Jovan Ostojic: FK Vojvodina Novi Sad U19 → FK Vojvodina Novi Sad
+- Novak Gojkov: OFK Vrsac → FK Vojvodina Novi Sad
+- Vuk Barlov: OFK Beograd U19 → OFK Beograd
+- Leon Ivanovic: OFK Beograd U19 → OFK Beograd
+- Jovan Mrvaljevic: OFK Beograd U19 → OFK Beograd
+- Aleksa Vasilic: OFK Beograd U19 → OFK Beograd
+- Jovan Miladinovic: FK Bor 1919 → FK Zeleznicar Pancevo
+- Stefan Mitrovic: FK Smederevo 1924 → FK Zeleznicar Pancevo
+- Nemanja Zaric: FK Smederevo 1924 → FK Zeleznicar Pancevo
+- Strahinja Andjelic: FK Čukarički U19 → FK Cukaricki
+- Veljko Zuric: FK Čukarički U19 → FK Cukaricki
+- Nemanja Mirkovic: FK Čukarički U19 → FK Cukaricki
+- Mateja Prokopijevic: FK Čukarički U19 → FK Cukaricki
+- Lucas Lavagnino: Real Valladolid CF → Real Valladolid Promesas
+- Andrej Ilic: FK Čukarički U19 → FK Cukaricki
+- Nebojsa Grujic: FK Čukarički U19 → FK Cukaricki
+- Danilo Fekete: FK Čukarički U19 → FK Cukaricki
+- Mateo Maravic: FK Čukarički U19 → FK Cukaricki
+- Haris Alic: FK Novi Pazar U19 → FK Novi Pazar
+- Bakir Bilalovic: FK Novi Pazar U19 → FK Novi Pazar
+- Hamad Sacirovic: FK Novi Pazar U19 → FK Novi Pazar
+- Ahmed Ljajic: FK Novi Pazar U19 → FK Novi Pazar
+- Matej Pribisic: FK IMT Belgrad U19 → FK IMT Belgrad
+- Andrej Milanovic: FK IMT Belgrad U19 → FK IMT Belgrad
+- Blagoje Uzunovski: FK IMT Belgrad U19 → FK IMT Belgrad
+- Tadija Cojic: FK IMT Belgrad U19 → FK IMT Belgrad
+- Djordje Radivojevic: FK IMT Belgrad U19 → FK IMT Belgrad
+- Aleksa Mitic: FK IMT Belgrad U19 → FK IMT Belgrad
+- Lazar Cvijetic: FK IMT Belgrad U19 → FK IMT Belgrad
+- Daniel Aghahowa: FK IMT Belgrad U19 → FK IMT Belgrad
+- Aleksa Milosevic: FK Mladost Lucani U19 → FK Mladost Lucani
+- Nenad Radic: FK Mladost Lucani U19 → FK Mladost Lucani
+- Jagos Djurkovic: FK Mladost Lucani U19 → FK Mladost Lucani
+- David Djokic: FK Mladost Lucani U19 → FK Mladost Lucani
+- Ognjen Alempijevic: FK Borac 1926 Cacak → FK Mladost Lucani
+- Ryan Roberto: Shakhtar Donetsk U21 → Shakhtar Donetsk
+- Roman Salenko: Dynamo Kyiv U21 → Dynamo Kyiv
+- Vitaliy Lobko: Dynamo Kyiv U21 → Dynamo Kyiv
+- Yaroslav Protsenko: FC Kharkiv U21 → FC Kharkiv
+- Matviy Panchenko: FC Kharkiv U21 → FC Kharkiv
+- Cauan Baptistella: FC Kharkiv U21 → FC Kharkiv
+- Kirill Samoylenko: LNZ Cherkasy U21 → LNZ Cherkasy
+- Bogdan Slyubyk: LNZ Cherkasy U21 → LNZ Cherkasy
+- Andriy Kitela: LNZ Cherkasy U21 → LNZ Cherkasy
+- Myroslav Donyk: LNZ Cherkasy U21 → LNZ Cherkasy
+- Yegor Tverdokhlib: LNZ Cherkasy U21 → LNZ Cherkasy
+- Yuriy Kokodynyak: Karpaty Lviv U21 → Karpaty Lviv
+- Ivan Chaban: Karpaty Lviv U21 → Karpaty Lviv
+- Oleksandr Dyedov: Karpaty Lviv U21 → Karpaty Lviv
+- Artem Serdyuk: Zorya Lugansk U21 → Zorya Lugansk
+- Vladyslav Shershen: Kolos Kovalivka U21 → Kolos Kovalivka
+- Vitaliy Katrych: Kolos Kovalivka U21 → Kolos Kovalivka
+- Daniil Denysenko: Kolos Kovalivka U21 → Kolos Kovalivka
+- Oleksiy Bezruchuk: Kolos Kovalivka U21 → Kolos Kovalivka
+- Jussi Mynttinen: Lahden Reipas → FC Lahti U18
+- Hermanni Nykänen: Lahden Reipas → FC Lahti U18
+- Miika Vatanen: Lahden Reipas → FC Lahti U18
+- Leevi Järvinen: Lahden Reipas → FC Lahti U18
+- Emeraude Ndabawedje: Lahden Reipas → FC Lahti U18
+- Oliver Helttunen: Lahden Reipas → FC Lahti U18
+- Eliel Salmensuu: Lahden Reipas → FC Lahti U18
+- Lauri Koski: Grankulla IFK → Grankulla IFK U18
+- Vitaliy Gorin: Epitsentr Kamyanets-Podilskyi U21 → Epitsentr Kamyanets-Podilskyi
+- Sisu Saarinen: Grankulla IFK II → Grankulla IFK U18
+- Pavlo Stefanyuk: Veres Rivne U21 → NK Veres Rivne
+- Danyil Checher: Veres Rivne U21 → NK Veres Rivne
+- Andrey: Veres Rivne U21 → NK Veres Rivne
+- Pavlo Bagriy: Veres Rivne U21 → NK Veres Rivne
+- David Niyo: Veres Rivne U21 → NK Veres Rivne
+- Emil Frondelius: Grankulla IFK → Grankulla IFK U18
+- Samuel Tuuva: Grankulla IFK → Grankulla IFK U18
+- Topias Kärkkäinen: Grankulla IFK II → Grankulla IFK U18
+- Adam Alomari: Grankulla IFK → Grankulla IFK U18
+- Joni Mustalampi: Grankulla IFK → Grankulla IFK U18
+- Guilherme Bahia: Veres Rivne U21 → NK Veres Rivne
+- Alagie Wally: Veres Rivne U21 → NK Veres Rivne
+- Anton Vydrych: Veres Rivne U21 → NK Veres Rivne
+- Sergiy Korniychuk: Chornomorets Odesa U21 → Chornomorets Odesa
+- Oleksiy Gusev: Chornomorets Odesa U21 → Chornomorets Odesa
+- Vitaliy Faraseyenko: Chornomorets Odesa U21 → Chornomorets Odesa
+- Artur Avagimyan: Chornomorets Odesa U21 → Chornomorets Odesa
+- Jerry Yoka: Chornomorets Odesa U21 → Chornomorets Odesa
+- Musa Hietakangas: FC Honka → FC Honka U18
+- Casper Langhoff: FC Honka → FC Honka U18
+- Oleksandr Domolega: Livyi Bereg Kyiv U21 → Livyi Bereg Kyiv
+- Veikko Karppinen: FC Honka → FC Honka U18
+- Daniel Vadell: FC Honka → FC Honka U18
+- Mustafa Mahmood: FC Honka → FC Honka U18
+- Veikka Koistinen: FC Honka → FC Honka U18
+- Ivan Kotukha: Livyi Bereg Kyiv U21 → Livyi Bereg Kyiv
+- Vitaliy Tishchenko: Livyi Bereg Kyiv U21 → Livyi Bereg Kyiv
+- Anton Ljungqvist: Ilves Tampere II → Ilves Tampere U18
+- Miska Laaksonen: Ilves Tampere II → Ilves Tampere U18
+- Elias Veijonen: Ilves Tampere II → Ilves Tampere U18
+- Touko Vento: Ilves Tampere II → Ilves Tampere U18
+- Aaro Salo: Ilves Tampere II → Ilves Tampere U18
+- Niilo Kyllönen: Ilves Tampere II → Ilves Tampere U18
+- Roman Geresh: Livyi Bereg Kyiv U21 → Livyi Bereg Kyiv
+- Mykhaylo Kulyk: FC Kudrivka U21 → FC Kudrivka
+- Demyan Yesin: FC Kudrivka U21 → FC Kudrivka
+- Rasmus Halonen: Ilves Tampere II → Ilves Tampere U18
+- Aaro Sinkkilä: Ilves Tampere II → Ilves Tampere U18
+- Viljami Valkealahti: Ilves Tampere II → Ilves Tampere U18
+- Valtteri Lehtomäki: Ilves Tampere II → Ilves Tampere U18
+- Rasmus Rautavirta: Ilves Tampere II → Ilves Tampere U18
+- Luka Lehtonen: Ilves Tampere II → Ilves Tampere U18
+- Oleksandr Yushchenko: FC Kudrivka U21 → FC Kudrivka
+- Anton Demchenko: FC Kudrivka U21 → FC Kudrivka
+- Jaapo Antila: Vaasan Palloseura II → Vaasan Palloseura U18
+- Walter Berts: Vaasan Palloseura II → Vaasan Palloseura U18
+- Aleksi Ahonen: Vaasan Palloseura II → Vaasan Palloseura U18
+- Alexander Wik: Vaasan Palloseura II → Vaasan Palloseura U18
+- Carsten Mutiganda: Sporting Kristina → Vaasan Palloseura U18
+- Lari Piiroinen: Vaasan Palloseura II → Vaasan Palloseura U18
+- Arttu Matilainen: Vaasan Palloseura II → Vaasan Palloseura U18
+- Oskar Sparv: Vaasan Palloseura II → Vaasan Palloseura U18
+- Aaro Lakso: Vaasan Palloseura II → Vaasan Palloseura U18
+- Filip Särs: Sporting Kristina → Vaasan Palloseura U18
+- Dustin Fritz: TSG Balingen → TSG Balingen II
+- Samuel Schneider: TSG Balingen → TSG Balingen II
+- Silas Bader: TSG Balingen → TSG Balingen II
+- Noel Feher: TSG Balingen → TSG Balingen II
+- Theofanis Bakoulas: Olympiacos Piraeus B → Olympiacos Piraeus
+- Christos Filis: Olympiacos Piraeus B → Olympiacos Piraeus
+- Christos Gitonas: Panathinaikos U19 → Panathinaikos
+- Vasilios Lavdas: Panathinaikos U19 → Panathinaikos
+- Panagiotis Biniaris: Panathinaikos U19 → Panathinaikos
+- Iason Nebis: Panathinaikos U19 → Panathinaikos
+- Dimitrios Monastirlis: PAOK Thessaloniki B → PAOK Thessaloniki
+- Dimitrios Bataoulas: PAOK Thessaloniki B → PAOK Thessaloniki
+- Georgios Kosidis: PAOK Thessaloniki B → PAOK Thessaloniki
+- Dimitrios Tsopouroglou: PAOK Thessaloniki B → PAOK Thessaloniki
+- Dimitrios Berdos: PAOK Thessaloniki B → PAOK Thessaloniki
+- Zois Karargyris: AEK Athens U19 → AEK Athens
+- Matar Thiam: Aris Thessaloniki U19 → Aris Thessaloniki
+- Christos Kamtsis: Aris Thessaloniki U19 → Aris Thessaloniki
+- Sarafianos Papasarafianos: Aris Thessaloniki U19 → Aris Thessaloniki
+- Konstantinos Charoupas: Aris Thessaloniki U19 → Aris Thessaloniki
+- Konstantinos Lagoudakis: OFI Crete U19 → OFI Crete
+- Pavlos Kenourgiakis: OFI Crete U19 → OFI Crete
+- Emmanouil Chnaris: OFI Crete U19 → OFI Crete
+- Athanasios Sitmalidis: OFI Crete U19 → OFI Crete
+- Mohamed Ndiaye: Levadiakos U19 → Levadiakos
+- Petros Tsagdis: Atromitos Athens U19 → Atromitos Athens
+- Anastasios Kotsis: Atromitos Athens U19 → Atromitos Athens
+- Vangelis Paliouras: Atromitos Athens U19 → Atromitos Athens
+- Fabio Refatllari: Volos FC U19 → Volos FC
+- Alexandros Garavelas: Volos FC U19 → Volos FC
+- Efthymios Papazois: Panetolikos U19 → Panetolikos
+- Endri Goxhaj: Panetolikos U19 → Panetolikos
+- Aristidis Albanis: Panetolikos U19 → Panetolikos
+- Vasilios Chatziemmanouil: Asteras Aktor B → Asteras Aktor
+- Theofilos Kakadiaris: Asteras Aktor B → Asteras Aktor
+- Konstantinos Pomonis: Asteras Aktor B → Asteras Aktor
+- Matias Zogu: Asteras Aktor B → Asteras Aktor
+- Pavlos Varelas: Kalamata FC U19 → Kalamata FC
+- Vasil Kaymakanov: CSKA Sofia → CSKA Sofia II
+- Loukas Stamellos: Kifisia FC U19 → Kifisia FC
+- Georgios Zygouras: Kifisia FC U19 → Kifisia FC
+- Kieran Barbara: Mqabba FC → Gudja United FC
+- Delvion Da Cruz-Mufuma: Holzwickeder SC → FC Roj Dortmund
+- Zurabi Adeishvili: FC Mgarr United → St. Andrews FC
+- Nikolas Horinek: FC Banik Ostrava U19 → FC Banik Ostrava B
+- Myroslav Babyak: Kisvárda FC → Kazincbarcikai SC
+- Gennadiy Szikszai: Kisvárda FC → Kazincbarcikai SC
+- Pascal Okoronkwo: Kisvárda FC → Kazincbarcikai SC
+- György Ottucsák: Vasas FC → Mezőkövesd Zsóry FC
+- Patrik Kovács: Vasas FC → Mezőkövesd Zsóry FC
+- Elias Barteska: Slezsky FC Opava U19 → Slezsky FC Opava
+- Krisztián László: MTK Budapest → Kozármisleny FC
+- Noel Csorba: ETO FC → FC Ajka
+- Ádám Décsy: ETO FC → FC Ajka
+- Dániel Radnóti: Ferencvárosi TC → Soroksár SC
+- Csongor Lakatos: Ferencvárosi TC → Soroksár SC
+- Ádám Bagi: Ferencvárosi TC → Soroksár SC
+- Szilárd Szabó: Ferencvárosi TC → Soroksár SC
+- Benjámin Gólik: Ferencvárosi TC → Soroksár SC
+- Bálint Tuska: Debreceni VSC → Karcagi SC
+- Dénes Szakál: Debreceni VSC → Karcagi SC
+- Máté Kohut: Debreceni VSC → Karcagi SC
+- János Galambos: Paksi FC → Szentlőrinc SE
+- Mirkó Bozó: Puskás Akadémia FC → Aqvital FC Csákvár
+- Barna Pál: Puskás Akadémia FC → Aqvital FC Csákvár
+- Bence Somfalvi: Puskás Akadémia FC → Aqvital FC Csákvár
+- Kevin Mondovics: Puskás Akadémia FC → Aqvital FC Csákvár
+- Máté Rózsa: Zalaegerszegi TE FC → FC Nagykanizsa
+- Zétény Garai: Zalaegerszegi TE FC → FC Nagykanizsa
+- Jude Madaki: Zalaegerszegi TE FC → FC Nagykanizsa
+- Máté Kiss: Zalaegerszegi TE FC → FC Nagykanizsa
+- Samuel Burakovsky: Östers IF → FK Bodø/Glimt
+- Vetle Auklend: Viking FK II → Viking FK
+- Markus Haaland: BK Häcken → SK Brann
+- Louis Van Aubel: KAS Eupen → KAS Eupen U23
+- Diego Baudon: KAS Eupen → KAS Eupen U23
+- Sacha Bescond: KAS Eupen → KAS Eupen U23
+- Victor Tihon: KAS Eupen → KAS Eupen U23
+- Øystein Norheim: Tromsø IL II → Tromsø IL
+- Raphael Di Matteo: KAS Eupen → KAS Eupen U23
+- Jaden Malhage: KAS Eupen → KAS Eupen U23
+- Matteo Filorizzo: KAS Eupen → KAS Eupen U23
+- Aleksander Elvebu: Tromsø IL II → Tromsø IL
+- Viktor Ekblom: Örgryte IS → Tromsø IL
+- Bop Guèye: Sarpsborg 08 FF II → Sarpsborg 08 FF
+- Alf Lukas Grønneberg: Sandefjord Fotball II → Sandefjord Fotball
+- Robin Dzabic: Degerfors IF → Sandefjord Fotball
+- Elias Jemal: IFK Norrköping → Sandefjord Fotball
+- Stefan Hagerup: Lillestrøm SK II → Lillestrøm SK
+- Seun Akanji: Lillestrøm SK II → Lillestrøm SK
+- Magnus Rugland Ree: Bryne FK → Aalesunds FK
+- Janek Reetz: FSV 63 Luckenwalde → FSV 63 Luckenwalde II
+- Alexander Ordal: Vålerenga Fotball II → Vålerenga Fotball Elite
+- Mario Gomes: Vålerenga Fotball II → Vålerenga Fotball Elite
+- Even Forcha: Vålerenga Fotball II → Vålerenga Fotball Elite
+- Mohamed el Fezani: Vålerenga Fotball II → Vålerenga Fotball Elite
+- Lorents Apold-Aasen: Vålerenga Fotball II → Vålerenga Fotball Elite
+- Eron Gojani: GIF Sundsvall → Hamarkameratene
+- Marko Vuckovic: KFUM-Kameratene Oslo II → KFUM-Kameratene Oslo
+- Isaiah Skovsgaard: KFUM-Kameratene Oslo II → KFUM-Kameratene Oslo
+- Iason Georgakopoulos: Olympiacos Piraeus B → Olympiacos Piraeus U19
+- Anastasios Kabagiovanis: Olympiacos Piraeus B → Olympiacos Piraeus U19
+- Nikolaos Avramoulis: Olympiacos Piraeus B → Olympiacos Piraeus U19
+- Vasilios Karkatsalis: Olympiacos Piraeus B → Olympiacos Piraeus U19
+- Georgios Siozios: Olympiacos Piraeus B → Olympiacos Piraeus U19
+- Theodoros Venetis: Olympiacos Piraeus B → Olympiacos Piraeus U19
+- Christos Kapellas: Olympiacos Piraeus B → Olympiacos Piraeus U19
+- Petros Kolokotronis: Olympiacos Piraeus B → Olympiacos Piraeus U19
+- Efstathios Beleris: PAOK Thessaloniki B → PAOK Thessaloniki U19
+- Konstantinos Toursounidis: PAOK Thessaloniki B → PAOK Thessaloniki U19
+- Mohamed Yassine Azzouz: PAOK Thessaloniki B → PAOK Thessaloniki U19
+- Vangelis Gravvanis: PAOK Thessaloniki B → PAOK Thessaloniki U19
+- Ianis Dobrescu: Asteras Aktor B → Asteras Aktor U19
+- Bjarne Schneider: SC Weiche Flensburg 08 → SC Weiche Flensburg 08 II
+- Daniel Schaen: SC Weiche Flensburg 08 → SC Weiche Flensburg 08 II
+- Ulises Ojeda: Unión Española → Deportes Concepción
+- Jesse Bisiwu: FC Barcelona → FC Barcelona Atlètic
+- Hamza Abdelkarim: FC Barcelona → FC Barcelona Atlètic
+- Mauro Furtado: Girona FC → Girona FC B
+- Unai Santos: CA Osasuna → CA Osasuna Promesas
+- Prince Chinedu: UD Logroñés → UD Logroñés Promesas
+- Oskars Likas: Skanstes SK U19 → FK Metta
+- Daniels Petersons: Skanstes SK U19 → FK Metta
+- Kehinde Abdulraheem: Skanstes SK U19 → FK Metta
+- Toms Petrovics: SK Super Nova → SK Super Nova II
+- Alens Grikovs: SK Super Nova → SK Super Nova II
+- Georgijs Bombans: SK Super Nova → SK Super Nova II
+- Aram Baghdasaryan: SK Super Nova → SK Super Nova II
+- Marcis Kazainis: Riga FC → Riga FC II
+- Eriks Maurs-Boks: Riga FC → Riga FC II
+- Alekss Kuprins: FK Tukums 2000 → FK Tukums 2000 II
+- Karlis Jansons: FK Tukums 2000 U19 → FK Tukums 2000 II
+- Yegor Kulyk: FK Tukums 2000 U19 → FK Tukums 2000 II
+- Valters Vaza: FK Tukums 2000 U19 → FK Tukums 2000 II
+- Kristaps Uzis: FK Tukums 2000 → FK Tukums 2000 II
+- Aksels Maulins: FK Tukums 2000 U19 → FK Tukums 2000 II
+- Sora Masuda: FK Tukums 2000 U19 → FK Tukums 2000 II
+- Eduards Mamis: FK Tukums 2000 U19 → FK Tukums 2000 II
+- Janis Francbergs: FK Tukums 2000 U19 → FK Tukums 2000 II
+- Martins Abolins: FK Tukums 2000 U19 → FK Tukums 2000 II
+- Daniels Kaira: FK Tukums 2000 U19 → FK Tukums 2000 II
+- Marko Kere: FK Tukums 2000 U19 → FK Tukums 2000 II
+- Janis Grinfogels: FK Tukums 2000 U19 → FK Tukums 2000 II
+- Rauls Steponavicus: FK Tukums 2000 U19 → FK Tukums 2000 II
+- Haralds Kolesnikovics: FK Tukums 2000 U19 → FK Tukums 2000 II
+- Alekss Vanags: FK Tukums 2000 U19 → FK Tukums 2000 II
+- Ilja Atligins: FK Tukums 2000 → FK Tukums 2000 II
+- Alekss Petrovskis: FK Tukums 2000 U19 → FK Tukums 2000 II
+- Markuss Ivanovs: FK Tukums 2000 U19 → FK Tukums 2000 II
+- Andrejs Karpekins: JDFS Alberts U19 → JDFS Alberts
+- Amin Mukaev: JFK Ventspils U19 → JFK Ventspils
+- Marats Zascerinskis: JFK Ventspils U19 → JFK Ventspils
+- Janis Gaisins: JFK Ventspils U19 → JFK Ventspils
+- Patriks Bruns: JFK Ventspils U19 → JFK Ventspils
+- Valters Liepajnieks: JFK Ventspils U19 → JFK Ventspils
+- Arturs Udrins: JFK Ventspils U19 → JFK Ventspils
+- Ernests Mekss: JFK Ventspils U19 → JFK Ventspils
+- Matvejs Markovs: JFK Ventspils U19 → JFK Ventspils
+- Vladislavs Bojaruns: JFK Ventspils U19 → JFK Ventspils
+- Rainers Veidemanis: JFK Ventspils U19 → JFK Ventspils
+- Andrejs Rungis: JFK Ventspils U19 → JFK Ventspils
+- Kasiuss Kosovs: JFK Ventspils U19 → JFK Ventspils
+- Iļja Kicigins: JFK Ventspils U19 → JFK Ventspils
+- Artjoms Jurcenko: JFK Ventspils U19 → JFK Ventspils
+- Miks Zakis: JFK Ventspils U19 → JFK Ventspils
+- Leo Andersons: JFK Ventspils U19 → JFK Ventspils
+- Markuss Lengvenis: JFK Ventspils U19 → JFK Ventspils
+- Roberts Psenicins: JFK Ventspils U19 → JFK Ventspils
+- Savelijs Boroviks: FC RFS → FC RFS II
+- Miks Sevels: Skanstes SK U19 → Skanstes SK
+- Arturs Linins: Skanstes SK U19 → Skanstes SK
+- Emils Gauris: Skanstes SK U19 → Skanstes SK
+- Pauls Pinkulis: Skanstes SK U19 → Skanstes SK
+- Kristers Jaunitis: Skanstes SK U19 → Skanstes SK
+- Kipras Mašanauskas: Skanstes SK U19 → Skanstes SK
+- Mohammed Lampty: Skanstes SK U19 → Skanstes SK
+- Ardis Abelkalns: Skanstes SK U19 → Skanstes SK
+- Patriks Pukitis: Skanstes SK U19 → Skanstes SK
+- Maksim Kletskiy: Skanstes SK U19 → Skanstes SK
+- Kristers Silins: Skanstes SK U19 → Skanstes SK
+- Markuss Salijums: Skanstes SK U19 → Skanstes SK
+- Ricards Celitans: Skanstes SK U19 → Skanstes SK
+- Deivids Baltrusaitis: Skanstes SK U19 → Skanstes SK
+- Martins Rozitis: Skanstes SK U19 → Skanstes SK
+- Mikus Berzins: Skanstes SK U19 → Skanstes SK
+- Aleks Scerbinskis: Skanstes SK U19 → Skanstes SK
+- Leonards Livcans: Skanstes SK U19 → Skanstes SK
+- Vladislavs Vareiko: Skanstes SK U19 → Skanstes SK
+- Anthony Motosuna: Kashima Antlers → Kashima Antlers U18
+- Minato Yoshida: Kashima Antlers → Kashima Antlers U18
+- Raku Sato: Kashiwa Reysol → Kashiwa Reysol U18
+- Ryo Igarashi: Kashiwa Reysol → Kashiwa Reysol U18
+- Kaiji Chonan: Kashiwa Reysol → Kashiwa Reysol U18
+- Artyom Davidov: BKMA Yerevan → BKMA Yerevan II
+- Yuito Kamo: Kashiwa Reysol → Kashiwa Reysol U18
+- Simon Yu Mendy: RB Omiya Ardija → RKU Kashiwa High School
+- Artur Manukyan: BKMA Yerevan → BKMA Yerevan II
+- Ernest Kacou: FC Ararat Yerevan → FC Ararat Yerevan II
+- Alen Mkrtchyan: FC Ararat Yerevan → FC Ararat Yerevan II
+- Gagik Simonyan: FC Ararat Yerevan → FC Ararat Yerevan II
+- Soma Furukawa: RB Omiya Ardija → RKU Kashiwa High School
+- Cheick Sezar Camara: Tokyo Verdy → Tokyo Verdy U18
+- Haruki Watanabe: Tokyo Verdy → Tokyo Verdy U18
+- Matthew Watanabe: FC Tokyo → FC Tokyo U18
+- Emil Papikyan: FC Shirak Gyumri → FC Shirak Gyumri II
+- Katsuto Yamagishi: Yokohama FC → Yokohama FC U18
+- Yudai Fukuoka: Yokohama FC → Yokohama FC U18
+- Kakeru Saito: Yokohama FC → Yokohama FC U18
+- Asuto Fujita: Kawasaki Frontale → Kawasaki Frontale U18
+- Hiroto Ogawa: Kawasaki Frontale → Kawasaki Frontale U18
+- Tianhai Quan: Kawasaki Frontale → Kawasaki Frontale U18
+- Nick Bodon: Eintracht Braunschweig → Eintracht Braunschweig II
+- Sanoussy Ba: Eintracht Braunschweig → Eintracht Braunschweig II
+- Kristians Feldmanis: SV Meppen U19 → SV Meppen II
+- Ruslan Dzhioev: Dynamo 2 Moscow → Akademia Dinamo Moskau U16
+- Stepan Safronov: FC Rostov 2 → Akademia FC Rostov U16
+- Caspar Medlin: Holstein Kiel → Holstein Kiel II
+- Danila Buch: Kairat-Zhas → Kairat Almaty
+- Daniyar Tashpulatov: Kairat-Zhas → Kairat Almaty
+- Adlan Nurgaliev: Kairat-Zhas → Kairat Almaty
+- Mukhamedali Abish: Kairat-Zhas → Kairat Almaty
+- Mansur Birkurmanov: Kairat-Zhas → Kairat Almaty
+- Aytuar Token: FC Astana-M → FC Astana
+- Ruslan Valikhan: FC Astana-M → FC Astana
+- Amanzhol Bakitzhanov: Tobol-M Kostanay → Tobol Kostanay
+- Azamat Zinadin: Tobol-M Kostanay → Tobol Kostanay
+- Miras Umaniyazov: FC Aktobe II → FC Aktobe
+- Nurdaulet Toregali: FC Aktobe II → FC Aktobe
+- Alisher Kenzhegulov: FC Aktobe II → FC Aktobe
+- Sanzhar Sansyzbaev: Yelimay-M Semey → Yelimay Semey
+- Ermek Abdulla: Yelimay-M Semey → Yelimay Semey
+- Asan Baygaliev: Yelimay-M Semey → Yelimay Semey
+- Artem Zhilin: Yelimay-M Semey → Yelimay Semey
+- Alizhan Baygaliev: Yelimay-M Semey → Yelimay Semey
+- Beybarys Kaldybay: Kaspiy-M Aktau → Kaspiy Aktau
+- Nikola Jadrnicek: SK Sigma Olomouc U19 → SK Sigma Olomouc B
+- Erlan Kadyrbaev: Kaspiy-M Aktau → Kaspiy Aktau
+- Magzum Zholaman: Kaspiy-M Aktau → Kaspiy Aktau
+- Almas Armenov: Kaspiy-M Aktau → Kaspiy Aktau
+- Adam Vodicka: MFK Karvina → MFK Karvina B
+- Ondrej Schovanec: MFK Karvina → MFK Karvina B
+- Lukas Rajtmajer: MFK Karvina → MFK Karvina B
+- Adama Kone: MFK Karvina → MFK Karvina B
+- Yahaya Lawali: MFK Karvina → MFK Karvina B
+- James Bello: MFK Karvina → MFK Karvina B
+- Jakub Hastik: 1.FC Slovacko U19 → 1.FC Slovacko B
+- Ondrej Hastik: 1.FC Slovacko U19 → 1.FC Slovacko B
+- Jakub Zemanek: 1.FC Slovacko U19 → 1.FC Slovacko B
+- Tadeas Tichanek: 1.FC Slovacko U19 → 1.FC Slovacko B
+- Roman Horny: 1.FC Slovacko U19 → 1.FC Slovacko B
+- Martin Uhrovic: 1.FC Slovacko U19 → 1.FC Slovacko B
+- Lukas Bernatik: 1.FC Slovacko U19 → 1.FC Slovacko B
+- Krystof Kostelny: FC Zbrojovka Brno U19 → FC Zbrojovka Brno B
+- Oliver Adametz: FC Zbrojovka Brno U19 → FC Zbrojovka Brno B
+- Ruben Ferlay: FC Zbrojovka Brno U19 → FC Zbrojovka Brno B
+- Jan Krivanek: FC Zbrojovka Brno U19 → FC Zbrojovka Brno B
+- Igor Spaic: FK Majevica → FK Radnik Bijeljina U19
+- Mirko Vukovic: FK Majevica → FK Radnik Bijeljina U19
+- Matej Cetic: FK Majevica → FK Radnik Bijeljina U19
+- Arsenije Milicevic: FK Zvijezda 09 → FK Zvijezda 09 U19
+- João Bahia: Yangon United → Yadanarbon FC
+- Lwin Phyoe Aung: ISPE FC → Yangon City FC
+- Min Htoo Eain Lin: Hantharwady United → Mahar United
+- Lennart Stollenwerk: SC Fortuna Köln → SC Fortuna Köln U23
+- Eron Avdullahu: Grasshopper Club Zurich → Grasshopper Club Zürich U21
+- Yannick Bettkober: Grasshopper Club Zurich → Grasshopper Club Zürich U21
+- Denis Sahin: Grasshopper Club Zurich → Grasshopper Club Zürich U21
+- Stefan Furundzic: Grasshopper Club Zürich U19 → Grasshopper Club Zürich U21
+- Demis Fiechter: Grasshopper Club Zurich → Grasshopper Club Zürich U21
+- Diego Ferrazza: Grasshopper Club Zurich → Grasshopper Club Zürich U21
+- Dario Wälti: FC Thun → FC Thun U21
+- Leo Stucki: FC Thun → FC Thun U21
+- Louis Passavant: FC Thun → FC Thun U21
+- Mats Seiler: FC Thun → FC Thun U21
+- Adam Ilic: FC Thun → FC Thun U21
+- Axel Sandbacka: Ekenäs IF → Ekenäs IF II
+- August Björklund: Ekenäs IF → Ekenäs IF II
+- Arttu Sivonen: Ekenäs IF → Ekenäs IF II
+- Fiete Bock: FC Hansa Rostock → FC Hansa Rostock II
+- Jamie Webber: FC Tulsa → Tampa Bay Rowdies
+- Devon Amoo-Mensah: Detroit City FC → Lexington SC
+- Hippolyte Samouiller: FC Lausanne-Sport U19 → FC Lausanne-Sport II
+- Edison Berisha: FC Sion U19 → FC Sion U21
+- Leon Sylejmani: Servette FC U19 → Servette FC U21
+- Houdjy Reinhart: Servette FC U19 → Servette FC U21
+- Ilyane Chegra: Servette FC U19 → Servette FC U21
+- Matthew Wood: Servette FC U19 → Servette FC U21
+- Ryan Carmichael: Forward Madison FC → Pittsburgh Riverhounds SC
+- Oalex Anderson: Las Vegas Lights FC → El Paso Locomotive FC
+- Alen Abdic: ND Ilirija 1911 U19 → ND Ilirija 1911
+- Gabriel Pevc Carrera: ND Ilirija 1911 U19 → ND Ilirija 1911
+- Jan Nikolic: ND Ilirija 1911 U19 → ND Ilirija 1911
+- Blaz Komic: ND Ilirija 1911 U19 → ND Ilirija 1911
+- Alen Muminovic: ND Ilirija 1911 U19 → ND Ilirija 1911
+- Lukas Dikic: ND Ilirija 1911 U19 → ND Ilirija 1911
+- Nejc Vöröš: ND Beltinci U19 → ND Beltinci
+- Mihailo Zobenica: ND Beltinci U19 → ND Beltinci
+- Anej Mihajlovic: ND Beltinci U19 → ND Beltinci
+- Arthur Bar: Paris Saint-Germain U19 → Paris Saint-Germain U17
+- Anej Doric: NK Triglav Kranj U19 → NK Triglav Kranj
+- Tim Istenic: NK Triglav Kranj U19 → NK Triglav Kranj
+- Blaz Jemec: NK Triglav Kranj U19 → NK Triglav Kranj
+- Bor Bergant: NK Triglav Kranj U19 → NK Triglav Kranj
+- Davud Jusić: NK Rudar Velenje U19 → NK Rudar Velenje
+- Luka Pek: NK Rudar Velenje U19 → NK Rudar Velenje
+- Jure Bernjak: NK Rudar Velenje U19 → NK Rudar Velenje
+- Lan Husejnovic: NK Rudar Velenje U19 → NK Rudar Velenje
+- Adel Avdic: NK Dekani U19 → NK Dekani
+- Marko Cvijetic: NK Dekani U19 → NK Dekani
+- Enej Jurinčič: NK Dekani U19 → NK Dekani
+- Matija Grmek: NK Dekani U19 → NK Dekani
+- Rafael Markulin: NK Brezice 1919 U19 → NK Brezice 1919
+- Jaka Baznik: NK Brezice 1919 U19 → NK Brezice 1919
+- Petar Bilicic: NK Brezice 1919 U19 → NK Brezice 1919
+- Miha Bajs: NK Brezice 1919 U19 → NK Brezice 1919
+- Danylo Garazha: FC Oleksandriya-2 → FC Oleksandriya
+- Volodymyr Sharun: Sambir-Nyva-2 Ternopil → Nyva Ternopil
+- Dmytro Paruta: Sambir-Nyva-2 Ternopil → Nyva Ternopil
+- Dmytro Pokas: Sambir-Nyva-2 Ternopil → Nyva Ternopil
+- Tristàn Burkart: FCO St. Gallen U19 → FC St. Gallen 1879 U21
+- Noah Brogli: FC Winterthur → FC Winterthur U21
+- Tobias Okafor: FC Winterthur → FC Winterthur U21
+- Giuliano Foro: FC Winterthur → FC Winterthur U21
+- Denys Talko: Polissya Zhytomyr U21 → Polissya-2 Zhytomyr
+- Danylo Suntsov: Polissya Zhytomyr U19 → Polissya-2 Zhytomyr
+- Denys Gryshkevych: Polissya Zhytomyr → Polissya-2 Zhytomyr
+- Ismail Omar Ally: Polissya Zhytomyr U21 → Polissya-2 Zhytomyr
+- Svyatoslav Cherchukan: Polissya Zhytomyr U21 → Polissya-2 Zhytomyr
+- Raymond Adjetey: Polissya Zhytomyr U21 → Polissya-2 Zhytomyr
+- Vladyslav Kramar: Polissya Zhytomyr U21 → Polissya-2 Zhytomyr
+- Rostyslav Chovgalenko: Polissya Zhytomyr U21 → Polissya-2 Zhytomyr
+- Yaroslav Karaman: Polissya Zhytomyr → Polissya-2 Zhytomyr
+- Bogdan Kovalenko: Polissya Zhytomyr U21 → Polissya-2 Zhytomyr
+- Waliffer: Polissya Zhytomyr U21 → Polissya-2 Zhytomyr
+- Rostyslav Babych: Polissya Zhytomyr U21 → Polissya-2 Zhytomyr
+- Tomas Dovicovic: FC Petrzalka U19 → FC Petrzalka
+- Henri Sørlie: Stabæk Fotball II → Stabæk Fotball
+- Jon Haukvik Øya: Hønefoss BK → Stabæk Fotball
+- Lucas Myklebust: Stabæk Fotball II → Stabæk Fotball
+- Oskar Oppedal: Stabæk Fotball II → Stabæk Fotball
+- Frank Stople: FK Haugesund II → FK Haugesund
+- Pål Engseth Lie: FK Haugesund II → FK Haugesund
+- Vegard Solheim: FK Haugesund II → FK Haugesund
+- Almar Grindhaug: FK Haugesund II → FK Haugesund
+- Fabian André Jakobsen: FK Haugesund II → FK Haugesund
+- Ismaël Seone: FK Haugesund II → FK Haugesund
+- Storm Leander Øines: Odds BK II → Odds BK
+- Godwill Ambrose: Odds BK II → Odds BK
+- Mukhtar Adamu: Odds BK II → Odds BK
+- Kristian Rodgers Holte: Odds BK II → Odds BK
+- Abduljeleel Abdulateef: Odds BK II → Odds BK
+- Simo Lampinen-Skaug: Strømsgodset IF II → Strømsgodset IF
+- André Stavås Skistad: Strømsgodset IF II → Strømsgodset IF
+- Ole Enersen: Strømsgodset IF II → Strømsgodset IF
+- Mats Spiten: Strømsgodset IF II → Strømsgodset IF
+- William Da Rocha: Kongsvinger IL II → Kongsvinger IL
+- Daniel Lysgård: Kongsvinger IL II → Kongsvinger IL
+- Philip Fjellman: Kongsvinger IL II → Kongsvinger IL
+- Elias Berstad Tenden: Kongsvinger IL II → Kongsvinger IL
+- Markus Flores: Kongsvinger IL II → Kongsvinger IL
+- Vetle Lysell: Kongsvinger IL II → Kongsvinger IL
+- Koloman Koppelhuber: Floridsdorfer AC → Floridsdorfer AC II
+- Zion Amon: Floridsdorfer AC → Floridsdorfer AC II
+- Nico Six: Floridsdorfer AC → Floridsdorfer AC II
+- Zareh Kaynak: Floridsdorfer AC → Floridsdorfer AC II
+- Benjamin Hrustanovic: Floridsdorfer AC → Floridsdorfer AC II
+- Andrija Vasic: Floridsdorfer AC → Floridsdorfer AC II
+- John Provido: Ranheim IL II → Ranheim IL
+- Leander Skammelsrud: Ranheim IL II → Ranheim IL
+- Maurice Sylva: Ranheim IL II → Ranheim IL
+- Moritz Loschy: First Vienna FC → First Vienna FC II
+- Benjamin Dautovic: FC Basel 1893 U17 → FC Basel 1893 U19
+- Jon Ajvazi: FC Basel 1893 U17 → FC Basel 1893 U19
+- Qiwei Liu: Shandong Taishan → Shandong Taishan B
+- Fubo Hao: Shandong Taishan → Shandong Taishan B
+- Qiancheng Qi: Shandong Taishan → Shandong Taishan B
+- Imran Memet: Shandong Taishan → Shandong Taishan B
+- Zeshi Chen: Shandong Taishan → Shandong Taishan B
+- Shuaijun Mei: Shandong Taishan → Shandong Taishan B
+- Yixiang Peng: Shandong Taishan → Shandong Taishan B
+- Junwei Lu: Shandong Taishan → Shandong Taishan B
+- Mateja Sevic: FC Red Star Zürich → FC Zürich U19
+- Yuxuan Wang: Shandong Taishan → Shandong Taishan B
+- Zhiliang Li: Shanghai Port → Shanghai Port B
+- Yuhang Zhang: Shanghai Port → Shanghai Port B
+- Dongcheng Wang: Shanghai Port → Shanghai Port B
+- Ruilong Li: Shanghai Port → Shanghai Port B
+- Zhezhe Cao: Shanghai Port → Shanghai Port B
+- Junjie Zhang: Shanghai Port → Shanghai Port B
+- Juncheng Cui: Shanghai Port → Shanghai Port B
+- Junxiang Wen: Shanghai Port → Shanghai Port B
+- Kauan Santana: FC Lugano U17 → FC Lugano U19
+- Felix Stuber: BSC Young Boys U17 → BSC Young Boys U19
+- Fabian Schillinger: LASK → LASK Amateure OÖ
+- Nael Kane: LASK → LASK Amateure OÖ
+- Dominik Stöger: SV Ried → SV Ried II
+- Alessandro Goiginger: SV Ried → SV Ried II
+- Conrad Scholl: SV Ried → SV Ried II
+- Nermin Mesic: SV Ried → SV Ried II
+- Fabian Lechner: SV Ried → SV Ried II
+- Leonit Zeqiri: SV Ried → SV Ried II
+- Raphael Pesu: SV Ried → SV Ried II
+- Raphael Kosakiewic: FC Liefering → TSV St. Johann
+- Mikhail Aleksandrov: Dinamo-BGUFK Minsk → Dinamo Minsk
+- Aleksandr Ryzhchenko: FC Gomel 2 → FK Gomel
+- Dmitriy Emeljanov: FC Gomel 2 → FK Gomel
+- Platon Kolosovskiy: BATE 2 Borisov → BATE Borisov
+- Alexander Hillebrand: FC Liefering → UFC Hallein
+- Matvey Sukharenko: FC Minsk 2 → FK Minsk
+- Konstantin Malitskiy: FC Minsk 2 → FK Minsk
+- Stanislav Matusevich: FC Minsk 2 → FK Minsk
+- Gleb Yakushevich: Khimik Dzerzhinsk → Belshina Bobruisk
+- Jakob Sieve: Blau-Weiß Lohne → Blau-Weiß Lohne II
+- Niklas Vocks: Blau-Weiß Lohne → Blau-Weiß Lohne II
+- Mats Wegner: Blau-Weiß Lohne → Blau-Weiß Lohne II
+- Mats Günther: Blau-Weiß Lohne → Blau-Weiß Lohne II
+- Miguel Yinkfu Chuye: VfL Wolfsburg U19 → VfL Wolfsburg U17
+- Julian Wenta: RB Leipzig U19 → RB Leipzig U17
+- Gennaro Wijks: RB Leipzig U19 → RB Leipzig U17
+- Yaroslav Gorislov: Akademia ZSKA Moskau U16 → Akademia CSKA Moscow U17
+- Petr Malikov: Akademia ZSKA Moskau U16 → Akademia CSKA Moscow U17
+- Arseniy Gurevich: Akademia FC Krasnodar U16 → Akademia FC Krasnodar U17
+- Stepan Safronov: FC Rostov 2 → FC Rostov Academy U17
+- Aleksandr Borzenko: Akademia FC Rostov U16 → FC Rostov Academy U17
+- Aleksandr Belukha: FC Rostov 2 → FC Rostov Academy U17
+- Mukhamad Safarov: Akademia FC Rostov U16 → FC Rostov Academy U17
+- Timur Norbaev: Akademia Spartak Moskau U16 → Akademia Spartak Moscow U17
+- Egor Kavtrev: Chertanovo Moscow → Akademia Chertanovo Moscow U17
+- Aleksandr Shirov: Dynamo Moscow II → Akademia Dynamo Moscow U17
+- Ivan Lisovskiy: Dynamo Moscow II → Akademia Dynamo Moscow U17
+- Ilya Starodubtsev: Akademia Dinamo Moskau U16 → Akademia Dynamo Moscow U17
+- Vyacheslav Yarosh: Dynamo Moscow II → Akademia Dynamo Moscow U17
+- Sekouba Camara: Wally Daan FC → Génération Foot
+- Lev Zherebyatjev: Akademia Rodina Moskau U16 → Akademia Rodina Moskau U17
+- Amadou Thiaw: Guédiawaye FC → Wally Daan FC
+- Nurkhan Kagazbaev: Shakhter Karaganda U18 → Shakhter Karaganda
+- Daniyal Nazarov: Shakhter Karaganda U18 → Shakhter Karaganda
+- Pape Seck: Teungueth FC → ASC HLM Dakar
+- Alen Pak: Shakhter Karaganda U18 → Shakhter Karaganda
+- Batyrkhan Serikbay: Kairat Almaty U18 → Kairat-Zhas
+- Rayimbek Kenesbekov: Kairat Almaty U18 → Kairat-Zhas
+- Sanat Nurbolat: Kairat Almaty U18 → Kairat-Zhas
+- Aliden Musaipov: Kairat Almaty U18 → Kairat-Zhas
+- Evgeniy Petrik: Kairat Almaty U18 → Kairat-Zhas
+- Tore Ismagulov: Kairat Almaty U18 → Kairat-Zhas
+- Abylay Zhilkaydar: Kairat Almaty U18 → Kairat-Zhas
+- Abylay Toleukhan: Kairat Almaty U18 → Kairat-Zhas
+- Daulet Orynbasar: Kairat Almaty U18 → Kairat-Zhas
+- Adilet Sabyrov: FC Aktobe U18 → FC Aktobe II
+- Rinat Beybitov: FC Aktobe U18 → FC Aktobe II
+- Azamat Musaev: FC Aktobe U18 → FC Aktobe II
+- Dalen Usik: FC Aktobe U18 → FC Aktobe II
+- Zhasnur Zheksenbay: FC Aktobe U18 → FC Aktobe II
+- Bikzhan Zhanaev: FC Aktobe U18 → FC Aktobe II
+- Aryn Kanat: Kaspiy Aktau U18 → Kaspiy-M Aktau
+- Amaniyaz Oryngaliev: Kaspiy Aktau U18 → Kaspiy-M Aktau
+- Alikhan Zhumabay: Kaspiy Aktau U18 → Kaspiy-M Aktau
+- Abilkayir Zharmukhamet: Kaspiy Aktau U18 → Kaspiy-M Aktau
+- Tamerlan Zhanabergenov: FC Astana U18 → FC Astana-M
+- Mansur Alikhan: FC Astana U18 → FC Astana-M
+- Ali Askerbekov: FC Astana U18 → FC Astana-M
+- Meyrzhan Serik: FC Astana U18 → FC Astana-M
+- Sanzhar Kuandyk: FC Astana U18 → FC Astana-M
+- Nikita Lisokhmar: Tobol Kostanay U18 → Tobol-M Kostanay
+- Roman Gavrilyuk: Tobol Kostanay U18 → Tobol-M Kostanay
+- Jianqiu He: Wuhan Three Towns → Wuhan Three Towns B
+- Tianle Yu: Wuhan Three Towns → Wuhan Three Towns B
+- Kang Wang: Wuhan Three Towns → Wuhan Three Towns B
+- Zihao Xia: Wuhan Three Towns → Wuhan Three Towns B
+- Zixi Min: Wuhan Three Towns → Wuhan Three Towns B
+- Lixun Jiang: Wuhan Three Towns → Wuhan Three Towns B
+- Haochen Peng: Chengdu Rongcheng → Chengdu Rongcheng B
+- Siliang Chen: Chengdu Rongcheng → Chengdu Rongcheng B
+- Ziteng Wang: Chengdu Rongcheng → Chengdu Rongcheng B
+- Moyu Li: Chengdu Rongcheng → Chengdu Rongcheng B
+- Ezimet Qeyser: Chengdu Rongcheng → Chengdu Rongcheng B
+- Weihao Shuai: Chengdu Rongcheng → Chengdu Rongcheng B
+- Ismaël Houmadi: FC Montlouis → Istres Football Club
+- Branko Curdo: HSK Zrinjski Mostar → NK GOSK Gabela
+- Hamza Ljukovac: HSK Zrinjski Mostar → NK GOSK Gabela
+- Antonio Arapovic: HSK Zrinjski Mostar → NK GOSK Gabela
+- Haris Mujanić: FK Sarajevo → FK Radnik Hadzici
+- Daris Dizdarevic: FK Sarajevo → FK Radnik Hadzici
+- Petar Miskovic: FK Sarajevo → FK Radnik Hadzici
+- Pieter Moens: SV Zulte Waregem U18 → Jong Essevee
+- Albert Mendy: FK Sarajevo → FK Radnik Hadzici
+- Anes Mehmedovic: FK Sarajevo Academy U19 → FK Radnik Hadzici
+- Amar Ceric: FK Sarajevo → FK Radnik Hadzici
+- Andreja Ristic: FK Sarajevo → FK Radnik Hadzici
+- Kenan Djuliman: FK Velez Mostar → FK Igman Konjic
+- Dzenan Puce: FK Velez Mostar → FK Igman Konjic
+- Paul Piffer: SCR Altach → SCR Altach Juniors
+- Henrique Bell: SCR Altach → SCR Altach Juniors
+- Adrian Vonbrül: SCR Altach → SCR Altach Juniors
+- Faris Dzevahiric: FK Velez Mostar → FK Igman Konjic
+- Felix Libiseller: WSG Tirol → WSG Tirol II
+- Mathias Schmid: AKA Tirol U18 → WSG Tirol II
+- Ahmet Yarim: AKA Tirol U18 → WSG Tirol II
+- Elias Reiter: AKA Tirol U18 → WSG Tirol II
+- Michael Neuner: WSG Tirol → WSG Tirol II
+- Clemens Kerschbaumer: AKA Tirol U18 → WSG Tirol II
+- Theodor Hamerle: AKA Tirol U18 → WSG Tirol II
+- Maximilian Fankhauser: AKA Tirol U18 → WSG Tirol II
+- David Falkner: WSG Tirol → WSG Tirol II
+- Simon Schüllner: AKA Tirol U18 → WSG Tirol II
+- David Veskovic: AKA Tirol U18 → WSG Tirol II
+- Vedad Spahic: NK Celik Zenica → FK Rudar Kakanj
+- Kerim Beganovic: NK Celik Zenica → FK Rudar Kakanj
+- Mickaël Leroy: Racing Club de France U19 → Racing Club de France
+- Kacem Bzyez: Académie Univers U17 → Nîmes Olympique U17
+- Elias Pitterka: SV Seekirchen → SV Seekirchen II
+- Sebastian Kaiser: SV Seekirchen → SV Seekirchen II
+- Tobias Feldinger: SV Seekirchen → SV Seekirchen II
+- Elias Schaurecker: SV Seekirchen → SV Seekirchen II
+- Yegor Sapozhnikov: SV Seekirchen → SV Seekirchen II
+- Simon Braun: SV Seekirchen → SV Seekirchen II
+- Max Müller: FC-Astoria Walldorf → FC-Astoria Walldorf II
+- Luis Baumert: FC-Astoria Walldorf → FC-Astoria Walldorf II
+- David Zimmer: SV Waldhof Mannheim → SV Waldhof Mannheim U21
+- Michael Zunder: VST Völkermarkt → FC Lendorf
+- Kian Ramadani: SV Waldhof Mannheim → SV Waldhof Mannheim U21
+- Nando Lupar: ATUS Velden → SC St. Veit
+- Marcus Retter: VfR Mannheim → VfR Mannheim II
+- Tarik Karaman: VfR Mannheim → VfR Mannheim II
+- Jassem Nasraoui: VfR Mannheim → VfR Mannheim II
+- Marcel Arrich: ATUS Velden → ASKÖ Köttmannsdorf
+- Moses Lalrinzuala: Gokulam Kerala FC → Churchill Brothers FC
+- Yohann Victor Britto: Sporting Club Delhi → Churchill Brothers FC
+- Michael Böhm: AKA Burgenland U16 → SV Oberwart
+- Carlos Luht: Atlantis FC → Atlantis FC II
+- Ilias Matsiev: Atlantis FC → Atlantis FC II
+- Oskari Karttunen: Atlantis FC → Atlantis FC II
+- Arashdeep Singh: Atlantis FC → Atlantis FC II
+- Niko Ilicevic: Eintracht Frankfurt → Eintracht Frankfurt U19
+- Robbie Millar: Puotinkylän Valtti U18 → Puotinkylän Valtti
+- Enzo dos Santos: Borussia Dortmund → Borussia Dortmund U19
+- Jannis Link: Hannover 96 U17 → Hannover 96 U19
+- Benno Kaltefleiter: RB Leipzig → RB Leipzig U19
+- Jake Cordina: Lija Athletic FC → Dingli Swallows FC
+- Harald Postl: TSV Hartberg → TSV Hartberg II
+- Simon Freund: TSV Hartberg → TSV Hartberg II
+- Paul Bratschko: TSV Hartberg → TSV Hartberg II
+- Jonas Karner: TSV Hartberg → TSV Hartberg II
+- Chilohem Onuoha: TSV Hartberg → TSV Hartberg II
+- David Korherr: TSV Hartberg → TSV Hartberg II
+- Matthias Postl: TSV Hartberg → TSV Hartberg II
+- David Skubl: Wolfsberger AC → Wolfsberger AC II
+- Adama Dramé: Wolfsberger AC → Wolfsberger AC II
+- Aboubacar Drabo: Wolfsberger AC → Wolfsberger AC II
+- Michael Schweiger: Wolfsberger AC → Wolfsberger AC II
+- August Tscheppe: Admira Wacker → SV Lafnitz
+- Aleksandar Djordjevic: Admira Wacker → SV Lafnitz
+- Jarne Lafosse: KVC Westerlo U21 → KFC Houtvenne
+- Robbe Van Diest: KVC Westerlo U21 → KFC Houtvenne
+- Enzo Thelemaque: Gazélec Ajaccio → GFC Ajaccio U19
+- Marvin Nasnas: FC Copenhagen → FC Copenhagen U19
+- Seydou Fofana: CD Santa Clara → CD Santa Clara B
+- Kamika: CD Santa Clara → CD Santa Clara B
+- Fredy: CD Santa Clara → CD Santa Clara B
+- Afonso Duarte: CD Santa Clara → CD Santa Clara B
+- Kingsley Bimpong: AC Horsens → AC Horsens U19
+- Diogo Grácio: AC Malveira → Imortal DC
+- Arnaud Premand: FC Sion U19 → FC Sierre
+- Romain Vultagio: FC Sion U19 → FC Sierre
+- Feroz Baharudin: Johor Darul Ta'zim II → Johor Darul Ta'zim
+- Junior Eldstal: Johor Darul Ta'zim II → Johor Darul Ta'zim
+- Dani Bolt: Johor Darul Ta'zim II → Johor Darul Ta'zim
+- Syahmi Safari: Johor Darul Ta'zim II → Johor Darul Ta'zim
+- Syamer Kutty: Johor Darul Ta'zim II → Johor Darul Ta'zim
+- Hong Wan: Johor Darul Ta'zim II → Johor Darul Ta'zim
+- Daniesh Amirruddin: Johor Darul Ta'zim II → Johor Darul Ta'zim
+- Mohamadou Sumareh: Johor Darul Ta'zim II → Johor Darul Ta'zim
+- Jon Yeabsera: Johor Darul Ta'zim II → Johor Darul Ta'zim
+- Celso Bermejo: Johor Darul Ta'zim II → Johor Darul Ta'zim
+- Sharul Nazeem: Selangor FC II → Selangor FC
+- Muhammad Abu Khalil: Selangor FC II → Selangor FC
+- Pedro Ataíde: Selangor FC II → Selangor FC
+- Rodrigo Holgado: Coquimbo Unido → Brunei DPMM FC
+- Zainal Abidin Jamil: Negeri Sembilan FC II → Negeri Sembilan FC
+- Filip Andersen: Negeri Sembilan FC II → Negeri Sembilan FC
+- Zuryhakim Zafran: Negeri Sembilan FC II → Negeri Sembilan FC
+- Raimi Shamsul: Negeri Sembilan FC II → Negeri Sembilan FC
+- Afiq Fitri: Negeri Sembilan FC II → Negeri Sembilan FC
+- Haiqal Haqeemi: Negeri Sembilan FC II → Negeri Sembilan FC
+- Wan Kuzri: Negeri Sembilan FC II → Negeri Sembilan FC
+- Adam Haikal Azizol: Negeri Sembilan FC II → Negeri Sembilan FC
+- Anuar Ceesay: Negeri Sembilan FC II → Negeri Sembilan FC
+- Izrin Ibrahim: Negeri Sembilan FC II → Negeri Sembilan FC
+- Rahman Daud: Negeri Sembilan FC II → Negeri Sembilan FC
+- Mattia Barbone: Fiorentina Under 18 → Fiorentina Under 17
+- Lorenzo Bernamonte: Fiorentina Under 18 → Fiorentina Under 17
+- Francesco Amenta: Fiorentina Under 18 → Fiorentina Under 17
+- Marco Avitto: Frosinone Under 18 → Frosinone Under 17
+- Umut Bekirov: Lazio U20 → SS Lazio U17
+- Michele Elena: Lazio U20 → SS Lazio U17
+- Giuseppe Cafasso: Lecce Primavera → Lecce Under 17
+- Salvatore Piccolo: Napoli Under 18 → Napoli Under 17
+- Thomas Lamster: SC/ESV Parndorf → SG ASV Neudorf/Parndorf II
+- Marco Thompson: Chapelton Maroons → Montego Bay United FC
+- Danilo Koljcevic: Red Star Belgrade U17 → Red Star Belgrade U19
+- Luka Trpevski: Red Star Belgrade U17 → Red Star Belgrade U19
+- Filip Lazovic: Red Star Belgrade U17 → Red Star Belgrade U19
+- Mihajlo Radovic: Red Star Belgrade U17 → Red Star Belgrade U19
+- Sergej Manovic: FK Mladost Lucani U17 → FK Mladost Lucani U19
+- Vuk Bradic: FK Mladost Lucani U17 → FK Mladost Lucani U19
+- Vasilije Guberinic: FK Mladost Lucani U17 → FK Mladost Lucani U19
+- Dusan Kostadinovic: FK Vojvodina Novi Sad U17 → FK Vojvodina Novi Sad U19
+- Dusan Cupara: FK Vojvodina Novi Sad U17 → FK Vojvodina Novi Sad U19
+- Pavle Ilic: FK Vojvodina Novi Sad U17 → FK Vojvodina Novi Sad U19
+- Yannick Bujard: FC St. Gallen 1879 U21 → FC St. Gallen 1879
+- Nico Leccadito: FC Schaffhausen → FC Schaffhausen II
+- Mostafa Heydari: FC St. Gallen 1879 U21 → FC St. Gallen 1879
+- Pascal Büttiker: FC St. Gallen 1879 U21 → FC St. Gallen 1879
+- Diego Berger: FC Winterthur U19 → FC Schaffhausen II
+- Boris Babic: FC Schaffhausen → FC Schaffhausen II
+- Elia Calvi: FC Zürich U19 → FC Seefeld Zürich
+- Filip Kalanin: FC Kosice → FC Kosice U19
+- Tomas Durko: FC Kosice → FC Kosice U19
+- Bruno Valko: MSK Zilina B → MSK Zilina U19
+- Michal Kopal: MSK Zilina B → MSK Zilina U19
+- Lukas Zilincik: MSK Zilina B → MSK Zilina U19
+- Dominik Pecsuk: MSK Zilina B → MSK Zilina U19
+- Mario Charamza: MSK Zilina B → MSK Zilina U19
+- Marco Prekop: MSK Zilina B → MSK Zilina U19
+- Lubomir Malik: Zemplin Michalovce → Zemplin Michalovce U19
+- Konstantinos Oikonomou: Zemplin Michalovce → Zemplin Michalovce U19
+- Oleg Zahradnik: Zemplin Michalovce → Zemplin Michalovce U19
+- Lukas Salkovic: Slovan Bratislava B → Slovan Bratislava U19
+- Dmitriy Achkinazi: FC Krasnodar II → FC Petrzalka U19
+- Lukas Fedor: Tatran Liptovsky Mikulas → Tatran Liptovsky Mikulas U19
+- Simon Kostial: MFK Dukla Banska Bystrica → MFK Dukla Banska Bystrica U19
+- Loan Husson: AS Melfi → Les Genêts d'Anglet
+- Loan Chaubet: Canet Roussillon FC → Onet-le-Château Football
+- Michal Duraj: Zeleziarne Podbrezova → FK Zeleziarne Podbrezova U19
+- Vladimir Janos: Zeleziarne Podbrezova → FK Zeleziarne Podbrezova U19
+- Teo Hupfauf: FC Liefering → AKA Red Bull Salzburg U18
+- Ifeanyichukwu Onwuzulike: FC Liefering → AKA Red Bull Salzburg U18
+- Andrej Stojanovic: AKA Red Bull Salzburg U16 → AKA Red Bull Salzburg U18
+- Michael Maleschek: AKA Red Bull Salzburg U16 → AKA Red Bull Salzburg U18
+- Rafael Feldinger: FC Liefering → AKA Red Bull Salzburg U18
+- Andreas Ekhator: AKA Red Bull Salzburg U16 → AKA Red Bull Salzburg U18
+- Christoph Schaider: FC Liefering → AKA Red Bull Salzburg U18
+- Josh O'Dwyer: FC Liefering → AKA Red Bull Salzburg U18
+- Felix Neuhäuser: AKA Red Bull Salzburg U16 → AKA Red Bull Salzburg U18
+- Diego Lobos: AKA Red Bull Salzburg U16 → AKA Red Bull Salzburg U18
+- Jakob Gauglhofer: AKA Red Bull Salzburg U16 → AKA Red Bull Salzburg U18
+- Lennard Kavakebi: AKA Red Bull Salzburg U16 → AKA Red Bull Salzburg U18
+- Michael Habisohn: AKA Red Bull Salzburg U16 → AKA Red Bull Salzburg U18
+- Said Nisic: FC Liefering → AKA Red Bull Salzburg U18
+- Aldin Delimehic: AKA Red Bull Salzburg U16 → AKA Red Bull Salzburg U18
+- Ahmet Can Poyraz: AKA Red Bull Salzburg U16 → AKA Red Bull Salzburg U18
+- Ferenc Lányi: SK Rapid Wien II → AKA Rapid Wien U18
+- Philip Hedl: SK Rapid Wien II → AKA Rapid Wien U18
+- Nikola Vasic: AKA Rapid Wien U16 → AKA Rapid Wien U18
+- Danko Filipovic: SK Rapid Wien II → AKA Rapid Wien U18
+- Robert Takacs: AKA Rapid Wien U16 → AKA Rapid Wien U18
+- Sinan Federmair: AKA Rapid Wien U16 → AKA Rapid Wien U18
+- Adrian Stankovic: AKA Rapid Wien U16 → AKA Rapid Wien U18
+- Edin Jakupi: SK Rapid Wien II → AKA Rapid Wien U18
+- Muhammed Tazı: SK Rapid Wien II → AKA Rapid Wien U18
+- Mirac Seckin: AKA Rapid Wien U16 → AKA Rapid Wien U18
+- Julian Halmich: SKN St. Pölten Juniors → AKA St. Pölten U18
+- Yannick Saurer: AKA St. Pölten U16 → AKA St. Pölten U18
+- Milos Tesanovic: AKA St. Pölten U16 → AKA St. Pölten U18
+- Agon Wang: AKA St. Pölten U16 → AKA St. Pölten U18
+- Nico Knezevic: SK Sturm Graz II → AKA Steiermark - Sturm Graz U18
+- Paul Lechner: SK Sturm Graz II → AKA Steiermark - Sturm Graz U18
+- Tobias Gössler: AKA Steiermark - Sturm Graz U16 → AKA Steiermark - Sturm Graz U18
+- Gasper Jesenko: AKA Steiermark - Sturm Graz U16 → AKA Steiermark - Sturm Graz U18
+- Theodor Fürpaß: AKA Steiermark - Sturm Graz U16 → AKA Steiermark - Sturm Graz U18
+- Janne Gratzei: SK Sturm Graz II → AKA Steiermark - Sturm Graz U18
+- Connor Hönlein: SK Sturm Graz II → AKA Steiermark - Sturm Graz U18
+- Peter Moser: SK Sturm Graz II → AKA Steiermark - Sturm Graz U18
+- Aldin Sandal: AKA Steiermark - Sturm Graz U16 → AKA Steiermark - Sturm Graz U18
+- Niko Mezga: AKA Steiermark - Sturm Graz U16 → AKA Steiermark - Sturm Graz U18
+- Timo Petritsch: SK Sturm Graz II → AKA Steiermark - Sturm Graz U18
+- Dijon Shala: SK Sturm Graz II → AKA Steiermark - Sturm Graz U18
+- Augustin Konstantiniuk: AKA Steiermark - Sturm Graz U16 → AKA Steiermark - Sturm Graz U18
+- Christof Katzmayr: LASK Amateure OÖ → AKA LASK OÖ U18
+- Nathan Simo: AKA LASK OÖ U16 → AKA LASK OÖ U18
+- Aldino Turbic: LASK Amateure OÖ → AKA LASK OÖ U18
+- Nico Cakic: AKA LASK OÖ U16 → AKA LASK OÖ U18
+- Gikho Sagardzhiev: AKA LASK OÖ U16 → AKA LASK OÖ U18
+- Luca Ortner: LASK Amateure OÖ → AKA LASK OÖ U18
+- Eray Bakar: AKA LASK OÖ U16 → AKA LASK OÖ U18
+- Jakob Wansch: LASK Amateure OÖ → AKA LASK OÖ U18
+- Ryan Rodriguez German: LASK Amateure OÖ → AKA LASK OÖ U18
+- Luca Miksch: LASK Amateure OÖ → AKA LASK OÖ U18
+- Matteo Simmel: AKA LASK OÖ U16 → AKA LASK OÖ U18
+- David Osifo: LASK Amateure OÖ → AKA LASK OÖ U18
+- Paul Krapf: LASK Amateure OÖ → AKA LASK OÖ U18
+- Lukas Bozsoki: LASK Amateure OÖ → AKA LASK OÖ U18
+- Matthias Hartl: LASK Amateure OÖ → AKA LASK OÖ U18
+- Peyton Presson: LASK Amateure OÖ → AKA LASK OÖ U18
+- Semih Kaan Ucar: AKA Vorarlberg U16 → AKA Vorarlberg U18
+- Marcel Alphonsus: Young Violets Austria Wien → AKA Austria Wien U18
+- Matthias Nemetschek: AKA Austria Wien U16 → AKA Austria Wien U18
+- Elhadj Bah: Young Violets Austria Wien → AKA Austria Wien U18
+- Felix Ahorn: AKA Austria Wien U16 → AKA Austria Wien U18
+- Daniel Vulovic: AKA Austria Wien U16 → AKA Austria Wien U18
+- Kayra Sahinbaz: AKA Austria Wien U16 → AKA Austria Wien U18
+- Nenad Petric: AKA Austria Wien U16 → AKA Austria Wien U18
+- Devran Gündük: Young Violets Austria Wien → AKA Austria Wien U18
+- Can Danis: Young Violets Austria Wien → AKA Austria Wien U18
+- Emilio Orman: AKA Austria Wien U16 → AKA Austria Wien U18
+- Silas Schoppitsch: Young Violets Austria Wien → AKA Austria Wien U18
+- Julian Vogt: Wolfsberger AC II → AKA Wolfsberger AC U18
+- Fabio Orieschnig: Wolfsberger AC II → AKA Wolfsberger AC U18
+- Luca Käfel: AKA Wolfsberger AC U16 → AKA Wolfsberger AC U18
+- Jakob Lechner: AKA Wolfsberger AC U16 → AKA Wolfsberger AC U18
+- David Pötsch: Wolfsberger AC II → AKA Wolfsberger AC U18
+- Niklas Petschnig: AKA Wolfsberger AC U16 → AKA Wolfsberger AC U18
+- Aras Sen: AKA Wolfsberger AC U16 → AKA Wolfsberger AC U18
+- Chris Jazbar: Wolfsberger AC II → AKA Wolfsberger AC U18
+- Sebastian Herrnhofer: Wolfsberger AC II → AKA Wolfsberger AC U18
+- Moritz Korak: Wolfsberger AC II → AKA Wolfsberger AC U18
+- Lionel Zotz: AKA Tirol U16 → AKA Tirol U18
+- Michael Maurer: AKA Tirol U16 → AKA Tirol U18
+- Fabian Halder: AKA Tirol U16 → AKA Tirol U18
+- Sejran Sejrani: AKA Tirol U16 → AKA Tirol U18
+- Matthias Duregger: AKA Tirol U16 → AKA Tirol U18
+- Albin Nicklas: AKA Tirol U16 → AKA Tirol U18
+- Enis Kovacevic: Völser SV → AKA Tirol U18
+- Noah Schreter: SV Telfs → AKA Tirol U18
+- Danilo Matović: SV Ried II → AKA SV Ried U18
+- Valentin Holzer: SV Ried II → AKA SV Ried U18
+- Gregor Indrist: SV Ried II → AKA SV Ried U18
+- Stefan Strauß: AKA SV Ried U16 → AKA SV Ried U18
+- Leon Gruber: SV Ried II → AKA SV Ried U18
+- Fabian Rodriguez De Medici: SV Ried II → AKA SV Ried U18
+- Alexander Müller: AKA SV Ried U16 → AKA SV Ried U18
+- Matthias Döller: Admira Wacker Panthers → AKA Admira Wacker U18
+- Julian Schmidt: AKA Admira Wacker U16 → AKA Admira Wacker U18
+- Markus Haubenwallner: Admira Wacker Panthers → AKA Admira Wacker U18
+- Riad Islamaj: Admira Wacker Panthers → AKA Admira Wacker U18
+- Amar Ahmetovic: AKA Admira Wacker U16 → AKA Admira Wacker U18
+- Konstantin Kaufmann: AKA Admira Wacker U16 → AKA Admira Wacker U18
+- Elias Vollnhofer: Admira Wacker Panthers → AKA Admira Wacker U18
+- Karamba Dramé: Entente Feignies Aulnoye FC U17 → Modena Under 17
+- Nico Elbl: Admira Wacker Panthers → AKA Admira Wacker U18
+- Amel Duran: Admira Wacker Panthers → AKA Admira Wacker U18
+- Filip Sikleski: Admira Wacker Panthers → AKA Admira Wacker U18
+- Ben Wieselthaler: Admira Wacker Panthers → AKA Admira Wacker U18
+- Felix Gfrerer: AKA Admira Wacker U16 → AKA Admira Wacker U18
+- Mateo Duric: AKA Admira Wacker U16 → AKA Admira Wacker U18
+- Maximilian Brillmann: AKA Admira Wacker U16 → AKA Admira Wacker U18
+- Bilal Yilmaz: AKA Admira Wacker U16 → AKA Admira Wacker U18
+- Daniel Glitia: Admira Wacker Panthers → AKA Admira Wacker U18
+- David Wallner: Admira Wacker Panthers → AKA Admira Wacker U18
+- Abul Hossaini: Admira Wacker Panthers → AKA Admira Wacker U18
+- Emil Özelt: SC Bad Sauerbrunn → AKA Burgenland U18
+- Niclas Zefferer: Mattersburger SV 2020 → AKA Burgenland U18
+- Daniel Nunhardt: AKA Burgenland U16 → AKA Burgenland U18
+- Samuel Weinzettl: AKA Burgenland U16 → AKA Burgenland U18
+- Benjamin Sinanovic: Mattersburger SV 2020 → AKA Burgenland U18
+- Daniel Janitsch: AKA Burgenland U16 → AKA Burgenland U18
+- Gus Hoefsloot: Sydney FC II → Sydney FC
+- Ethan Dyer: Sydney FC II → Sydney FC
+- Tyler Williams: Sydney FC II → Sydney FC
+- Wataru Kamijo: Sydney FC II → Sydney FC
+- Joseph Lacey: Sydney FC II → Sydney FC
+- Tiago Quintal: Sydney FC II → Sydney FC
+- Marin France: Sydney FC II → Sydney FC
+- Akol Akon: Sydney FC II → Sydney FC
+- Mathias Macallister: Sydney FC II → Sydney FC
+- Dylan Gardiner: Wellington Phoenix FC Reserves → Wellington Phoenix
+- Ben Trenberth: Wellington Phoenix FC Reserves → Wellington Phoenix
+- Tristan Vidackovic: Western Sydney Wanderers II → Western Sydney Wanderers
+- Emile Katrib: Western Sydney Wanderers II → Western Sydney Wanderers
+- Nathan Barrie: Western Sydney Wanderers II → Western Sydney Wanderers
+- Ricky Fransen: Western Sydney Wanderers II → Western Sydney Wanderers
+- Marcus Savic: Western Sydney Wanderers II → Western Sydney Wanderers
+- Ben Mewett: Western Sydney Wanderers II → Western Sydney Wanderers
+- Oscar Morrison: Western Sydney Wanderers II → Western Sydney Wanderers
+- Joshua Cetinic: Western Sydney Wanderers II → Western Sydney Wanderers
+- Jai Rose: Western Sydney Wanderers II → Western Sydney Wanderers
+- Awan Lual: Western Sydney Wanderers II → Western Sydney Wanderers
+- Alaat Abdul-Rahman: Western Sydney Wanderers II → Western Sydney Wanderers
+- Georgio Hassarati: Western Sydney Wanderers II → Western Sydney Wanderers
+- Yssouf Coulibaly: Montrouge FC 92 U17 → AS Jeunesse Aubervilliers U17
+- Martins Tobi: Vitória Setúbal FC → Guarda FC
+- Diogo Nunes: CD Trofense → CD Cinfães
+- Nando Welter: Tai Po → Visakha FC
+- Frederic Flatz: SC Austria Lustenau → SC Austria Lustenau II
+- Novak Rajic: SC Austria Lustenau → SC Austria Lustenau II
+- Melih Akbulut: SC Austria Lustenau → SC Austria Lustenau II
+- Sami Beldi: Al-Rayyan NextGen → Al-Rayyan SC
+- Sami Mazen Dauleh: Al-Rayyan NextGen → Al-Rayyan SC
+- Youssef Ayman: Al-Rayyan NextGen → Al-Rayyan SC
+- Mohammed Saleh: Al-Rayyan NextGen → Al-Rayyan SC
+- Hassan Mohammed Al-Ghareeb: Al-Rayyan NextGen → Al-Rayyan SC
+- Hazem Ahmed: Al-Rayyan NextGen → Al-Rayyan SC
+- Mostafa Osama Abouelela: Al-Rayyan NextGen → Al-Rayyan SC
+- Jassem Al-Sharshani: Al-Rayyan NextGen → Al-Rayyan SC
+- Ali Al-Qahtani: Al-Rayyan NextGen → Al-Rayyan SC
+- Mostafa El Sayed: Al-Rayyan NextGen → Al-Rayyan SC
+- Ziyad Fadi: Lusail SC → Al-Duhail SC
+- Abdalla Mugib Gamer: Qatar U23 (club) → Al-Duhail SC
+- Ahmed Kone: Eithad Al-Gharafa → Al-Gharafa SC
+- Hamad Kahiout: Eithad Al-Gharafa → Al-Gharafa SC
+- Mahmood Gamal: Eithad Al-Gharafa → Al-Gharafa SC
+- Mason Holgate: Eithad Al-Gharafa → Al-Gharafa SC
+- Mostafa Essam: Eithad Al-Gharafa → Al-Gharafa SC
+- Chalpan Abdulnasir: Eithad Al-Gharafa → Al-Gharafa SC
+- Yousef Al-Khalif: Eithad Al-Gharafa → Al-Gharafa SC
+- Jamil Friakh: Eithad Al-Gharafa → Al-Gharafa SC
+- Amjad Nassar Mohamed: Eithad Al-Gharafa → Al-Gharafa SC
+- Yousef Saaed Ahmed: Eithad Al-Gharafa → Al-Gharafa SC
+- Ali Mohammed: Al-Shamal Future → Al-Shamal SC
+- Youssouf Sabaly: Al-Shamal Future → Al-Shamal SC
+- Adel Bader: Al-Shamal Future → Al-Shamal SC
+- Salem Reda: Qatar U23 (club) → Al-Arabi SC
+- Wille Nuñez: IFK Mariehamn II → IFK Mariehamn
+- Ted Söderström: FF Jaro II → FF Jaro
+- Jago Godden: Walsall FC → Drogheda United FC
+- Stephen McMullan: Fleetwood Town → Waterford FC
+- Bruno Jerabek: Young Violets Austria Wien → Austria Vienna
+- David Ewemade: Young Violets Austria Wien → Austria Vienna
+- Ingi Arngrímsson: Víkingur Gøta → Víkingur Göta II
+- Jónatan Lervig: Víkingur Gøta → Víkingur Göta II
+- Áki Magnussen: Víkingur Gøta → Víkingur Göta II
+- Rani Hansen: Víkingur Gøta → Víkingur Göta II
+- Tróndur Sjúrdarson: HB Tórshavn → HB Tórshavn II
+- Jógvan í Lon: HB Tórshavn → HB Tórshavn II
+- Silas Joensen: HB Tórshavn → HB Tórshavn II
+- Jógvan í Skála: HB Tórshavn → HB Tórshavn II
+- Dánjal Reginsson: HB Tórshavn → HB Tórshavn II
+- Hans Jørgensen: B36 Tórshavn → B36 Tórshavn II
+- Rói Hansen: B36 Tórshavn → B36 Tórshavn II
+- Tórur Eliasen: B36 Tórshavn → B36 Tórshavn II
+- Tobias Hansen: B36 Tórshavn → B36 Tórshavn II
+- Fayo Kruse: EB/Streymur → EB/Streymur II
+- Thomas Bjørn Miezan: EB/Streymur → EB/Streymur II
+- Ábraham Joensen: EB/Streymur → EB/Streymur II
+- Jákup Hummeland: EB/Streymur → EB/Streymur II
+- Sverri Mariusarson: EB/Streymur → EB/Streymur II
+- Tóki Johannesen: EB/Streymur → EB/Streymur II
+- Hans Pauli á Bö: EB/Streymur → EB/Streymur II
+- Jón Petur Thomsen: NSÍ Runavík → NSÍ Runavík II
+- Benadiktus Olsen: NSÍ Runavík → NSÍ Runavík II
+- Noah Marec: EA Guingamp → EA Guingamp B
+- Idriss Planeix: EA Guingamp → EA Guingamp B
+- Fadiala Tounkara: EA Guingamp U19 → EA Guingamp B
+- Kaarel Ruus: FCI Levadia U21 → Levadia Tallinn U19
+- Teodor Sibul: FCI Levadia U21 → Levadia Tallinn U19
+- Daniil Abramenko: FCI Levadia U21 → Levadia Tallinn U19
+- Jan Hamburg: FCI Levadia U21 → Levadia Tallinn U19
+- Tristan Zahovaiko: FCI Levadia U21 → Levadia Tallinn U19
+- Hubert Liiv: FCI Levadia U21 → Levadia Tallinn U19
+- Dmitri Koop: FCI Levadia U19 → Levadia Tallinn U19
+- Kristian Rohtlaan: FCI Levadia U19 → Levadia Tallinn U19
+- Alexey Sazin: FCI Levadia U21 → Levadia Tallinn U19
+- Karl Kompus: FCI Levadia U21 → Levadia Tallinn U19
+- Siim Kotkas: FCI Levadia U19 → Levadia Tallinn U19
+- Mohamed Ouertani: FCI Levadia U21 → Levadia Tallinn U19
+- Kennert Koiv: FCI Levadia U19 → Levadia Tallinn U19
+- Gleb Gurin: FCI Levadia U19 → Levadia Tallinn U19
+- Maksimilian Skvortsov: FCI Levadia → Levadia Tallinn U19
+- Artem Fesenko: FCI Levadia U21 → Levadia Tallinn U19
+- Andreas Kompus: FCI Levadia U21 → Levadia Tallinn U19
+- Matvei Guljajev: FCI Levadia U19 → Levadia Tallinn U19
+- Arseni Aronson: FCI Levadia U19 → Levadia Tallinn U19
+- Vjatseslav Pavlovits: FCI Levadia U21 → Levadia Tallinn U19
+- Hugo Sonitsar: FCI Levadia U21 → Levadia Tallinn U19
+- Nikita Muravljov: FCI Levadia U21 → Levadia Tallinn U19
+- Ruslan Turabov: FCI Levadia U19 → Levadia Tallinn U19
+- Artjom Timakov: FCI Levadia U21 → Levadia Tallinn U19
+- Patrik Polda: FC Nomme United U21 → FC Nomme United U19
+- Robin Ortega: FC Nomme United U21 → FC Nomme United U19
+- Jakob Käis: FC Nomme United U21 → FC Nomme United U19
+- Karl Zilmer: FC Nomme United U21 → FC Nomme United U19
+- Mark Marmei: FC Nomme United U21 → FC Nomme United U19
+- Damien Thomas: St-Pierre de Milizac → Saint-Pierre de Milizac
+- Titouan Guéguen: St-Pierre de Milizac → Saint-Pierre de Milizac
+- Corentin Jacob: St-Pierre de Milizac → Saint-Pierre de Milizac
+- Moïse David: St-Pierre de Milizac → Saint-Pierre de Milizac
+- Maxence Gateau: St-Pierre de Milizac → Saint-Pierre de Milizac
+- Geoffrey Segalen: St-Pierre de Milizac → Saint-Pierre de Milizac
+- Karl Becuwe-Lohezic: St-Pierre de Milizac → Saint-Pierre de Milizac
+- Killian Uguen: St-Pierre de Milizac → Saint-Pierre de Milizac
+- Maxime Dagorn: St-Pierre de Milizac → Saint-Pierre de Milizac
+- Mathis Delannay: St-Pierre de Milizac → Saint-Pierre de Milizac
+- Ottomar Rootsma: FC Nomme United U21 → FC Nomme United U19
+- Karl-Kaspar Piht: FC Nomme United U21 → FC Nomme United U19
+- Silver Veske: FC Nomme United U21 → FC Nomme United U19
+- Gert Kabal: FC Nomme United → FC Nomme United U19
+- Ricardo Kranberg: FC Nomme United U21 → FC Nomme United U19
+- Sten Mihelson: FC Nomme United U21 → FC Nomme United U19
+- Artsemi Radomski: FC Nomme United → FC Nomme United U19
+- Yanis Héry: St-Pierre de Milizac → Saint-Pierre de Milizac
+- Ilan Ettori: St-Pierre de Milizac → Saint-Pierre de Milizac
+- Nzaba Lungituka: St-Pierre de Milizac → Saint-Pierre de Milizac
+- Titouan Quellec: St-Pierre de Milizac → Saint-Pierre de Milizac
+- Hugo Da Silva: St-Pierre de Milizac → Saint-Pierre de Milizac
+- Yoann Vardin: St-Pierre de Milizac → Saint-Pierre de Milizac
+- Jordan Doré: St-Pierre de Milizac → Saint-Pierre de Milizac
+- Cheikh Diao Serigne: St-Pierre de Milizac → Saint-Pierre de Milizac
+- Darren Pompé: St-Pierre de Milizac → Saint-Pierre de Milizac
+- Raphaël Mourdi: St-Pierre de Milizac → Saint-Pierre de Milizac
+- Nathan Rogel: St-Pierre de Milizac → Saint-Pierre de Milizac
+- Tiago Martins Dos Santos: St-Pierre de Milizac → Saint-Pierre de Milizac
+- Romain Toanen: St-Pierre de Milizac → Saint-Pierre de Milizac
+- Romet Leppik: FC Nomme United U21 → FC Nomme United U19
+- Ivan Krasnov: FC Nomme United → FC Nomme United U19
+- Ken Mölder: FC Nomme United U21 → FC Nomme United U19
+- Artjom Truuväärt: FC Nomme United → FC Nomme United U19
+- Lars Ossep: FC Nomme United U21 → FC Nomme United U19
+- Steven Tamm: FC Nomme United U21 → FC Nomme United U19
+- Kaspar Anton: FC Nomme United U21 → FC Nomme United U19
+- Bruno Ounapuu: FC Nomme United U21 → FC Nomme United U19
+- Kert Tomingas: FC Nomme United U21 → FC Nomme United U19
+- Jelissei Reinol: JK Narva Trans U21 → JK Trans Narva U19
+- Ilya Rebrik: JK Narva Trans → JK Trans Narva U19
+- Arseni Dmitrijev: JK Narva Trans U21 → JK Trans Narva U19
+- Michael Astapov: JK Narva Trans U21 → JK Trans Narva U19
+- Nikolai Fedossejev: JK Narva Trans U21 → JK Trans Narva U19
+- Maksim Gerstman: JK Narva Trans U21 → JK Trans Narva U19
+- Danil Geveller: JK Narva Trans U21 → JK Trans Narva U19
+- Aleksander Solodov: JK Narva Trans U21 → JK Trans Narva U19
+- Emilis Petkus: JK Narva Trans U21 → JK Trans Narva U19
+- Arseni Mihhailov: JK Narva Trans U21 → JK Trans Narva U19
+- Timur Zubkov: JK Narva Trans U21 → JK Trans Narva U19
+- Maxim Stepanov: JK Narva Trans U21 → JK Trans Narva U19
+- Stepan Spak: JK Narva Trans U21 → JK Trans Narva U19
+- Daniil Mihhailov: JK Narva Trans U21 → JK Trans Narva U19
+- Saveli Tarassenkov: JK Narva Trans U21 → JK Trans Narva U19
+- Jaroslav Jerjomin: JK Narva Trans U21 → JK Trans Narva U19
+- Rodion Aleksandrov: JK Narva Trans U21 → JK Trans Narva U19
+- Gennadi Gorki: JK Narva Trans U21 → JK Trans Narva U19
+- Viktor Pavlov: JK Narva Trans U21 → JK Trans Narva U19
+- Arnas Besigirskis: JK Narva Trans → JK Trans Narva U19
+- Veniamin Torchakov: JK Narva Trans U21 → JK Trans Narva U19
+- Maksim Borsts: JK Narva Trans U21 → JK Trans Narva U19
+- Kaspar Vahepold: Kalju FC U21 → Kalju FC U19
+- Leo Hofstädter: Slovan Bratislava B → Slovan Bratislava
+- Artemi Provodin: Kalju FC U21 → Kalju FC U19
+- Rocco Siigur: Pärnu JK Vaprus U21 → Pärnu JK Vaprus U19
+- Matus Tomasko: Slovan Bratislava B → Slovan Bratislava
+- Manasse Kianga: Slovan Bratislava B → Slovan Bratislava
+- Tamas Tarcsi: MSK Zilina B → MSK Zilina
+- Marcus Traore: MSK Zilina B → MSK Zilina
+- Joosep Joendi: Kalev Tallinn U21 → Kalev Tallinn U19
+- Zadig Lanssade: LOSC Lille U19 → LOSC Lille B
+- Danilo Fekete: FK Čukarički U19 → FK Čukarički U17
+- Nikola Maric: HNK Tomislav T. → NK Siroki Brijeg
+- Srdjan Nedic: FK Majevica → FK Radnik Bijeljina
+- Malik Chamseddine: FK Majevica → FK Radnik Bijeljina
+- Andrej Krstic: FK Majevica → FK Radnik Bijeljina
+- Andrija Losic: FK Drina Zvornik → FK Radnik Bijeljina
+- Marko Bardak: FK Majevica → FK Radnik Bijeljina
+- Jovan Djalovic: FK Kozara Gradiska → FK Sloga Meridian
+- Milijan Kovacevic: FK Potkozarje Aleksandrovac → FK BSK Banja Luka
+- Egor Molchan: GNK Dinamo Zagreb II → GNK Dinamo Zagreb
+- David Nwolokor: NK Opatija → HNK Rijeka
+- Domagoj Ivan Maric: HNK Orijent Rijeka → HNK Rijeka
+- Roko Valincic: HNK Orijent Rijeka → HNK Rijeka
+- Talib Sibi: HNK Orijent Rijeka → HNK Rijeka
+- Roko Gabric: NK Croatia Zmijavci → HNK Hajduk Split
+- Duje Milisic: NK Croatia Zmijavci → HNK Hajduk Split
+- Raymond Anthony: NK Croatia Zmijavci → HNK Hajduk Split
+- Ivano Ora: NK Croatia Zmijavci → HNK Hajduk Split
+- Sebastijan Kajtazi: NK Croatia Zmijavci → HNK Hajduk Split
+- Peter Nnaemeka Ugwuodo: NK Croatia Zmijavci → HNK Hajduk Split
+- Ante Utrobicic: NK Sesvete → NK Lokomotiva Zagreb
+- Noa Godec: HNK Segesta Sisak → NK Lokomotiva Zagreb
+- Petar Zvonimir Kostelac: NK Sesvete → NK Lokomotiva Zagreb
+- Anes Huskic: NK Sesvete → NK Lokomotiva Zagreb
+- Amad Keita: NK Sesvete → NK Lokomotiva Zagreb
+- Domagoj Begonja: NK Kustosija Zagreb → NK Varazdin
+- Filipe Jose Quissequel: NK Kustosija Zagreb → NK Varazdin
+- Lovro Dukic: NK Kustosija Zagreb → HNK Gorica
+- Bartol Kardum: NK Sesvete → HNK Gorica
+- Medin Gashi: NK Kustosija Zagreb → HNK Gorica
+- Vito Medic: NK Hrvace → Slaven Belupo Koprivnica
+- Vic Debusschere: Jong Genk → KRC Genk U18
+- Daan Van Laere: Jong Genk → KRC Genk U18
+- Lander Borgers: Jong Genk → KRC Genk U18
+- Prince N'Salambi: Jong Genk → KRC Genk U18
+- Shakhmurat Dauletov: Jong Genk → KRC Genk U18
+- Sam Fraipont: Standard de Liège 16 FC → Standard Liège U18
+- Yanis Malamba: Standard de Liège 16 FC → Standard Liège U18
+- Yhanis Onehese: Standard de Liège 16 FC → Standard Liège U18
+- Luca Rousseaux: Zébra Élites → R Charleroi SC U18
+- Oscar Latteur: Zébra Élites → R Charleroi SC U18
+- Leandro Diaz Rodriguez: Zébra Élites → R Charleroi SC U18
+- Noa Vandenabeele: Jong KAA Gent → KAA Gent U18
+- Mikelis Menniks: Jong KAA Gent → KAA Gent U18
+- Stefan Ostoici: Club NXT → Club Brugge U18
+- Mateo Haesaert: Club NXT → Club Brugge U18
+- Emmanuel Fejokwu: Club NXT → Club Brugge U18
+- Anton Bojenko: KFC Houtvenne → KVC Westerlo U18
+- Olsen Djédjé: Oud-Heverlee Leuven U23 → Oud-Heverlee Leuven U18
+- Kristen Ngandimoun: Oud-Heverlee Leuven U23 → Oud-Heverlee Leuven U18
+- Ryane Redouane: Oud-Heverlee Leuven U23 → Oud-Heverlee Leuven U18
+- Mohamed Amine Moustache: Oud-Heverlee Leuven U23 → Oud-Heverlee Leuven U18
+- Lukas Cakoni: Oud-Heverlee Leuven U23 → Oud-Heverlee Leuven U18
+- Rooney Troya: CD Universidad Católica → San Antonio FC
+- Enrique Machasen: Forward Madison FC → CD Universitario
+- Johannes Pentti: AC Oulu → Oulun Luistinseura
+- Otso-Pekka Parkkila: AC Oulu → Oulun Luistinseura
+- Henry Nguyen: Kuopion Palloseura III → Kuopion Palloseura II
+- Arne Vesa: Kokkolan Pallo-Veikot II → Kokkolan Pallo-Veikot
+- William Mikkola: Kokkolan Pallo-Veikot II → Kokkolan Pallo-Veikot
+- Waltteri Koivisto: Kokkolan Pallo-Veikot II → Kokkolan Pallo-Veikot
+- Matias Åberg: Kokkolan Pallo-Veikot II → Kokkolan Pallo-Veikot
+- Juho Pirkkalainen: Kokkolan Pallo-Veikot II → Kokkolan Pallo-Veikot
+- Johannes Moilanen: Kokkolan Pallo-Veikot II → Kokkolan Pallo-Veikot
+- Atte Salmi: JJK Jyväskylä U18 → JJK Jyväskylä
+- Vilho Virén: JJK Jyväskylä II → JJK Jyväskylä
+- Lauri Suutarinen: JJK Jyväskylä U18 → JJK Jyväskylä
+- Veikko Ojala: JJK Jyväskylä U18 → JJK Jyväskylä
+- Samuel Kähäri: JJK Jyväskylä U18 → JJK Jyväskylä
+- Eevert Sainila: JJK Jyväskylä II → JJK Jyväskylä
+- Niki Patjas: JJK Jyväskylä II → JJK Jyväskylä
+- Daniel Wacklin: JJK Jyväskylä U18 → JJK Jyväskylä
+- Nikolas Liimatainen: JJK Jyväskylä U18 → JJK Jyväskylä
+- Jonatan Laakso: JJK Jyväskylä II → JJK Jyväskylä
+- Alvar Tuppurainen: JJK Jyväskylä II → JJK Jyväskylä
+- Lenni Rainerma: JJK Jyväskylä U18 → JJK Jyväskylä
+- Nehir Aydin: Euran Pallo → FC Jazz
+- Taavi Taalikka: Vantaan Jalkapalloseura II → Vantaan Jalkapalloseura
+- Tuomas Koponen: Vantaan Jalkapalloseura II → Vantaan Jalkapalloseura
+- Valtteri Salo: Vantaan Jalkapalloseura II → Vantaan Jalkapalloseura
+- Jesper Johansson: Vantaan Jalkapalloseura II → Vantaan Jalkapalloseura
+- Oskari Blommendahl: Vantaan Jalkapalloseura II → Vantaan Jalkapalloseura
+- Mico Syrjälä: Tampereen Pallo-Veikot II → Tampereen Pallo-Veikot
+- Vikke-Valtteri Anttila: Tampereen Pallo-Veikot II → Tampereen Pallo-Veikot
+- Lamin Jadama: Tampereen Pallo-Veikot II → Tampereen Pallo-Veikot
+- Yohan Bilingi: Без клуба → SC Gjilani
+- Gianni Favale-Corneilde: FC Lorient U19 → Stade Briochin U19
+- Maxence Métayer: Stade Laval B → Stade Laval U19
+- Zan Luka Sega: NK Celje U19 → NK Celje
+- Tilen Letonja: NK Celje U19 → NK Celje
+- Dejan Suhovrsnik: NK Celje U19 → NK Celje
+- Luka Bele: NK Olimpija Ljubljana U19 → NK Olimpija Ljubljana
+- Artur Vinicius: NK Olimpija Ljubljana U19 → NK Olimpija Ljubljana
+- Jan Jurgec: NK Olimpija Ljubljana U19 → NK Olimpija Ljubljana
+- Job Brecelj: NK Olimpija Ljubljana U19 → NK Olimpija Ljubljana
+- Tanej Handanovic: NK Maribor U19 → NK Maribor
+- Dominick Bachstein: Corpus Christi FC → FC Naples
+- Matej Tadic: NK Maribor U19 → NK Maribor
+- Johnny Klein: Brooklyn FC → Portland Hearts of Pine
+- Allen Gavilanes: Indy Eleven → Portland Hearts of Pine
+- Mark Kavrecic: FC Koper U19 → FC Koper
+- So Nishikawa: Brooklyn FC → Richmond Kickers
+- Nejc Antonic: NS Mura U19 → NS Mura
+- Samo Seckar: NS Mura U19 → NS Mura
+- Dylan Borczak: FC Tulsa → Union Omaha
+- Luka Svjetlanovic: NS Mura U19 → NS Mura
+- Val Bislimaj: NS Mura U19 → NS Mura
+- David Buvac: NK Radomlje U19 → NK Radomlje
+- Vid Chinoso Juvancic: NK Radomlje U19 → NK Radomlje
+- Enej Kramberger: NK Aluminij Kidricevo U19 → NK Aluminij Kidricevo
+- Maj Blazic: NK Aluminij Kidricevo U19 → NK Aluminij Kidricevo
+- Filip Pongracic: NK Aluminij Kidricevo U19 → NK Aluminij Kidricevo
+- Mehdi Amara: AC Ajaccio U17 → AS Strasbourg U17
+- Julen Carrasco: FC Stade-Lausanne-Ouchy II → FC Stade-Lausanne-Ouchy
+- Jonathan Dula: FC Stade-Lausanne-Ouchy II → FC Stade-Lausanne-Ouchy
+- Jere Hinkkanen: LAUTP Lauritsala → PEPO Lappeenranta
+- Ronaldo Rodrigues: Без клуба → FC Imishli
+- Firmin Bourny: Stade Laval U19 → Stade Laval B
+- Lohan Tallis: Stade Laval U19 → Stade Laval B
+- João Almeida: Le Mans FC → Le Mans FC B
+- Enzo Vagner: Le Mans FC → Le Mans FC B
+- Yanel Zézé: FC Nantes → FC Nantes B
+- Sanah Camara: FC Nantes U19 → FC Nantes B
+- Loan Merrifield: FC Nantes U19 → FC Nantes B
+- Alexander Medvedev: FC Kuressaare → FC Flora Tallinn
+- Gregor Roivassepp: FC Kuressaare → FC Flora Tallinn
+- Noah Mawete: SK Beveren → SK Beveren U21
+- Junior Diouf: SK Beveren → SK Beveren U21
+- Dmytro Konovalov: Dynamo Kyiv U21 → Dynamo Kyiv U19
+- Louis Daems: K Lierse SK → K Lierse SK U21
+- Willem Van Clemen: K Lierse SK → K Lierse SK U21
+- Yassin Aouriaghel: K Lierse SK → K Lierse SK U21
+- Kyrylo Torkhov: Shakhtar Donetsk U21 → Shakhtar Donetsk U19
+- Vladyslav Chympoyesh: Shakhtar Donetsk U21 → Shakhtar Donetsk U19
+- Yegor Onishchuk: Shakhtar Donetsk U21 → Shakhtar Donetsk U19
+- Daan De Peuter: K Lierse SK → K Lierse SK U21
+- Saïf-Eddine Boutkabout: K Lierse SK → K Lierse SK U21
+- Virgil Bachy: K Lierse SK → K Lierse SK U21
+- Yani Rutkowski: RFC Seraing → RFC Seraing U21
+- Antoine Lommel: RFC Seraing → RFC Seraing U21
+- Lucas Brulmans: RFC Seraing → RFC Seraing U21
+- Adriano Rodigari: RFC Lüttich U21 → RFC Seraing U21
+- Maksym Fomenko: Polissya Zhytomyr U21 → Polissya Zhytomyr U19
+- Zhan Matitsiv: Polissya Zhytomyr U21 → Polissya Zhytomyr U19
+- Arseniy Koval: Polissya Zhytomyr U21 → Polissya Zhytomyr U19
+- Daling Junior Dandjuma: Polissya Zhytomyr U21 → Polissya Zhytomyr U19
+- Valerio Di Crescenzo: RFC Seraing → RFC Seraing U21
+- Nils Velleuer: RFC Seraing → RFC Seraing U21
+- Svyatoslav Bandylo: Polissya Zhytomyr U21 → Polissya Zhytomyr U19
+- Nazar Semenenko: Polissya Zhytomyr U21 → Polissya Zhytomyr U19
+- Yaroslav Karpenko: LNZ Cherkasy U21 → LNZ Cherkasy U19
+- Tymofiy Nivinskyi: LNZ Cherkasy U21 → LNZ Cherkasy U19
+- Roman Shupyk: LNZ Cherkasy U21 → LNZ Cherkasy U19
+- Lars Geluykens: Sporting Hasselt → Sporting Hasselt U21
+- Jérémie Mugabo: Sporting Hasselt → Sporting Hasselt U21
+- Robbe Haven: Sporting Hasselt → Sporting Hasselt U21
+- Danylo Udovychenko: LNZ Cherkasy U21 → LNZ Cherkasy U19
+- Yaroslav Poberezhets: LNZ Cherkasy U21 → LNZ Cherkasy U19
+- Volodymyr Abramov: LNZ Cherkasy U21 → LNZ Cherkasy U19
+- Maksym Datsko: LNZ Cherkasy U21 → LNZ Cherkasy U19
+- Yegor Shevchenko: LNZ Cherkasy U21 → LNZ Cherkasy U19
+- Vladyslav Borysenkov: FC Kharkiv U21 → FC Kharkiv U19
+- Stanislav Ustimov: Obolon Kyiv U21 → Obolon Kyiv U19
+- Denys Tupchiyenko: Obolon Kyiv U21 → Obolon Kyiv U19
+- Kindo Suma: Beerschot VA → Beerschot VA U21
+- Roman Yenych: Obolon Kyiv U21 → Obolon Kyiv U19
+- Kyrylo Danilov: Obolon Kyiv U21 → Obolon Kyiv U19
+- Maksym Krupskyi: Obolon Kyiv U21 → Obolon Kyiv U19
+- Yevgen Zaika: Kolos Kovalivka U21 → Kolos Kovalivka U19
+- Paul Tilloy: Francs Borains → Francs Borains U21
+- Vladyslav Samoylenko: Livyi Bereg Kyiv U21 → Livyi Bereg Kyiv U19
+- Yuriy Myroshnychenko: Livyi Bereg Kyiv U21 → Livyi Bereg Kyiv U19
+- Tymur Lutsenko: Livyi Bereg Kyiv U21 → Livyi Bereg Kyiv U19
+- Vadym Samkov: Veres Rivne U21 → Veres Rivne U19
+- Vadym Khomych: Veres Rivne U21 → Veres Rivne U19
+- Yuriy Kurant: Veres Rivne U21 → Veres Rivne U19
+- Vadym Domantovych: Veres Rivne U21 → Veres Rivne U19
+- Rostyslav Revakovych: Veres Rivne U21 → Veres Rivne U19
+- Anton Varshavskyi: FC Oleksandriya-2 → FC Oleksandriya U19
+- Kiril Polishchuk: FC Oleksandriya-2 → FC Oleksandriya U19
+- Kuzma Vlasyuk: FC Oleksandriya-2 → FC Oleksandriya U19
+- Ilya Lyashko: FC Oleksandriya-2 → FC Oleksandriya U19
+- Diego Covarrubias: CD Tapatío → Deportivo Guadalajara U21
+- Leonel Calderón: CD Tapatío → Deportivo Guadalajara U21
+- Tomas Stelmokas: FC Džiugas Telšiai → FK Kauno Žalgiris
+- Martynas Šetkus: FK Zalgiris Vilnius B → FK Zalgiris Vilnius
+- Augustas Valuckas: FA Siauliai B → FA Siauliai
+- Janis Beks: FC RFS → BFC Daugavpils
+- Marko Karacic: HSK Zrinjski Mostar U19 → HSK Zrinjski Mostar U17
+- Zak Agic: FK Zeljeznicar Sarajevo U19 → FK Zeljeznicar Sarajevo U17
+- Brent Jonkers: PSV Eindhoven U21 → PSV Eindhoven U19
+- Luca Carolei: SV Darmstadt 98 II → SV Darmstadt 98 U19
+- Haruto Miura: SV Darmstadt 98 II → SV Darmstadt 98 U19
+- Manolo Merx: SV Darmstadt 98 → SV Darmstadt 98 U19
+- August Andersson: Grankulla IFK II → Grankulla IFK
+- Tuukka Pekkala: Grankulla IFK II → Grankulla IFK
+- Ville Mäkelä: Grankulla IFK II → Grankulla IFK
+- Kosti Laaksonen: Grankulla IFK II → Grankulla IFK
+- Sisu Saarinen: Grankulla IFK II → Grankulla IFK
+- Jami Bergman: Grankulla IFK II → Grankulla IFK
+- Colin Kurz: 1.FC Heidenheim 1846 U19 → 1.FC Heidenheim 1846 U17
+- Jakob Ott: 1.FC Heidenheim 1846 U19 → 1.FC Heidenheim 1846 U17
+- Daniel Richter: Arminia Bielefeld II → Arminia Bielefeld U19
+- Jannis Link: Hannover 96 U17 → Hannover 96 U19
+- Levi Haps: Feyenoord U19 → Feyenoord U21
+- Leco Zeevalkink: Heracles Almelo → FC Twente Enschede U21
+- Giandro Sambo: FC Twente Enschede U19 → FC Twente Enschede U21
+- Sil Blokhuis: Heracles Almelo → FC Twente Enschede U21
+- Diego van Oorschot: Heracles Almelo → FC Twente Enschede U21
+- Tarık Hamamioğlu: FC Twente Enschede U19 → FC Twente Enschede U21
+- Antonio Stolevski: Shkendija Haracine 77 → Shkendija Aracinovo 77
+- Hadis Velii: Shkendija Haracine 77 → Shkendija Aracinovo 77
+- Behar Shukriji: Shkendija Haracine 77 → Shkendija Aracinovo 77
+- Visar Sula: Shkendija Haracine 77 → Shkendija Aracinovo 77
+- Mevlan Adili: Shkendija Haracine 77 → Shkendija Aracinovo 77
+- Esmin Licina: Shkendija Haracine 77 → Shkendija Aracinovo 77
+- Abdul Rwatubyaye: Shkendija Haracine 77 → Shkendija Aracinovo 77
+- Hristijan Dimov: Shkendija Haracine 77 → Shkendija Aracinovo 77
+- Esin Hakaj: Shkendija Haracine 77 → Shkendija Aracinovo 77
+- Abdulla Jashari: Shkendija Haracine 77 → Shkendija Aracinovo 77
+- Martin Todorov: Shkendija Haracine 77 → Shkendija Aracinovo 77
+- Nikolce Sarkoski: Shkendija Haracine 77 → Shkendija Aracinovo 77
+- Besir Demiri: Shkendija Haracine 77 → Shkendija Aracinovo 77
+- Andrej Arizankoski: Shkendija Haracine 77 → Shkendija Aracinovo 77
+- Enis Fazlagic: Shkendija Haracine 77 → Shkendija Aracinovo 77
+- Dzihan Adili: Shkendija Haracine 77 → Shkendija Aracinovo 77
+- Suhejb Rushiti: Shkendija Haracine 77 → Shkendija Aracinovo 77
+- Bujar Iljazi: Shkendija Haracine 77 → Shkendija Aracinovo 77
+- Mile Todorov: Shkendija Haracine 77 → Shkendija Aracinovo 77
+- Rinor Ajdini: Shkendija Haracine 77 → Shkendija Aracinovo 77
+- Nijaz Jusufi: Shkendija Haracine 77 → Shkendija Aracinovo 77
+- Vildan Kerim: Shkendija Haracine 77 → Shkendija Aracinovo 77
+- Amir Nuhija: Shkendija Haracine 77 → Shkendija Aracinovo 77
+- Fikret Livareka: Shkendija Haracine 77 → Shkendija Aracinovo 77
+- Ariton Mehmed: Shkendija Haracine 77 → Shkendija Aracinovo 77
+- Remzifaik Selmani: Shkendija Haracine 77 → Shkendija Aracinovo 77
+- Dashmir Elezi: Shkendija Haracine 77 → Shkendija Aracinovo 77
+- Marko Simonovski: Shkendija Haracine 77 → Shkendija Aracinovo 77
+- Denzel Eijken: De Graafschap Doetinchem → De Graafschap Doetinchem U21
+- Samuel Friday James: SJK Seinäjoki → SJK Seinäjoki II
+- Iiro Kangasniemi: SJK Seinäjoki U18 → SJK Seinäjoki II
+- Nuutti Krivetz: Mikkelin Palloilijat U18 → Mikkelin Palloilijat
+- Mico Snellman: Mikkelin Palloilijat U18 → Mikkelin Palloilijat
+- Paavo Haapalainen: Mikkelin Palloilijat U18 → Mikkelin Palloilijat
+- Riku Piekkanen: Käpylän Pallo U18 → Käpylän Pallo
+- Otto Heinonen: Käpylän Pallo U18 → Käpylän Pallo
+- Chris Malinen: Käpylän Pallo U18 → Käpylän Pallo
+- Toivo Koivuranta: Käpylän Pallo U18 → Käpylän Pallo
+- Janne Hietalahti: HJK Helsinki U18 → HJK Klubi 04 Helsinki
+- Dion Zaberxha: HJK Helsinki U18 → HJK Klubi 04 Helsinki
+- Ruben Barrett: HJK Helsinki U18 → HJK Klubi 04 Helsinki
+- Adam Zaitra: HJK Helsinki U18 → HJK Klubi 04 Helsinki
+- Neko Peltola: HJK Helsinki U18 → HJK Klubi 04 Helsinki
+- Robert Mihhalevski: HJK Helsinki U18 → HJK Klubi 04 Helsinki
+- Qurib Adetola: HJK Helsinki U18 → HJK Klubi 04 Helsinki
+- Jay De Nascimento: HJK Helsinki U18 → HJK Klubi 04 Helsinki
+- Samuel Salo: HJK Helsinki U18 → HJK Klubi 04 Helsinki
+- Jason Schneider: VfL Bochum II → VfL Bochum U19
+- Joel Gezer: VfL Bochum II → VfL Bochum U19
+- Moritz Göttlicher: VfL Bochum II → VfL Bochum U19
+- Marcello Trippel: Borussia Mönchengladbach II → Borussia Mönchengladbach U19
+- Artem Muradyan: Borussia Mönchengladbach II → Borussia Mönchengladbach U19
+- Joseph Bellahsen: Borussia Mönchengladbach II → Borussia Mönchengladbach U19
+- Edi Hajredini: FC Viktoria Köln U17 → FC Viktoria Köln U19
+- Oliver Berezjuk: Kalju FC U17 → Kalju FC U21
+- Andres Kiisel: Kalju FC U17 → Kalju FC U21
+- Artur Lapa: FC Nomme United U19 → FC Nomme United U17
+- Robert Birk: FC Nomme United U19 → FC Nomme United U17
+- Kristjan Kabanen: FC Flora Tallinn U19 → FC Flora Tallinn U17
+- Saveli Alekseev: Kalev Tallinn U19 → Kalev Tallinn U17
+- Silver Leon Noorma: Kalev Tallinn U19 → Kalev Tallinn U17
+- Henri Tuur: Kalev Tallinn U19 → Kalev Tallinn U17
+- Marko Tomingas: Kalev Tallinn U21 → Kalev Tallinn U17
+- Karl Treumuth: Kalev Tallinn U21 → Kalev Tallinn U17
+- Daniil Kharkovskiy: Kalju FC U19 → Kalju FC U17
+- Reito Rikkand: Kalju FC U19 → Kalju FC U17
+- Rasmus Tonnissoo: Kalju FC U19 → Kalju FC U17
+- Karl Meimre: Kalju FC U19 → Kalju FC U17
+- Kennet Tehvo: Kalju FC U19 → Kalju FC U17
+- Kermo Kasela: Kalju FC U19 → Kalju FC U17
+- Nathaniel Pettai: Paide Linnameeskond U19 → Paide Linnameeskond U17
+- Joel Kruuts: Paide Linnameeskond U19 → Paide Linnameeskond U17
+- Robert Koll: Paide Linnameeskond U19 → Paide Linnameeskond U17
+- Kert Viiklaid: Paide Linnameeskond U19 → Paide Linnameeskond U17
+- Kert Selter: Paide Linnameeskond U19 → Paide Linnameeskond U17
+- Gert Söörd: Paide Linnameeskond U19 → Paide Linnameeskond U17
+- Romet Randalainen: Paide Linnameeskond U19 → Paide Linnameeskond U17
+- Sander Ojasaar: Paide Linnameeskond U19 → Paide Linnameeskond U17
+- Rivo Selge: Paide Linnameeskond U19 → Paide Linnameeskond U17
+- Yegor Semenov: Paide Linnameeskond U19 → Paide Linnameeskond U17
+- Steven Tooming: Paide Linnameeskond U19 → Paide Linnameeskond U17
+- Kris-Kevin Salamatin: Paide Linnameeskond U19 → Paide Linnameeskond U17
+- Gustav Vilk: Paide Linnameeskond U19 → Paide Linnameeskond U17
+- Eelis Taavettila: JS Hercules II → JS Hercules
+- Verneri Henttunen: JS Hercules II → JS Hercules
+- Jerome Diallo: Hertha BSC → Hertha BSC U19
+- Mayson Grothe: Hertha BSC → Hertha BSC U19
+- Aaron Reschke: FC Energie Cottbus → FC Energie Cottbus U19
+- Roman Culina: St. George City FA → ADO Den Haag U21
+- Ciprian Tuhar: FC Zimbru Chisinau → Dacia Buiucani
+- Miguel Yinkfu Chuye: VfL Wolfsburg U19 → VfL Wolfsburg U17
+- Rick Lemke: 1.FC Magdeburg II → 1.FC Magdeburg U19
+- Leander Beimborn: 1.FC Magdeburg II → 1.FC Magdeburg U19
+- Osayuki Ogieriakhi: 1.FC Magdeburg II → 1.FC Magdeburg U19
+- Niko Ilicevic: Eintracht Frankfurt → Eintracht Frankfurt U19
+- Benno Kaltefleiter: RB Leipzig → RB Leipzig U19
+- Adams Dreimanis: FS Jelgava → FS Jelgava U19
+- Marcis Susts: FK Tukums 2000 → FK Tukums 2000 U19
+- Thomás Villafañe: CA Boca Juniors II → Instituto ACC II
+- Lautaro Amarelle: CA Central Córdoba (SdE) → CA Central Córdoba (SdE) II
+- Valeriy Gorbach: FC Rostov Academy U17 → FC Rostov 2
+- Vadim Vlasov: FC Rostov II → FC Rostov 2
+- Nikita Levnikov: FC Rostov II → FC Rostov 2
+- Artem Logvinenko: FC Rostov II → FC Rostov 2
+- Bogdan Borisenko: FC Rostov II → FC Rostov 2
+- Alim Alimov: FC Rostov II → FC Rostov 2
+- Maksim Vanidovskiy: FC Rostov II → FC Rostov 2
+- Maksim Gorbunov: FC Rostov II → FC Rostov 2
+- Saveliy Galyuta: FC Rostov II → FC Rostov 2
+- Kristian Mikhailov: FC Rostov II → FC Rostov 2
+- Dmitriy Shantaliy: FC Rostov II → FC Rostov 2
+- Vadim Rassadin: FC Rostov II → FC Rostov 2
+- Ruslan Pichienko: Spartak Moskow II → Spartak 2 Moscow
+- Pavel Egorov: Spartak Moskow II → Spartak 2 Moscow
+- Georgiy Khanin: Spartak Moskow II → Spartak 2 Moscow
+- Nikita Zakharov: Akademia Spartak Moscow U17 → Spartak 2 Moscow
+- Egor Maksimov: Spartak Moskow II → Spartak 2 Moscow
+- Fedor Vinokurenkov: Akademia Spartak Moscow U17 → Spartak 2 Moscow
+- Pavel Pelevin: Spartak Moskow II → Spartak 2 Moscow
+- Aleksandr Konkin: Spartak Moskow II → Spartak 2 Moscow
+- Vadim Tsygankov: Spartak Moskow II → Spartak 2 Moscow
+- Danil Roslyakov: Rodina Moscow II → Rodina-3 Moscow
+- Artem Kriulskiy: Rodina Moscow II → Rodina-3 Moscow
+- Ivan Makarov: Akademia Rodina Moskau U17 → Rodina-3 Moscow
+- Umakhan Gamzalaev: Dinamo Makhachkala II → Dinamo-2 Makhachkala
+- Gadzhi Ibragimov: Dinamo Makhachkala II → Dinamo-2 Makhachkala
+- Vagab Budaykhanov: Dinamo Makhachkala II → Dinamo-2 Makhachkala
+- Niyaz Gyulmagomedov: Dinamo Makhachkala II → Dinamo-2 Makhachkala
+- Ali Gulin: Dinamo Makhachkala II → Dinamo-2 Makhachkala
+- Abdulla Ashurov: Dinamo Makhachkala II → Dinamo-2 Makhachkala
+- Khabib Agalarov: Dinamo Makhachkala II → Dinamo-2 Makhachkala
+- Gamid Shamkhalov: Dinamo Makhachkala II → Dinamo-2 Makhachkala
+- Adeniyi Anthony Samuel: Alga Bishkek → FC Murom
+- Danila Manyak: Chertanovo Moskau II → Chertanovo Moscow
+- Aleksey Osipov: Chertanovo Moskau II → Chertanovo Moscow
+- Zakhar Evdachev: Chertanovo Moskau II → Chertanovo Moscow
+- Lev Akimov: Chertanovo Moskau II → Chertanovo Moscow
+- Danil Puzanov: Chertanovo Moskau II → Chertanovo Moscow
+- Nurtilek Sulaymanov: Asia Talas → Spartak Tambov
+- Matvey Bezrogov: Akron Academy Konoplev → Akron-2 Togliatti
+- Vladislav Postrigan: Akron Academy Konoplev → Akron-2 Togliatti
+- Marat Khametov: Akron Academy Konoplev → Akron-2 Togliatti
+- Kirill Simonov: Akron Academy Konoplev → Akron-2 Togliatti
+- Kirill Bazhukhin: Akron Academy Konoplev → Akron-2 Togliatti
+- Georgiy Gablia: Akron Academy Konoplev → Akron-2 Togliatti
+- Ruslan Metkalov: Akron Academy Konoplev → Akron-2 Togliatti
+- Denis Gazhalov: Ural Ekaterinburg II → Ural 2 Ekaterinburg
+- Nikita Lyzlov: Ural Ekaterinburg II → Ural 2 Ekaterinburg
+- Artem Akhmedyanov: Ural Ekaterinburg II → Ural 2 Ekaterinburg
+- Arman Manukyan: Ural Ekaterinburg II → Ural 2 Ekaterinburg
+- Tigran Arabachyan: Ural Ekaterinburg II → Ural 2 Ekaterinburg
+- Oleg Karagodin: Ural Ekaterinburg II → Ural 2 Ekaterinburg
+- Ivan Metin: Ural Ekaterinburg II → Ural 2 Ekaterinburg
+- Danil Zheludkov: Ural Ekaterinburg II → Ural 2 Ekaterinburg
+- Arseniy Tolstov: Rubin Kazan II → Rubin 2 Kazan
+- Adel Gaynulin: Rubin Kazan II → Rubin 2 Kazan
+- Rival Gumerov: Rubin Kazan II → Rubin 2 Kazan
+- Martín Campos: Club Ferro Carril Oeste → Club Ferro Carril Oeste II
+- Thomás Villafañe: CA Boca Juniors II → Instituto ACC II
+- Lautaro Amarelle: CA Central Córdoba (SdE) → CA Central Córdoba (SdE) II
+- Lucas Acosta: CA San Martín (San Juan) → CA San Martín (San Juan) II
+- Oleksandr Syrota: Dynamo Kyiv → Без клуба
+- Enver Kulasin: Gaziantep FK → Без клуба
+- Marko Rakonjac: Maccabi Petah Tikva → Без клуба
+- Jorge Hernández: San Antonio FC → Без клуба
+- Aleksandar Jovanović: Kocaelispor → Без клуба
+- Wolfgang Prentice: Oakland Roots SC → Без клуба
 
-## Изменился контракт — 1185
+## Изменился контракт — 2699
 
-- Álvaro Busso (CA Vélez Sarsfield): - → 31/12/2028
-- Agustín Cortez (CA Vélez Sarsfield): - → 31/12/2029
-- Simón Prima (CA Vélez Sarsfield): - → 31/12/2027
-- Álvaro Busso (CA Vélez Sarsfield): - → 31/12/2028
-- Agustín Cortez (CA Vélez Sarsfield): - → 31/12/2029
-- Simón Prima (CA Vélez Sarsfield): - → 31/12/2027
-- Facundo Carrizo (AA Argentinos Juniors): - → 31/12/2029
-- Facundo Carrizo (AA Argentinos Juniors): - → 31/12/2029
-- Ian Pilcher (San Diego FC): 31/12/2026 → 31/12/2027
-- Kieran Sargeant (San Diego FC): 31/12/2026 → 30/06/2027
-- Oscar Verhoeven (San Diego FC): 31/12/2026 → 31/12/2027
-- Alejandro Alvarado (San Diego FC): 31/12/2026 → 31/12/2027
-- Gabriel Pirani (San Diego FC): 31/12/2026 → 31/12/2027
-- Bryan Zamblé (San Diego FC): 31/12/2026 → 30/06/2027
-- Justin Haak (Los Angeles Galaxy): 31/12/2026 → 30/06/2027
-- Troy Elgersma (Los Angeles Galaxy): 31/12/2026 → 30/06/2027
-- Drake Callender (Minnesota United FC): 31/12/2026 → 30/06/2029
-- Kieran Chandler (Minnesota United FC): 31/12/2026 → 31/12/2027
-- Darius Randell (Minnesota United FC): 31/12/2026 → 31/12/2027
-- Marcus Caldeira (Minnesota United FC): 31/12/2026 → 30/06/2027
-- Mamadou Dieng (Minnesota United FC): 31/12/2026 → 31/12/2027
-- Daniel Ríos (CF Montréal): 31/12/2026 → 30/06/2029
-- Younes Rached (Al-Tahaddy SC): 05/08/2026 → -
-- Max Sievey (Tottenham Hotspur U18): 30/06/2028 → -
-- Gabriel Cabral (FC Famalicão U23): 30/06/2029 → 30/06/2031
-- Tobias Backman (Oulun Luistinseura U18): 31/12/2026 → 31/12/2027
-- Rizky Padilah (PSN Ngada): - → 30/06/2027
-- Jádson (Club Athletico Paranaense): 31/12/2026 → 31/12/2027
-- Curt Calov (San Antonio FC): 01/12/2026 → 30/11/2026
-- Mohammed Rahaman (Wolwalo Adigrat University FC): 20/07/2028 → 30/06/2027
-- Adriano (Sport Club do Recife): 30/11/2026 → 30/11/2027
-- Kyrell Malcolm (Salford City): 13/01/2027 → 30/06/2027
-- Danni Anisjko (Chesterfield FC): 22/11/2026 → 30/06/2027
-- Terry Devlin (Portsmouth FC): 30/06/2028 → 30/06/2030
-- Wesley Santos (Botafogo FC): 01/12/2026 → 31/12/2026
-- Zac Hambury (Leyton Orient): 22/11/2026 → -
-- Alessandro Sugamele (Cagliari Primavera): 30/06/2027 → 30/06/2032
-- Plamen Penev (Lecce Primavera): 30/06/2027 → 30/06/2030
-- Bolu Shofowoke (Peterborough United): 30/06/2027 → 30/06/2029
-- Léo Bamballi (Juventus Primavera): 30/06/2028 → 30/06/2029
-- Josh Tobin (Bromley FC): 11/12/2026 → -
-- Fiachra Pagel (Forest Green Rovers): 16/10/2026 → -
-- Sean Patton (Forest Green Rovers): 30/06/2028 → 01/01/2027
-- George Ward (Boston United): 21/11/2026 → -
-- Luke Hutchinson (Harrogate Town): 06/12/2026 → -
-- Zakaria Nakhly (Toronto FC II): 31/12/2026 → 30/06/2027
-- Daniel Stampatori (Toronto FC II): 31/12/2026 → 30/06/2027
-- Raequan Campbell-Dennis (Toronto FC II): 31/12/2026 → 30/06/2027
-- Theo Rigopoulos (Toronto FC II): 31/12/2026 → 30/06/2027
-- Abundance Salaou (Toronto FC II): 31/12/2026 → 30/06/2027
-- Fletcher Bank (Toronto FC II): 31/12/2026 → 30/06/2027
-- Jahmarie Nolan (Toronto FC II): 31/12/2026 → 31/12/2027
-- Nick Dang (Minnesota United FC 2): 31/12/2026 → 31/12/2027
-- Sam Vigilante (Minnesota United FC 2): 31/12/2026 → 31/12/2027
-- Nate Martinez (St. Louis CITY SC 2): 31/12/2026 → 31/12/2027
-- Zack Lillington (St. Louis CITY SC 2): 31/12/2026 → 31/12/2027
-- Jack Wagoner (St. Louis CITY SC 2): 31/12/2026 → 31/12/2027
-- Cooper Forcellini (St. Louis CITY SC 2): 31/12/2026 → 31/12/2027
-- Courtney Baker-Richardson (Altrincham FC): 30/06/2027 → 20/12/2026
-- Bruno Costella (CA Argentino (Merlo)): - → 31/12/2026
-- Federico Sellecchia (CA Argentino (Merlo)): 31/12/2027 → 31/12/2026
-- Campbell Darcy (Hartlepool United): 17/11/2026 → -
-- Hayden Carson (Tamworth FC): 29/10/2026 → 29/11/2026
-- Milton Oni (Wealdstone FC): 31/10/2026 → 30/11/2026
-- Alan Cariús (Seoul E-Land): - → 31/12/2026
-- Luca Moore (Macclesfield FC): 30/06/2028 → 03/01/2027
-- Jacob Render (Darlington FC): 23/11/2026 → 15/12/2026
-- Ethan Moore (Hebburn Town): - → 11/12/2026
-- Adam Fairclough (Morecambe FC): 30/06/2027 → -
-- Ben Jackson (Radcliffe FC): 30/06/2027 → 09/12/2026
-- Harvey Vincent (Scarborough Athletic): 12/11/2026 → 11/12/2026
-- Ejiro Abbey (Spalding United): 13/11/2026 → 11/12/2026
-- Adrián Arnu (Real Valladolid CF): 30/06/2027 → 30/06/2030
-- Pouya Esmi (Persepolis FC): - → 30/06/2031
-- Mehdi Cheshmberah (Persepolis FC): - → 30/06/2031
-- Álex Martín (Córdoba CF): 30/06/2027 → 30/06/2029
-- Hossein Shahabi (Fajr Sepasi Shiraz): 25/12/2026 → 30/12/2026
-- Giorgio De Marzi (AS Roma): 30/06/2027 → 30/06/2031
-- Lorenzo Bernasconi (Atalanta BC): 30/06/2030 → 30/06/2031
-- Vanja Milinković-Savić (SSC Napoli): 30/06/2030 → 30/06/2029
-- Alisson Santos (SSC Napoli): 30/06/2030 → 30/06/2031
-- Rasmus Højlund (SSC Napoli): 30/06/2030 → 30/06/2031
-- Lorenzo Lucca (SSC Napoli): 30/06/2030 → 30/06/2031
-- Giovane (SSC Napoli): 30/06/2030 → 30/06/2031
-- Samuele Angori (Pisa Sporting Club): 30/06/2027 → 30/06/2030
-- Alessio Cragno (FC Südtirol): 01/07/2026 → 30/06/2028
-- Dhirar Brik (FC Südtirol): 30/06/2027 → 30/06/2030
-- Plamen Penev (US Lecce): 30/06/2027 → 30/06/2030
-- Almin Mesanovic (SC Verl): 30/06/2027 → 30/06/2028
-- Harly Ollin (Harju JK Laagri U19): 31/12/2026 → 31/12/2028
-- Cole McGhee (Torquay United): 30/06/2027 → 03/01/2027
-- Ben Worman (Chelmsford City): - → 12/12/2026
-- Stevie Bausor (Dorking Wanderers): 31/10/2026 → 18/12/2026
-- Klaudio Krasniqi (Walton & Hersham FC): 30/06/2027 → 18/12/2026
-- Marcel Lavinier (Farnham Town): 30/06/2027 → 30/06/2028
-- Dan Pybus (Farnham Town): - → 30/06/2029
-- Zacharias Ioannides (Folkestone Invicta): 16/11/2026 → 03/01/2027
-- Conrad Hunt (Tonbridge Angels): 03/11/2026 → 15/12/2026
-- Pascal Groß (Brighton & Hove Albion): 30/06/2027 → 30/06/2028
-- Amadou Onana (Aston Villa): 30/06/2029 → -
-- George Hemmings (Aston Villa): - → 30/06/2031
-- Wesley (FC Paços de Ferreira): 30/06/2027 → 30/06/2028
-- Romeo Podestà (USD Sestri Levante 1919): - → 30/06/2027
-- Niccolò Romero (USD Sestri Levante 1919): - → 30/06/2027
-- Erick Otieno (Raków Częstochowa): 31/12/2026 → 30/06/2028
-- Nicolas Randriamanampisoa (Al-Merrikh SC): 30/06/2028 → 30/06/2030
-- Mátyás Jakab (Juventus Under 18): - → 30/06/2028
-- Jacopo Del Fabro (Juventus Under 18): - → 30/06/2028
-- Amir Baba Hay (Juventus Under 18): - → 30/06/2027
-- Aleksander Przytarski (Juventus Under 18): - → 30/06/2028
-- Amed Kone (Monza Under 18): - → 30/06/2028
-- Augusto Owusu (Juventus Next Gen): 30/06/2028 → 30/06/2031
-- Andrea De Paoli (UC AlbinoLeffe): 30/06/2027 → 30/06/2029
-- Jaime Acosta (Junior FC): - → 31/12/2026
-- Hervin Goyes (Asociación Deportivo Pasto): 30/06/2027 → 15/12/2026
-- Jaime Acosta (Junior FC): - → 31/12/2026
-- Hervin Goyes (Asociación Deportivo Pasto): 30/06/2027 → 15/12/2026
-- Tom Jahnke (HSV Barmbek-Uhlenhorst II): - → 30/06/2027
-- Lukas Ernesti (HSV Barmbek-Uhlenhorst II): - → 30/06/2027
-- Christoph Kobald (Karlsruher SC): - → 30/06/2027
-- Alex Salcedo (CA 9 de Julio (Rafaela)): 31/12/2027 → 31/12/2026
-- Till Wiese (Holstein Kiel): 30/06/2029 → -
-- Jasper Reinhold (Hannover 96): 30/06/2029 → 30/06/2030
-- Alexis Bonet (CD Argentino (Monte Maíz)): - → 31/12/2026
-- Hugo Vera Oviedo (CD Argentino (Monte Maíz)): - → 31/12/2026
-- Facundo Rassol (CD Argentino (Monte Maíz)): - → 31/12/2026
-- Iván Amaya (CD Argentino (Monte Maíz)): - → 31/12/2026
-- Jeremías Emery (CD Argentino (Monte Maíz)): - → 31/12/2026
-- Franco Canavesio (CD Argentino (Monte Maíz)): - → 31/12/2026
-- Ulises Perrig (CD Argentino (Monte Maíz)): - → 31/12/2026
-- Matías Barbero (CD Argentino (Monte Maíz)): - → 31/12/2026
-- Elian Coronas (CD Argentino (Monte Maíz)): - → 31/12/2026
-- Leonardo López (CD Argentino (Monte Maíz)): - → 31/12/2026
-- Dante Zona (CD Argentino (Monte Maíz)): - → 31/12/2026
-- Gabriel Sarmiento (CD Argentino (Monte Maíz)): - → 31/12/2026
-- Gabriel Piatti (CD Argentino (Monte Maíz)): - → 31/12/2026
-- Ramiro Lasserre (CD Argentino (Monte Maíz)): - → 31/12/2026
-- Jorge Tejada (CD Argentino (Monte Maíz)): - → 31/12/2026
-- Aaron Riedel (SG Dynamo Dresden): 30/06/2027 → 30/06/2029
-- Gabriel Cabral (FC Famalicão): 30/06/2029 → 30/06/2031
-- Thibaut Courtois (Real Madrid): 30/06/2027 → 30/06/2028
-- Aurélien Tchouaméni (Real Madrid): 30/06/2028 → 30/06/2032
-- Arda Güler (Real Madrid): 30/06/2029 → 30/06/2032
-- Igor Kurowski (Lechia Zielona Góra): - → 30/06/2027
-- Iker Córdoba (Valencia CF): 30/06/2028 → 30/06/2027
-- Pedro Díaz (Rayo Vallecano): 30/06/2028 → 30/06/2027
-- Jakob Meyer-Abich (Eintracht Lokstedt): - → 30/06/2027
-- Alexander Gäde (Eintracht Lokstedt): - → 30/06/2027
-- Chinedu Peters (Eintracht Lokstedt): - → 30/06/2027
-- Fabian Bredlow (VfB Stuttgart): 30/06/2027 → 30/06/2028
-- Kacper Potulski (1.FSV Mainz 05): 30/06/2028 → -
-- Gertjan Bushaj (Marko FC): 30/06/2027 → 30/06/2028
-- Philip Owusu (Eintracht Norderstedt II): - → 30/06/2027
-- Kyoshiro Kato (Eintracht Norderstedt II): - → 30/06/2027
-- Amin Radzhabov (Volgar Astrakhan): - → 31/12/2027
-- Artem Shpinkov (Dynamo 2 Moscow): - → 30/06/2028
-- Pablo Insua (Ratchaburi FC): 30/06/2027 → 05/12/2026
-- Mateusz Grudzinski (Polonia Warsaw U19): - → 30/06/2027
-- Özgür Sidar Yaman (Mus SK): - → 30/06/2029
-- Hamid Solak (Mus SK): - → 30/06/2029
-- Francisco Baridó (Napoli Primavera): 30/06/2028 → 30/06/2031
-- Sefa Gülay (Adana Demirspor): - → 30/06/2028
-- Ahmet Bolat (Adana Demirspor): - → 30/06/2029
-- Yasin Kargı (Erbaaspor): - → 30/06/2027
-- Tijjani Reijnders (Al-Qadsiah FC): - → 30/06/2031
-- Samú Costa (Al-Nassr FC): - → 30/06/2030
-- Nikola Vasilj (Al-Diriyah FC): - → 30/06/2028
-- Fernando Pacheco (Al-Faisaly FC): - → 30/06/2027
-- Abdoulaye Seck (Al-Faisaly FC): - → 30/06/2027
-- Jakub Jakimiuk (Olimpia Zambrow): - → 30/06/2027
-- Massimo Guida (Aranova): - → 30/06/2027
-- Achille Forti (Aranova): - → 30/06/2027
-- Filip Ladenberger (Karkonosze Jelenia Gora): - → 30/06/2028
-- Abdoulaye Agne Ba (FC Metz): - → 30/06/2029
-- Willer Ditta (CD Cruz Azul): 30/06/2028 → 30/06/2029
-- Willer Ditta (CD Cruz Azul): 30/06/2028 → 30/06/2029
-- Jakub Surovcik (AC Sparta Praha): 30/06/2027 → 30/06/2029
-- Daniel Horak (FC Hradec Kralove): 30/06/2028 → 30/06/2030
-- Assane Dioussé (AJ Auxerre): 30/06/2027 → 30/06/2029
-- Kaisei Matsubara (ReinMeer Aomori): 31/12/2026 → 30/06/2027
-- Tae-hun Kim (Veertien Mie): - → 28/02/2027
-- César Bonafé (Villarreal CF B): 30/06/2027 → 30/06/2030
-- Robert Ward (Banks O' Dee FC): - → 31/05/2027
-- Lorenzo Mezzotero (Sampdoria Primavera): 30/06/2028 → 30/06/2030
-- Eduard Radaslavescu (FCV Farul Constanta): 30/06/2027 → 01/06/2028
-- Eiji Hata (Portland Hearts of Pine): 30/11/2026 → 30/11/2027
-- Josh Drack (Portland Hearts of Pine): 30/11/2026 → 30/11/2027
-- Diego Letayf (Portland Hearts of Pine): 30/11/2026 → 30/11/2027
-- Masashi Wada (Portland Hearts of Pine): 30/11/2026 → 30/11/2027
-- Ollie Wright (Portland Hearts of Pine): 30/11/2026 → 30/11/2027
-- Titus Washington (Portland Hearts of Pine): 30/11/2026 → 30/11/2027
-- Serhat Kacmaz (Wuppertaler SV): - → 30/06/2027
-- Kameron Blaise (1.FC Monheim): - → 30/06/2027
-- Rodrigo Piñeiro (CA Boston River): 30/11/2027 → 31/12/2027
-- El Hadji Macoumba Gningue (Tritium Calcio 1908): - → 30/06/2027
-- Lukas Ulbrich (TV Eiche Horn): - → 30/06/2027
-- Rodrigo Piñeiro (CA Boston River): 30/11/2027 → 31/12/2027
-- Rodrigo Piñeiro (CA Boston River): 30/11/2027 → 31/12/2027
-- Leonard de Beste (KVV Quick Boys Katwijk): 30/06/2027 → 30/06/2029
-- Jouke Vlieland (KVV Quick Boys Katwijk): 30/06/2027 → 30/06/2028
-- Levi van Duijn (KVV Quick Boys Katwijk): 30/06/2027 → 30/06/2029
-- Belal Al-Dawaa (Al-Najma SC): - → 30/06/2029
-- Ali Daqarshawi (Al-Zulfi SFC): - → 30/06/2027
-- Anass Taouil (Hatta Club): 30/06/2027 → -
-- Ryan Al-Bloushi (Hajer Club): - → 30/06/2027
-- Matthes Haack (VfR Horst): - → 30/06/2027
-- Anton Funk (Arminia Ludwigshafen): - → 30/06/2027
-- Steffen Straub (Arminia Ludwigshafen): - → 30/06/2027
-- Amin Radzhabov (Volgar Astrakhan): - → 31/12/2027
-- Artem Shpinkov (Dynamo 2 Moscow): - → 30/06/2028
-- Patrik Mrkela (NK Karlovac 1919): 15/06/2027 → -
-- Salim Diakité (SM Caen): - → 30/06/2027
-- Deen Adehoumi (FC Versailles 78): - → 30/06/2028
-- Wissam Ben Yedder (Paris 13 Atletico): 06/07/2026 → 30/06/2027
-- Maedine Makhloufi (FC Villefranche-Beaujolais): 30/06/2029 → 30/06/2027
-- Jonas Smith (Quevilly - Rouen Métropole): - → 30/06/2027
-- Simon Brandstetter (TSV Oberensingen): - → 30/06/2027
-- Cristóbal Muñoz Nieri (Rangers de Talca): 31/12/2026 → 31/12/2027
-- Lucas Martínez (Unión San Felipe): - → 31/12/2027
-- Patricio Muñoz (Unión San Felipe): - → 31/12/2027
-- Faustino Fernández (Colón FC de Uruguay): 31/12/2026 → 31/12/2027
-- Luciano Minhondo (Uruguay Montevideo FC): 31/12/2026 → -
-- Tobias Backman (Oulun Luistinseura U18): 31/12/2026 → 31/12/2027
-- Faustino Fernández (Colón FC de Uruguay): 31/12/2026 → 31/12/2027
-- Andrija Živković (PAOK Thessaloniki): 30/06/2027 → 30/06/2031
-- Kiril Despodov (PAOK Thessaloniki): 30/06/2027 → 30/06/2029
-- Luciano Minhondo (Uruguay Montevideo FC): 31/12/2026 → -
-- H Lalrempuia (Real Kashmir FC): - → 31/05/2027
-- Viktor Melekhin (FC Rostov): 30/06/2027 → 30/06/2029
-- Noel Csorba (FC Ajka): - → 30/06/2029
-- Rade Krunic (Red Star Belgrade): 30/06/2027 → 30/06/2028
-- Denys Mataiev (SC Halberg Brebach): - → 30/06/2027
-- Moritz Bohnenberger (SC Halberg Brebach): - → 30/06/2027
-- Marc Landsmann (SC Halberg Brebach): - → 30/06/2027
-- Thierry Melvin Kemche (SC Halberg Brebach): - → 30/06/2027
-- Deniz Fröhlich (SC Halberg Brebach): - → 30/06/2027
-- Sebastian Lück (SC Halberg Brebach): - → 30/06/2027
-- Moritz Zimmer (SC Halberg Brebach): - → 30/06/2027
-- Florian Stopp (SC Halberg Brebach): - → 30/06/2027
-- Jonas Weber (SC Halberg Brebach): - → 30/06/2027
-- Ben Schaller (SC Halberg Brebach): - → 30/06/2027
-- Russel Nguedie Kemche (SC Halberg Brebach): - → 30/06/2027
-- Hassan Srour (SC Halberg Brebach): - → 30/06/2027
-- Lorenzo Courbis (SC Halberg Brebach): - → 30/06/2027
-- Matteo Addis (SC Halberg Brebach): - → 30/06/2027
-- Lukas Quirin (SC Halberg Brebach): - → 30/06/2027
-- Shakil Diallo (SC Halberg Brebach): - → 29/06/2027
-- Brendon Muqaj (SC Halberg Brebach): - → 30/06/2027
-- Kine Maurer (SC Halberg Brebach): - → 30/06/2027
-- Arbnor Qoroviqi (SC Halberg Brebach): - → 30/06/2027
-- Salman Kötüz (SC Halberg Brebach): - → 30/06/2027
-- Hussein Sidoubozo (SC Halberg Brebach): - → 30/06/2027
-- Antonios Aretis (PAOK Thessaloniki U19): - → 30/06/2028
-- Martín Maturana (CD O'Higgins): 31/12/2027 → 31/12/2028
-- Kristaps Zommers (Riga FC II): 31/12/2026 → -
-- Kurmanbek Nurlanbekov (FK Dordoi Bishkek): 15/11/2026 → -
-- Aleksandr Mishchenko (FK Dordoi Bishkek): 15/11/2026 → -
-- Salim Mambetov (FK Dordoi Bishkek): 15/11/2026 → -
-- Adil Kadyrzhanov (FK Dordoi Bishkek): 15/11/2026 → -
-- Kalys Narynbekov (FK Dordoi Bishkek): 15/11/2026 → -
-- Vladyslav Kobylyanskyi (FK Dordoi Bishkek): 15/11/2026 → -
-- Ernaz Abilov (FK Dordoi Bishkek): 15/11/2026 → -
-- Suyuntbek Mamyraliev (FK Dordoi Bishkek): 15/11/2026 → -
-- Ernist Batyrkanov (FK Dordoi Bishkek): 15/11/2026 → -
-- Anvar Adilet uulu (FK Dordoi Bishkek): 15/11/2026 → -
-- Shogo Osawa (Mārupes SC): - → 31/12/2026
-- Kevin Reimink (SV Excelsior '31 Rijssen): 30/06/2027 → 30/06/2029
-- Ali Seklawi (SSV Buer 07/28): - → 30/06/2027
-- Mattis Urbanke (SSV Buer 07/28): - → 30/06/2027
-- Firat Cinar (FC Roj Dortmund): - → 30/06/2027
-- Till Wiese (Holstein Kiel II): 30/06/2029 → -
-- Álex Aguado (Gimnástica de Torrelavega): 30/06/2027 → -
-- Aleksandr Pavlovets (Dynamo Brest): 31/12/2026 → 31/12/2027
-- Gabriel Fuentes (Anzoátegui FC): - → 31/12/2026
-- Jesús Castellano (Anzoátegui FC): - → 31/12/2026
-- Kristoffer Tønnessen (IK Start): - → 31/12/2028
-- Panagiotis Andreou (Omonia Nicosia): 31/05/2029 → 31/05/2030
-- Jonas Tämmler (TSV Gera Westvororte): - → 30/06/2027
-- Christian Höfling (1.Suhler SV): - → 30/06/2027
-- Colin Forkel (1.Suhler SV): - → 30/06/2027
-- Konrad Gubisch (1.Suhler SV): - → 30/06/2027
-- Tom Jasper (1.Suhler SV): - → 30/06/2027
-- Gia Kiet Vu (1.Suhler SV): - → 30/06/2027
-- Noah Kolk (1.Suhler SV): - → 30/06/2027
-- Ivo Janakievski (ND Bilje): - → 01/12/2026
-- Alfred Scriven (Bryne FK): 31/12/2026 → 31/12/2028
-- Manaf Rawufu (IL Hødd): 31/12/2026 → 31/12/2028
-- Gabriel Fuentes (Anzoátegui FC): - → 31/12/2026
-- Jesús Castellano (Anzoátegui FC): - → 31/12/2026
-- Idrissa Dia Aissaoui (SM Caen U19): - → 30/06/2029
-- Jacob Christiansen (Trelleborgs FF): - → 31/12/2028
-- Luís Mata (Kairat Almaty): 31/12/2026 → 31/12/2028
-- Askhat Tagybergen (Tobol Kostanay): 31/12/2026 → 31/12/2027
-- Ramazan Orazov (Yelimay Semey): 31/12/2027 → 31/12/2029
-- Maksim Plotnikov (Zhenis Astana): 31/12/2026 → 31/12/2027
-- Sven Strassmann (BSC Young Boys U19): 30/06/2028 → -
-- Leon Bross (SC Lahr): - → 30/06/2027
-- Tim Tiedemann (FC Auggen): - → 30/06/2027
-- Niklas Cholewa (SV Bühlertal): - → 30/06/2027
-- Joel Schnurr (SV Bühlertal): - → 30/06/2027
-- Kevin Senftleber (FC Wolfenweiler-Schallstadt): - → 30/06/2027
-- Tobias Klein (FC Wolfenweiler-Schallstadt): - → 30/06/2027
-- Justin Klages (FC Wolfenweiler-Schallstadt): - → 30/06/2027
-- Daniel Langendorf (SV 08 Laufenburg): - → 30/06/2027
-- Emanuel Esser (SV 08 Laufenburg): - → 30/06/2027
-- Jan Konrad (SC Pfullendorf): - → 30/06/2027
-- Hannes Moser (SV Linx): - → 30/06/2027
-- Niclas Metzinger (SV Linx): - → 30/06/2027
-- David Assenmacher (SV Linx): - → 30/06/2027
-- Tim Keck (SV Linx): - → 30/06/2027
-- Erdem Gündüz (SV 08 Kuppenheim): - → 30/06/2027
-- Pascal Buttermilch (SV 08 Kuppenheim): - → 30/06/2027
-- Sven Kreutner (SC Wyhl): - → 30/06/2027
-- Sören Oberkirch (SC Wyhl): - → 30/06/2027
-- Andreas Fischbach (SC Wyhl): - → 30/06/2027
-- Frederick Polzer (SC Wyhl): - → 30/06/2027
-- Timo Werne (SC Konstanz-Wollmatingen): - → 30/06/2027
-- Johannes Junker (SC Konstanz-Wollmatingen): - → 30/06/2027
-- Justin Krieg (SC Konstanz-Wollmatingen): - → 30/06/2027
-- Anes Imocanin (HNK Capljina): 30/06/2027 → -
-- Tobi Loba Eric Sabitu (Baltijos Futbolo Akademija): 15/11/2026 → -
-- Hugo Figueredo (FK Jonava): - → 31/12/2027
-- Nikita Komissarov (FK Minija Kretinga): 15/11/2026 → -
-- Moritz Eggert (Dresdner SC): - → 30/06/2027
-- Fernando Cardozo (Club Olimpia): 31/12/2026 → 31/12/2027
-- Maxime Langner (FSV Optik Rathenow): - → 30/06/2027
-- Fernando Cardozo (Club Olimpia): 31/12/2026 → 31/12/2027
-- Sindre Osestad (FK Jerv): 31/12/2026 → 31/12/2027
-- Mohammed Mahammed (Sandvikens IF): 31/12/2026 → -
-- Johan Arvidsson (Sandvikens IF): 31/12/2026 → -
-- Ron Wachs (FC Einheit Rudolstadt): - → 30/06/2027
-- Lorenzo Carta (Roma Under 17): - → 30/06/2027
-- Mon De Preter (KSK Heist): - → 30/06/2027
-- Emre Gürler (KSK Heist): - → 30/06/2027
-- Mathis Heyselberghs (KSK Heist): - → 30/06/2027
-- Joël Mokam (KSK Heist): - → 30/06/2027
-- Gilles Schodts (KSK Heist): - → 30/06/2027
-- Soufiane El Banouhi (KSK Heist): - → 30/06/2027
-- Yannick Reuten (KSK Heist): - → 30/06/2027
-- Dario Oger (KSK Heist): - → 30/06/2027
-- Aaron Osei Bonsu (KSK Heist): - → 30/06/2027
-- Kelvin Owusu (KSK Heist): - → 30/06/2027
-- Obbi Oulare (KSK Heist): - → 30/06/2027
-- Teun Goethaert (KSK Heist): - → 30/06/2028
-- Kalvin André (Olympique Marseille U19): - → 30/06/2029
-- Sven Caruana (Kalkara FC): - → 30/06/2027
-- Neil Said (Lija Athletic FC): - → 30/06/2027
-- Miguel Caruana (Marsa FC): - → 30/06/2027
-- Mario Jude Dominicius (Marsa FC): - → 30/06/2027
-- Matthew Schembri (Qrendi FC): - → 30/06/2027
-- Balsa Sipcic (FK Partizan Belgrade U19): - → 19/08/2027
-- Luka Bogdanovic (FK Leotar Trebinje): - → 30/06/2027
-- Norbert Urblík (ETO FC): - → 30/06/2029
-- Noel Csorba (ETO FC): - → 30/06/2029
-- Balázs Sain (Debreceni VSC): - → 30/06/2029
-- Pietro (Zalaegerszegi TE FC): - → 30/06/2029
-- Aryaman Bengani (Punjab FC): 31/05/2027 → 31/05/2030
-- Karish Soram (Punjab FC): 31/05/2027 → 31/05/2030
-- Laishram Rishikanta Meitei (Punjab FC): 31/12/2027 → 31/05/2030
-- Vishal Yadav (Punjab FC): 31/05/2027 → 31/05/2030
-- Harold Osorio (Alianza FC): - → 31/12/2026
-- Julio Amaya (AD Isidro Metapán): - → 30/06/2027
-- Kevin Reyes (AD Isidro Metapán): - → 30/06/2028
-- Albin Granlund (FC Inter Turku): 31/12/2026 → 31/12/2027
-- Mikko Pitkänen (AC Oulu): 31/12/2026 → 31/12/2028
-- Otto Kemppainen (AC Oulu): 31/12/2026 → 31/12/2027
-- Sami Sipola (AC Oulu): 31/12/2026 → 31/12/2027
-- Bálint Csóka (DAC Dunajska Streda): - → 30/06/2029
-- Väinö Vehkonen (FC Lahti): 31/12/2026 → 31/12/2028
-- Topias Inkinen (FC Lahti): 31/12/2026 → 31/12/2028
-- Elmo Henriksson (Turun Palloseura): 15/11/2026 → -
-- Brynjar Bergsson (UMF Selfoss): 16/11/2026 → -
-- Hektor Bergmann Gardarsson (Dalvík/Reynir): 16/11/2026 → -
-- Benjamín Mehic (UMF Víkingur Ólafsvík): 16/11/2026 → -
-- Noa Mokhtari (Stade Brest 29 B): - → 30/06/2027
-- Lekan Sule (Glentoran FC): - → 31/05/2027
-- Casey Smyth (Glentoran FC): - → 31/05/2027
-- Abdul Moro (AC Horsens): 31/12/2028 → 30/06/2030
-- Ángel López (CSD Xelajú MC): - → 30/06/2027
-- Humberto Acevedo (CD Malacateco): 31/05/2027 → 30/06/2027
-- Derickson Fajardo (CD Malacateco): - → 30/06/2027
-- Diego Sánchez (CD Malacateco): - → 30/06/2027
-- Anderson Villagrán (Deportivo Marquense): - → 30/06/2027
-- Isyak Mohamed (Montpellier HSC B): - → 30/06/2027
-- Kacy Coutin (Gallia Club Lucciana FC): - → 30/06/2027
-- Harold Osorio (Alianza FC): - → 31/12/2026
-- Julio Amaya (AD Isidro Metapán): - → 30/06/2027
-- Kevin Reyes (AD Isidro Metapán): - → 30/06/2028
-- Andrew Stuart Trainor (Athlone Town AFC): 30/11/2026 → 30/11/2027
-- Evan O'Connor (Athlone Town AFC): 30/11/2026 → 30/11/2027
-- Oisin Hand (Athlone Town AFC): 30/11/2026 → 30/11/2027
-- Jonathan Kehir (Athlone Town AFC): 30/11/2026 → 30/11/2027
-- Kyle O'Connor (Athlone Town AFC): 30/11/2026 → 30/11/2027
-- Reece Webb (Athlone Town AFC): 30/11/2026 → 30/11/2027
-- Dylan Connolly (Athlone Town AFC): 30/11/2026 → 30/11/2027
-- Brian McManus (Athlone Town AFC): 30/11/2026 → 30/11/2027
-- Aaron Connolly (Athlone Town AFC): 30/11/2026 → 30/11/2027
-- Robbie Lyons (Athlone Town AFC): - → 30/11/2027
-- Will Smith (Athlone Town AFC): - → 30/11/2027
-- Callum Cleary (Athlone Town AFC): 30/11/2026 → 30/11/2027
-- Patrick Ferry (Athlone Town AFC): 30/11/2026 → 30/11/2027
-- Tobias Backman (Oulun Luistinseura): 31/12/2026 → 31/12/2027
-- Joel Laitinen (Tampere United): 31/12/2026 → 31/12/2027
-- Manu Ortiz Myllylahti (Vantaan Jalkapalloseura): 31/12/2026 → 31/12/2027
-- Théo Ekié (Hobro IK): 30/06/2027 → 30/06/2028
-- Kian Quigley (St. Patrick's Athletic): - → 31/10/2027
-- Amidu Yakubu (Aguilas-UMak FC): - → 31/05/2027
-- Patrick McClean (Derry City): 30/11/2027 → 30/11/2028
-- Cameron Dummigan (Derry City): 30/11/2026 → 30/11/2027
-- Sean Stewart (Sligo Rovers): - → 30/11/2027
-- Daire Patton (Sligo Rovers): 30/11/2026 → 30/11/2027
-- Ibrahim Lawal Oluwaseun (FC Koper): 30/06/2029 → 31/05/2029
-- Niko Kasalo (NS Mura): 30/06/2027 → 30/06/2029
-- Soumaela Traoré (SC Bastia B): - → 30/06/2027
-- Sounkalo Berthé (Juventus Under 17): - → 30/06/2028
-- Alessandro Ghiotto (Juventus Under 17): - → 30/06/2028
-- Alberto Samà (Juventus Under 17): - → 30/06/2028
-- Krisjanis Zviedris (Riga FC): - → 31/12/2026
-- Marko Maric (FC RFS): - → 31/12/2026
-- Eduards Daskevics (FK Auda): 31/12/2027 → 30/11/2028
-- Danijel Petkovic (FK Liepaja): 15/11/2026 → -
-- João Gabriel (FK Liepaja): - → 15/11/2028
-- Marvin Martins (FK Liepaja): 15/11/2026 → -
-- Vjaceslavs Isajevs (FK Liepaja): 15/11/2026 → -
-- Bastão (FK Liepaja): - → 15/11/2028
-- Favour Itode (FK Liepaja): - → 15/11/2028
-- Vladislavs Sorokins (FK Liepaja): 15/11/2026 → -
-- Jegors Cirulis (SK Super Nova): 30/11/2026 → -
-- Bamba (SK Super Nova): - → 31/12/2026
-- Ndiaye Pathé (SK Super Nova): - → 31/12/2026
-- Arturs Zjuzins (FK Grobina): - → 31/12/2026
-- Ali Aruna (FK Grobina): - → 31/12/2026
-- Devids Dobrecovs (FK Grobina): - → 31/12/2026
-- Papa Omar Gningue (BFC Daugavpils): - → 31/12/2026
-- Ziad Ouled-Haj-M'hand (BFC Daugavpils): - → 31/12/2026
-- William Mukwelle (BFC Daugavpils): - → 31/12/2026
-- Elijah Addai (BFC Daugavpils): 31/12/2027 → 31/12/2026
-- Abdoul Kader Traore (BFC Daugavpils): - → 31/12/2026
-- Bogdans Samoilovs (FK Tukums 2000): - → 31/12/2026
-- Jonathan Farías (Gzira United FC): 30/06/2027 → -
-- Ade Oguns (SC Gjilani): - → 30/06/2028
-- Davíd Ingvarsson (Breidablik Kópavogur): 16/11/2026 → -
-- Kristinn Steindórsson (Breidablik Kópavogur): 16/11/2026 → -
-- Árni Snaer Ólafsson (Stjarnan Gardabaer): 16/11/2026 → -
-- Hólmar Örn Eyjólfsson (Valur Reykjavík): 16/11/2026 → -
-- Dadi Kárason (Valur Reykjavík): 16/11/2026 → -
-- Tryggvi Hrafn Haraldsson (Valur Reykjavík): 16/11/2026 → -
-- Arnar Freyr Ólafsson (KR Reykjavík): 16/11/2026 → -
-- Aron Thórdur Albertsson (KR Reykjavík): 16/11/2026 → -
-- Hrafn Tómasson (KR Reykjavík): 16/11/2026 → -
-- Stefán Árni Geirsson (KR Reykjavík): 16/11/2026 → -
-- Steinthór Már Audunsson (KA Akureyri): 16/11/2026 → -
-- Jakob Snaer Árnason (KA Akureyri): 16/11/2026 → -
-- Jón Breki Gudmundsson (ÍA Akranes): 16/11/2026 → -
-- Allan Purisevic (FH Hafnarfjördur): 16/11/2026 → -
-- Sigurdur Arnar Magnússon (ÍBV Vestmannaeyjar): 16/11/2026 → -
-- Milan Tomic (ÍBV Vestmannaeyjar): 16/11/2026 → -
-- Pisco (ÍBV Vestmannaeyjar): 16/11/2026 → -
-- Birgir Ómar Hlynsson (Thór Akureyri): 16/11/2026 → -
-- Jakhongir Akparzoda (FK Eskhata): - → 31/12/2026
-- Klaus Kashari (KF Vora): - → 30/06/2029
-- Chinemerem Godwin (Kalju FC): - → 31/12/2028
-- Jan Martti Vainula (Harju JK Laagri): 31/12/2027 → 31/12/2028
-- Harly Ollin (Harju JK Laagri): 31/12/2026 → 31/12/2028
-- Markus Kesa (Harju JK Laagri): 31/12/2026 → 31/12/2028
-- Enrico Veensalu (Tartu JK Welco): 31/12/2026 → 31/12/2028
-- Mark Mugra (Tartu JK Welco): 31/12/2026 → 31/12/2029
-- Lennard Becker (1.FC Saarbrücken U19): - → 30/06/2027
-- Oskar Gartig (Nyköbing FC): - → 30/06/2028
-- Laurin Stark (Alemannia Aachen U19): - → 30/06/2027
-- Josuè Montorro (Alemannia Aachen U19): - → 30/06/2027
-- Eemeli Kukkola (Gamlakarleby Bollklubb): 31/12/2026 → 31/12/2027
-- Julius Ojala (Gamlakarleby Bollklubb): 31/12/2026 → 31/12/2027
-- Ville Luokkala (Gamlakarleby Bollklubb): 31/12/2026 → 31/12/2027
-- Roni Enlund (Gamlakarleby Bollklubb): 31/12/2026 → 31/12/2027
-- Eeka Huitsi (Gamlakarleby Bollklubb): 31/12/2026 → 31/12/2027
-- Tomás Maldonado (Gamlakarleby Bollklubb): 31/12/2026 → 31/12/2027
-- Joni Hanhisuanto (Gamlakarleby Bollklubb): 31/12/2026 → 31/12/2027
-- Callum Castrey (Lincoln Red Imps FC U18): - → 30/06/2027
-- Jonas Golay Maselen (SC Freiburg U19): 30/06/2027 → 30/06/2029
-- Galo Volpe (Racing Club II): 31/12/2026 → 31/12/2027
-- Thiago Gómez (AA Argentinos Juniors II): - → 31/12/2027
-- Juan Segundo Miretti (CA River Plate II): - → 31/12/2028
-- Joel Pensotti (CA River Plate II): - → 31/12/2029
-- Benjamín Rodríguez (CA River Plate II): - → 31/12/2029
-- Ulises Piedrabuena (CA Vélez Sarsfield II): - → 31/12/2029
-- Alexis Pereyra (CA Vélez Sarsfield II): - → 31/12/2029
-- Román Lozada (CA Vélez Sarsfield II): - → 31/12/2027
-- Tomás Nosei (CA Vélez Sarsfield II): 31/12/2027 → 31/12/2029
-- Benjamin Vallejo (CA Vélez Sarsfield II): - → 31/12/2029
-- Petru Popescu (FC Petrocub Hincesti): - → 30/06/2027
-- Tijn Tusveld (FC Twente Enschede U21): - → 30/06/2027
-- Arnar Daði Jóhannesson (UMF Afturelding): 16/11/2026 → -
-- Aron Elí Sævarsson (UMF Afturelding): 16/11/2026 → -
-- Sævar Atli Hugason (UMF Afturelding): 16/11/2026 → -
-- Albert Ingi Jóhannsson (Vestri Ísafjördur): 16/11/2026 → -
-- Thórdur Ingi Ingimundarson (Fylkir Reykjavík): 16/11/2026 → -
-- Karl Ágúst Karlsson (HK Kópavogs): 16/11/2026 → -
-- Arnór Gauti Úlfarsson (UMF Grindavík): 16/11/2026 → -
-- Sindri Thór Gudmundsson (UMF Grindavík): 16/11/2026 → -
-- Lárus Orri Ólafsson (UMF Grindavík): 16/11/2026 → -
-- Xabi Cárdenas (Völsungur ÍF): 16/11/2026 → -
-- Lennard Becker (1.FC Saarbrücken U17): - → 30/06/2027
-- Leart Iseini (VfL Bochum U17): - → 30/06/2027
-- Julius Långbacka (Jyrkkälän Tykit): 31/12/2026 → -
-- Atomu Tanaka (FC KTP): 31/12/2026 → 31/12/2027
-- Juho Lehtiranta (Jippo Joensuu): 31/12/2026 → 31/12/2027
-- Aldayr Hernández (FK Kauno Žalgiris): 31/12/2026 → 31/12/2027
-- Isaac Asante (FK Panevezys): 31/12/2026 → 31/12/2028
-- Ernestas Stočkūnas (FK Suduva Marijampole): 31/12/2026 → 31/12/2027
-- Ricardo Henning (FK Banga Gargzdai): 15/11/2026 → -
-- Neven Aleksej Raic (FC Augsburg U17): - → 30/06/2027
-- Oleg Korotkov (Rubin Yalta): 31/12/2026 → 31/12/2027
-- Ivan Migunov (Volna Kovernino): 31/12/2026 → 31/12/2027
-- Arseniy Yagodkin (Volna Kovernino): 31/12/2026 → 31/12/2027
-- Aleksey Dolya (Khimik Dzerzhinsk): 31/12/2026 → 31/12/2027
-- Vyacheslav Zinkov (Khimik Dzerzhinsk): 31/12/2026 → 31/12/2027
-- Dmitriy Veber (Khimik Dzerzhinsk): - → 31/12/2027
-- Alex Salcedo (CA 9 de Julio (Rafaela)): 31/12/2027 → 31/12/2026
-- Alexis Bonet (CD Argentino (Monte Maíz)): - → 31/12/2026
-- Hugo Vera Oviedo (CD Argentino (Monte Maíz)): - → 31/12/2026
-- Facundo Rassol (CD Argentino (Monte Maíz)): - → 31/12/2026
-- Iván Amaya (CD Argentino (Monte Maíz)): - → 31/12/2026
-- Jeremías Emery (CD Argentino (Monte Maíz)): - → 31/12/2026
-- Franco Canavesio (CD Argentino (Monte Maíz)): - → 31/12/2026
-- Ulises Perrig (CD Argentino (Monte Maíz)): - → 31/12/2026
-- Matías Barbero (CD Argentino (Monte Maíz)): - → 31/12/2026
-- Elian Coronas (CD Argentino (Monte Maíz)): - → 31/12/2026
-- Leonardo López (CD Argentino (Monte Maíz)): - → 31/12/2026
-- Dante Zona (CD Argentino (Monte Maíz)): - → 31/12/2026
-- Gabriel Sarmiento (CD Argentino (Monte Maíz)): - → 31/12/2026
-- Gabriel Piatti (CD Argentino (Monte Maíz)): - → 31/12/2026
-- Ramiro Lasserre (CD Argentino (Monte Maíz)): - → 31/12/2026
-- Jorge Tejada (CD Argentino (Monte Maíz)): - → 31/12/2026
-- Galo Volpe (Racing Club II): 31/12/2026 → 31/12/2027
-- Thiago Gómez (AA Argentinos Juniors II): - → 31/12/2027
-- Juan Segundo Miretti (CA River Plate II): - → 31/12/2028
-- Joel Pensotti (CA River Plate II): - → 31/12/2029
-- Benjamín Rodríguez (CA River Plate II): - → 31/12/2029
-- Ulises Piedrabuena (CA Vélez Sarsfield II): - → 31/12/2029
-- Alexis Pereyra (CA Vélez Sarsfield II): - → 31/12/2029
-- Román Lozada (CA Vélez Sarsfield II): - → 31/12/2027
-- Tomás Nosei (CA Vélez Sarsfield II): 31/12/2027 → 31/12/2029
-- Benjamin Vallejo (CA Vélez Sarsfield II): - → 31/12/2029
-- Abdul Awudu (Без клуба): 30/06/2028 → 01/08/2026
 - Mohammed Al-Forgany (Olympic Azzawiya SC): 30/06/2027 → -
 - Manuel Lanzini (CA Vélez Sarsfield): 31/12/2026 → 31/12/2027
 - Pity Rodríguez (CA Lanús): 30/11/2026 → 31/12/2026
@@ -7379,9 +7319,2068 @@ _собрано 2026-11-30 03:30 UTC_
 - Mbaye Diagne (Без клуба): 30/06/2027 → 26/11/2026
 - Phellipe (Без клуба): 30/06/2029 → 24/11/2026
 - Josip Pejić (Без клуба): 31/05/2028 → 23/11/2026
+- Sam Rogers (Chicago Fire FC): 31/12/2027 → 30/06/2028
+- Sam Williams (Chicago Fire FC): 30/11/2026 → 31/12/2027
+- Omari Glasgow (Chicago Fire FC): 30/11/2026 → 31/12/2026
+- Jayden Hibbert (Atlanta United FC): 31/12/2026 → 31/12/2027
+- Lucas Hoyos (Atlanta United FC): 31/12/2026 → 30/06/2027
+- Matthew Edwards (Atlanta United FC): 31/12/2026 → 31/12/2027
+- Tristan Muyumba (Atlanta United FC): 31/12/2026 → 31/12/2027
+- Cooper Sanchez (Atlanta United FC): 31/12/2026 → 31/12/2027
+- Will Reilly (Atlanta United FC): 31/12/2026 → 31/12/2027
+- Santiago Pita (Atlanta United FC): 31/12/2026 → 31/12/2027
+- Javier Otero (Orlando City SC): 31/12/2026 → 31/12/2027
+- Nolan Miller (Orlando City SC): 31/12/2026 → 30/06/2027
+- Zakaria Taifi (Orlando City SC): 31/12/2026 → 31/12/2027
+- Joran Gerbet (Orlando City SC): 31/12/2026 → 31/12/2027
+- Yutaro Tsukada (Orlando City SC): 30/11/2026 → 31/12/2026
+- CJ Olney Jr. (Philadelphia Union): 30/11/2026 → 31/12/2028
+- Stas Korzeniowski (Philadelphia Union): 30/11/2026 → 31/12/2026
+- Eddy Davis III (Philadelphia Union): 30/11/2026 → 31/12/2027
+- Adisa De Rosario (Toronto FC): 31/12/2026 → 31/12/2027
+- Nicksoen Gomis (Toronto FC): 31/12/2026 → 31/12/2027
+- Jackson Gilman (Toronto FC): 31/12/2026 → 30/06/2027
+- Richie Laryea (Toronto FC): 31/12/2026 → 31/12/2027
+- Nelson Palacio (Toronto FC): 31/12/2026 → 31/12/2027
+- Markus Cimermancic (Toronto FC): 31/12/2026 → 31/12/2027
+- Paul Walters (FC Cincinnati): 30/11/2026 → 31/12/2026
+- Sanad Khemissi (Al-Nasr SC): 30/06/2027 → -
+- Brian Schaefer (FC Cincinnati): 30/11/2026 → 31/12/2026
+- Xavier Valdez (Nashville SC): 31/12/2026 → 31/12/2027
+- Thomas Williams (Nashville SC): 31/12/2026 → 31/12/2027
+- Daniel Lovitz (Nashville SC): 31/12/2026 → 30/06/2028
+- Bryan Acosta (Nashville SC): 31/12/2026 → 30/06/2027
+- Alex Muyl (Nashville SC): 31/12/2026 → 30/06/2029
+- Shak Mohammed (Nashville SC): 31/12/2026 → 30/06/2027
+- Adem Sipic (Nashville SC): 30/11/2026 → 31/12/2027
+- Diego Dávila (Juventud Santo Domingo): 30/11/2026 → -
+- Chituru Odunze (Charlotte FC): 30/11/2026 → 31/12/2027
+- Brandan Craig (CF Montréal): 31/12/2026 → 31/12/2027
+- Dawid Bugaj (CF Montréal): 31/12/2026 → 31/12/2027
+- Victor Loturi (CF Montréal): 31/12/2026 → 31/12/2027
+- Olger Escobar (CF Montréal): 31/12/2026 → 31/12/2027
+- Dante Sealy (CF Montréal): 31/12/2026 → 31/12/2027
+- Kye Rowles (D.C. United): 31/12/2026 → 31/12/2027
+- Daniel Herrera (CA San Lorenzo de Almagro): 31/12/2026 → 31/12/2028
+- Garrison Tubbs (D.C. United): 30/11/2026 → 31/12/2026
+- Richie Aman (D.C. United): 30/11/2026 → 30/06/2027
+- Hosei Kijima (D.C. United): 31/12/2026 → 31/12/2027
+- Hakim Karamoko (D.C. United): 30/11/2026 → 31/12/2027
+- Quinton Elliot (Columbus Crew): 30/11/2026 → 31/12/2026
+- Tiago (New England Revolution): 30/11/2026 → 31/12/2026
+- Keegan Hughes (New England Revolution): 30/11/2026 → 31/12/2026
+- Eric Klein (New England Revolution): 30/11/2026 → 31/12/2026
+- Adrian Valencia (FC Carlos Stein): 30/11/2026 → -
+- Jack Panayotou (New England Revolution): 30/11/2026 → 31/12/2026
+- Malcolm Fry (New England Revolution): 30/11/2026 → 31/12/2026
+- Mohammed Sofo (Red Bull New York): 31/12/2026 → 31/12/2027
+- Serge Ngoma (Red Bull New York): 30/11/2026 → 31/12/2027
+- Jorge Alastuey (Austin FC): 31/12/2026 → 30/06/2027
+- Britton Fischer (Minnesota United FC): 30/11/2026 → 31/12/2027
+- Wil Trapp (Minnesota United FC): 31/12/2026 → 30/06/2028
+- Yevgen Cheberko (Los Angeles FC): 31/12/2026 → 31/12/2029
+- Kenny Nielsen (Los Angeles FC): 31/12/2026 → 31/12/2027
+- Jacob Shaffelburg (Los Angeles FC): 31/12/2026 → 31/12/2027
+- Joshua Yaro (St. Louis CITY SC): 30/11/2026 → 31/12/2026
+- Jacob Jackson (San Diego FC): 30/11/2026 → 31/12/2026
+- Wilson Eisner (San Diego FC): 30/11/2026 → 31/12/2027
+- Max Anchor (Seattle Sounders FC): 31/12/2026 → 30/06/2027
+- Ryan Sailor (Seattle Sounders FC): 31/12/2026 → 30/06/2027
+- Stuart Hawkins (Seattle Sounders FC): 31/12/2026 → 31/12/2027
+- Peter Kingston (Seattle Sounders FC): 31/12/2026 → 30/06/2027
+- Yu Tsukanome (Seattle Sounders FC): 30/11/2026 → 31/12/2026
+- Mohammed Fathi (Libyan Stadium): 30/07/2027 → -
+- Max Kerkvliet (Real Salt Lake City): 31/12/2026 → 31/12/2027
+- Justen Glad (Real Salt Lake City): 31/12/2026 → 31/12/2027
+- Griffin Dillon (Real Salt Lake City): 31/12/2026 → 31/12/2027
+- Diego Luna (Real Salt Lake City): 31/12/2026 → 31/12/2027
+- Romario Cayetano (Ecosem Pasco): 30/11/2026 → -
+- Tyler Wolff (Real Salt Lake City): 30/11/2026 → 31/12/2026
+- Jason Shokalook (Real Salt Lake City): 31/12/2026 → 31/12/2027
+- Jesús Barea (Real Salt Lake City): 30/11/2026 → 31/12/2026
+- Finn Surman (Portland Timbers): 31/12/2026 → 31/12/2027
+- Ian Smith (Portland Timbers): 31/12/2026 → 31/12/2027
+- Antony (Portland Timbers): 31/12/2026 → 31/12/2027
+- Ariel Lassiter (Portland Timbers): 31/12/2026 → 31/12/2027
+- Gage Guerra (Portland Timbers): 31/12/2026 → 31/12/2027
+- Ryan Schewe (Sporting Kansas City): 30/11/2026 → 31/12/2026
+- Ethan Bartlow (Sporting Kansas City): 30/11/2026 → 31/12/2026
+- Cielo Tschantret (Sporting Kansas City): 30/11/2026 → 31/12/2027
+- Noah Cobb (Colorado Rapids): 31/12/2026 → 31/12/2027
+- Jackson Travis (Colorado Rapids): 31/12/2026 → 31/12/2027
+- Sydney Wathuta (Colorado Rapids): 30/11/2026 → 30/06/2027
+- Bryce Jamison (Colorado Rapids): 30/11/2026 → 31/12/2027
+- Ascel Essengue (Los Angeles Galaxy): 30/11/2026 → 31/12/2026
+- Tucker Lepley (Los Angeles Galaxy): 30/11/2026 → 31/12/2026
+- Gino Vivi (Los Angeles Galaxy): 30/11/2026 → 31/12/2026
+- Nicolás Rodríguez (Nacional FBC Mollendo): 30/11/2026 → -
+- Fernando Rodríguez (AA Estudiantes (Río Cuarto)): 31/12/2027 → 31/12/2026
+- Eetu Lindfors (Jyväskylän Seudun Palloseura): 31/12/2026 → 31/12/2027
+- Riki-Pekka Kuusela (Jyväskylän Seudun Palloseura): 31/12/2026 → 31/12/2027
+- Joakim Peltoniemi (Jyväskylän Seudun Palloseura): 31/12/2026 → 31/12/2027
+- Julius Huusko (Jyväskylän Seudun Palloseura): 31/12/2026 → 31/12/2027
+- Tony Naskali (Jyväskylän Seudun Palloseura): 31/12/2026 → 31/12/2027
+- Farhad Abedi (Keshavarz Robat Karim): - → 30/06/2027
+- Alireza Abdollahnejad (Keshavarz Robat Karim): - → 30/06/2028
+- Arshia Teymouri (Keshavarz Robat Karim): - → 30/06/2028
+- Amirmohammad Karimi (Keshavarz Robat Karim): - → 30/06/2028
+- Keyvan Siamy (Keshavarz Robat Karim): - → 30/06/2028
+- Ali Kashgalani (Keshavarz Robat Karim): - → 30/06/2028
+- Shuto Nakano (Sanfrecce Hiroshima): 31/01/2027 → 30/06/2028
+- Reza Naderi (FC Arka City): 30/06/2026 → -
+- Tevis (Yokohama F. Marinos): 31/12/2026 → 30/06/2027
+- Léo Gaúcho (Fagiano Okayama): - → 30/06/2029
+- Uwabright Hayakawa (Mito HollyHock): 30/06/2027 → 30/06/2028
+- Harry Lister (Blackburn Rovers U18): - → 30/06/2029
+- Ibrahim Abdullahi (Abia Warriors FC): 30/06/2027 → -
+- Alexis Chamorro (Concordia Chiajna): - → 30/06/2027
+- Dylan Mboumbouni (AFC Chindia Targoviste): - → 30/06/2027
+- Maalik Hashi (Arsenal FC U18): - → 30/06/2028
+- Veeti Karonen (JJK Jyväskylä U18): - → 31/12/2026
+- Ahmed Babiker (FC Lahti U18): 31/12/2026 → 31/12/2027
+- Kauan Lindes (Botafogo de Futebol e Regatas): 01/12/2026 → 31/12/2030
+- Germán Cano (Fluminense Football Club): 31/12/2026 → 30/06/2027
+- Eric Ramires (Red Bull Bragantino): 31/12/2026 → 31/12/2028
+- Matheus Belém (São Paulo Futebol Clube): 31/12/2026 → -
+- Dudu Miraíma (Esporte Clube Vitória): 01/12/2026 → 31/12/2027
+- Felipe Guimarães (Coritiba Foot Ball Club): 01/12/2026 → 31/12/2027
+- David da Hora (Coritiba Foot Ball Club): 01/12/2026 → 31/12/2027
+- Carvalheira (Associação Chapecoense de Futebol): 30/11/2026 → -
+- Max (Associação Chapecoense de Futebol): 31/12/2026 → 31/12/2027
+- Marcinho (Associação Chapecoense de Futebol): 30/11/2026 → -
+- Perotti (Associação Chapecoense de Futebol): 01/12/2026 → -
+- Hayden Carter (Blackburn Rovers): 30/06/2027 → -
+- Burhan Afiludin (Persekabpas Pasuruan): 30/06/2027 → 31/03/2027
+- Orgenes Hotjum (Persekabpas Pasuruan): - → 31/03/2027
+- Takumi Matsumura (Gainare Tottori): 30/06/2028 → 30/06/2027
+- Charlie Waller (Milton Keynes Dons): 01/12/2026 → -
+- Kelvin Abrefa (Reading FC): 30/11/2026 → 30/06/2028
+- Adam Moseley (Wigan Athletic): 05/12/2026 → 30/06/2027
+- Joe Knight (Stevenage FC): 01/12/2026 → -
+- Maziar Kouhyar (Notts County): 01/01/2027 → 30/06/2027
+- Connor Barratt (Barnsley FC): 30/11/2026 → -
+- Georgie Gent (Barnsley FC): 01/12/2026 → 30/06/2027
+- Sandro Nascimento (Torino Primavera): - → 30/06/2027
+- Dylan Scibilia (Torino Primavera): - → 30/06/2028
+- Ben Hughes (Cambridge United): 03/01/2027 → 30/06/2027
+- Ben Knight (Cambridge United): 30/06/2028 → 30/06/2030
+- Ed Leach (AFC Wimbledon): 03/01/2027 → -
+- Dillon Addai (Bromley FC): 04/12/2026 → 30/06/2027
+- Niall Huggins (Gateshead FC): 01/07/2026 → -
+- Caleb Roberts (Gateshead FC): 02/01/2027 → 03/01/2027
+- Ryan Howley (Bristol Rovers): 04/12/2026 → -
+- Josh Ayres (Woking FC): 29/11/2026 → 30/06/2027
+- Dipo Akinyemi (Eastleigh FC): 30/06/2028 → 20/12/2026
+- Killian Barrett (Barrow AFC): 04/12/2026 → 30/06/2027
+- Hamish Douglas (Barrow AFC): 30/06/2027 → 31/01/2027
+- Kelsey Mooney (Barrow AFC): 30/06/2027 → 21/12/2026
+- Ernie Weaver (Hornchurch FC): 30/06/2027 → 03/01/2027
+- Isaac England (Shrewsbury Town): 06/12/2026 → 30/06/2028
+- Jay Bird (Boreham Wood FC): 30/06/2027 → 31/05/2027
+- Dan Ellison (Yeovil Town FC): 01/01/2027 → 30/06/2027
+- Lucas Houghton (FC Halifax Town): 30/11/2026 → 01/01/2027
+- Cruz Allen (FC Halifax Town): 30/11/2026 → 27/12/2026
+- Pele Arganese-McDermott (Crawley Town): 07/12/2026 → 30/06/2028
+- George Pickford (AFC Fylde): 24/11/2026 → 03/01/2027
+- Callum Stewart (Kidderminster Harriers): 30/06/2027 → -
+- Layton Love (Kidderminster Harriers): 27/11/2026 → -
+- Jas Singh (Tamworth FC): 30/06/2027 → -
+- Jonathan Macaulay (Tamworth FC): 27/11/2026 → 27/12/2026
+- Jack Cook (Wealdstone FC): 05/12/2026 → 30/06/2027
+- Cameron Green (Solihull Moors): 05/12/2026 → -
+- Ryan Woods (Oldham Athletic): 05/12/2026 → 30/06/2027
+- Toby Byron (Sutton United): 04/12/2026 → -
+- Noah Nzuzi (Sutton United): 28/11/2026 → -
+- Emmerson Sutton (Worthing FC): 21/11/2026 → 21/12/2026
+- Mauro Aguirre (CA Ituzaingó): - → 31/12/2026
+- Bruno Mariani (CA Ituzaingó): - → 31/12/2026
+- Fausto Ferrante (CA Villa San Carlos): 31/12/2027 → 31/12/2026
+- Bastos (Fortaleza Esporte Clube): 30/11/2026 → -
+- Jailson (Fortaleza Esporte Clube): 30/11/2026 → -
+- Chico da Costa (Fortaleza Esporte Clube): 31/12/2027 → 31/12/2026
+- Marcelo Benevenuto (Sport Club do Recife): 30/11/2026 → -
+- Kayky Almeida (Sport Club do Recife): 31/12/2029 → 31/12/2026
+- Matheus Baraka (Sport Club do Recife): 30/11/2026 → -
+- Patrick de Paula (Sport Club do Recife): 30/11/2026 → -
+- Murilo Rhikman (Sport Club do Recife): 31/01/2029 → 31/12/2026
+- Zé Gabriel (Sport Club do Recife): 30/11/2026 → -
+- Carlos de Pena (Sport Club do Recife): 30/11/2026 → -
+- Clayson (Sport Club do Recife): 30/11/2026 → -
+- Marlon (Sport Club do Recife): 30/11/2026 → -
+- Dudu Teodora (Sport Club do Recife): 30/11/2026 → -
+- Marlon (Grêmio Novorizontino): 30/11/2026 → -
+- Christian Ortíz (Grêmio Novorizontino): 30/11/2026 → -
+- Carlão (Grêmio Novorizontino): 30/11/2026 → -
+- Nicolas Careca (Grêmio Novorizontino): 30/11/2026 → -
+- Thiago Rodrigues (Goiás EC): 30/11/2026 → -
+- Nicolas (Goiás EC): 30/11/2026 → -
+- Moraes (Goiás EC): 30/11/2026 → -
+- Danilo Cunha (Goiás EC): 30/11/2026 → -
+- Rodrigo Soares (Goiás EC): 30/11/2026 → -
+- Marcos Vinícius (Goiás EC): 30/11/2026 → -
+- Lourenço (Goiás EC): 30/11/2026 → -
+- Lucas Lima (Goiás EC): 30/11/2026 → -
+- Brayann (Goiás EC): 30/11/2026 → -
+- Anselmo Ramon (Goiás EC): 30/11/2026 → -
+- Zé Henrique (Esporte Clube Juventude): 30/11/2026 → -
+- Titi (Esporte Clube Juventude): 30/11/2026 → -
+- Wadson (Esporte Clube Juventude): 30/11/2026 → 31/12/2026
+- Diogo Barbosa (Esporte Clube Juventude): 30/11/2026 → 31/12/2027
+- Aderlan (Esporte Clube Juventude): 30/11/2026 → -
+- Gabriel Pires (Esporte Clube Juventude): 30/11/2026 → -
+- Fábio Lima (Esporte Clube Juventude): 30/11/2026 → -
+- Alan Kardec (Esporte Clube Juventude): 30/11/2026 → -
+- Thalisson (Ceará Sporting Club): 31/12/2027 → 31/12/2026
+- Sávio (Ceará Sporting Club): 30/11/2026 → -
+- Sánchez (Ceará Sporting Club): 30/11/2026 → -
+- Saulo Mineiro (Ceará Sporting Club): 30/11/2026 → -
+- Helton Leite (Vila Nova Futebol Clube (GO)): 30/11/2026 → -
+- Anderson (Vila Nova Futebol Clube (GO)): 30/11/2026 → -
+- Bruno Xavier (Vila Nova Futebol Clube (GO)): 30/11/2026 → -
+- André Luis (Vila Nova Futebol Clube (GO)): 30/11/2026 → -
+- Lincoln (Vila Nova Futebol Clube (GO)): 30/11/2026 → -
+- Marcelo Carné (Cuiabá Esporte Clube (MT)): 30/11/2026 → -
+- Gustavo Busatto (Cuiabá Esporte Clube (MT)): 30/11/2026 → -
+- Pedro Mello (Cuiabá Esporte Clube (MT)): 30/11/2026 → -
+- João Basso (Cuiabá Esporte Clube (MT)): 30/11/2026 → -
+- Vitor Mendes (Cuiabá Esporte Clube (MT)): 30/11/2026 → -
+- Marcelo Henrique (Cuiabá Esporte Clube (MT)): 01/12/2026 → 31/12/2028
+- Eric (Cuiabá Esporte Clube (MT)): 30/11/2026 → -
+- Igor Inocêncio (Cuiabá Esporte Clube (MT)): 30/11/2026 → -
+- Luiz Otávio (Cuiabá Esporte Clube (MT)): 30/11/2026 → -
+- Wesley Dias (Cuiabá Esporte Clube (MT)): 30/11/2026 → -
+- Marcos Júnior (Cuiabá Esporte Clube (MT)): 30/11/2026 → -
+- Jean Dias (Cuiabá Esporte Clube (MT)): 30/11/2026 → -
+- Pedro Henrique (Cuiabá Esporte Clube (MT)): 30/11/2026 → -
+- Fábio Gomes (Cuiabá Esporte Clube (MT)): 30/11/2026 → -
+- Fábio Henrique (Clube de Regatas Brasil (AL)): 30/11/2026 → -
+- Lyncon (Clube de Regatas Brasil (AL)): 31/12/2027 → 31/12/2026
+- Fábio Alemão (Clube de Regatas Brasil (AL)): 30/11/2026 → -
+- Reverson (Clube de Regatas Brasil (AL)): 30/11/2026 → -
+- Mateus Pureza (Clube de Regatas Brasil (AL)): 30/11/2026 → -
+- Patrick de Lucca (Clube de Regatas Brasil (AL)): 30/11/2026 → -
+- Luizão (Clube de Regatas Brasil (AL)): 30/11/2026 → -
+- Pedro Castro (Clube de Regatas Brasil (AL)): 30/11/2026 → -
+- Estêvão (Clube de Regatas Brasil (AL)): 30/11/2026 → -
+- Guilherme Pato (Clube de Regatas Brasil (AL)): 30/11/2026 → -
+- Dadá Belmonte (Clube de Regatas Brasil (AL)): 30/11/2026 → -
+- Douglas Baggio (Clube de Regatas Brasil (AL)): 30/11/2026 → -
+- Luiz Phellype (Clube de Regatas Brasil (AL)): 30/11/2026 → -
+- Luan Polli (Athletic Club): 30/11/2026 → -
+- Glauco (Athletic Club): 30/11/2026 → -
+- Tony Batista (Athletic Club): 30/11/2026 → -
+- Eduardo Freire (Athletic Club): 30/11/2026 → -
+- Jhonathan (Athletic Club): 30/11/2026 → -
+- Philipe Sampaio (Athletic Club): 30/11/2026 → -
+- Felipe Vieira (Athletic Club): 30/11/2026 → -
+- Diogo Batista (Athletic Club): 30/11/2026 → -
+- Yago Santos (Athletic Club): 30/11/2026 → -
+- Fabrício Isidoro (Athletic Club): 30/11/2026 → -
+- Gustavinho (Athletic Club): 30/11/2026 → -
+- Yarlen (Athletic Club): 30/11/2026 → -
+- Max (Athletic Club): 30/11/2026 → -
+- Wilinton Aponzá (Athletic Club): 30/11/2026 → -
+- Gustavão (Athletic Club): 30/11/2026 → -
+- Airton (Criciúma EC): 30/11/2026 → -
+- César Martins (Criciúma EC): 30/11/2026 → -
+- Octávio Henrique (Criciúma EC): 30/11/2026 → -
+- Ronald (Criciúma EC): 30/06/2028 → 31/12/2026
+- Eduardo (Criciúma EC): 30/11/2026 → -
+- Waguininho (Criciúma EC): 30/11/2026 → -
+- Nathan Broome (Morecambe FC): 30/06/2028 → 03/01/2027
+- Romarinho (Criciúma EC): 30/11/2026 → -
+- Paulo Vítor (Atlético Clube Goianiense): 30/11/2026 → -
+- Vladimir (Atlético Clube Goianiense): 30/11/2026 → -
+- Paulo Henrique (Atlético Clube Goianiense): 30/11/2026 → -
+- Léo (Atlético Clube Goianiense): 30/11/2026 → -
+- Yuri (Atlético Clube Goianiense): 30/11/2026 → -
+- Dylan Crowe (Morecambe FC): - → 30/06/2028
+- Marcus Neill (Morecambe FC): 20/11/2026 → 03/01/2027
+- Gustavo Daniel (Atlético Clube Goianiense): 30/11/2026 → -
+- Leandro Vilela (Atlético Clube Goianiense): 30/11/2026 → -
+- Geovane (Atlético Clube Goianiense): 30/11/2026 → -
+- Matheusinho (Atlético Clube Goianiense): 30/11/2026 → -
+- Guilherme (Atlético Clube Goianiense): 30/11/2026 → -
+- Bruno José (Atlético Clube Goianiense): 30/11/2026 → -
+- Taylor Anderson (AFC Telford United): 21/11/2026 → 19/12/2026
+- Kian Ryley (AFC Telford United): - → 12/12/2026
+- Elias Curzel (Operário Ferroviário Esporte Clube (PR)): 30/11/2026 → -
+- Talles (Operário Ferroviário Esporte Clube (PR)): 30/11/2026 → -
+- Vagner (Operário Ferroviário Esporte Clube (PR)): 30/11/2026 → -
+- Miranda (Operário Ferroviário Esporte Clube (PR)): 30/11/2026 → -
+- José Cuenú (Operário Ferroviário Esporte Clube (PR)): 30/11/2026 → -
+- Jhan Torres (Operário Ferroviário Esporte Clube (PR)): 30/11/2026 → -
+- André (Operário Ferroviário Esporte Clube (PR)): 30/11/2026 → -
+- Joseph (Operário Ferroviário Esporte Clube (PR)): 30/11/2026 → -
+- Nicolas Schulz (Operário Ferroviário Esporte Clube (PR)): 30/11/2026 → -
+- João Gabriel (Operário Ferroviário Esporte Clube (PR)): 30/11/2026 → -
+- Matheus Trindade (Operário Ferroviário Esporte Clube (PR)): 30/11/2026 → -
+- Índio (Operário Ferroviário Esporte Clube (PR)): 30/11/2026 → -
+- Charles Raphael (Operário Ferroviário Esporte Clube (PR)): 30/11/2026 → -
+- Pedro Vilhena (Operário Ferroviário Esporte Clube (PR)): 30/11/2026 → -
+- Neto Paraíba (Operário Ferroviário Esporte Clube (PR)): 30/11/2026 → -
+- Brenno Pereira (Operário Ferroviário Esporte Clube (PR)): 30/11/2026 → -
+- Maxwell (Operário Ferroviário Esporte Clube (PR)): 30/11/2026 → -
+- Berto (Operário Ferroviário Esporte Clube (PR)): 30/11/2026 → -
+- Pablo (Operário Ferroviário Esporte Clube (PR)): 30/11/2026 → -
+- Caio Dantas (Operário Ferroviário Esporte Clube (PR)): 30/11/2026 → -
+- Aylon (Operário Ferroviário Esporte Clube (PR)): 30/11/2026 → -
+- Jordan (Botafogo FC): 30/11/2026 → -
+- Brenno Klippel (Botafogo FC): 30/11/2026 → -
+- Wallace (Botafogo FC): 30/11/2026 → -
+- Patrick Brey (Botafogo FC): 30/11/2026 → -
+- Felipe Vieira (Botafogo FC): 30/11/2026 → -
+- Gabriel Inocêncio (Botafogo FC): 30/11/2026 → -
+- Ericson (Botafogo FC): 30/11/2026 → -
+- Jonathan (Botafogo FC): 30/11/2026 → -
+- Matheus Sales (Botafogo FC): 30/11/2026 → -
+- Erik Rebello (Botafogo FC): 30/11/2026 → -
+- Rafael Gava (Botafogo FC): 30/11/2026 → -
+- Arthur Caíke (Botafogo FC): 30/11/2026 → -
+- Kelvin (Botafogo FC): 30/11/2026 → -
+- Hygor (Botafogo FC): 30/11/2026 → -
+- Otávio (Avaí FC): 30/11/2026 → -
+- Guilherme Aquino (Avaí FC): 30/06/2028 → 31/12/2026
+- Reynaldo (Avaí FC): 30/11/2026 → -
+- Allyson (Avaí FC): 30/11/2026 → -
+- Quaresma (Avaí FC): 30/11/2026 → -
+- Wallison (Avaí FC): 30/11/2026 → -
+- Romildo Del Piage (Avaí FC): 30/11/2026 → -
+- Luiz Henrique (Avaí FC): 30/11/2026 → -
+- Sam Murray (Macclesfield FC): 30/06/2027 → -
+- Léo Gamalho (Avaí FC): 30/11/2026 → -
+- Alex Alves (São Bernardo FC): 30/11/2026 → -
+- Léo Lang (São Bernardo FC): 30/11/2026 → -
+- Luizão (São Bernardo FC): 30/11/2026 → -
+- Augusto (São Bernardo FC): 30/11/2026 → -
+- Jemerson (São Bernardo FC): 30/11/2026 → -
+- Hélder Maciel (São Bernardo FC): 30/11/2026 → -
+- Wellington (São Bernardo FC): 30/11/2026 → -
+- Mário Sérgio (São Bernardo FC): 30/11/2026 → -
+- Rodrigo Ferreira (São Bernardo FC): 30/11/2026 → -
+- Lucas Lima (São Bernardo FC): 30/11/2026 → -
+- Rodrigo Andrade (São Bernardo FC): 30/11/2026 → -
+- Marcão (São Bernardo FC): 30/11/2026 → -
+- Galdino (São Bernardo FC): 30/11/2026 → -
+- Lucas Fernandes (São Bernardo FC): 30/11/2026 → -
+- Pedrinho (São Bernardo FC): 30/11/2026 → -
+- Echaporã (São Bernardo FC): 30/11/2026 → -
+- Fabrício Daniel (São Bernardo FC): 30/11/2026 → -
+- Felipe Garcia (São Bernardo FC): 30/11/2026 → -
+- Léo Jabá (São Bernardo FC): 30/11/2026 → -
+- Lucas Rian (São Bernardo FC): 30/11/2026 → -
+- Daniel Amorim (São Bernardo FC): 30/11/2026 → -
+- Lucas Reis (São Bernardo FC): 30/11/2026 → -
+- Max Smith (Oxford City): 26/11/2026 → 24/12/2026
+- Heron (Londrina Esporte Clube (PR)): 30/11/2026 → -
+- Kevyn (Londrina Esporte Clube (PR)): 30/11/2026 → -
+- Kauê Leonardo (Londrina Esporte Clube (PR)): 30/11/2026 → -
+- Weverton (Londrina Esporte Clube (PR)): 30/11/2026 → -
+- Callum Reynolds (Bedford Town): - → 05/03/2027
+- Nino Paraíba (Londrina Esporte Clube (PR)): 30/11/2026 → -
+- Chumbinho (Londrina Esporte Clube (PR)): 30/11/2026 → -
+- Tarik (Londrina Esporte Clube (PR)): 30/11/2026 → -
+- Murilo Chico (Londrina Esporte Clube (PR)): 30/11/2026 → -
+- João Vitor (Londrina Esporte Clube (PR)): 30/11/2026 → 31/12/2026
+- Geovane Meurer (Londrina Esporte Clube (PR)): 31/12/2027 → 31/12/2026
+- Juninho (Londrina Esporte Clube (PR)): 30/11/2026 → -
+- Thalis (Londrina Esporte Clube (PR)): 30/11/2026 → -
+- Herbert (Londrina Esporte Clube (PR)): 30/11/2026 → -
+- Raí Nascimento (Londrina Esporte Clube (PR)): 30/11/2026 → -
+- William Pottker (Londrina Esporte Clube (PR)): 30/11/2026 → -
+- Pablo Dyego (Londrina Esporte Clube (PR)): 30/11/2026 → -
+- Gilberto (Londrina Esporte Clube (PR)): 30/11/2026 → -
+- João Andrade (Londrina Esporte Clube (PR)): 30/11/2026 → -
+- Bruno Brígido (América Futebol Clube (MG)): 30/11/2026 → -
+- William (América Futebol Clube (MG)): 30/11/2026 → -
+- Ricardo Silva (América Futebol Clube (MG)): 30/11/2026 → -
+- Manoel (América Futebol Clube (MG)): 30/11/2026 → -
+- Emerson (América Futebol Clube (MG)): 30/11/2026 → -
+- Thallyson (América Futebol Clube (MG)): 30/11/2026 → -
+- Tobias Ostchega (América Futebol Clube (MG)): 30/11/2026 → -
+- Val Soares (América Futebol Clube (MG)): 30/11/2026 → -
+- Gustavo Barreto (América Futebol Clube (MG)): 30/11/2026 → -
+- Alê (América Futebol Clube (MG)): 30/11/2026 → -
+- Jorge Jiménez (América Futebol Clube (MG)): 30/11/2026 → -
+- Eduardo Person (América Futebol Clube (MG)): 30/11/2026 → -
+- Gabriel Domingos (América Futebol Clube (MG)): 30/11/2026 → -
+- Fernando Elizari (América Futebol Clube (MG)): 30/11/2026 → -
+- Willian Bigode (América Futebol Clube (MG)): 30/11/2026 → -
+- Gastón Guruceaga (Clube Náutico Capibaribe): 30/11/2026 → -
+- Muriel (Clube Náutico Capibaribe): 30/11/2026 → -
+- Betão (Clube Náutico Capibaribe): 30/11/2026 → -
+- Mateus Silva (Clube Náutico Capibaribe): 30/11/2026 → -
+- Wanderson (Clube Náutico Capibaribe): 30/11/2026 → -
+- Max Murray (Buxton FC): 28/11/2026 → 26/12/2026
+- Ben Fox (Buxton FC): 30/06/2027 → -
+- Sam Aston (Buxton FC): 27/11/2026 → 26/12/2026
+- Índio (Clube Náutico Capibaribe): 30/11/2026 → -
+- Ryan Carlos (Clube Náutico Capibaribe): 30/11/2026 → -
+- Igor Fernandes (Clube Náutico Capibaribe): 30/11/2026 → -
+- Luiz Paulo (Clube Náutico Capibaribe): 30/11/2026 → -
+- Matheus Ribeiro (Clube Náutico Capibaribe): 30/11/2026 → -
+- Luiz Felipe (Clube Náutico Capibaribe): 30/11/2026 → -
+- Reginaldo (Clube Náutico Capibaribe): 30/11/2026 → -
+- Arnaldo (Clube Náutico Capibaribe): 30/11/2026 → -
+- Wenderson (Clube Náutico Capibaribe): 30/11/2026 → -
+- Léo Oliveira (Clube Náutico Capibaribe): 30/11/2026 → -
+- Auremir (Clube Náutico Capibaribe): 30/11/2026 → -
+- Patricio Núñez (Clube Náutico Capibaribe): 30/11/2026 → -
+- Felipe Redaelli (Clube Náutico Capibaribe): 30/11/2026 → -
+- Caio Soares (Clube Náutico Capibaribe): 30/11/2026 → -
+- Victor Andrade (Clube Náutico Capibaribe): 30/11/2026 → -
+- Danielzinho (Clube Náutico Capibaribe): 30/11/2026 → -
+- Luiz Claudio (Clube Náutico Capibaribe): 30/11/2026 → -
+- Júnior Todinho (Clube Náutico Capibaribe): 30/11/2026 → -
+- Paulo Sérgio (Clube Náutico Capibaribe): 30/11/2026 → -
+- Vinicius Ferrari (Associação Atlética Ponte Preta): 30/11/2026 → -
+- José Luiz (Associação Atlética Ponte Preta): 30/11/2026 → -
+- Guilherme Viana (Associação Atlética Ponte Preta): 30/11/2026 → -
+- Sergio Palacios (Associação Atlética Ponte Preta): 31/08/2029 → 31/12/2026
+- Gustavo Almeida (Associação Atlética Ponte Preta): 30/11/2026 → -
+- Danilo Barcelos (Associação Atlética Ponte Preta): 30/11/2026 → -
+- Jota (Associação Atlética Ponte Preta): 30/11/2026 → -
+- André Lima (Associação Atlética Ponte Preta): 30/11/2026 → -
+- Murilo (Associação Atlética Ponte Preta): 30/11/2026 → -
+- Rodrigo Souza (Associação Atlética Ponte Preta): 30/11/2026 → -
+- Élvis (Associação Atlética Ponte Preta): 30/11/2026 → -
+- Miguel Morais (Associação Atlética Ponte Preta): 30/11/2026 → -
+- Jonathan Cafu (Associação Atlética Ponte Preta): 30/11/2026 → -
+- Peu (Associação Atlética Ponte Preta): 30/11/2026 → -
+- Shea Connor (Darlington FC): 28/11/2026 → 31/12/2026
+- Haydn Hollis (Darlington FC): 30/06/2027 → -
+- Luke Bell (Darlington FC): 15/11/2026 → 03/01/2027
+- Aidan Harris (Hebburn Town): 22/11/2026 → 17/12/2026
+- Coban Bird (Hebburn Town): 26/11/2026 → 27/12/2026
+- Campbell Darcy (Hebburn Town): - → 15/12/2026
+- Kameron Muir (Hereford FC): 27/11/2026 → 22/12/2026
+- Neil Kengni (Marine FC): - → 31/05/2027
+- Rohan Vaughan (Scarborough Athletic): 30/06/2027 → 17/12/2026
+- Joe Emery (South Shields FC): 07/11/2026 → 08/12/2026
+- Chinonso Chibueze (Spennymoor Town): 25/01/2027 → 10/01/2027
+- Terry Bondo (Spennymoor Town): 30/06/2027 → 02/01/2027
+- David Eguaibor (Spennymoor Town): 31/05/2028 → 03/01/2027
+- Min-kyu Kim (Seoul E-Land): 01/12/2026 → -
+- Min-hyung Lee (Chungbuk Cheongju FC): — → -
+- Hong-min Song (Gyeongnam FC): — → -
+- Min-seo Choi (Gyeongnam FC): 31/12/2026 → -
+- Youcef Belaïli (Esperance Tunis): 30/06/2027 → 30/06/2028
+- Paul Pöpperl (Rot-Weiss Essen): - → 30/06/2028
+- Chaouki Ben Khader (CS Sfaxien): - → 30/06/2028
+- Rami Malaeb (Rot-Weiss Essen): - → 30/06/2028
+- Alireza Beiranvand (Fajr Sepasi Shiraz): 30/06/2027 → 21/01/2027
+- Ayman Ben Mohamed (US Monastir): 30/06/2027 → -
+- Rafa Cruz (UD Las Palmas): 30/06/2029 → 30/06/2031
+- Emre Gül (FC Ingolstadt 04): 30/06/2027 → -
+- Dylan Rodríguez (Granada CF): 30/06/2028 → 30/06/2030
+- Diego Percan (Córdoba CF): 30/06/2027 → 30/06/2030
+- Jamie Mauge (Billericay Town): 28/11/2026 → 01/01/2027
+- Jet Dyer (Dagenham & Redbridge FC): 05/12/2026 → 30/06/2027
+- Harry Pinchard (Dorking Wanderers): 30/06/2027 → 30/06/2030
+- Louis Britton (Dorking Wanderers): 30/06/2027 → 30/06/2028
+- Lewis Colwell (Truro City FC): 04/12/2026 → -
+- Jackson Izquierdo (Walton & Hersham FC): 30/06/2027 → 01/01/2027
+- Preston Kedwell (Folkestone Invicta): 24/11/2026 → 22/12/2026
+- Tyler Frost (Hampton & Richmond Borough): - → 30/06/2027
+- Federico Bernardeschi (Bologna FC 1909): 30/06/2027 → 30/06/2028
+- Wilmer Bustamante (Real Santander): 31/12/2026 → -
+- Leonardo Bovo (Inter U23): 30/06/2030 → 30/06/2029
+- Simone Giorgeschi (Spezia Calcio): 30/06/2027 → 30/06/2030
+- Sherzod Temirov (Zakho SC): 30/06/2028 → 30/06/2029
+- Francesco Grandolfo (Casarano Calcio): - → 30/06/2027
+- Christian Muzi (Campobasso FC): - → 30/06/2027
+- Olaf Pawelczyk (Jagiellonia Bialystok): - → 30/06/2028
+- Kacper Duda (Wisla Kraków): 30/06/2027 → 30/06/2030
+- Luke Chambers (Liverpool FC): 30/06/2027 → -
+- Trey Nyoni (Liverpool FC): 30/06/2030 → 30/06/2032
+- Dan Burn (Newcastle United): 30/06/2027 → 30/06/2028
+- Juan Cuellar (FC Palm City): — → 30/06/2017
+- Bartosz Szczepankiewicz (Lechia Gdansk): 30/06/2028 → 30/06/2031
+- Curt Calov (Minnesota United FC 2): 30/11/2026 → 31/12/2026
+- Babacar Niang (Minnesota United FC 2): 30/11/2026 → 31/12/2026
+- Momoh Kamara (Minnesota United FC 2): 30/11/2026 → 31/12/2026
+- Logan Dorsey (Minnesota United FC 2): 30/11/2026 → 31/12/2026
+- Jan Strzecki (Arka Gdynia): - → 30/06/2029
+- Diego Gonzalez (Houston Dynamo FC 2): 30/11/2026 → 31/12/2026
+- Mamadi Jiana (Houston Dynamo FC 2): 30/11/2026 → 31/12/2026
+- Daniel Chica (Atlanta United 2): 31/12/2026 → 30/06/2027
+- Toto Majub (Atlanta United 2): 31/12/2026 → 31/12/2027
+- David Sibrian (Atlanta United 2): 31/12/2027 → 30/06/2028
+- Liam Butts (Atlanta United 2): 30/11/2026 → 31/12/2026
+- Gunther Rankenburg (Connecticut United FC): 31/12/2026 → 30/06/2027
+- Michael Boamah (Connecticut United FC): 31/12/2026 → 30/06/2027
+- Lukas Kamrath (Connecticut United FC): 31/12/2026 → 31/12/2027
+- Andre Applewhaite (Connecticut United FC): 31/12/2026 → 30/06/2027
+- Rickson van Hees (Connecticut United FC): 31/12/2026 → 30/06/2027
+- Robbie Mora-Arias (Connecticut United FC): 31/12/2026 → 30/06/2027
+- Ernesto Gómez (Connecticut United FC): 31/12/2026 → 30/06/2027
+- Alex Monis (Connecticut United FC): 31/12/2026 → 30/06/2027
+- Darris Hyte (Connecticut United FC): 31/12/2026 → 30/06/2027
+- Cauã Paixão (Connecticut United FC): 31/12/2026 → 30/06/2027
+- Bryan Destin (Connecticut United FC): 31/12/2026 → 30/06/2027
+- Daniel D'Ippolito (Connecticut United FC): 31/12/2026 → 30/06/2027
+- Cheikhou Niang (FC Cincinnati 2): 30/11/2026 → 31/12/2026
+- Jabari De Coteau (Colorado Rapids 2): 30/11/2026 → 31/12/2026
+- Antonio Gomez (Austin FC II): 30/11/2026 → 31/12/2026
+- CJ Williams (Carolina Core FC): 30/11/2026 → -
+- Bodie Ford (Carolina Core FC): 31/12/2026 → 30/06/2027
+- Graham Ford (Carolina Core FC): 31/12/2026 → 30/06/2027
+- Eldin Jakupović (Chattanooga FC): 31/12/2026 → 30/06/2027
+- Michael Barrueta (Chattanooga FC): 31/12/2026 → 31/12/2027
+- Mattias Hanchard (Chattanooga FC): 31/12/2026 → 31/12/2027
+- Nathan Koehler (Chattanooga FC): 31/12/2026 → 31/12/2027
+- Anthony Sorenson (Chattanooga FC): 31/12/2026 → 31/12/2027
+- Tate Robertson (Chattanooga FC): 31/12/2026 → 31/12/2027
+- Yves Tcheuyap (Chattanooga FC): 31/12/2026 → 31/12/2027
+- Steeve Louis-Jean (Chattanooga FC): 31/12/2026 → 31/12/2027
+- Francis Amoateng (Chattanooga FC): 31/12/2026 → 31/12/2027
+- Luke Husakiwsky (Chattanooga FC): 31/12/2026 → 31/12/2027
+- Damien Barker John (Chattanooga FC): 31/12/2026 → 31/12/2027
+- Anthony García (Chattanooga FC): 31/12/2026 → 31/12/2027
+- Alex Krehl (Chattanooga FC): 31/12/2026 → 30/06/2027
+- Keegan Ancelin (Chattanooga FC): 30/11/2026 → 30/06/2027
+- Alexis Arrúa (Chattanooga FC): 31/12/2026 → 31/12/2027
+- Kevin Piazza (USD Sestri Levante 1919): - → 30/06/2027
+- Massimiliano Pane (USD Sestri Levante 1919): - → 30/06/2027
+- Suhayb Al-Kharusi (USD Sestri Levante 1919): - → 30/06/2027
+- Fabio Gonella (AC Bra): - → 30/06/2027
+- Leo Kokubo (Sint-Truidense VV): 30/06/2027 → 30/06/2030
+- Geoffrey Kondo (Cercle Brugge): 30/06/2029 → 30/06/2030
+- Ruan Assis (Avs Futebol): 30/06/2030 → -
+- Witold Wałęga (Sandecja Nowy Sacz): - → 30/06/2028
+- Jakub Jeleń (Stal Stalowa Wola): - → 30/06/2028
+- Jens-Erik Johansen (Asker Fotball): 30/11/2026 → -
+- Theo Janotta (VfL Osnabrück): 30/06/2028 → -
+- Sulejman Hoxha (Meiendorfer SV): 30/06/2026 → -
+- Federico Valverde (Real Madrid): 30/06/2029 → 30/06/2031
+- Cem Efe Eroğlu (Galatasaray U19): 30/06/2027 → 30/06/2029
+- Cihan Akgün (Galatasaray U19): - → 30/06/2028
+- Oğulcan Yançel (Galatasaray U19): - → 30/06/2028
+- Arda Tagay (Galatasaray U19): - → 30/06/2029
+- Ibrahim Maza (Bayer 04 Leverkusen): 30/06/2030 → 30/06/2031
+- Fernando (CD Santa Clara): 30/06/2029 → 30/06/2030
+- Mario Vušković (Hamburger SV): 30/06/2027 → 30/06/2028
+- Kevin Salvatierra (Club The Strongest): 31/12/2026 → 31/12/2027
+- David Küttner (VfB Hallbergmoos): - → 30/06/2027
+- Denis Zabolotnyi (Kirchheimer SC): - → 30/06/2027
+- Marco Flohrs (Kirchheimer SC): - → 30/06/2027
+- Luis Sailer (FC Schwabing): 30/06/2026 → -
+- Giacinto Sibilia (FC Schwabing): - → 30/06/2027
+- Andreas Peller (TSV Kastl): - → 30/06/2027
+- Martin Göppinger (TSV Kastl): - → 30/06/2027
+- Jonas Berreiter (TSV Kastl): - → 30/06/2027
+- Kevin-Elias Ploc (SB Chiemgau Traunstein): - → 30/06/2027
+- Patrick Dressl (SB Chiemgau Traunstein): - → 30/06/2027
+- Maximilian Hosp (SB Chiemgau Traunstein): - → 30/06/2027
+- Simon Schlosser (ESV Freilassing): - → 30/06/2027
+- Sebastian Fritz (FC Unterföhring): - → 30/06/2027
+- Tayfun Arkadas (FC Unterföhring): - → 30/06/2027
+- Karl-Heinz Lappe (SV Nord Lerchenau): - → 30/06/2027
+- Georg Ball (FC Moosinning): - → 30/06/2027
+- Stefan Haas (FC Moosinning): - → 30/06/2027
+- Pedro Álvaro (Shandong Taishan): - → 15/02/2028
+- Gregory Wittek (Eintracht Norderstedt II): - → 30/06/2027
+- Tahir Gariba (Eintracht Norderstedt II): - → 30/06/2027
+- Jonas Ullmann (Eintracht Norderstedt II): - → 30/06/2027
+- Mario Suver (Stuttgarter Kickers): - → 30/06/2028
+- Malwin Zok (VfR Mannheim): - → 30/06/2027
+- Mehdi Hetemaj (VfR Mannheim): - → 30/06/2027
+- Hans-Juraj Hartmann (VfR Mannheim): - → 30/06/2028
+- Tim Seifert (VfR Mannheim): - → 30/06/2027
+- Jonas Weik (VfR Mannheim): - → 30/06/2027
+- Luca Stellwagen (VfR Mannheim): - → 30/06/2028
+- Robin Becker (VfR Mannheim): - → 30/06/2028
+- Mart Ristl (VfR Mannheim): - → 30/06/2028
+- Jannik Marx (VfR Mannheim): - → 30/06/2027
+- Melvin Ramusovic (VfR Mannheim): - → 30/06/2028
+- Flamur Berisha (VfR Mannheim): - → 30/06/2027
+- Anas Alaoui (VfR Mannheim): - → 30/06/2027
+- Pasqual Pander (VfR Mannheim): - → 30/06/2027
+- Thomas Geyer (VfR Aalen): - → 30/06/2027
+- Ali Odabas (VfR Aalen): - → 30/06/2029
+- Lasse Jürgensen (VfR Aalen): - → 30/06/2028
+- Jascha Döringer (VfR Aalen): - → 30/06/2027
+- Gianluca Gaudino (VfR Aalen): - → 30/06/2030
+- Vico Meien (VfR Aalen): - → 30/06/2027
+- Stefan Wächter (VfR Aalen): - → 30/06/2027
+- Melvin Onos (VfR Aalen): - → 30/06/2027
+- Sean Seitz (VfR Aalen): - → 30/06/2028
+- Henrick Selitaj (VfR Aalen): - → 30/06/2027
+- Michael Kleinschrodt (VfR Aalen): - → 30/06/2028
+- Niklas Antlitz (VfR Aalen): - → 30/06/2027
+- Suleman Sani (Al-Qadsiah FC): - → 30/06/2029
+- Abdullah Al-Hamdan (Al-Nassr FC): - → 30/06/2030
+- Malang Sarr (NEOM SC): - → 30/06/2029
+- Mohannad Abu Taha (NEOM SC): - → 30/06/2027
+- Saeed Al-Rubaie (Al-Diriyah FC): - → 30/06/2028
+- Hattan Bahebri (Al-Diriyah FC): - → 30/06/2027
+- Mory Diaw (Al-Shabab FC): - → 30/06/2027
+- Mohammed Al-Aqel (Al-Taawoun FC): - → 30/06/2027
+- Abdulaziz Al-Suwailem (Al-Fateh SC): - → 30/06/2029
+- Mehdi Al-Aboud (Al-Fateh SC): - → 30/06/2029
+- Mohammed Al-Sahihi (Al-Fateh SC): - → 30/06/2029
+- Wilfried Kanga (Al-Fateh SC): - → 30/06/2029
+- Mohammed Jahfali (Al-Faisaly FC): - → 30/06/2027
+- Alexandre Mendy (Al-Faisaly FC): - → 30/06/2027
+- Glenn Bijl (Excelsior Rotterdam): 01/07/2026 → 30/06/2027
+- Lorenzo D'Oppido (Avellino Primavera): 30/06/2027 → -
+- Olaf Pawelczyk (Jagiellonia Bialystok II): - → 30/06/2028
+- Arturo Ordóñez (US Vibonese): 30/11/2027 → 30/06/2027
+- Hamed Al-Maskari (Sur SC): - → 31/05/2027
+- Allan Hardes (ASD Castrumfavara): - → 30/06/2027
+- Evgeniy Ignatovich (Dinamo Kirov): 31/12/2026 → 31/12/2027
+- Aleksandr Stepanov (Dinamo Kirov): 31/12/2026 → 31/12/2027
+- Andrey Malykh (Dinamo Kirov): 30/06/2027 → 31/12/2027
+- Oleg Suvorov (Mashuk-KMV Pyatigorsk): 30/06/2027 → 31/12/2027
+- Ruslan Khagur (Mashuk-KMV Pyatigorsk): 31/12/2026 → 31/12/2027
+- Egor Saygushev (Mashuk-KMV Pyatigorsk): 30/06/2027 → 31/12/2026
+- Elizar Glukhov (FC Tyumen): 30/06/2027 → 31/12/2026
+- Ilya Grishchenko (FC Kaluga): 30/06/2027 → 31/12/2026
+- Matvey Zhustjev (Irtysh Omsk): 30/06/2027 → 31/12/2027
+- Mateusz Mozoła (Stal Brzeg): - → 30/06/2027
+- Bilario Azizi (Aurora Pro Patria): - → 30/06/2027
+- Nicolò Bernini (Pavia Calcio 1911): 30/07/2027 → 30/07/2028
+- Marian Puka (Solbiatese Calcio 1911): - → 30/06/2027
+- Nicola Torregiani (AC Prato): 30/06/2027 → 30/06/2028
+- Kilian Belazzoug (Stade Rennais FC): 30/06/2028 → 30/06/2030
+- Obed Nkambadio (Paris FC): 30/06/2027 → 30/06/2028
+- Antwan Bonilla (SG Rot-Weiss Frankfurt): - → 30/06/2027
+- David Okpodu (1.FC Köln II): - → 30/06/2029
+- Jakub Głaz (Hetman Zamosc): 30/06/2027 → 30/06/2028
+- Rubén Duarte (UNAM Pumas): 30/06/2027 → -
+- Daniel Arcila (Club León FC): 31/12/2026 → 30/06/2028
+- Rubén Duarte (UNAM Pumas): 30/06/2027 → -
+- Daniel Arcila (Club León FC): 31/12/2026 → 30/06/2028
+- Luca Atzori (TSV Aubstadt II): - → 30/06/2027
+- Philipp Kleinhenz (TSV Aubstadt II): - → 30/06/2027
+- Jonathan Baur (FC Coburg): - → 30/06/2027
+- Matthias Wächter (TSV Abtswind): - → 30/06/2027
+- Niclas Kiefer (Alemannia Haibach): - → 30/06/2027
+- Linus Eiselein (TSV Karlburg): - → 30/06/2027
+- Leon Sauer (TuS Aschaffenburg-Leider): - → 30/06/2027
+- Felix Schäfer (TuS Aschaffenburg-Leider): - → 30/06/2027
+- Philipp Eckstein (TuS Aschaffenburg-Leider): - → 30/06/2027
+- Luca Staab (TuS Aschaffenburg-Leider): - → 30/06/2027
+- Luis Brunn (TuS Aschaffenburg-Leider): - → 30/06/2027
+- Sven Bolze (TuS Aschaffenburg-Leider): - → 30/06/2027
+- Liam Trasoruk (TuS Aschaffenburg-Leider): - → 30/06/2027
+- Leon Raven (TuS Frammersbach): - → 30/06/2027
+- Hannes Weber (TuS Frammersbach): - → 30/06/2027
+- Steven Summa (TuS Frammersbach): - → 30/06/2027
+- Dominik Englert (TuS Frammersbach): - → 30/06/2027
+- Fabian Lurz (TuS Frammersbach): - → 30/06/2027
+- Maurice Matreux (TuS Frammersbach): - → 30/06/2027
+- Alexander McBride (TSV Eisingen): - → 30/06/2027
+- Christoph Saballus (DJK Schwebenried/Schwemmelsbach): - → 30/06/2027
+- Tobias Burger (DJK Schwebenried/Schwemmelsbach): - → 30/06/2027
+- Yasir Al-Magrahi (FT Schweinfurt): - → 30/06/2027
+- David Öhme (DJK Hain): - → 30/06/2027
+- Dennis Kolb (TSV Mönchröden): - → 30/06/2027
+- Nick Beichel (TSV Mönchröden): - → 30/06/2027
+- Lukas Pflaum (TSV Mönchröden): - → 30/06/2027
+- Jannik Späth (TSV Mönchröden): - → 30/06/2027
+- Tolga Jungkunz (TSV Mönchröden): - → 30/06/2027
+- Nicolas Pays (Montpellier HSC): 30/06/2028 → 30/06/2030
+- Lukas Wirth (TSV Burgebrach): - → 30/06/2027
+- Nehemiah Fernandez (AS Nancy-Lorraine): 30/06/2027 → 30/06/2028
+- Marius Diwersi (TuS Röllbach): - → 30/06/2027
+- Noah Stapf (TuS Röllbach): - → 30/06/2027
+- Fabian Wolf (TuS Röllbach): - → 30/06/2027
+- Ben Stapf (TuS Röllbach): - → 30/06/2027
+- Caleb Guzmán (Deportivo Llacuabamba): 30/11/2026 → -
+- Elton Fischerström Opancar (Hammarby IF): 30/11/2026 → 31/12/2029
+- Casper Eklund (Hammarby IF): 30/11/2026 → 31/12/2026
+- Raymond Dwomoh (Hammarby IF): 30/11/2026 → 31/12/2029
+- Saah Moses Jr. (Hammarby IF): 30/11/2026 → 31/12/2029
+- Keyano Marrah (Hammarby IF): 30/11/2026 → 31/12/2027
+- William Gibson (Hammarby IF): 30/11/2026 → -
+- Max Croon (Djurgårdens IF): 30/11/2026 → 31/12/2026
+- Carl Selfvén (Djurgårdens IF): 30/11/2026 → 31/12/2029
+- Abdirahim Abdulle (Djurgårdens IF): 30/11/2026 → 31/12/2029
+- Milian Jansson (Djurgårdens IF): 30/11/2026 → 31/12/2030
+- Ahmed Saeed (Djurgårdens IF): 30/11/2026 → 31/12/2028
+- Kalipha Jawla (Djurgårdens IF): 30/11/2026 → 31/12/2026
+- Christopher Sliwo (Djurgårdens IF): 30/11/2026 → 31/12/2028
+- Kazper Karlsson (AIK): 30/11/2026 → 31/12/2028
+- Emmanuel Gono (AIK): 30/11/2026 → 31/12/2028
+- Villy Strindlund Larsen (IK Sirius): 30/11/2026 → 31/12/2030
+- Ben Magnusson (IK Sirius): 30/11/2026 → 30/06/2030
+- Isaac Yawe Höök (IK Sirius): 30/11/2026 → 31/12/2027
+- Saba Mamatsashvili (IK Sirius): - → 30/06/2029
+- Hugo Andersson Mella (IK Sirius): 30/11/2026 → 31/12/2028
+- Zalán Vancsa (IK Sirius): - → 30/06/2031
+- August Ljungberg (IK Sirius): 30/11/2026 → 31/12/2029
+- Noel Milleskog (IK Sirius): 30/11/2026 → 31/12/2028
+- Finlay Neat (IK Sirius): 30/11/2026 → 31/12/2029
+- Joakim Persson (Malmö FF): 30/11/2026 → 31/12/2027
+- William Åkesson (Malmö FF): 30/11/2026 → -
+- Medjen Llumnica (Malmö FF): 30/11/2026 → 31/12/2028
+- Viggo Karlsson (Malmö FF): 30/11/2026 → 31/12/2028
+- Zakaria Loukili (Malmö FF): 30/11/2026 → 31/12/2028
+- Kristan Marinković (BK Häcken): 30/11/2026 → -
+- Leo Väisänen (BK Häcken): 30/06/2028 → 31/12/2030
+- Johannes Engvall (BK Häcken): 30/11/2026 → 31/12/2029
+- Filip Öhman (BK Häcken): - → 31/12/2030
+- Abdoulaye Doumbia (BK Häcken): - → 31/12/2030
+- Efdon Mahari (BK Häcken): 30/11/2026 → -
+- Malte Ljungkull (BK Häcken): 30/11/2026 → 31/12/2028
+- Natanael Lundén (IFK Göteborg): 30/11/2026 → -
+- Alfons Borén (IFK Göteborg): 30/11/2026 → 31/12/2028
+- Ossian Nordvall (IF Elfsborg): - → 31/12/2030
+- Abdulmuiz Oluwatimil Oladimeji (IF Elfsborg): - → 30/06/2029
+- Marcus Rohdén (IF Elfsborg): - → 31/12/2028
+- Ozor Victor Okeke (IF Elfsborg): 30/11/2026 → 31/12/2029
+- Amar Dzevlan (Mjällby AIF): 30/11/2026 → 31/12/2029
+- Hugo Fagerberg (Mjällby AIF): 30/11/2026 → 30/06/2028
+- Liam Svensson (Mjällby AIF): 30/11/2026 → -
+- Manasse Kusu (Mjällby AIF): 30/11/2026 → 31/12/2028
+- Kimmen Nennesson (Mjällby AIF): 30/11/2026 → -
+- Ibrahim Adewale (Mjällby AIF): 30/11/2026 → 31/12/2030
+- Zakarias Råvik (Kalmar FF): 30/11/2026 → 31/12/2028
+- Awaka Djoro (Kalmar FF): 30/11/2026 → 31/12/2029
+- Noah Shamoun (Kalmar FF): 30/06/2027 → 31/12/2026
+- Filip Gustafsson (GAIS): 30/11/2026 → 31/12/2027
+- Dennis Collander (GAIS): 31/12/2026 → 31/12/2029
+- Elias Younan (GAIS): - → 30/06/2028
+- Simon Sjöholm (GAIS): 30/11/2026 → 31/12/2026
+- Shalom Ekong (GAIS): 30/11/2026 → 30/06/2030
+- Daniel Bengtsson (GAIS): 30/11/2026 → 31/12/2027
+- Frédéric Nsabiyumva (Västerås SK): 31/12/2026 → 31/12/2027
+- Lucas Sibelius (Västerås SK): 30/11/2026 → 31/12/2028
+- Serge-Junior Ngouali (IF Brommapojkarna): - → 31/12/2026
+- El Hadji Fallou Faye (IF Brommapojkarna): 30/11/2026 → -
+- Oskar Jarde (IF Brommapojkarna): 30/11/2026 → 31/12/2029
+- Elton Hedström (IF Brommapojkarna): 30/11/2026 → -
+- Hjalmar Åberg (Halmstads BK): 30/11/2026 → -
+- Theo Simpson (Buckie Thistle FC): 01/01/2027 → 31/05/2027
+- Måns Andersson (Halmstads BK): 30/11/2026 → 31/12/2026
+- Olle Johansson (Halmstads BK): 30/11/2026 → 31/12/2027
+- Albin Ahlstrand (Halmstads BK): 30/11/2026 → 31/12/2027
+- Vincent Johansson (Halmstads BK): 30/11/2026 → 31/12/2028
+- Alexander Hedén Lindskog (Degerfors IF): 30/11/2026 → 31/12/2027
+- Alexander Lindgren (Degerfors IF): 30/11/2026 → 31/12/2028
+- Gideon Yiriyon (Degerfors IF): - → 31/12/2029
+- Ziyad Salifu (Degerfors IF): 30/11/2026 → 31/12/2028
+- Olle Leonardsson (Degerfors IF): 30/11/2026 → 31/12/2028
+- Fernando Embadje (CD Lugo): 30/06/2027 → 30/06/2029
+- Rufino Lucero (CD Lugo): 30/06/2027 → 30/06/2028
+- Isi Gómez (Real Avilés Industrial): 30/06/2027 → -
+- Lazar Miladinovic (FK Napredak Krusevac): - → 30/06/2028
+- Thomas Gülec (FC Turabdin-Babylon Pohlheim): - → 30/06/2027
+- Marcel Dücker (Hünfelder SV): - → 30/06/2027
+- Leon Zöll (Hünfelder SV): - → 30/06/2027
+- Max Vogler (Hünfelder SV): - → 30/06/2027
+- Vladimir Dubrovskiy (Bumprom Gomel): 31/12/2026 → 01/12/2028
+- Marcel Petrinec (SV Unter-Flockenbach): - → 30/06/2027
+- Donato Distratto (Teramo Calcio 1913): 30/06/2029 → 30/06/2027
+- Asil Kna'ani (Maccabi Bnei Reineh): - → 30/06/2027
+- Niclas Kühn (Malchower SV 90): - → 30/06/2027
+- Ben Grotian (Malchower SV 90): - → 30/06/2027
+- Marvin Bartelt (Malchower SV 90): - → 30/06/2027
+- Hannes Rath (Malchower SV 90): - → 30/06/2027
+- Luca Frehse (Malchower SV 90): - → 30/06/2027
+- Niklas Kern (Malchower SV 90): - → 30/06/2027
+- Matthis Buchholz (Malchower SV 90): - → 30/06/2027
+- Ron Kringel (Malchower SV 90): - → 30/06/2027
+- Philipp Möller (Malchower SV 90): - → 30/06/2027
+- Fin Benduhn (Malchower SV 90): - → 30/06/2027
+- Max Buchholz (Malchower SV 90): - → 30/06/2027
+- Lars Westendorf (SV Pastow): - → 30/06/2027
+- Georg Schumski (FSV Bentwisch): - → 30/06/2027
+- Hei-Wai Ma (Shaanxi Union): - → 31/12/2027
+- Vas Nuñez (Yanbian Longding): 30/11/2026 → -
+- José Tarán (Montevideo City Torque): - → 31/12/2026
+- Nicolás Pérez (Montevideo City Torque): - → 31/12/2028
+- Răzvan Onea (FC Rapid 1923): 30/06/2027 → 30/06/2029
+- Nicolás Scotti (Defensor Sporting Club): - → 31/07/2028
+- Alan Torterolo (Defensor Sporting Club): 31/07/2027 → 31/12/2029
+- Federico Puente (Albion FC): 31/12/2026 → 31/12/2027
+- José Tarán (Montevideo City Torque): - → 31/12/2026
+- Nicolás Pérez (Montevideo City Torque): - → 31/12/2028
+- Nicolás Scotti (Defensor Sporting Club): - → 31/07/2028
+- Alan Torterolo (Defensor Sporting Club): 31/07/2027 → 31/12/2029
+- Federico Puente (Albion FC): 31/12/2026 → 31/12/2027
+- Bum-keun Song (Jeonbuk Hyundai Motors): - → 31/12/2027
+- Hyun-woo Kim (Daejeon Hana Citizen): 04/12/2026 → 31/12/2026
+- Deok-geun Lim (Daejeon Hana Citizen): 01/12/2026 → -
+- Jin-seong Park (Daejeon Hana Citizen): 01/12/2026 → 31/12/2028
+- In-gyun Kim (Daejeon Hana Citizen): 01/12/2026 → 31/12/2026
+- Hui-gyun Lee (Gimcheon Sangmu): - → 06/06/2028
+- Kyeong-hyeon Min (Incheon United): 01/12/2026 → -
+- Tae-joon Park (Gwangju FC): 01/12/2026 → -
+- César Obongo (US Orléans): 30/06/2028 → 30/06/2027
+- Melvin Borne (FC Rouen 1899): - → 30/06/2027
+- Belkacem Dali-Amar (SC Aubagne Air Bel): 30/06/2027 → -
+- Nico Melder (1.FC Mühlhausen): - → 30/06/2027
+- Furkan Atsay (1.FC Mühlhausen): - → 30/06/2027
+- Jonathan Imhof (1.FC Mühlhausen): - → 30/06/2027
+- Tim Buchheister (1.FC Mühlhausen): - → 30/06/2027
+- Niklas Krause (FC Teningen): - → 30/06/2027
+- Maurice Berger (FC Teningen): - → 30/06/2027
+- Edin Jakupi (SK Rapid Wien II): - → 30/06/2029
+- Adrian Wibowo (FC Wacker Innsbruck): 30/06/2027 → 31/12/2026
+- Okan Yilmaz (FC Wacker Innsbruck): - → 31/05/2027
+- Martin Krienzer (ASK Voitsberg): - → 31/05/2027
+- Arnaldo Zambrano (Mushuc Runa SC): 30/11/2026 → -
+- David Goncharov (CSKA Moscow II): 30/06/2027 → 31/12/2027
+- José Tarán (Montevideo City Torque): - → 31/12/2026
+- Nicolás Pérez (Montevideo City Torque): - → 31/12/2028
+- Nicolás Scotti (Defensor Sporting Club): - → 31/07/2028
+- Alan Torterolo (Defensor Sporting Club): 31/07/2027 → 31/12/2029
+- Federico Puente (Albion FC): 31/12/2026 → 31/12/2027
+- Lithierry (Ajman Club): - → 30/06/2027
+- Ahmed Hamdan (Khor Fakkan SSC): - → 30/06/2027
+- Amjad Al-Sayed (Al-Dhafra FC): 31/05/2027 → 30/06/2027
+- Philip Krischa (Arminia Ludwigshafen): 30/06/2027 → 30/06/2029
+- Leon Zinnicke (Arminia Ludwigshafen): - → 30/06/2029
+- Luis Moog (Arminia Ludwigshafen): 30/06/2027 → 30/06/2028
+- Leotrim Berisha (Arminia Ludwigshafen): 30/06/2027 → 30/06/2028
+- Marlon Silva Neves (Sparta Rotterdam U21): 30/06/2027 → 30/06/2029
+- Jorick Maats (HHC Hardenberg): 30/06/2027 → 30/06/2028
+- Tapmahoe Sopacua (HHC Hardenberg): 30/06/2027 → 30/06/2028
+- Giovanni Zwikstra (HHC Hardenberg): 30/06/2027 → 30/06/2028
+- Rano Bürger (KVV Quick Boys Katwijk): 30/06/2027 → 30/06/2029
+- Evgeniy Ignatovich (Dinamo Kirov): 31/12/2026 → 31/12/2027
+- Aleksandr Stepanov (Dinamo Kirov): 31/12/2026 → 31/12/2027
+- Andrey Malykh (Dinamo Kirov): 30/06/2027 → 31/12/2027
+- Oleg Suvorov (Mashuk-KMV Pyatigorsk): 30/06/2027 → 31/12/2027
+- Ruslan Khagur (Mashuk-KMV Pyatigorsk): 31/12/2026 → 31/12/2027
+- Egor Saygushev (Mashuk-KMV Pyatigorsk): 30/06/2027 → 31/12/2026
+- Elizar Glukhov (FC Tyumen): 30/06/2027 → 31/12/2026
+- Ilya Grishchenko (FC Kaluga): 30/06/2027 → 31/12/2026
+- Matvey Zhustjev (Irtysh Omsk): 30/06/2027 → 31/12/2027
+- Bastián Roco (Unión Española): - → 31/12/2026
+- Benjamín Arce (Deportes Copiapó): - → 31/12/2027
+- Salvador Sánchez (Deportes Copiapó): - → 31/12/2026
+- John Santander (Deportes Copiapó): 31/12/2026 → 31/12/2027
+- Agustín Ortiz (Deportes Copiapó): 31/12/2026 → 31/12/2027
+- Marcelo Filla (Deportes Copiapó): 31/12/2026 → 31/12/2027
+- Axl Ríos (Deportes Copiapó): 31/12/2027 → 31/12/2026
+- Claudio Zamorano (Deportes Copiapó): 31/12/2026 → 31/12/2027
+- Iván Ledezma (Deportes Copiapó): - → 31/12/2026
+- Enzo Fernández (Deportes Copiapó): 31/12/2026 → 31/12/2027
+- John Valladares Moya (Deportes Copiapó): 31/12/2026 → 31/12/2027
+- Damián Sáez (Deportes Copiapó): - → 31/12/2026
+- Hugo Araya (CD Cobreloa): 31/12/2027 → 31/12/2028
+- Diego Tapia (CD Cobreloa): - → 31/12/2026
+- Bastián San Juan (CD Cobreloa): - → 31/12/2027
+- Rodolfo González (CD Cobreloa): 31/12/2026 → 31/12/2027
+- David Tapia (CD Cobreloa): 31/12/2026 → 31/12/2027
+- Jorge Gatica (CD Cobreloa): - → 31/12/2027
+- Francisco Matamoros (CD Cobreloa): - → 31/12/2026
+- Facundo Velazco (CD Cobreloa): - → 31/12/2026
+- Juan Ignacio Duma (CD Cobreloa): - → 31/12/2026
+- Álvaro Delgado (CD Cobreloa): 31/12/2026 → 31/12/2027
+- Matías Sandoval (CD Cobreloa): - → 31/12/2026
+- Gustavo Gotti (CD Cobreloa): 31/12/2026 → 31/12/2027
+- Bayron Martínez (Santiago Wanderers): - → 31/12/2027
+- Víctor Espinoza (Santiago Wanderers): 31/12/2027 → 31/12/2026
+- Marcos Camarda (Santiago Wanderers): - → 31/12/2026
+- Nicolás Peranic (San Luis de Quillota): - → 31/12/2026
+- Vicente Concha (Club Deportes Iquique): - → 31/12/2026
+- Felipe Espinoza (Club Deportes Iquique): - → 31/12/2027
+- Joaquín Pereyra (Club Deportes Iquique): - → 31/12/2026
+- Diego Orellana (Club Deportes Iquique): 31/12/2026 → 31/12/2027
+- Agustín Venezia (Club Deportes Iquique): 31/12/2026 → -
+- Álvaro Ramos (Club Deportes Iquique): 31/12/2026 → 31/12/2027
+- Isaac Díaz (Club Deportes Iquique): - → 31/12/2026
+- Luis Ureta (CD Puerto Montt): 31/12/2026 → 31/12/2027
+- Maximiliano Riveros (CD Puerto Montt): 31/12/2026 → 31/12/2027
+- Ariel Morales (CD Puerto Montt): 31/12/2026 → 31/12/2027
+- Jesús Pino (CD Puerto Montt): - → 31/12/2026
+- Nicolás Mancilla (CD Puerto Montt): - → 31/12/2026
+- Kevin Egaña (CD Puerto Montt): - → 31/12/2026
+- Byron Nieto (CD Puerto Montt): - → 31/12/2026
+- Jason Flores (CD Puerto Montt): - → 31/12/2026
+- Fabián Espinoza (CD Puerto Montt): - → 31/12/2026
+- Issa Ouro Agouda (FC Bassano): - → 30/06/2027
+- Maximilian Weber (SpVgg Lam): - → 30/06/2027
+- Simon Loderbauer (SpVgg Lam): - → 30/06/2027
+- Andreas Eglseder (FC Dingolfing): - → 30/06/2027
+- Maximilian Wilhelm (FC Dingolfing): - → 30/06/2027
+- Dennis Koch (ASV Burglengenfeld): - → 30/06/2027
+- Timo Vollath (SV Schwandorf-Ettmannsdorf): - → 30/06/2027
+- Jeremy Schmidt (SV Schwandorf-Ettmannsdorf): - → 30/06/2027
+- Luis Hager (DJK Vornbach a. Inn): - → 30/06/2027
+- Niklas Karl (TSV Bogen): - → 30/06/2027
+- Jonas Riedel (TSV Bad Abbach): - → 30/06/2027
+- Vuk Boskan (FK Vojvodina Novi Sad): 30/06/2027 → 31/12/2029
+- Paul Ejeh (Alga Bishkek): 30/11/2026 → -
+- Valeriy Kichin (Bars Karakol): 30/11/2026 → -
+- Ayzar Akmatov (Bars Karakol): 30/11/2026 → -
+- Bekzhan Sagynbaev (Bars Karakol): 30/11/2026 → -
+- Muhammed Sanneh (Bars Karakol): 30/11/2026 → -
+- Magamed Uzdenov (Bars Karakol): 30/11/2026 → -
+- Argen Zhumataev (Bars Karakol): 30/11/2026 → -
+- Kayrat Zhyrgalbek uulu (Bars Karakol): 30/11/2026 → -
+- Mirlan Murzaev (Bars Karakol): 30/11/2026 → -
+- Xhelil Asani (Asia Talas): 30/11/2026 → -
+- Joel Sánchez (Atlético Madrid C): 30/06/2029 → 30/06/2027
+- Gonzalo Gross (Atlético Madrid C): 30/06/2029 → 30/06/2027
+- Bekzat Urmamatov (FK Ilbirs Bishkek): 01/12/2026 → -
+- Taras Gevlych (FK Ilbirs Bishkek): 05/12/2026 → 31/12/2027
+- Leonard Obinna (FK Ilbirs Bishkek): 30/11/2026 → -
+- Kutman Kadyrbekov (Asiagoal Bishkek): 30/11/2026 → -
+- Maksat Dzhakybaliev (Asiagoal Bishkek): 30/11/2026 → -
+- Sultanbek Bakytbek Uulu (Asiagoal Bishkek): 30/11/2026 → -
+- Aziz Sydykov (Asiagoal Bishkek): 30/11/2026 → -
+- Ryskeldi Artykbaev (Asiagoal Bishkek): 30/11/2026 → -
+- Mukhtar Ishenaliev (FK Abdysh-Ata Kant): 30/11/2026 → -
+- Evgeniy Pleshko (FK Abdysh-Ata Kant): 30/11/2026 → -
+- Chyngyz Subanov (FK Abdysh-Ata Kant): 30/11/2026 → -
+- Williams Manji (FK Abdysh-Ata Kant): 30/11/2026 → -
+- Ahmed Babiker (FC Lahti U18): 31/12/2026 → 31/12/2027
+- Rostyslav Sorokovyi (FC Nordkirchen): - → 30/06/2027
+- Savvas Kyriakou (Digenis Akritas Morfou): - → 31/05/2027
+- Nemanja Milic (FSC Rheda): - → 30/06/2027
+- Konstantinos Kostoulas (OFI Crete): 30/06/2028 → 30/06/2029
+- Niklas Ljøterud (Sandefjord Fotball II): - → 31/12/2029
+- Martin Bachev (Pirin Blagoevgrad): - → 15/12/2026
+- Kieran Barbara (Gudja United FC): 30/06/2026 → 30/06/2027
+- Anvarjon Gofurov (Neftchi Fergana): 01/12/2026 → -
+- Zurabi Adeishvili (St. Andrews FC): - → 30/06/2027
+- Abdulakhadjon Khoshimov (Dinamo Samarqand): 30/11/2026 → -
+- Khislat Khalilov (Dinamo Samarqand): 30/11/2026 → -
+- Anvar Khozhimirzaev (Dinamo Samarqand): 30/11/2026 → -
+- Nodir Soyibov (Sogdiana Jizzakh): 01/12/2026 → -
+- Arihiro Sentoku (FC OKMK Olmaliq): 01/12/2026 → -
+- Javokhir Ruziev (FC Buxoro): 30/11/2026 → -
+- Shota Gvazava (FC Kokand 1912): 30/11/2026 → -
+- Javokhir Khusanov (FC Kokand 1912): 30/11/2026 → -
+- Jannis Maas (SG Marpingen-Urexweiler): - → 30/06/2027
+- Lars Anton (SV Geislautern): - → 30/06/2027
+- Fredrik Sjøvold (FK Bodø/Glimt): 31/12/2028 → 31/12/2030
+- Samuel Burakovsky (FK Bodø/Glimt): 30/11/2026 → 31/12/2028
+- Ole Didrik Blomberg (FK Bodø/Glimt): 31/12/2028 → 31/12/2031
+- Arild Østbø (Viking FK): 31/12/2026 → 31/12/2028
+- Carlos Alós (Valencia Mestalla): 30/06/2029 → 30/06/2027
+- Markus Haaland (SK Brann): 30/11/2026 → 31/12/2029
+- Viktor Ekblom (Tromsø IL): 30/11/2026 → 31/12/2027
+- Robin Dzabic (Sandefjord Fotball): 30/11/2026 → 31/12/2027
+- Elias Jemal (Sandefjord Fotball): 30/11/2026 → 31/12/2027
+- Magnus Rugland Ree (Aalesunds FK): 31/12/2029 → 31/12/2026
+- Alexander Eirich (Grün-Weiß Ahrensfelde): - → 30/06/2027
+- Eron Gojani (Hamarkameratene): 30/11/2026 → 31/12/2027
+- Ayoub Aleesami (KFUM-Kameratene Oslo): 31/12/2026 → 31/12/2027
+- Samuel Tochukwu (KFUM-Kameratene Oslo): - → 31/12/2030
+- Kwasi Boateng (Oranienburger FC Eintracht): - → 30/06/2027
+- Tomás Alarcón (CSD Colo-Colo): 31/12/2026 → 31/12/2027
+- Charles Aránguiz (Club Universidad de Chile): 31/12/2027 → 31/12/2026
+- Felipe Ogaz (CD O'Higgins): 31/12/2026 → 31/12/2029
+- César Munder (CD Palestino): 31/12/2026 → 31/12/2027
+- Christian Bravo (Huachipato FC): - → 31/12/2029
+- Nicolás Vargas (Huachipato FC): 31/12/2026 → 31/12/2027
+- Rafael Caroca (Huachipato FC): 31/12/2026 → 31/12/2028
+- Benjamín Mellado (Huachipato FC): 31/12/2027 → 31/12/2028
+- Maicol León (Huachipato FC): 31/12/2026 → 31/12/2027
+- Javier Cárcamo (Huachipato FC): 31/12/2028 → 31/12/2029
+- Kevin Altez (Huachipato FC): - → 31/12/2026
+- Harold Antiñirre (Huachipato FC): - → 31/12/2028
+- Maximiliano Rodríguez (Huachipato FC): 31/12/2027 → 31/12/2028
+- Ulises Ojeda (Deportes Concepción): 31/12/2026 → 31/12/2027
+- Nizomiddin Ziyovutdinov (Shurtan Guzar): 01/12/2026 → -
+- Adkhamzhon Musulmonov (Shurtan Guzar): 01/12/2026 → -
+- Ulugbek Khudoyberdiev (Shurtan Guzar): 01/12/2026 → -
+- Avazkhon Mamatkhodzhaev (Shurtan Guzar): 01/12/2026 → -
+- Mirdzhalol Jumaev (Shurtan Guzar): 01/12/2026 → -
+- Jurabek Mannonov (Shurtan Guzar): 01/12/2026 → -
+- Daniel Nasriddinov (Shurtan Guzar): 01/12/2026 → -
+- Bekzod Suvonov (Shurtan Guzar): 01/12/2026 → -
+- Choriyor Tursunkulov (Shurtan Guzar): 01/12/2026 → -
+- Arislan Yusupbaev (Aral Nukus): 30/11/2026 → -
+- Akobir Kayumov (FC Kattaqorgon): 30/11/2026 → -
+- Sardor Kobuljanov (FC Kattaqorgon): 30/11/2026 → -
+- Farzin Mukhtorov (FC Kattaqorgon): 30/11/2026 → -
+- Anvarzhon Fayzullaev (FC Kattaqorgon): 30/11/2026 → -
+- Davron Khoshimov (FC Kattaqorgon): 30/11/2026 → -
+- Davron Anvarov (FC Kattaqorgon): 30/11/2026 → -
+- Diyor Toirov (FC Kattaqorgon): 30/11/2026 → -
+- Ravon Khavasov (FK FarDU): 30/11/2026 → -
+- Shakhzodbek Akbaraliev (FK FarDU): 30/11/2026 → -
+- Mirshavkat Miryokubov (Yaypan Fergana): 30/11/2026 → -
+- Anaskhon Rakhmonov (Yaypan Fergana): 30/11/2026 → -
+- Bekzod Gofurjonov (Yaypan Fergana): 30/11/2026 → -
+- Asadbek Zokirjonov (Yaypan Fergana): 30/11/2026 → -
+- Akbarkhon Ibrokhimkhonov (Yaypan Fergana): 30/11/2026 → -
+- Diyorbek Odiljonov (Yaypan Fergana): 30/11/2026 → -
+- Kevin Vermeulen (VV Achilles Veen): 30/06/2027 → 30/06/2028
+- Sol van de Ven (VV Achilles Veen): 30/06/2027 → 30/06/2028
+- Shakhboz Nuriddinov (BuxDU): 01/12/2026 → -
+- Glenn Zandbergen (FC Rijnvogels Katwijk): 30/06/2027 → 30/06/2028
+- Jesse Driebergen (FC Rijnvogels Katwijk): 30/06/2027 → 30/06/2028
+- Argjend Selimi (VV Eemdijk): 30/06/2027 → 30/06/2030
+- Semir Lbenay (SV Excelsior '31 Rijssen): 30/06/2027 → 30/06/2029
+- Berwout Beimers (SC Genemuiden): 30/06/2027 → 30/06/2028
+- Kjelt Engbers (VV Staphorst): 30/06/2027 → 30/06/2028
+- Milan Dries (VV Hoogeveen): 30/06/2027 → 30/06/2028
+- Niklas Vocks (Blau-Weiß Lohne): 30/06/2027 → 30/06/2028
+- Rilind Neziri (Blau-Weiß Lohne): 30/06/2027 → 30/06/2028
+- Nilo Eggimann (Blau-Weiß Lohne): 30/06/2027 → 30/06/2028
+- Mats Günther (Blau-Weiß Lohne): 30/06/2027 → 30/06/2028
+- Anton Wessels (Blau-Weiß Lohne): 30/06/2027 → 30/06/2028
+- Matteo Kolhoff (Blau-Weiß Lohne): 30/06/2027 → 30/06/2028
+- Jakob Völkerding (Blau-Weiß Lohne): 30/06/2027 → 30/06/2028
+- Janik Jesgarzewski (SC Spelle-Venhaus): 30/06/2027 → 30/06/2028
+- Felix Golkowski (SC Spelle-Venhaus): 30/06/2027 → 30/06/2028
+- Panagiotis Christoforou (Omonia Nicosia): - → 31/05/2028
+- Saúl Asibe (Monagas SC): 31/12/2026 → 31/12/2028
+- Yeiber Murillo (Universidad Central de Venezuela): 30/11/2026 → -
+- Jesús Yendis (Caracas FC): - → 31/12/2026
+- Michael Covea (Caracas FC): - → 31/12/2026
+- José Soto (Portuguesa FC): - → 31/12/2026
+- Héber García (Portuguesa FC): 31/12/2026 → 31/12/2027
+- Rubén Rojas (Portuguesa FC): 31/12/2026 → 31/12/2027
+- Ronaldo Chacón (Estudiantes de Mérida): 31/12/2026 → 31/12/2027
+- Sultan Busurmanov (Tobol Kostanay): 31/12/2026 → 31/12/2027
+- Madi Khaseyn (Zhenis Astana): 31/12/2026 → 31/12/2027
+- Ardak Saulet (Zhenis Astana): 31/12/2026 → 31/12/2027
+- Andrija Filipovic (Zhenis Astana): 31/12/2026 → 31/12/2027
+- Bayzhan Madelkhan (Zhenis Astana): 31/12/2026 → 31/12/2027
+- Dumitru Celeadnic (Qyzyljar Petropavlovsk): 31/12/2026 → 31/12/2027
+- Abylkhair Aliakbar (Altay Oskemen): 31/12/2026 → 31/12/2027
+- Nikola Jambor (Altay Oskemen): 31/12/2026 → 31/12/2027
+- Seif Popov (Altay Oskemen): 31/12/2026 → 31/12/2027
+- Gary Merritt (Bonagee United): 30/11/2026 → -
+- Matthew Fox (Mayo FC): 30/11/2026 → -
+- Conor Gorman (Mayo FC): 30/11/2026 → -
+- Noe Baba (Mayo FC): 30/11/2026 → -
+- James McGrath (Mayo FC): 30/11/2026 → -
+- Alfonso Barrios (Mayo FC): 30/11/2026 → -
+- Calum Flynn (Villa FC (Waterford)): 30/11/2026 → -
+- Daniel McGrath (CK United): 30/11/2026 → -
+- Adam Coyne (CK United): 30/11/2026 → -
+- Robbie O'Toole (CK United): 30/11/2026 → -
+- Dean Kelly (CK United): 30/11/2026 → -
+- Emmet Nugent (CK United): 30/11/2026 → -
+- Kedus Haile-Selassie (Zug 94): 30/11/2026 → -
+- Ousmane Seck (FK Zalgiris Vilnius B): 30/11/2026 → -
+- Jorge Eduardo (FK Tauras Taurage): 30/11/2026 → -
+- Danny Vitiello (Sacramento Republic FC): 30/11/2026 → -
+- Jacob Randolph (Sacramento Republic FC): 30/11/2026 → -
+- Jared Timmer (Sacramento Republic FC): 30/11/2026 → -
+- Lee Desmond (Sacramento Republic FC): 30/11/2026 → -
+- Ryan Spaulding (Sacramento Republic FC): 30/11/2026 → -
+- Tim Leibold (Sacramento Republic FC): 30/11/2026 → -
+- Danny Crisostomo (Sacramento Republic FC): 30/11/2026 → -
+- Aaron Essel (Sacramento Republic FC): 30/11/2026 → -
+- Pep Casas (Sacramento Republic FC): 30/11/2026 → -
+- Mark-Anthony Kaye (Sacramento Republic FC): 30/11/2026 → -
+- Blake Willey (Sacramento Republic FC): 30/11/2026 → 30/11/2027
+- Pierre Reedy (Sacramento Republic FC): 30/11/2026 → -
+- Memo Rodríguez (Sacramento Republic FC): 30/11/2026 → -
+- Arturo Rodriguez (Sacramento Republic FC): 30/11/2026 → -
+- Dominik Wanner (Sacramento Republic FC): 30/11/2026 → -
+- Cal Jennings (Sacramento Republic FC): 30/11/2026 → -
+- Mayele Malango (Sacramento Republic FC): 30/11/2026 → -
+- Forster Ajago (Sacramento Republic FC): 30/11/2026 → -
+- Kyle Edwards (Sacramento Republic FC): 30/11/2026 → -
+- Alfredo Midence (Sacramento Republic FC): 30/11/2026 → -
+- Danny Faundez (Louisville City FC): 30/11/2026 → -
+- Ryan Troutman (Louisville City FC): 30/11/2026 → -
+- Kyle Adams (Louisville City FC): 30/11/2026 → -
+- Sean Totsch (Louisville City FC): 30/11/2026 → -
+- Amadou Dia (Louisville City FC): 30/11/2026 → -
+- Sam Gleadle (Louisville City FC): 30/11/2026 → -
+- Manny Perez (Louisville City FC): 30/11/2026 → -
+- Aiden McFadden (Louisville City FC): 30/11/2026 → -
+- Evan Davila (Louisville City FC): 30/11/2026 → -
+- Zach Duncan (Louisville City FC): 30/11/2026 → -
+- Cameron Duke (Louisville City FC): 30/11/2026 → -
+- Carlos Moguel Jr. (Louisville City FC): 30/11/2026 → -
+- Jansen Wilson (Louisville City FC): 30/11/2026 → -
+- Ray Serrano (Louisville City FC): 30/11/2026 → -
+- Jamie Webber (Tampa Bay Rowdies): 30/11/2026 → 30/11/2027
+- Alex Rando (Orange County SC): 30/11/2026 → -
+- Tetsuya Kadono (Orange County SC): 30/11/2026 → -
+- Nico Benalcázar (Orange County SC): 30/11/2026 → -
+- Tom Brewitt (Orange County SC): 30/11/2026 → -
+- Ryan Doghman (Orange County SC): 30/11/2026 → -
+- Jaylin Lindsey (Orange County SC): 30/11/2026 → -
+- Mouhamadou War (Orange County SC): 30/11/2026 → -
+- Grayson Doody (Orange County SC): 30/11/2026 → -
+- Nicola Ciotta (Orange County SC): 30/11/2026 → -
+- Kevin Partida (Orange County SC): 30/11/2026 → -
+- Efren Solis (Orange County SC): 30/11/2026 → -
+- Chris Hegardt (Orange County SC): 30/11/2026 → -
+- Stephen Kelly (Orange County SC): 30/11/2026 → -
+- Marcelo Palomino (Orange County SC): 30/11/2026 → -
+- Ousmane Sylla (Orange County SC): 30/11/2026 → -
+- Lyam MacKinnon (Orange County SC): 30/11/2026 → -
+- Jamir Johnson (Orange County SC): 30/11/2026 → -
+- Mataeo Bunbury (Orange County SC): 30/11/2026 → -
+- Brandon Cambridge (Orange County SC): 30/11/2026 → -
+- Yaniv Bazini (Orange County SC): 30/11/2026 → -
+- Johan Peñaranda (Lexington SC): 30/11/2026 → -
+- Logan Ketterer (Lexington SC): 30/11/2026 → -
+- Devon Amoo-Mensah (Lexington SC): 30/11/2026 → 30/11/2027
+- Kendall Burks (Lexington SC): 30/11/2026 → 30/11/2027
+- Xavier Zengue (Lexington SC): 30/11/2026 → -
+- Jacob Greene (Lexington SC): 30/11/2026 → -
+- Javain Brown (Lexington SC): 30/11/2026 → -
+- Aaron Molloy (Lexington SC): 30/11/2026 → -
+- Blaine Ferri (Lexington SC): 30/11/2026 → -
+- Noble Okello (Lexington SC): 30/11/2026 → -
+- Jonathan Lewis (Lexington SC): 30/11/2026 → -
+- Phillip Goodrum (Lexington SC): 30/11/2026 → -
+- Eloy Room (Miami FC): 30/11/2026 → 30/11/2027
+- Daltyn Knutson (Miami FC): 30/11/2026 → 30/11/2027
+- Harwan Al-Zubaidi (Miami FC): 30/11/2026 → -
+- Angelo Calfo (Miami FC): 30/11/2026 → -
+- Alessandro Milesi (Miami FC): 30/11/2026 → -
+- Jeremy Medranda (Miami FC): 30/11/2026 → 30/11/2027
+- Massimo Mlekus (Miami FC): 30/11/2026 → -
+- Arthur Rogers (Miami FC): 30/11/2026 → 30/11/2027
+- Santiago García (Miami FC): 30/11/2026 → -
+- Bachir Ndiaye (Miami FC): 30/11/2026 → -
+- Riyon Tori (Miami FC): 30/11/2026 → 30/11/2027
+- Tommy Musto (Miami FC): 30/11/2026 → 30/11/2027
+- Mame Diallo (Miami FC): 30/11/2026 → -
+- Denilson Milanés (Miami FC): 30/11/2026 → 30/11/2027
+- Jonathan Levin (Miami FC): 30/11/2026 → -
+- Mason Tunbridge (Miami FC): 30/11/2026 → 30/11/2027
+- Joel Soñora (Miami FC): 30/11/2026 → -
+- Rodrigo Da Costa (Miami FC): 30/11/2026 → 30/11/2027
+- Arney Rocha (Miami FC): 30/11/2026 → 30/11/2027
+- Diego Mello (Miami FC): 30/11/2026 → 30/11/2027
+- Mathieu Ndongo (Miami FC): 30/11/2026 → -
+- Daniel Betancourt (Miami FC): 30/11/2026 → -
+- Jake McGuire (Sporting Club Jacksonville): 30/11/2026 → -
+- Esteban Casas (Sporting Club Jacksonville): 30/11/2026 → -
+- Ryan Edwards (Sporting Club Jacksonville): 30/11/2026 → -
+- Wahab Ackwei (Sporting Club Jacksonville): 30/11/2026 → -
+- Mohamed Traore (Sporting Club Jacksonville): 30/11/2026 → -
+- Danny Wilson (Sporting Club Jacksonville): 30/11/2026 → -
+- Ethan Dudley (Sporting Club Jacksonville): 30/11/2026 → -
+- Tyshawn Rose (Sporting Club Jacksonville): 30/11/2026 → -
+- Harvey Neville (Sporting Club Jacksonville): 30/11/2026 → -
+- Edgardo Rito (Sporting Club Jacksonville): 30/11/2026 → -
+- Wan Kuzain (Sporting Club Jacksonville): 30/11/2026 → -
+- Jordan Rossiter (Sporting Club Jacksonville): 30/11/2026 → -
+- Jean Mota (Sporting Club Jacksonville): 30/11/2026 → -
+- Thomas Roberts (Sporting Club Jacksonville): 30/11/2026 → -
+- Raheem Somersall (Sporting Club Jacksonville): 30/11/2026 → -
+- Rafferty Pedder (Sporting Club Jacksonville): 30/11/2026 → -
+- Jacob Evans (Sporting Club Jacksonville): 30/11/2026 → -
+- Brem Soumaoro (Sporting Club Jacksonville): 30/11/2026 → -
+- Marcus Godinho (Sporting Club Jacksonville): 30/11/2026 → -
+- Ahmad Al-Qaq (Sporting Club Jacksonville): 30/11/2026 → -
+- Kieran Sadlier (Sporting Club Jacksonville): 30/11/2026 → -
+- Emil Jääskeläinen (Sporting Club Jacksonville): 30/11/2026 → -
+- Zeke Soto (Sporting Club Jacksonville): 30/11/2026 → -
+- Dida Armstrong (Sporting Club Jacksonville): 30/11/2026 → -
+- Luc Granitur (Sporting Club Jacksonville): 30/11/2026 → -
+- Antony Siaha (Hartford Athletic): 30/11/2026 → -
+- Enzo Carvalho (Hartford Athletic): 30/11/2026 → -
+- Cesar Miranda (Hartford Athletic): 30/11/2026 → -
+- Oscar Pearman (Hartford Athletic): 30/11/2026 → -
+- Jordan Scarlett (Hartford Athletic): 30/11/2026 → -
+- Adrián Diz Pe (Hartford Athletic): 30/11/2026 → -
+- Matt Real (Hartford Athletic): 30/11/2026 → -
+- Baboucarr Njie (Hartford Athletic): 30/11/2026 → -
+- Galen Flynn (Hartford Athletic): 30/11/2026 → -
+- Samuel Careaga (Hartford Athletic): 30/11/2026 → -
+- Junior Moreira (Hartford Athletic): 30/11/2026 → -
+- Barry Coffey (Hartford Athletic): 30/11/2026 → -
+- Beverly Makangila (Hartford Athletic): 30/11/2026 → -
+- Christos Hadjipaschalis (Hartford Athletic): 30/11/2026 → -
+- Michee Ngalina (Hartford Athletic): 30/11/2026 → -
+- Augustine Williams (Hartford Athletic): 30/11/2026 → -
+- Adewale Obalola (Hartford Athletic): 30/11/2026 → -
+- Maliek Howell (New Mexico United): 30/11/2026 → -
+- Kipp Keller (New Mexico United): 30/11/2026 → -
+- Tyler Blackett (New Mexico United): 30/11/2026 → -
+- Niko Hämäläinen (New Mexico United): 30/11/2026 → -
+- Ousman Jabang (New Mexico United): 30/11/2026 → -
+- Valentin Noël (New Mexico United): 30/11/2026 → -
+- Will Seymore (New Mexico United): 30/11/2026 → -
+- Cam Wilkerson (New Mexico United): 30/11/2026 → -
+- Cristian Nava (New Mexico United): 30/11/2026 → -
+- Joseph Melto Quiah (New Mexico United): 30/11/2026 → -
+- Jake LaCava (New Mexico United): 30/11/2026 → -
+- Justin Rennicks (New Mexico United): 30/11/2026 → -
+- Eric Dick (Indy Eleven): 30/11/2026 → -
+- Reice Charles-Cook (Indy Eleven): 30/11/2026 → -
+- Makel Rasheed (Indy Eleven): 30/11/2026 → -
+- Anthony Herbert (Indy Eleven): 30/11/2026 → -
+- Pat Hogan (Indy Eleven): 30/11/2026 → -
+- Nabi Kibunguchy (Indy Eleven): 30/11/2026 → -
+- Paco Craig (Indy Eleven): 30/11/2026 → -
+- Alejandro Mitrano (Indy Eleven): 30/11/2026 → -
+- Hesron Barry (Indy Eleven): 30/11/2026 → -
+- Bruno Rendón (Indy Eleven): 30/11/2026 → -
+- Logan Neidlinger (Indy Eleven): 30/11/2026 → -
+- Hayden White (Indy Eleven): 30/11/2026 → -
+- Josh O'Brien (Indy Eleven): 30/11/2026 → -
+- Cam Lindley (Indy Eleven): 30/11/2026 → -
+- Aodhan Quinn (Indy Eleven): 30/11/2026 → -
+- Jack Blake (Indy Eleven): 30/11/2026 → -
+- Mohamed Omar (Indy Eleven): 30/11/2026 → -
+- Loïc Mesanvi (Indy Eleven): 30/11/2026 → -
+- Kian Williams (Indy Eleven): 30/11/2026 → -
+- Edward Kizza (Indy Eleven): 30/11/2026 → -
+- Charlie Sharp (Indy Eleven): 30/11/2026 → -
+- Dylan Sing (Indy Eleven): 30/11/2026 → -
+- Charlie Dennis (Phoenix Rising FC): 30/11/2026 → -
+- Ryan Conner (Loudoun United FC): 30/11/2026 → -
+- Noah Adnan (Loudoun United FC): 30/11/2026 → -
+- Bolu Akinyode (Loudoun United FC): 30/11/2026 → -
+- Kwame Awuah (Loudoun United FC): 30/11/2026 → -
+- Akil Watts (Loudoun United FC): 30/11/2026 → -
+- Luca Piras (Loudoun United FC): 30/11/2026 → -
+- Abdellatif Aboukoura (Loudoun United FC): 30/11/2026 → -
+- Andrés Souper (Loudoun United FC): 30/11/2026 → -
+- Pacifique Niyongabire (Loudoun United FC): 30/11/2026 → -
+- Giorgi Lomtadze (Loudoun United FC): 30/11/2026 → -
+- Pedro Santos (Loudoun United FC): 30/11/2026 → -
+- Hamady Diop (Rhode Island FC): 30/11/2026 → -
+- Kevin Medina (Rhode Island FC): 30/11/2026 → -
+- Ciaran Dalton (Monterey Bay FC): 30/11/2026 → -
+- Abdel Talabi (Monterey Bay FC): 30/11/2026 → -
+- Joel Garcia (Monterey Bay FC): 30/11/2026 → -
+- Luka Malesevic (Monterey Bay FC): 30/11/2026 → -
+- Judson (Monterey Bay FC): 30/11/2026 → -
+- Arjang Pakbaz (Monterey Bay FC): 30/11/2026 → -
+- Angel Villasana (Monterey Bay FC): 30/11/2026 → -
+- Sebastian Lletget (Monterey Bay FC): 30/11/2026 → -
+- Jacob Montes (Monterey Bay FC): 30/11/2026 → -
+- Wesley Leggett (Monterey Bay FC): 30/11/2026 → -
+- Djimon Anderson (Monterey Bay FC): 30/11/2026 → -
+- Carlos Herrera (Detroit City FC): 30/11/2026 → 30/11/2028
+- Tatenda Mkuruva (Detroit City FC): 30/11/2026 → -
+- Callum Montgomery (Detroit City FC): 30/11/2026 → -
+- Michael Bryant (Detroit City FC): 30/11/2026 → -
+- Rio Hope-Gund (Detroit City FC): 30/11/2026 → -
+- Haruki Yamazaki (Detroit City FC): 30/11/2026 → 30/11/2028
+- Saúl Asibe (Monagas SC): 31/12/2026 → 31/12/2028
+- Kobe Hernández-Foster (Detroit City FC): 30/11/2026 → 30/11/2028
+- Abdoulaye Diop (Detroit City FC): 30/11/2026 → 30/11/2028
+- Ryan Williams (Detroit City FC): 30/11/2026 → -
+- Rafa Mentzingen (Detroit City FC): 30/11/2026 → -
+- Alex Dalou (Detroit City FC): 30/11/2026 → -
+- Preston Etaka (Detroit City FC): 30/11/2026 → -
+- Ryan Carmichael (Pittsburgh Riverhounds SC): 30/11/2026 → 30/11/2028
+- Abraham Romero (El Paso Locomotive FC): 30/11/2026 → 30/11/2027
+- Kenneth Hoban (El Paso Locomotive FC): 30/11/2026 → 30/11/2027
+- Kofi Twumasi (El Paso Locomotive FC): 30/11/2026 → 30/11/2027
+- Arturo Ortiz (El Paso Locomotive FC): 30/11/2026 → 30/11/2027
+- Tony Alfaro (El Paso Locomotive FC): 30/11/2026 → 30/11/2027
+- Gabi Torres (El Paso Locomotive FC): 30/11/2026 → 30/11/2027
+- Robert Coronado (El Paso Locomotive FC): 30/11/2026 → 30/11/2027
+- Daniel Gomez (El Paso Locomotive FC): 30/11/2026 → 30/11/2027
+- Carl Sainté (El Paso Locomotive FC): 30/11/2026 → 30/11/2027
+- Alex Méndez (El Paso Locomotive FC): 30/11/2026 → 30/11/2027
+- Rubio Rubín (El Paso Locomotive FC): 30/11/2026 → 30/11/2027
+- Oalex Anderson (El Paso Locomotive FC): 30/11/2026 → 30/11/2027
+- Beto Avila (El Paso Locomotive FC): 30/11/2026 → 30/11/2027
+- Diego Abitia (El Paso Locomotive FC): 30/11/2026 → 30/11/2027
+- Harvey St. Clair (FC Tulsa): 30/11/2026 → -
+- Lucas Stauffer (FC Tulsa): 30/11/2026 → -
+- Marcos Serrato (FC Tulsa): 30/11/2026 → -
+- Stefan Lukić (FC Tulsa): 30/11/2026 → -
+- Arquímides Ordóñez (FC Tulsa): 30/11/2026 → -
+- Cohen Rigsby (Charleston Battery): 30/11/2026 → -
+- Miguel Berry (Charleston Battery): 30/11/2026 → 30/11/2027
+- Aarav Nihalani (Charleston Battery): 30/11/2026 → -
+- Joseph Batrouni (San Antonio FC): 30/11/2026 → 30/11/2027
+- Danny Barbir (San Antonio FC): 30/11/2026 → 30/11/2027
+- Alex Crognale (San Antonio FC): 30/11/2026 → 30/11/2027
+- Lucio Berron (San Antonio FC): 30/11/2026 → 30/11/2027
+- Luis Paredes (San Antonio FC): 30/11/2026 → 30/11/2027
+- Robert Bailey (Birmingham Legion FC): 30/11/2026 → -
+- Yeiber Murillo (Universidad Central de Venezuela): 30/11/2026 → -
+- Jesús Yendis (Caracas FC): - → 31/12/2026
+- Michael Covea (Caracas FC): - → 31/12/2026
+- José Soto (Portuguesa FC): - → 31/12/2026
+- Héber García (Portuguesa FC): 31/12/2026 → 31/12/2027
+- Rubén Rojas (Portuguesa FC): 31/12/2026 → 31/12/2027
+- Wilmer Bustamante (Dvo. Rayo Zuliano): 31/12/2026 → -
+- Ronaldo Chacón (Estudiantes de Mérida): 31/12/2026 → 31/12/2027
+- Lorenzo Maasland (IF Karlstad Fotboll): 30/11/2026 → -
+- Carl Mujaguzi (Piteå IF): 30/11/2026 → -
+- Ivo Janakievski (ND Bilje): 01/12/2026 → -
+- Artem Nyzhnyk (Agrobiznes Volochysk): 30/11/2026 → -
+- Beau Schodts (KVV Zepperen-Brustem): - → 30/06/2027
+- Jon Haukvik Øya (Stabæk Fotball): 30/11/2026 → 31/12/2027
+- Mathias Johansen (Lyn 1896 FK): 31/12/2026 → 31/12/2027
+- Kevin Nilsen Pereira (Sandnes Ulf): - → 31/12/2027
+- Pontus Lindgren (Strømmen IF): - → 31/12/2027
+- Oliver Alfonsi (Varbergs BoIS): 30/11/2026 → -
+- Jesper Merbom Adolfsson (IK Oddevold): 31/12/2026 → -
+- Léo Barry (LOSC Lille U19): - → 30/06/2029
+- John Stenberg (Örebro SK): 31/12/2026 → 31/12/2027
+- Ahmed Yasin (Örebro SK): 31/12/2026 → 31/12/2027
+- Karl Holmberg (Örebro SK): 31/12/2026 → 31/12/2027
+- Igor Malashchitskiy (Dynamo Brest): 31/12/2026 → 31/12/2028
+- Nikita Stepanov (Dynamo Brest): 31/12/2026 → 31/12/2027
+- Andrey Klimovich (Isloch Minsk Region): 31/12/2026 → 31/12/2027
+- Anton Shramchenko (Isloch Minsk Region): 31/12/2026 → 31/12/2027
+- Aleksandr Butko (Isloch Minsk Region): 31/12/2026 → 31/12/2027
+- Nikita Melnikov (Slavia Mozyr): 31/12/2026 → 31/12/2027
+- Pavel Chikida (Slavia Mozyr): 31/12/2026 → 31/12/2027
+- Aleksandr Dzhigero (Slavia Mozyr): 31/12/2026 → 31/12/2027
+- Daniil Shapko (FC Baranovichi): 31/12/2026 → 31/12/2027
+- Egor Lapun (FC Baranovichi): 31/12/2026 → 31/12/2027
+- Vadim Balbukh (FC Baranovichi): 31/12/2026 → 31/12/2027
+- Valeriy Potorocha (FC Baranovichi): 31/12/2026 → 31/12/2027
+- Zakhar Gitselev (FC Baranovichi): 31/12/2026 → 31/12/2027
+- Niklas Vocks (Blau-Weiß Lohne II): 30/06/2027 → 30/06/2028
+- Mats Günther (Blau-Weiß Lohne II): 30/06/2027 → 30/06/2028
+- Adama Barry (ASC Jaraaf): 30/06/2027 → -
+- Kristopher Eric-Kemar McDonald (SpVgg Geratal): - → 30/06/2027
+- Tobías Cervera (Club Sportivo 2 de Mayo): 31/12/2026 → 30/06/2027
+- Ismaël Houmadi (Istres Football Club): 30/06/2027 → -
+- Pieter Moens (Jong Essevee): 30/06/2027 → 30/06/2030
+- Brunnel Tutuana (FR Haguenau): 30/06/2027 → -
+- Aldrin Selimi (USK Anif): - → 30/06/2027
+- Lucca Kletti (FC-Astoria Walldorf II): - → 30/06/2027
+- Daniel Schiek (1.FC Bruchsal): - → 30/06/2027
+- Oliver Malchow (Fortuna Heddesheim): - → 30/06/2027
+- Keshawn Pownall (Fortuna Heddesheim): - → 30/06/2027
+- Florian Kradija (VfB Eppingen): - → 30/06/2027
+- Valerij Felk (VfB Eppingen): - → 30/06/2027
+- Alexander Rudenko (VfB Eppingen): - → 30/06/2027
+- Marc Zengerle (VfB Eppingen): - → 30/06/2027
+- Dejan Tomic (VfB Eppingen): - → 30/06/2027
+- Paskalis Herzog (SV Spielberg): - → 30/06/2027
+- Björn Lohmann (DJK/FC Ziegelhausen-Peterstal): - → 30/06/2027
+- Norbert Kirschner (DJK/FC Ziegelhausen-Peterstal): - → 30/06/2027
+- Steffen Foshag (DJK/FC Ziegelhausen-Peterstal): - → 30/06/2027
+- Finley Martin (DJK/FC Ziegelhausen-Peterstal): - → 30/06/2027
+- Marius Klein (SG HD-Kirchheim): - → 30/06/2027
+- Jonas Rehm (SG HD-Kirchheim): - → 30/06/2027
+- Marc Haffa (SG HD-Kirchheim): - → 30/06/2027
+- Denis Bindnagel (FC Zuzenhausen): - → 30/06/2027
+- Norman Refior (FC Zuzenhausen): - → 30/06/2027
+- Timo Pöthe (VfR Gommersdorf): - → 30/06/2027
+- Robin Spitznagel (VfR Gommersdorf): - → 30/06/2027
+- Jakob Hespelt (VfR Gommersdorf): - → 30/06/2027
+- Luca Walter (VfR Gommersdorf): - → 30/06/2027
+- Robin Gireth (SpVgg Durlach-Aue): - → 30/06/2027
+- Moses Lalrinzuala (Churchill Brothers FC): - → 31/05/2027
+- Tobías Cervera (Club Sportivo 2 de Mayo): 31/12/2026 → 30/06/2027
+- David Podar-Stiube (FC Bayern Munich U19): 30/06/2028 → 30/06/2030
+- Iestyn Jones (Briton Ferry Llansawel): 22/11/2026 → 24/01/2027
+- Thomas Rossi (Mqabba FC): - → 30/06/2027
+- Jake Parnis (Pembroke Athleta FC): - → 30/06/2027
+- Filip Pongracic (NK Aluminij Kidricevo U19): - → 30/06/2027
+- Jussi Tikkanen (Hässleholms IF): 30/11/2026 → -
+- Filip Akdemir (Lunds BK): 30/11/2026 → -
+- Hugo Claesson (Åtvidabergs FF): 30/11/2026 → -
+- Robin Streifert (Ängelholms FF): 30/11/2026 → -
+- Ilias Bouhlal (KVK Tienen): - → 30/06/2027
+- Joppe Verdonck (KVK Tienen): - → 30/06/2027
+- Tom Panepinto (KVK Tienen): - → 30/06/2027
+- Mats Sterkens (K. Lyra-Lierse): 30/06/2027 → 30/06/2028
+- Edhem Hujdurovic (Germania Halberstadt): - → 30/06/2027
+- Matty Holloway (Rathfriland Rangers FC): 30/06/2027 → 30/06/2028
+- Ruairi Fitzpatrick (Rathfriland Rangers FC): 30/06/2027 → 30/06/2029
+- Zander Grantzau (Aarhus GF U19): 30/06/2027 → 30/06/2031
+- Kevin Rodeblad Lowe (Arendal Fotball): - → 31/12/2026
+- Tim Olsson (Arendal Fotball): - → 31/12/2026
+- Rodrigo Holgado (Brunei DPMM FC): — → 31/05/2027
+- Lorenzo Todini (Arezzo Under 17): - → 30/06/2027
+- Marco Thompson (Montego Bay United FC): 30/06/2027 → -
+- William Parra (Alianza FC): - → 30/06/2027
+- Gustavo Souza (Alianza FC): 30/06/2028 → 31/12/2027
+- William Parra (Alianza FC): - → 30/06/2027
+- Gustavo Souza (Alianza FC): 30/06/2028 → 31/12/2027
+- Lawrence Ati Zigi (FC St. Gallen 1879): 30/06/2027 → 30/06/2029
+- Everton Bala (Levski Sofia): 30/06/2027 → 30/06/2029
+- Loan Husson (Les Genêts d'Anglet): 30/06/2027 → -
+- Léo Frechingues (Toulouse FC B): - → 30/06/2028
+- Lars Rydje (Hønefoss BK): - → 31/12/2026
+- Sakarias Amandus Hagen (Rana FK): - → 31/12/2028
+- Edin Øy (Eidsvold Turn Fotball): 31/12/2026 → 31/12/2027
+- Tengel Lia Fredriksen (Eidsvold Turn Fotball): - → 31/12/2028
+- Herman Henriksen (Eidsvold Turn Fotball): - → 31/12/2027
+- Edin Jakupi (AKA Rapid Wien U18): - → 30/06/2029
+- Riccardo Angelini (Bologna Under 17): - → 30/06/2028
+- Vittorio Tesei (Cesena Under 17): - → 30/06/2029
+- Esad Deniz (Juventus Under 17): 30/06/2028 → 30/06/2029
+- Darnell Kithambo (KF Iliria Fushë Krujë): - → 30/06/2027
+- Ryan Taleb (FC Valenciennes U17): - → 30/06/2030
+- Plamedi Lukasi (Tadamon Sour): - → 30/06/2027
+- Salem Reda (Al-Arabi SC): 30/06/2027 → -
+- Camilo Triana (AC Oulu): 31/12/2026 → 31/12/2028
+- Albijon Muzaci (Turun Palloseura): 31/12/2026 → 31/12/2028
+- Jack Byrne (Shamrock Rovers): 30/11/2026 → -
+- Danny Grant (Shamrock Rovers): 30/11/2026 → -
+- Daniel Mandroiu (Shamrock Rovers): 30/11/2026 → -
+- Michael Noonan (Shamrock Rovers): 30/11/2026 → -
+- Finn McDonnell (Bohemian Football Club): 30/11/2026 → -
+- Niall Morahan (Bohemian Football Club): 30/11/2026 → -
+- Harry Vaughan (Bohemian Football Club): 30/11/2026 → -
+- Josh Adam (Bohemian Football Club): 30/11/2026 → -
+- Zane Myers (Bohemian Football Club): 30/11/2026 → -
+- Colm Whelan (Bohemian Football Club): 30/11/2026 → -
+- Paddy Madden (Bohemian Football Club): 30/11/2026 → -
+- Hugh Martin (Bohemian Football Club): 30/11/2026 → -
+- Joseph Anang (St. Patrick's Athletic): 30/11/2026 → -
+- Danny Rogers (St. Patrick's Athletic): 30/11/2026 → -
+- Romal Palmer (St. Patrick's Athletic): 30/11/2026 → -
+- Simon Power (St. Patrick's Athletic): 30/11/2026 → -
+- Kian Leavy (St. Patrick's Athletic): 30/11/2026 → -
+- Paddy Barrett (Shelbourne FC): 30/11/2026 → -
+- Sam Bone (Shelbourne FC): 30/11/2026 → -
+- Derinsola Adewale (Shelbourne FC): 30/11/2026 → -
+- Sean Gannon (Shelbourne FC): 30/11/2026 → -
+- Kerr McInroy (Shelbourne FC): 30/11/2026 → -
+- Aaron Maloney (Shelbourne FC): 30/11/2026 → -
+- Mipo Odubeko (Shelbourne FC): 30/11/2026 → -
+- Jamie Stott (Derry City): 30/11/2026 → -
+- Adam O'Reilly (Derry City): 30/11/2026 → -
+- Liam Boyce (Derry City): 30/11/2026 → -
+- Fynn Talley (Drogheda United FC): 30/11/2026 → -
+- Theo Hennessy (Drogheda United FC): 30/11/2026 → -
+- Andrew Quinn (Drogheda United FC): 30/11/2026 → -
+- Calum Donnelly (Drogheda United FC): 30/11/2026 → -
+- Conor Kane (Drogheda United FC): 30/11/2026 → -
+- Kieran Cruise (Drogheda United FC): 30/11/2026 → -
+- Jamie Brennan (Drogheda United FC): 30/11/2026 → -
+- Owen Lambe (Drogheda United FC): 30/11/2026 → -
+- Shane Farrell (Drogheda United FC): 30/11/2026 → -
+- Jago Godden (Drogheda United FC): 30/06/2027 → 01/01/2027
+- Ryan Brennan (Drogheda United FC): 30/11/2026 → -
+- Alfie Bates (Drogheda United FC): 30/11/2026 → -
+- Charlie Cummins (Drogheda United FC): 30/11/2026 → -
+- Sean McGrath (Drogheda United FC): 30/11/2026 → -
+- Daniel Mare (Drogheda United FC): 30/11/2026 → -
+- Thomas Oluwa (Drogheda United FC): 30/11/2026 → -
+- Ryan Markey (Drogheda United FC): 30/11/2026 → -
+- Cian O'Connor (Drogheda United FC): 30/11/2026 → -
+- Sam Sargeant (Sligo Rovers): 30/11/2026 → -
+- Richard Brush (Sligo Rovers): 30/11/2026 → -
+- Ollie Denham (Sligo Rovers): 30/11/2026 → -
+- Seb Quirk (Sligo Rovers): 30/11/2026 → -
+- Luke Young (Sligo Rovers): 30/11/2026 → -
+- Callum Lynch (Sligo Rovers): 30/11/2026 → -
+- Jad Hakiki (Sligo Rovers): 30/11/2026 → -
+- Archie Meekison (Sligo Rovers): 30/11/2026 → -
+- Kaiyne Woolery (Sligo Rovers): 30/11/2026 → -
+- Kevin Zefi (Sligo Rovers): 30/11/2026 → -
+- Cian Kavanagh (Sligo Rovers): 30/11/2026 → -
+- Enda Minogue (Dundalk FC): 30/11/2026 → -
+- Peter Cherrie (Dundalk FC): 30/11/2026 → -
+- Mayowa Animasahun (Dundalk FC): 30/11/2026 → -
+- Harvey Warren (Dundalk FC): 30/11/2026 → -
+- Rob Cornwall (Dundalk FC): 30/11/2026 → -
+- John Ross Wilson (Dundalk FC): 30/11/2026 → -
+- Conor O'Keeffe (Dundalk FC): 30/11/2026 → -
+- Harry Groome (Dundalk FC): 30/11/2026 → -
+- Keith Buckley (Dundalk FC): 30/11/2026 → -
+- Norman Garbett (Dundalk FC): 30/11/2026 → -
+- Danny Mullen (Dundalk FC): 30/11/2026 → -
+- Leo Gaxha (Dundalk FC): 30/11/2026 → -
+- Stephen McMullan (Waterford FC): 30/06/2028 → 30/06/2027
+- Kevin Long (Waterford FC): 30/11/2026 → -
+- Sean Keane (Waterford FC): 30/11/2026 → -
+- Jordan Houston (Waterford FC): 30/11/2026 → -
+- Luke Heeney (Waterford FC): 30/11/2026 → -
+- Sam Glenfield (Waterford FC): 30/11/2026 → -
+- Jordan Faria (Waterford FC): 30/11/2026 → -
+- Dean McMenamy (Waterford FC): 30/11/2026 → -
+- Trae Coyle (Waterford FC): 30/11/2026 → -
+- Junior Thiam (Galway United FC): 30/11/2026 → -
+- Axel Piesold (Galway United FC): 30/11/2026 → -
+- Jimmy Keohane (Galway United FC): 30/11/2026 → -
+- Francely Lomboto (Galway United FC): 30/11/2026 → -
+- Dara McGuinness (Galway United FC): 30/11/2026 → -
+- Marcel Rømer (HB Köge): - → 31/12/2026
+- Mads Svane (B71 Sandoy): - → 31/10/2027
+- Fadiala Tounkara (EA Guingamp B): 30/06/2028 → -
+- Oscar Hjorth (FC Roskilde): 30/06/2027 → 31/12/2028
+- Sofus Johannesen (FC Midtjylland): 30/06/2030 → 31/12/2031
+- Julius Emefile (FC Midtjylland): 30/06/2030 → 31/12/2031
+- Matej Delač (AC Horsens): 30/06/2027 → 30/06/2028
+- Dane Murray (Celtic FC): 31/05/2028 → 31/05/2031
+- David Odumosu (Cork City FC): 30/11/2026 → -
+- Charlie Lyons (Cork City FC): 30/11/2026 → -
+- Harry Nevin (Cork City FC): 30/11/2026 → -
+- Finn Dalton (Cork City FC): 30/11/2026 → -
+- Greg Bolger (Cork City FC): 30/11/2026 → -
+- Joe Aidoo (Cork City FC): 30/11/2026 → -
+- Niall O'Keeffe (Cork City FC): 30/11/2026 → -
+- Matthew Connor (Kerry FC): 30/11/2026 → 30/11/2027
+- Harry Halwax (Kerry FC): 30/11/2026 → -
+- Jonas Häkkinen (Kerry FC): 30/11/2026 → -
+- Kieran Wright (Heart of Midlothian FC): - → 31/12/2026
+- Samuel Aladesanusi (Kerry FC): 30/11/2026 → -
+- Ewan Lee (Kerry FC): 30/11/2026 → -
+- Sean O'Connell (Kerry FC): 30/11/2026 → -
+- Finn Barrett (Kerry FC): 30/11/2026 → -
+- Vincent Borden (Kerry FC): 30/11/2026 → -
+- Cian Brosnan (Kerry FC): 30/11/2026 → -
+- Cian Bargary (Kerry FC): 30/11/2026 → -
+- Daniel Okwute (Kerry FC): 30/11/2026 → -
+- Luke Palmer (Kerry FC): 30/11/2026 → -
+- Brendan Clarke (Athlone Town AFC): 30/11/2026 → -
+- Tatá (Athlone Town AFC): 30/11/2026 → -
+- James Crawford (Athlone Town AFC): 30/11/2026 → -
+- Thomas Considine (Athlone Town AFC): 30/11/2026 → -
+- Gradi Lomboto (Athlone Town AFC): 30/11/2026 → -
+- Peter Grogan (Athlone Town AFC): 30/11/2026 → -
+- Jimmy Corcoran (Bray Wanderers): 30/11/2026 → -
+- Stephen McGuinness (Bray Wanderers): 30/11/2026 → -
+- Rian Hogan (Bray Wanderers): 30/11/2026 → -
+- Jamie Duggan (Bray Wanderers): 30/11/2026 → -
+- Ben McCormack (Bray Wanderers): 30/11/2026 → -
+- Kyle Tucker (Bray Wanderers): 30/11/2026 → -
+- Jamie Ryan (Bray Wanderers): 30/11/2026 → -
+- Philip Cooney (Bray Wanderers): 30/11/2026 → -
+- Conor Knight (Bray Wanderers): 30/11/2026 → -
+- Ryan Kelly (Bray Wanderers): 30/11/2026 → -
+- Cristiano Bramley (Bray Wanderers): 30/11/2026 → -
+- Luke Morrissey (Cobh Ramblers FC): - → 30/11/2027
+- Cian Coleman (Cobh Ramblers FC): 30/11/2026 → 30/11/2028
+- Brendeán Frahill (Cobh Ramblers FC): 30/11/2026 → -
+- Brian Linehan (Cobh Ramblers FC): - → 30/11/2027
+- Lucas Curtin (Cobh Ramblers FC): - → 30/11/2027
+- Shane Griffin (Cobh Ramblers FC): 30/11/2026 → -
+- Rhys Gourdie (Cobh Ramblers FC): 30/11/2026 → -
+- Oran Crowe (Cobh Ramblers FC): 30/11/2026 → -
+- Dylan McGlade (Cobh Ramblers FC): 30/11/2026 → -
+- Kai O'Neill (Cobh Ramblers FC): - → 30/11/2027
+- Anthony Adenopo (Cobh Ramblers FC): 30/11/2026 → -
+- Corey Sheridan (Finn Harps): 30/11/2026 → -
+- Lorenzo Piaia (Finn Harps): 30/11/2026 → -
+- Conor Tourish (Finn Harps): 30/11/2026 → -
+- Oran Brogan (Finn Harps): 30/11/2026 → -
+- Joel Bradley-Walsh (Finn Harps): 30/11/2026 → -
+- Josh Cullen (Finn Harps): 30/11/2027 → 30/11/2028
+- Ronan Ferns (Finn Harps): 30/11/2026 → -
+- Max Hutchison (Finn Harps): 30/11/2026 → -
+- Tony McNamee (Finn Harps): 30/11/2026 → 30/11/2027
+- Finn McKenlay (Finn Harps): 30/11/2026 → -
+- Aaron McLaughlin (Finn Harps): 30/11/2026 → -
+- Bernardo Monteiro (Finn Harps): 30/11/2026 → -
+- Kian Moore (Longford Town FC): 30/11/2026 → -
+- Liam Woodcock (Longford Town FC): 30/11/2026 → -
+- Jamie Egan (Longford Town FC): 30/11/2026 → -
+- Cole Omorehiomwan (Longford Town FC): 30/11/2026 → -
+- Conor Errity (Longford Town FC): 30/11/2026 → -
+- Luke O'Brien (Longford Town FC): 30/11/2026 → -
+- Jake Hough (Longford Town FC): 30/11/2026 → -
+- Osaze Irhue (Longford Town FC): 30/11/2026 → -
+- Daniel McKenna (Longford Town FC): 30/11/2026 → -
+- Alex O'Brien (Longford Town FC): 30/11/2026 → -
+- Sultan Adenekan (Longford Town FC): 30/11/2026 → -
+- Sean Moore (Longford Town FC): 30/11/2026 → -
+- Andy Paraschiv (Longford Town FC): 30/11/2026 → -
+- Scott Brady (Longford Town FC): 30/11/2026 → -
+- Aaron Doran (Longford Town FC): 30/11/2026 → -
+- Pharrell Manuel (Longford Town FC): 30/11/2026 → -
+- Mark Canavan (Longford Town FC): 30/11/2026 → -
+- Dean Williams (Longford Town FC): 30/11/2026 → -
+- Dean George (Longford Town FC): 30/11/2026 → -
+- Stefan Ugbesia (Longford Town FC): 30/11/2026 → -
+- Daragh Murtagh (Longford Town FC): 30/11/2026 → -
+- Jack Brady (Treaty United (- 2026)): 30/11/2026 → -
+- Kevin Fitzpatrick (Treaty United (- 2026)): 30/11/2026 → -
+- Eric Yoro (Treaty United (- 2026)): 30/11/2026 → -
+- Kilian Cantwell (Treaty United (- 2026)): 30/11/2026 → -
+- Richkov Boevi (Treaty United (- 2026)): 30/11/2026 → -
+- Darren Nwankwo (Treaty United (- 2026)): 30/11/2026 → -
+- Mark Walsh (Treaty United (- 2026)): 30/11/2026 → -
+- Robbie Lynch (Treaty United (- 2026)): 30/11/2026 → -
+- Ben Lynch (Treaty United (- 2026)): 30/11/2026 → -
+- Imari Samuels (Dundee FC): 30/06/2027 → 30/06/2029
+- Colin Conroy (Treaty United (- 2026)): 30/11/2026 → -
+- Steven Healy (Treaty United (- 2026)): 30/11/2026 → -
+- Mark Murphy (Treaty United (- 2026)): 30/11/2026 → -
+- Ronan Manning (Treaty United (- 2026)): 30/11/2026 → -
+- Roy Lawlor (Treaty United (- 2026)): 30/11/2026 → -
+- Mark Byrne (Treaty United (- 2026)): 30/11/2026 → -
+- Cian Curtis (Treaty United (- 2026)): 30/11/2026 → -
+- Ben Feeney (Treaty United (- 2026)): 30/11/2026 → -
+- Brian Cunningham (Treaty United (- 2026)): 30/11/2026 → -
+- Colm Whelan (Treaty United (- 2026)): 30/11/2026 → -
+- John Mero (Atlético Fútbol Club): 31/12/2026 → 31/12/2028
+- Paul Martin (Wexford FC): 30/11/2026 → -
+- Alex Moody (Wexford FC): 30/11/2026 → -
+- Pa Doyle (Wexford FC): 30/11/2026 → -
+- Robbie McCourt (Wexford FC): 30/11/2026 → -
+- Oscar Ramsey (Wexford FC): 30/11/2026 → -
+- Evan Osam (Wexford FC): 30/11/2026 → -
+- Max Murphy (Wexford FC): 30/11/2026 → -
+- Ryan Butler (Wexford FC): 30/11/2026 → -
+- Adam Verdon (Wexford FC): 30/11/2026 → -
+- Zayd Abada (Wexford FC): 30/11/2026 → -
+- Kaylem Harnett (Wexford FC): 30/11/2026 → -
+- Liam Doyle (Wexford FC): 30/11/2026 → -
+- Jamie Wynne (Wexford FC): 30/11/2026 → -
+- Jack Larkin (Wexford FC): 30/11/2026 → -
+- Billy Vance (Wexford FC): 30/11/2026 → -
+- Gavin Hodgins (Wexford FC): 30/11/2026 → -
+- Darragh Kinch (Wexford FC): 30/11/2026 → -
+- Enrique Machasen (CD Universitario): 30/11/2026 → -
+- Rasmus Lehtonen (Tampere United): 31/12/2026 → 31/12/2027
+- Juho Enbuska (Tampere United): 31/12/2026 → 31/12/2027
+- Adam Mekki (Rovaniemen Palloseura): 31/12/2026 → 31/12/2027
+- Onni Suutari (Rovaniemen Palloseura): 31/12/2026 → 31/12/2027
+- Joel Tynkkynen (Vantaan Jalkapalloseura): 31/12/2026 → 31/12/2027
+- Miro Marin (Vantaan Jalkapalloseura): 31/12/2026 → 31/12/2027
+- Tarmo Klen (Vantaan Jalkapalloseura): 31/12/2026 → 31/12/2027
+- Daniel Hvidberg (Vantaan Jalkapalloseura): 31/12/2026 → 31/12/2027
+- Joose Rahja (Vantaan Jalkapalloseura): 31/12/2026 → 31/12/2027
+- Asaad Babiker (Vantaan Jalkapalloseura): 31/12/2026 → 31/12/2027
+- Justus Holopainen (Vantaan Jalkapalloseura): 31/12/2026 → 31/12/2027
+- Niko Pienmunne (Tampereen Pallo-Veikot): 31/12/2026 → 31/12/2027
+- Juuso Yli-Rajala (Tampereen Pallo-Veikot): 31/12/2026 → 31/12/2027
+- Lorik Mehmeti (FC Prishtina): - → 30/06/2030
+- Rin Ahmeti (FC Prishtina): - → 30/06/2030
+- Yohan Bilingi (SC Gjilani): 01/07/2026 → 30/06/2027
+- Andrew Hammersley (Westchester SC): 30/11/2026 → -
+- Matías Molina (Westchester SC): 30/11/2026 → -
+- Jack Loura (Westchester SC): 30/11/2026 → -
+- Mo Williams (Westchester SC): 30/11/2026 → -
+- Bobby Pierre (Westchester SC): 30/11/2026 → -
+- Charlie Dickerson (Westchester SC): 30/11/2026 → -
+- Tim Timchenko (Westchester SC): 30/11/2026 → -
+- Noah Powder (Westchester SC): 30/11/2026 → -
+- Samory Powder (Westchester SC): 30/11/2026 → -
+- Max Jennings (Westchester SC): 30/11/2026 → -
+- Conor McGlynn (Westchester SC): 30/11/2026 → -
+- Aidan Borra (Westchester SC): 30/11/2026 → -
+- Miguel Diaz (Westchester SC): 30/11/2026 → -
+- Aleksei Armas (Westchester SC): 30/11/2026 → -
+- Piero Elias (Westchester SC): 30/11/2026 → -
+- Bryan Vasquez (Westchester SC): 30/11/2026 → -
+- Kyle Evans (Westchester SC): 30/11/2026 → -
+- Jonathan Jiménez (Westchester SC): 30/11/2026 → -
+- Ermin Mackic (Westchester SC): 30/11/2026 → -
+- Daniel Burko (Westchester SC): 30/11/2026 → -
+- Denzil Smith (AV Alta FC): 30/11/2026 → -
+- Djibril Doumbia (AV Alta FC): 30/11/2026 → -
+- Nicholas Relerford (AV Alta FC): 30/11/2026 → -
+- Erick Ceja Gonzalez (AV Alta FC): 30/11/2026 → -
+- Kaloyan Pehlivanov (AV Alta FC): 30/11/2026 → -
+- Mathias Winum (AV Alta FC): 30/11/2026 → -
+- Steven Ramos (AV Alta FC): 30/11/2026 → -
+- Alfredo Ortiz (AV Alta FC): 30/11/2026 → -
+- Christian Ortiz (AV Alta FC): 30/11/2026 → -
+- Maboumou Alassane (AV Alta FC): 30/11/2026 → -
+- Cesar Bahena (AV Alta FC): 30/11/2026 → -
+- Jimmie Villalobos (AV Alta FC): 30/11/2026 → -
+- Jerry Desdunes (AV Alta FC): 30/11/2026 → 30/11/2027
+- Adam Aoumaich (AV Alta FC): 30/11/2026 → -
+- Ilias Aoumaich (AV Alta FC): 30/11/2026 → -
+- Godwin Antwi (AV Alta FC): 30/11/2026 → -
+- Jason Smith (Chattanooga Red Wolves SC): 30/11/2026 → -
+- Ricardo Jérez (Chattanooga Red Wolves SC): 30/11/2026 → -
+- Christian Engmann (Chattanooga Red Wolves SC): 30/11/2026 → -
+- Tobi Adewole (Chattanooga Red Wolves SC): 30/11/2026 → -
+- Omar Gómez (Chattanooga Red Wolves SC): 30/11/2026 → -
+- Eric Kinzner (Chattanooga Red Wolves SC): 30/11/2026 → -
+- Harry Jolley (Chattanooga Red Wolves SC): 30/11/2026 → -
+- Aaron Lombardi (Chattanooga Red Wolves SC): 30/11/2026 → -
+- Jordan Ayimbila (Chattanooga Red Wolves SC): 30/11/2026 → -
+- Pedro Hernandez (Chattanooga Red Wolves SC): 30/11/2026 → -
+- Yanis Lelin (Chattanooga Red Wolves SC): 30/11/2026 → -
+- Ualefi Reis (Chattanooga Red Wolves SC): 30/11/2026 → -
+- Michael Knapp (Chattanooga Red Wolves SC): 30/11/2026 → -
+- James Vaughan (Chattanooga Red Wolves SC): 30/11/2026 → -
+- Wynand Wessels (Chattanooga Red Wolves SC): 30/11/2026 → -
+- Omar Hernandez (Chattanooga Red Wolves SC): 30/11/2026 → -
+- Angelo Kelly-Rosales (Chattanooga Red Wolves SC): 30/11/2026 → -
+- Matthew Acosta (Chattanooga Red Wolves SC): 30/11/2026 → -
+- Joshua Ramos (Chattanooga Red Wolves SC): 30/11/2026 → -
+- Jesse Maldonado (Chattanooga Red Wolves SC): 30/11/2026 → -
+- Dyson Clapier (Chattanooga Red Wolves SC): 30/11/2026 → -
+- Josh Hallenberger (Chattanooga Red Wolves SC): 30/11/2026 → -
+- Greyson Mercer (Chattanooga Red Wolves SC): 30/11/2026 → -
+- Matt Bentley (Chattanooga Red Wolves SC): 30/11/2026 → -
+- Brandon McManus (Chattanooga Red Wolves SC): 30/11/2026 → -
+- Ropapa Mensah (Chattanooga Red Wolves SC): 30/11/2026 → -
+- Derrek Chan (New York Cosmos): 30/11/2026 → 30/11/2027
+- Tristan Stephani (New York Cosmos): 30/11/2026 → 30/11/2027
+- Luis Del Rio (New York Cosmos): 30/11/2026 → -
+- Michael Chilaka (New York Cosmos): 30/11/2026 → 30/11/2027
+- Anderson Holt (New York Cosmos): 30/11/2026 → 30/11/2027
+- Davide Materazzi (New York Cosmos): 30/11/2026 → 30/11/2027
+- Ozzie Ramos (New York Cosmos): 30/11/2026 → 30/11/2027
+- Darren Sidoel (New York Cosmos): 30/11/2026 → 30/11/2027
+- Justin Milovanov (New York Cosmos): 30/11/2026 → 30/11/2027
+- Shamit Shome (New York Cosmos): 30/11/2026 → 30/11/2027
+- Lamin Jawneh (New York Cosmos): 30/11/2026 → 30/11/2027
+- Néstor Cabrera (New York Cosmos): 30/11/2026 → 30/11/2027
+- Ajmeer Spengler (New York Cosmos): 30/11/2026 → 30/11/2027
+- Christian Koffi (New York Cosmos): 30/11/2026 → 30/11/2027
+- Sebastián Guenzatti (New York Cosmos): 30/11/2026 → 30/11/2027
+- Sean Lewis (Spokane Velocity FC): 30/11/2026 → -
+- Carlos Merancio (Spokane Velocity FC): 30/11/2026 → -
+- Nick Spielman (Spokane Velocity FC): 30/11/2026 → -
+- Gagi Margvelashvili (Spokane Velocity FC): 30/11/2026 → -
+- Camron Miller (Spokane Velocity FC): 30/11/2026 → -
+- Ibrahim Covi (Spokane Velocity FC): 30/11/2026 → -
+- Derek Waldeck (Spokane Velocity FC): 30/11/2026 → -
+- Moses Mensah (Spokane Velocity FC): 30/11/2026 → -
+- Simon Fitch (Spokane Velocity FC): 30/11/2026 → -
+- Lucky Opara (Spokane Velocity FC): 30/11/2026 → -
+- Jack Denton (Spokane Velocity FC): 30/11/2026 → -
+- Bryce Meredith (Spokane Velocity FC): 30/11/2026 → -
+- Collin Fernandez (Spokane Velocity FC): 30/11/2026 → -
+- Nil Vinyals (Spokane Velocity FC): 30/11/2026 → -
+- Andre Lewis (Spokane Velocity FC): 30/11/2026 → -
+- Shavon John-Brown (Spokane Velocity FC): 30/11/2026 → -
+- Mark Hernández (Spokane Velocity FC): 30/11/2026 → -
+- Joe Gallardo (Spokane Velocity FC): 30/11/2026 → -
+- Luis Gil (Spokane Velocity FC): 30/11/2026 → -
+- Neco Brett (Spokane Velocity FC): 30/11/2026 → -
+- Anuar Peláez (Spokane Velocity FC): 30/11/2026 → -
+- Kimito Fritz (Greenville Triumph SC): 30/11/2026 → 30/11/2027
+- Rodrigo Robles (Greenville Triumph SC): 30/11/2026 → 30/11/2027
+- Azaad Liadi (Greenville Triumph SC): 30/11/2026 → 30/11/2027
+- Muba Nour (Greenville Triumph SC): 30/11/2026 → 30/11/2027
+- James Talbot (Corpus Christi FC): 30/11/2026 → -
+- Mason McCready (Corpus Christi FC): 30/11/2026 → -
+- Bill Hamid (Corpus Christi FC): 30/11/2026 → -
+- Jack Keaney (Corpus Christi FC): 30/11/2026 → -
+- Sam Roscoe (Corpus Christi FC): 30/11/2026 → -
+- Pierce Infuso (Corpus Christi FC): 30/11/2026 → -
+- Tomás Ritondale (Corpus Christi FC): 30/11/2026 → -
+- Shannon Gómez (Corpus Christi FC): 30/11/2026 → -
+- Blake Bowen (Corpus Christi FC): 30/11/2026 → -
+- Paddy Langlois (Corpus Christi FC): 30/11/2026 → -
+- Jackson Dietrich (Corpus Christi FC): 30/11/2026 → -
+- Enock Kwakwa (Corpus Christi FC): 30/11/2026 → -
+- Parker Vasic (Corpus Christi FC): 30/11/2026 → -
+- Tomas Pondeca (Corpus Christi FC): 30/11/2026 → -
+- Andrew Booth (Corpus Christi FC): 30/11/2026 → -
+- Leyder Robledo (Corpus Christi FC): 30/11/2026 → -
+- Kaihim Thomas (Corpus Christi FC): 30/11/2026 → -
+- Manzi Shalita (Corpus Christi FC): 30/11/2026 → -
+- Nacho Abeal (Corpus Christi FC): 30/11/2026 → -
+- Christian Chaney (Corpus Christi FC): 30/11/2026 → -
+- Ronald Cerritos (Corpus Christi FC): 30/11/2026 → -
+- Jake Keegan (Corpus Christi FC): 30/11/2026 → -
+- Joseph Andema (Athletic Club Boise): 30/11/2026 → -
+- Jonathan Kliewer (Athletic Club Boise): 30/11/2026 → -
+- Keegan Oyler (Athletic Club Boise): 30/11/2026 → -
+- Benian Yao (Athletic Club Boise): 30/11/2026 → -
+- Dominic Gasso (Athletic Club Boise): 30/11/2026 → -
+- Jake Crull (Athletic Club Boise): 30/11/2026 → -
+- Jake Dengler (Athletic Club Boise): 30/11/2026 → -
+- Moussa Ndiaye (Athletic Club Boise): 30/11/2026 → -
+- Jonathan Ricketts (Athletic Club Boise): 30/11/2026 → -
+- Philip Mayaka (Athletic Club Boise): 30/11/2026 → -
+- Omar Yehya (Athletic Club Boise): 30/11/2026 → -
+- Charlie Adams (Athletic Club Boise): 30/11/2026 → -
+- Blake Bodily (Athletic Club Boise): 30/11/2026 → -
+- Tumi Moshobane (Athletic Club Boise): 30/11/2026 → -
+- Nick Moon (Athletic Club Boise): 30/11/2026 → -
+- Luan Brito (Athletic Club Boise): 30/11/2026 → -
+- Joe Hanson (Athletic Club Boise): 30/11/2026 → -
+- Thomas Amang (Athletic Club Boise): 30/11/2026 → -
+- Giorgos Tasouris (Charlotte Independence): 30/11/2026 → -
+- Matt Levy (Charlotte Independence): 30/11/2026 → -
+- Andreas Kokoska (Charlotte Independence): 30/11/2026 → -
+- Séga Coulibaly (Charlotte Independence): 30/11/2026 → -
+- Javen Romero (Charlotte Independence): 30/11/2026 → -
+- Kevin Riascos (Charlotte Independence): 30/11/2026 → -
+- Reudd Manin (Charlotte Independence): 30/11/2026 → -
+- Fabrice Ngah (Charlotte Independence): 30/11/2026 → -
+- Joey Skinner (Charlotte Independence): 30/11/2026 → -
+- Miles Lyons (Charlotte Independence): 30/11/2026 → -
+- Clay Dimick (Charlotte Independence): 30/11/2026 → -
+- Jeando Fuchs (Charlotte Independence): 30/11/2026 → -
+- Christopher Jaime (Charlotte Independence): 30/11/2026 → -
+- Jefferson Amaya (Charlotte Independence): 30/11/2026 → -
+- Mathis Guffroy (Charlotte Independence): 30/11/2026 → -
+- Viggo Ortiz (Charlotte Independence): 30/11/2026 → -
+- Enzo Martinez (Charlotte Independence): 30/11/2026 → -
+- Prince Saydee (Charlotte Independence): 30/11/2026 → -
+- Christy Manzinga (Charlotte Independence): 30/11/2026 → -
+- Jon Bakero (Charlotte Independence): 30/11/2026 → -
+- Souaibou Marou (Charlotte Independence): 30/11/2026 → -
+- Stéfano Pinho (Charlotte Independence): 30/11/2026 → -
+- Bernd Schipmann (Fort Wayne FC): 30/11/2026 → 30/11/2027
+- Reid Sproat (Fort Wayne FC): 30/11/2026 → 30/11/2027
+- Michael Rempel (Fort Wayne FC): 30/11/2026 → 30/11/2027
+- Tiago Dias (Fort Wayne FC): 30/11/2026 → 30/11/2027
+- Jayden Smith (Fort Wayne FC): 30/11/2026 → 30/11/2027
+- James Musa (Fort Wayne FC): 30/11/2026 → 30/11/2027
+- Jack Thomas (Fort Wayne FC): 30/11/2026 → 30/11/2027
+- JP Jordan (Fort Wayne FC): 30/11/2026 → 30/11/2027
+- Javier Armas (Fort Wayne FC): 30/11/2026 → 30/11/2027
+- Clarence Awoudor (Fort Wayne FC): 30/11/2026 → 30/11/2027
+- Taig Healy (Fort Wayne FC): 30/11/2026 → 30/11/2027
+- Ryan Becher (Fort Wayne FC): 30/11/2026 → 30/11/2027
+- Daniel Oyetunde (Fort Wayne FC): 30/11/2026 → 30/11/2027
+- JT Harms (Forward Madison FC): 30/11/2026 → -
+- Tenzing Manske (Forward Madison FC): 30/11/2026 → -
+- Collin McCamy (Forward Madison FC): 30/11/2026 → -
+- Turner Humphrey (Forward Madison FC): 30/11/2026 → -
+- Jaylen Shannon (Forward Madison FC): 30/11/2026 → -
+- Kevin Carmichael (Forward Madison FC): 30/11/2026 → -
+- Kerfalla Toure (Forward Madison FC): 30/11/2026 → -
+- Jahlane Forbes (Forward Madison FC): 30/11/2026 → -
+- Geni Kanyane (Forward Madison FC): 30/11/2026 → -
+- Herbert Endeley (Forward Madison FC): 30/11/2026 → -
+- Mark Segbers (Forward Madison FC): 30/11/2026 → -
+- Eddie Munjoma (Forward Madison FC): 30/11/2026 → -
+- Ben Augee (Forward Madison FC): 30/11/2026 → -
+- Josh Bolma (Forward Madison FC): 30/11/2026 → -
+- Roman Torres (Forward Madison FC): 30/11/2026 → -
+- Jackson Castro (Forward Madison FC): 30/11/2026 → -
+- Derek Gebhard (Forward Madison FC): 30/11/2026 → -
+- Aaron Edwards (Forward Madison FC): 30/11/2026 → -
+- Maouloune Goumballe (Forward Madison FC): 30/11/2026 → -
+- Stephen Annor Gyamfi (Forward Madison FC): 30/11/2026 → -
+- Claudel N'goubou (Forward Madison FC): 30/11/2026 → -
+- Tony Halterman (FC Naples): 30/11/2026 → -
+- Joshua Grant (FC Naples): 30/11/2026 → -
+- Jaden Strumeier (FC Naples): 30/11/2026 → -
+- Hudson Gay (FC Naples): 30/11/2026 → -
+- Tristen Rose (FC Naples): 30/11/2026 → -
+- Max Broughton (FC Naples): 30/11/2026 → -
+- Luca Mastrantonio (FC Naples): 30/11/2026 → -
+- Hal Uderitz (FC Naples): 30/11/2026 → -
+- Joshua Yoder (FC Naples): 30/11/2026 → -
+- Julian Cisneros (FC Naples): 30/11/2026 → -
+- Kevin O'Connor (FC Naples): 30/11/2026 → -
+- Jaylen Yearwood (FC Naples): 30/11/2026 → -
+- William Arevalo (FC Naples): 30/11/2026 → -
+- Omar Ciss (FC Naples): 30/11/2026 → -
+- Juan Osorio (FC Naples): 30/11/2026 → -
+- Aiden Mesias (FC Naples): 30/11/2026 → -
+- Ian Cerro (FC Naples): 30/11/2026 → -
+- Andrés Ferrín (FC Naples): 30/11/2026 → -
+- Chris Garcia (FC Naples): 30/11/2026 → -
+- Marc Torrellas (FC Naples): 30/11/2026 → -
+- Taylor Gray (FC Naples): 30/11/2026 → -
+- Dominick Bachstein (FC Naples): 30/11/2026 → -
+- Gio Miglietti (FC Naples): 30/11/2026 → -
+- Nicolas Likulia (FC Naples): 30/11/2026 → -
+- Johan Garibay (One Knoxville SC): 30/11/2026 → 30/11/2027
+- Finn McRobb (One Knoxville SC): 30/11/2026 → 30/11/2027
+- Dani Fernández (One Knoxville SC): 30/11/2026 → 30/11/2027
+- Will Perkins (One Knoxville SC): 30/11/2026 → 30/11/2027
+- Teddy Baker (One Knoxville SC): 30/11/2026 → 30/11/2027
+- Beckham Uderitz (One Knoxville SC): - → 30/11/2027
+- John Murphy Jr. (One Knoxville SC): 30/11/2026 → 30/11/2027
+- Nico Rosamilia (One Knoxville SC): 30/11/2026 → 30/11/2027
+- Stavros Zarokostas (One Knoxville SC): 30/11/2026 → 30/11/2027
+- Eli Conway (One Knoxville SC): 30/11/2026 → 30/11/2027
+- Denis Krioutchenkov (One Knoxville SC): 30/11/2026 → 30/11/2027
+- Hunter Morse (Portland Hearts of Pine): 30/11/2026 → 30/11/2027
+- Johnny Klein (Portland Hearts of Pine): 30/11/2026 → 30/11/2027
+- Allen Gavilanes (Portland Hearts of Pine): 30/11/2026 → 30/11/2027
+- Axel Aldana Gallegos (Richmond Kickers): 30/11/2026 → 30/11/2028
+- Sam Layton (Richmond Kickers): 30/11/2026 → 30/11/2027
+- So Nishikawa (Richmond Kickers): 30/11/2026 → 30/11/2027
+- Owen O'Malley (Richmond Kickers): 30/11/2026 → 30/11/2027
+- Harold Hanson (Richmond Kickers): 30/11/2026 → 30/11/2027
+- Ali Sasankhah (Richmond Kickers): 30/11/2026 → 30/11/2027
+- Hayden Anderson (Richmond Kickers): 30/11/2026 → 30/11/2027
+- Tarik Pannholzer (Richmond Kickers): 30/11/2026 → 30/11/2027
+- Landon Johnson (Richmond Kickers): 30/11/2026 → 30/11/2027
+- Zahir Vazquez (Richmond Kickers): 30/11/2026 → 30/11/2027
+- Alex Sutton (Sarasota Paradise): 30/11/2026 → -
+- Roberto Burlew (Sarasota Paradise): 30/11/2026 → -
+- Declan Watters (Sarasota Paradise): 30/11/2026 → -
+- Anderson Rosa (Sarasota Paradise): 30/11/2026 → -
+- Reid Valentine (Sarasota Paradise): 30/11/2026 → -
+- Jørgen Pettersen (Sarasota Paradise): 30/11/2026 → -
+- Andres Rodriguez (Sarasota Paradise): 30/11/2026 → -
+- Brendan Krueger (Sarasota Paradise): 30/11/2026 → -
+- Hugo Bäckstrand (Sarasota Paradise): 30/11/2026 → -
+- Sander Røed (Sarasota Paradise): 30/11/2026 → -
+- Aaron Walker (Sarasota Paradise): 30/11/2026 → -
+- Maximus Tainio (Sarasota Paradise): 30/11/2026 → -
+- Jonathan Bolanos (Sarasota Paradise): 30/11/2026 → -
+- Jordan Bender (Sarasota Paradise): 30/11/2026 → -
+- Ethan Bryant (Sarasota Paradise): 30/11/2026 → -
+- Romain Gall (Sarasota Paradise): 30/11/2026 → -
+- Sean Karani (Sarasota Paradise): 30/11/2026 → -
+- Garrett McLaughlin (Sarasota Paradise): 30/11/2026 → -
+- Chandler O'Dwyer (Sarasota Paradise): 30/11/2026 → -
+- Emiliano Terzaghi (Sarasota Paradise): 30/11/2026 → -
+- Matthew Cence (Sarasota Paradise): 30/11/2026 → -
+- Cole Jensen (Union Omaha): 30/11/2026 → 30/11/2027
+- Jamie Orson (Union Omaha): 30/11/2026 → 30/11/2027
+- Blake Malone (Union Omaha): 30/11/2026 → 30/11/2027
+- Samuel Owusu (Union Omaha): 30/11/2026 → 30/11/2027
+- Ryen Jiba (Union Omaha): 30/11/2026 → 30/11/2027
+- Sami Guediri (Union Omaha): 30/11/2026 → 30/11/2027
+- Younes Boudadi (Union Omaha): 30/11/2026 → 30/11/2027
+- Camron Lawrence (Union Omaha): 30/11/2026 → 30/11/2027
+- Brandon Knapp (Union Omaha): 30/11/2026 → 30/11/2027
+- Edrey Cáceres (Union Omaha): 30/11/2026 → 30/11/2027
+- Isidro Martínez (Union Omaha): 30/11/2026 → -
+- Laurence Wootton (Union Omaha): 30/11/2026 → 30/11/2027
+- Gabriel Cabral (Union Omaha): 30/11/2026 → 30/11/2027
+- Adrian Billhardt (Union Omaha): 30/11/2026 → 30/11/2027
+- Theo Klein (Union Omaha): 30/11/2026 → 30/11/2027
+- Dylan Borczak (Union Omaha): 30/11/2026 → 30/11/2027
+- Pato Botello Faz (Union Omaha): 30/11/2026 → 30/11/2027
+- Diego Gutiérrez (Union Omaha): 30/11/2026 → 30/11/2027
+- Filip Pongracic (NK Aluminij Kidricevo): - → 30/06/2027
+- Yakine Said M'Madi (Royal Union Tubize-Braine): - → 30/06/2027
+- Lorenzo Prso (Royal Union Tubize-Braine): - → 30/06/2027
+- Louis Delhaye (Royal Union Tubize-Braine): - → 30/06/2027
+- Oleg Kuchinska (Royal Union Tubize-Braine): - → 30/06/2027
+- Lorenzo Butera (Royal Union Tubize-Braine): - → 30/06/2027
+- Nicolas Rajsel (Royal Union Tubize-Braine): - → 30/06/2027
+- Yoni Atamena (Royal Union Tubize-Braine): - → 30/06/2027
+- Romain Dupont (Royal Union Tubize-Braine): - → 30/07/2027
+- Bastien Yondjouen (Renaissance AEC Mons): - → 30/06/2027
+- Alexis De Sart (Renaissance AEC Mons): - → 30/06/2027
+- Thiebault Bartholomé (RSC Habay-La-Neuve): - → 30/06/2027
+- Simon Poncelet (RSC Habay-La-Neuve): - → 30/06/2027
+- François Reyter (RSC Habay-La-Neuve): - → 30/06/2027
+- Kilian Ngoumou (RSC Habay-La-Neuve): - → 30/06/2027
+- Nathan Lalbertier (RSC Habay-La-Neuve): - → 30/06/2027
+- Eduardo Gasparoto (RSC Habay-La-Neuve): - → 30/06/2027
+- Lucas Lamotte (RSC Habay-La-Neuve): - → 30/06/2027
+- Victor Trento (RSC Habay-La-Neuve): - → 30/06/2027
+- Matheo Vandaele (RSC Habay-La-Neuve): - → 30/06/2027
+- Valentin Thomas (RSC Habay-La-Neuve): - → 30/06/2027
+- Thomas Leclef (RCS Onhaye): - → 30/06/2027
+- Noah Ferauge (RCS Onhaye): - → 30/06/2027
+- Aurélien Lambert (RCS Onhaye): - → 30/06/2027
+- Ronaldo Rodrigues (FC Imishli): 04/08/2026 → -
+- Darragh Leahy (Linfield FC): 31/05/2027 → 31/05/2029
+- Cillian Murray (Cliftonville FC): 31/05/2027 → 31/05/2028
+- Philip Lowry (Limavady United FC): 30/06/2027 → 30/06/2028
+- Evert Grünvald (FC Flora Tallinn): 30/11/2026 → -
+- Alexander Medvedev (FC Flora Tallinn): 31/12/2026 → 31/12/2027
+- Gregor Roivassepp (FC Flora Tallinn): 01/12/2026 → 31/12/2027
+- Joosep Poder (Pärnu JK Vaprus): 31/12/2026 → 31/12/2027
+- German Slein (JK Narva Trans): 31/12/2026 → -
+- Pavlo Ripak (PFC Lviv U19): - → 30/06/2027
+- Svyatoslav Lykhvar (PFC Lviv U19): - → 30/06/2027
+- Yuriy Vergun (PFC Lviv U19): - → 30/06/2027
+- Oleksandr Kashcheyev (PFC Lviv U19): - → 30/06/2027
+- Artur Povoroznyk (PFC Lviv U19): - → 30/06/2027
+- Yevgen Bokalo (PFC Lviv U19): - → 30/06/2027
+- Andriy Shkraba (PFC Lviv U19): - → 30/06/2027
+- Maksym Gengalo (PFC Lviv U19): - → 30/06/2027
+- Ustym Pitula (PFC Lviv U19): - → 30/06/2027
+- Yuriy Pach (PFC Lviv U19): - → 30/06/2027
+- Vadym Mysko (PFC Lviv U19): - → 30/06/2027
+- Maksym Gavura (PFC Lviv U19): - → 30/06/2027
+- Oleg Pavlusiv (PFC Lviv U19): - → 30/06/2027
+- Jake Micallef (Zabbar St. Patrick FC): 30/06/2028 → 30/06/2030
+- Stipe Tokic (Birzebbuga St. Peter’s FC): 30/06/2027 → -
+- Deividas Mikelionis (FK Kauno Žalgiris): - → 31/12/2027
+- Rokas Lekiatas (FK Kauno Žalgiris): - → 31/12/2027
+- Leon Kreković (FK Kauno Žalgiris): - → 31/12/2027
+- Tomas Stelmokas (FK Kauno Žalgiris): 30/11/2026 → 30/11/2028
+- Nikola Petković (FK Zalgiris Vilnius): 30/11/2026 → -
+- Cadu (FK Banga Gargzdai): - → 31/12/2026
+- Aaron Olugbogi (FK Banga Gargzdai): 30/11/2026 → -
+- Rokas Filipavičius (FK Banga Gargzdai): 30/11/2026 → -
+- Vytautas Černiauskas (FK Panevezys): 30/11/2026 → -
+- Justinas Januševskij (FK Panevezys): 30/11/2026 → -
+- Rokas Rasimavičius (FK Panevezys): 30/11/2026 → -
+- Lovro Grajfoner (FK Panevezys): 30/11/2026 → -
+- Elivelto (FK Panevezys): 30/11/2026 → -
+- Marko Bačanin (FK Panevezys): 30/11/2026 → -
+- Marko Mandić (FA Siauliai): 30/11/2026 → -
+- Benny (FA Siauliai): 30/11/2026 → -
+- Divine Naah (FA Siauliai): 30/11/2026 → -
+- Ignas Plūkas (FK Suduva Marijampole): 30/11/2026 → -
+- Giedrius Zenkevičius (FK Suduva Marijampole): 31/12/2026 → 31/12/2027
+- Rokas Pačėsa (FK Suduva Marijampole): - → 31/12/2027
+- Yegor Tsykalo (FK Suduva Marijampole): 31/12/2026 → 31/12/2027
+- Žygimantas Baltrūnas (FK Suduva Marijampole): 30/11/2026 → 30/11/2027
+- Markas Beneta (FK Suduva Marijampole): 31/12/2026 → 31/12/2027
+- Ignas Skamarakas (FK Suduva Marijampole): - → 31/12/2027
+- Titas Milašius (FK Suduva Marijampole): 30/11/2026 → 31/12/2028
+- Pijus Bičkauskas (FK Suduva Marijampole): - → 31/12/2027
+- Amadou Sabo (FK Suduva Marijampole): 31/12/2027 → 31/12/2028
+- Faustas Steponavičius (FK Suduva Marijampole): - → 31/12/2027
+- Lucky Tom (FK Suduva Marijampole): 31/12/2026 → 31/12/2027
+- Valentino Vermeulen (FC Džiugas Telšiai): 30/11/2026 → -
+- Ronald Sobowale (FC Džiugas Telšiai): 30/11/2026 → -
+- Iker Scotto (FC Džiugas Telšiai): 30/11/2026 → -
+- Lukas Paukštė (FC Hegelmann): - → 31/12/2027
+- Joacim Holtan (UMF Afturelding): 30/11/2026 → -
+- Aron Skúli Brynjarsson (UMF Grindavík): 30/11/2026 → -
+- Antonijs Cernomordijs (Riga FC): 30/11/2026 → -
+- Barthélémy Diedhiou (FK Auda): 30/11/2026 → -
+- Danilo Pejović (OFK Grbalj): 01/12/2026 → -
+- Janis Beks (BFC Daugavpils): - → 31/12/2026
+- Davis Veisbuks (SK Super Nova): 30/11/2026 → -
+- Marcis Oss (SK Super Nova): 30/11/2026 → 30/11/2027
+- Milans Tihonovics (SK Super Nova): 30/11/2026 → -
+- Ralfs Sitjakovs (SK Super Nova): 30/11/2026 → -
+- Krists Gulbis (Ogre United): 30/11/2026 → -
+- Tymofiy Marusiy (Ogre United): 30/11/2026 → -
+- Kristers Cudars (Ogre United): 30/11/2026 → -
+- Markuss Kalnins (Ogre United): 30/11/2026 → -
+- Vadym Mashchenko (Ogre United): 30/11/2026 → -
+- Shukhrat Elmurodov (Khosilot Farkhor): 31/12/2026 → 31/12/2027
+- Bortey Acquaye (Khosilot Farkhor): 31/12/2026 → 31/12/2027
+- Már Aegisson (Fram Reykjavík): 30/11/2026 → -
+- Luis Miranda (FC City Escaldes): - → 30/06/2027
+- Jessé Costa (Inter Toronto FC): 30/11/2026 → -
+- Jip Meilink (FC Twente Enschede U21): - → 30/06/2028
+- Tuukka Andberg (Pallokerho-35): 31/12/2026 → 31/12/2027
+- Tyson Afshari (Mikkelin Palloilijat): 31/12/2026 → 31/12/2027
+- Kasper Sundberg (Mikkelin Palloilijat): 31/12/2027 → 31/12/2026
+- Thyméo Hanyurwimana Ferreira Cruz (Stade Rennais FC U17): - → 30/06/2030
+- Telmo Neves (CF Esperança d'Andorra): - → 30/06/2027
+- Nicolás Reniero (Club Ferro Carril Oeste): - → 31/12/2026
+- Juan Pablo Gobetto (Club Deportivo Maipú): - → 31/12/2026
+- Tomás Castro (CA Central Norte): 30/06/2027 → 31/12/2026
+- Matías Moravec (CA Central Norte): 31/12/2027 → 31/12/2026
+- Sergio Quiroga (CA Central Norte): - → 31/12/2026
+- Érik Bodencer (CA Central Norte): 31/12/2027 → 31/12/2026
+- Tomás Buenrostro (CA Colegiales): - → 31/12/2026
+- Tomás Muia (CA Ferrocarril Midland): 31/12/2027 → 31/12/2026
+- Milos Drincic (Hougang United): 30/11/2026 → -
+- Lucas Cardoso (Hougang United): 30/11/2026 → -
+- Connor Flynn-Gillespie (Hougang United): 30/06/2027 → -
+- Ciprian Tuhar (Dacia Buiucani): - → 31/12/2026
+- Yvan Noh Nafeng (Politehnica UTM Сhișinău): - → 31/12/2028
+- Ezequiel González (CA Boca Juniors II): 31/12/2027 → 31/12/2026
+- Julián Mendieta (CA Boca Juniors II): - → 31/12/2030
+- Martino Botti (Club Estudiantes de La Plata II): - → 31/12/2028
+- Tiziano Van Der Tuin (Club Estudiantes de La Plata II): - → 31/12/2027
+- Faustino Messina (Club Estudiantes de La Plata II): - → 31/12/2028
+- Máximo Desábato (Club Estudiantes de La Plata II): - → 31/12/2027
+- Juan Fernández Soler (Club Estudiantes de La Plata II): - → 31/12/2028
+- Tomás López (CA Lanús II): - → 31/12/2028
+- Thiago Balbuena (CA Lanús II): 31/12/2026 → 31/12/2027
+- Máximo Atrio (CA San Lorenzo de Almagro II): - → 31/12/2028
+- Tomás Pesce (CD Godoy Cruz Antonio Tomba II): - → 31/12/2030
+- Julián Alberti (CD Godoy Cruz Antonio Tomba II): - → 31/12/2030
+- Felipe Heredia (CD Godoy Cruz Antonio Tomba II): - → 31/12/2030
+- Nikita Kireev (Dinamo Vologda): 31/12/2026 → 31/12/2027
+- Roman Polkovnikov (Iskra Smolensk): 31/12/2026 → 31/12/2027
+- Daniil Konovalov (Iskra Smolensk): 31/12/2026 → 31/12/2027
+- Oleg Lisitsyn (Rotor 2 Volgograd): 31/12/2026 → 31/12/2027
+- Leon Amirkhanyan (Rotor 2 Volgograd): 31/12/2026 → 31/12/2027
+- Ruslan Slepuzhnikov (Rotor 2 Volgograd): 31/12/2026 → 31/12/2027
+- Maksim Kondratjev (Rotor 2 Volgograd): 31/12/2026 → 31/12/2027
+- Nikita Shulkin (Khimik Dzerzhinsk): 31/12/2026 → 31/12/2027
+- Nikita Abramushkin (Khimik Dzerzhinsk): 31/12/2026 → 31/12/2027
+- Artem Shirokov (Khimik Dzerzhinsk): 31/12/2026 → 31/12/2027
+- Daniil Knyazev (Khimik Dzerzhinsk): 31/12/2026 → 30/06/2027
+- Ilya Gruznov (Khimik Dzerzhinsk): 31/12/2026 → 31/12/2027
+- Ezequiel González (CA Boca Juniors II): 31/12/2027 → 31/12/2026
+- Julián Mendieta (CA Boca Juniors II): - → 31/12/2030
+- Martino Botti (Club Estudiantes de La Plata II): - → 31/12/2028
+- Tiziano Van Der Tuin (Club Estudiantes de La Plata II): - → 31/12/2027
+- Faustino Messina (Club Estudiantes de La Plata II): - → 31/12/2028
+- Máximo Desábato (Club Estudiantes de La Plata II): - → 31/12/2027
+- Juan Fernández Soler (Club Estudiantes de La Plata II): - → 31/12/2028
+- Tomás López (CA Lanús II): - → 31/12/2028
+- Thiago Balbuena (CA Lanús II): 31/12/2026 → 31/12/2027
+- Máximo Atrio (CA San Lorenzo de Almagro II): - → 31/12/2028
+- Tomás Pesce (CD Godoy Cruz Antonio Tomba II): - → 31/12/2030
+- Julián Alberti (CD Godoy Cruz Antonio Tomba II): - → 31/12/2030
+- Felipe Heredia (CD Godoy Cruz Antonio Tomba II): - → 31/12/2030
+- Oleksandr Syrota (Без клуба): 30/06/2027 → 01/07/2026
+- Enver Kulasin (Без клуба): 30/06/2028 → 03/11/2026
+- Marko Rakonjac (Без клуба): 30/06/2027 → 02/12/2026
+- Jorge Hernández (Без клуба): 30/11/2026 → 01/12/2026
+- Aleksandar Jovanović (Без клуба): 30/06/2027 → 01/12/2026
+- Wolfgang Prentice (Без клуба): 30/11/2026 → 01/12/2026
 
 ## Сейчас в базе
 
-Кандидатов всего: **140261** (нет агента 2467 · семья 2516 · пробел 135278)
+Кандидатов всего: **140656** (нет агента 2461 · семья 2530 · пробел 135665)
 
-Игроков с записанным агентом: 70762
+Игроков с записанным агентом: 71035
