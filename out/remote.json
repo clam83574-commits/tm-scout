@@ -1,12 +1,12 @@
-npm warn exec The following package was not found and will be installed: wrangler@4.171.0
+npm warn exec The following package was not found and will be installed: wrangler@4.176.0
 npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
 [
   {
     "results": [
       {
-        "players": 140261,
+        "players": 140656,
         "countries": 126,
-        "comps": 509
+        "comps": 513
       }
     ],
     "success": true,
@@ -16,14 +16,14 @@ npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMExcep
       "served_by_colo": "FRA",
       "served_by_primary": true,
       "timings": {
-        "sql_duration_ms": 50.0827
+        "sql_duration_ms": 48.9084
       },
-      "duration": 50.0827,
+      "duration": 48.9084,
       "changes": 0,
       "last_row_id": 0,
       "changed_db": false,
-      "size_after": 75964416,
-      "rows_read": 140261,
+      "size_after": 76361728,
+      "rows_read": 140656,
       "rows_written": 0,
       "total_attempts": 1
     }
