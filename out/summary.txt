@@ -1,23 +1,47 @@
-📊 <b>База обновлена</b> — 21 декабря
+📊 <b>База обновлена</b> — 28 декабря
 
-🔥 <b>Пропал агент</b> — 82 игрока дороже 200 тыс. €
+🔥 <b>Пропал агент</b> — 99 игроков дороже 200 тыс. €
 <i>агент у них был, теперь нет: контракт с агентством закончился, человек в поиске</i>
+
+⚪ <a href="https://www.transfermarkt.com/antony/profil/spieler/602105"><b>Antony</b></a> · поле пустое
+    <i>Real Betis Balompié</i> · 40 млн € · контракт до 30/06/2030
+    🇪🇸 Испания · LaLiga
+
+🟡 <a href="https://www.transfermarkt.com/william-osula/profil/spieler/609556"><b>William Osula</b></a> · семья
+    <i>Newcastle United</i> · 35 млн € · контракт до 30/06/2029
+    🏴󠁧󠁢󠁥󠁮󠁧󠁿 Англия · Premier League
+
+🟡 <a href="https://www.transfermarkt.com/christ-inao-oulai/profil/spieler/1279526"><b>Christ Inao Oulaï</b></a> · семья
+    <i>ACF Fiorentina</i> · 26 млн € · контракт до 30/06/2031
+    🇮🇹 Италия · Serie A
+
+⚪ <a href="https://www.transfermarkt.com/luiz-henrique/profil/spieler/800175"><b>Luiz Henrique</b></a> · поле пустое
+    <i>Zenit St. Petersburg</i> · 24 млн € · контракт до 31/12/2028
+    🇷🇺 Россия · Premier Liga
+
+🟡 <a href="https://www.transfermarkt.com/assan-ouedraogo/profil/spieler/897424"><b>Assan Ouédraogo</b></a> · семья
+    <i>RB Leipzig</i> · 18 млн € · контракт до 30/06/2029
+    🇩🇪 Германия · Бундеслига
 
 🟡 <a href="https://www.transfermarkt.com/emmanuel-fernandez/profil/spieler/807417"><b>Emmanuel Fernandez</b></a> · семья
     <i>Rangers FC</i> · 16 млн € · контракт до 30/06/2029
     🏴󠁧󠁢󠁳󠁣󠁴󠁿 Шотландия · Premiership
 
-⚪ <a href="https://www.transfermarkt.com/leroy-sane/profil/spieler/192565"><b>Leroy Sané</b></a> · поле пустое
-    <i>Galatasaray</i> · 15 млн € · контракт до 30/06/2028
-    🇹🇷 Турция · Süper Lig
-
 ⚪ <a href="https://www.transfermarkt.com/matthieu-epolo/profil/spieler/680218"><b>Matthieu Epolo</b></a> · поле пустое
     <i>Standard Liège</i> · 12 млн € · контракт до 30/06/2029
     🇧🇪 Бельгия · Жюпилер Про Лига
 
+⚪ <a href="https://www.transfermarkt.com/leroy-sane/profil/spieler/192565"><b>Leroy Sané</b></a> · поле пустое
+    <i>Galatasaray</i> · 10 млн € · контракт до 30/06/2028
+    🇹🇷 Турция · Süper Lig
+
 🟡 <a href="https://www.transfermarkt.com/marcus-linday/profil/spieler/899163"><b>Marcus Linday</b></a> · семья
     <i>SC Heerenveen</i> · 8 млн € · контракт до 30/06/2029
     🇳🇱 Нидерланды · Eredivisie
+
+⚪ <a href="https://www.transfermarkt.com/marius-mouandilmadji/profil/spieler/598399"><b>Marius Mouandilmadji</b></a> · поле пустое
+    <i>Olympiacos Piraeus</i> · 6 млн € · контракт до 30/06/2029
+    🇬🇷 Греция · Super League 1
 
 ⚪ <a href="https://www.transfermarkt.com/camilo-mena/profil/spieler/653596"><b>Camilo Mena</b></a> · поле пустое
     <i>Korona Kielce</i> · 5 млн € · контракт до 30/06/2027
@@ -31,6 +55,10 @@
     <i>Levante UD</i> · 5 млн € · контракт до 30/06/2028
     🇪🇸 Испания · LaLiga
 
+⚪ <a href="https://www.transfermarkt.com/felipe-loyola/profil/spieler/843286"><b>Felipe Loyola</b></a> · поле пустое
+    <i>Pisa Sporting Club</i> · 4,5 млн € · контракт до 30/06/2030
+    🇮🇹 Италия · Serie B
+
 ⚪ <a href="https://www.transfermarkt.com/leo-walta/profil/spieler/674054"><b>Leo Walta</b></a> · поле пустое
     <i>Los Angeles FC</i> · 3 млн € · контракт до 31/12/2026
     🇺🇸 США · MLS
@@ -38,6 +66,10 @@
 ⚪ <a href="https://www.transfermarkt.com/lucas-tousart/profil/spieler/353948"><b>Lucas Tousart</b></a> · поле пустое
     <i>Stade Brestois 29</i> · 3 млн € · контракт до 30/06/2027
     🇫🇷 Франция · Ligue 1
+
+🟡 <a href="https://www.transfermarkt.com/ilyes-hamache/profil/spieler/911990"><b>Ilyes Hamache</b></a> · семья
+    <i>SC Cambuur Leeuwarden</i> · 2,5 млн € · контракт до 30/06/2029
+    🇳🇱 Нидерланды · Eredivisie
 
 🟢 <a href="https://www.transfermarkt.com/vitinho/profil/spieler/813048"><b>Vitinho</b></a> · агента нет
     <i>Fortaleza Esporte Clube</i> · 2,5 млн € · контракт до 31/12/2026
@@ -62,6 +94,10 @@
 ⚪ <a href="https://www.transfermarkt.com/joao-goulart/profil/spieler/537477"><b>João Goulart</b></a> · поле пустое
     <i>Casa Pia AC</i> · 1,5 млн € · контракт до 30/06/2027
     🇵🇹 Португалия · Liga Portugal
+
+🟡 <a href="https://www.transfermarkt.com/eman-kospo/profil/spieler/1015822"><b>Eman Košpo</b></a> · семья
+    <i>Mantova 1911</i> · 1,5 млн € · контракт до 30/06/2027
+    🇮🇹 Италия · Serie B
 
 ⚪ <a href="https://www.transfermarkt.com/kenneth-paal/profil/spieler/247596"><b>Kenneth Paal</b></a> · поле пустое
     <i>Без клуба</i> · 1,3 млн € · контракт до 26/11/2026
@@ -89,7 +125,7 @@
 
 ⚪ <a href="https://www.transfermarkt.com/nicolas-benedetti/profil/spieler/382836"><b>Nicolás Benedetti</b></a> · поле пустое
     <i>Deportivo Cali</i> · 1 млн € · контракт до 30/06/2028
-    🇨🇴 Колумбия · Liga DIMAYOR I
+    🇨🇴 Колумбия · Liga DIMAYOR II
 
 ⚪ <a href="https://www.transfermarkt.com/pedro-amaral/profil/spieler/319623"><b>Pedro Amaral</b></a> · поле пустое
     <i>Rio Ave FC</i> · 1 млн € · контракт до 30/06/2028
@@ -98,6 +134,10 @@
 ⚪ <a href="https://www.transfermarkt.com/fillip-riise/profil/spieler/1068118"><b>Fillip Riise</b></a> · поле пустое
     <i>Stabæk Fotball</i> · 1 млн € · контракт до 31/07/2029
     🇳🇴 Норвегия · OBOS-ligaen
+
+🟢 <a href="https://www.transfermarkt.com/valentyn-rubchynskyi/profil/spieler/666943"><b>Valentyn Rubchynskyi</b></a> · агента нет
+    <i>Dynamo Kyiv</i> · 900 тыс. € · контракт до 30/06/2028
+    🇺🇦 Украина · Premier Liga
 
 ⚪ <a href="https://www.transfermarkt.com/ismael-govea/profil/spieler/570558"><b>Ismael Govea</b></a> · поле пустое
     <i>Tlaxcala FC</i> · 900 тыс. € · контракт до -
@@ -109,7 +149,7 @@
 
 ⚪ <a href="https://www.transfermarkt.com/santiago-cartagena/profil/spieler/657747"><b>Santiago Cartagena</b></a> · поле пустое
     <i>Club Deportivo Maldonado</i> · 800 тыс. € · контракт до 31/12/2026
-    🇺🇾 Уругвай · Liga AUF Clausura
+    🇺🇾 Уругвай · Liga AUF Intermedio
 
 ⚪ <a href="https://www.transfermarkt.com/zdravko-dimitrov/profil/spieler/587688"><b>Zdravko Dimitrov</b></a> · поле пустое
     <i>Mardin 1969 Spor</i> · 800 тыс. € · контракт до 30/06/2028
@@ -123,55 +163,15 @@
     <i>Shanghai Port</i> · 700 тыс. € · контракт до 31/12/2026
     🇨🇳 Китай · Super League
 
-🟡 <a href="https://www.transfermarkt.com/jozsef-urblik/profil/spieler/255887"><b>József Urblík</b></a> · семья
-    <i>Vasas FC</i> · 700 тыс. € · контракт до 30/06/2028
-    🇭🇺 Венгрия · NB I.
+<i>…и ещё 59 — кнопка «Весь список» под сводкой</i>
 
-⚪ <a href="https://www.transfermarkt.com/beres-owusu/profil/spieler/1052291"><b>Beres Owusu</b></a> · поле пустое
-    <i>Grazer AK 1902</i> · 700 тыс. € · контракт до 30/06/2029
-    🇦🇹 Австрия · Bundesliga
-
-⚪ <a href="https://www.transfermarkt.com/tom-lacoux/profil/spieler/847759"><b>Tom Lacoux</b></a> · поле пустое
-    <i>HNK Gorica</i> · 600 тыс. € · контракт до 30/06/2028
-    🇭🇷 Хорватия · SuperSport HNL
-
-⚪ <a href="https://www.transfermarkt.com/francesco-stante/profil/spieler/819033"><b>Francesco Stante</b></a> · поле пустое
-    <i>Inter U23</i> · 600 тыс. € · контракт до 30/06/2027
-    🇮🇹 Италия · Serie C - C
-
-⚪ <a href="https://www.transfermarkt.com/bryan-lasme/profil/spieler/477109"><b>Bryan Lasme</b></a> · поле пустое
-    <i>FC Schalke 04</i> · 600 тыс. € · контракт до 30/06/2027
-    🇩🇪 Германия · Бундеслига
-
-⚪ <a href="https://www.transfermarkt.com/sheyi-ojo/profil/spieler/236510"><b>Sheyi Ojo</b></a> · поле пустое
-    <i>FC Aktobe</i> · 600 тыс. € · контракт до 31/12/2026
-    🇰🇿 Казахстан · Premier Liga
-
-🟡 <a href="https://www.transfermarkt.com/nordin-bukala/profil/spieler/940095"><b>Nordin Bukala</b></a> · семья
-    <i>FC Volendam</i> · 550 тыс. € · контракт до 30/06/2028
-    🇳🇱 Нидерланды · Keuken Kampioen Divisie
-
-🟡 <a href="https://www.transfermarkt.com/arlind-veliu/profil/spieler/995161"><b>Arlind Veliu</b></a> · семья
-    <i>FC Malisheva</i> · 500 тыс. € · контракт до 30/06/2027
-    🇽🇰 Косово · Superliga e Kosovës
-
-🟡 <a href="https://www.transfermarkt.com/lisandru-olmeta/profil/spieler/810789"><b>Lisandru Olmeta</b></a> · семья
-    <i>SC União Torreense</i> · 500 тыс. € · контракт до 30/06/2029
-    🇵🇹 Португалия · Liga Portugal 2
-
-🟡 <a href="https://www.transfermarkt.com/andrei-chirila/profil/spieler/1073380"><b>Andrei Chirilă</b></a> · семья
-    <i>FC Cincinnati</i> · 500 тыс. € · контракт до 30/06/2029
-    🇺🇸 США · MLS
-
-<i>…и ещё 42 — кнопка «Весь список» под сводкой</i>
-
-<i>ещё у 250 дешевле порога тоже пропал агент — кнопка «Дешевле порога» под сводкой</i>
+<i>ещё у 289 дешевле порога тоже пропал агент — кнопка «Дешевле порога» под сводкой</i>
 
 
-✅ <b>Появился агент</b> — 598, убрать из работы: Matias Fernandez-Pardo, Rodrygo, Ladislav Krejci, Frenkie de Jong, Rodrigo Nestor, Yanis Begraoui, Adil Aouchiche, Sacha Boey, Gustavo Martins, Gonzalo Crettaz и ещё 588
-🔄 Сменили клуб — 3 498
-📅 Изменился контракт — 3 324
+✅ <b>Появился агент</b> — 802, убрать из работы: Matias Fernandez-Pardo, Rodrygo, Ladislav Krejčí, Frenkie de Jong, Logan Costa, Rodrigo Nestor, Yanis Begraoui, Benjamín Rollheiser, Adil Aouchiche, Vasilije Markovic и ещё 792
+🔄 Сменили клуб — 6 622
+📅 Изменился контракт — 4 175
 
-<b>Сейчас в базе:</b> 141 497 кандидатов
-🟢 нет агента 2 460 · 🟡 семья 2 523 · ⚪ пробел 136 514
-126 стран · 518 лиг
+<b>Сейчас в базе:</b> 141 647 кандидатов
+🟢 нет агента 2 459 · 🟡 семья 2 520 · ⚪ пробел 136 668
+126 стран · 520 лиг
